@@ -79,10 +79,10 @@
   ]
  },
  "treebank": {
-  "sentences": 581,
-  "words": 4508,
-  "no_punct": 3451,
-  "lemmas": 1265,
+  "sentences": 579,
+  "words": 4481,
+  "no_punct": 3433,
+  "lemmas": 1263,
   "linked": 205,
   "por": 360,
   "por_unreviewed": 260,
@@ -102,7 +102,7 @@
    {
     "id": "poemas",
     "title": "Anchieta, Poemas",
-    "sentences": 14
+    "sentences": 12
    },
    {
     "id": "camaroes",
@@ -121,12 +121,12 @@
    }
   ],
   "upos": {
-   "NOUN": 1436,
-   "PUNCT": 1057,
-   "VERB": 692,
-   "ADV": 335,
-   "ADP": 285,
-   "PRON": 200,
+   "NOUN": 1429,
+   "PUNCT": 1048,
+   "VERB": 685,
+   "ADV": 334,
+   "ADP": 284,
+   "PRON": 198,
    "PART": 184,
    "PROPN": 163,
    "DET": 85,
@@ -175,13 +175,13 @@
   "treebank/acento-na-forma": 11,
   "treebank/case-sem-adp": 5,
   "treebank/fonte-suposta": 19,
-  "treebank/lema-ausente": 40,
+  "treebank/lema-ausente": 39,
   "treebank/nota-do-anotador": 7,
   "treebank/prontype-ausente": 116,
-  "treebank/sem-traducao-eng": 312,
-  "treebank/sem-traducao-por": 221,
+  "treebank/sem-traducao-eng": 310,
+  "treebank/sem-traducao-por": 219,
   "treebank/traducao-por-nao-revisada": 260,
-  "treebank/valor-automatico": 109,
+  "treebank/valor-automatico": 107,
   "treebank/xpos-ausente": 4
  }
 }

@@ -78,12 +78,12 @@ palavras e sem contar a pontuação:
 
 | | Sentenças de Araújo | Todas |
 |---|---|---|
-| Palavras | 1.298 | 3.451 |
-| Classe (UPOS) | 88,0% | 83,1% |
-| Lema | 80,8% | 72,1% |
+| Palavras | 1.298 | 3.433 |
+| Classe (UPOS) | 88,0% | 83,0% |
+| Lema | 80,8% | 72,0% |
 | Traços (F1) | 67,9% | 62,3% |
-| Núcleo certo (UAS) | 64,1% | 61,8% |
-| Núcleo e relação certos (LAS) | 48,0% | 45,5% |
+| Núcleo certo (UAS) | 64,1% | 61,6% |
+| Núcleo e relação certos (LAS) | 48,1% | 45,3% |
 
 Os números são um pouco otimistas para o resto do catecismo: parte dos radicais foi tirada dessas mesmas
 sentenças, e o texto delas já está limpo. Também contam como erro as diferenças entre anotações da própria

@@ -3,12 +3,12 @@
  "treebank/acento-na-forma": 11,
  "treebank/case-sem-adp": 5,
  "treebank/fonte-suposta": 19,
- "treebank/lema-ausente": 40,
+ "treebank/lema-ausente": 39,
  "treebank/nota-do-anotador": 7,
  "treebank/prontype-ausente": 116,
- "treebank/sem-traducao-eng": 312,
- "treebank/sem-traducao-por": 221,
+ "treebank/sem-traducao-eng": 310,
+ "treebank/sem-traducao-por": 219,
  "treebank/traducao-por-nao-revisada": 260,
- "treebank/valor-automatico": 109,
+ "treebank/valor-automatico": 107,
  "treebank/xpos-ausente": 4
 }

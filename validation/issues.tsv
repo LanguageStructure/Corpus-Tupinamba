@@ -943,13 +943,6 @@ treebank	poemas-0002	2	prontype-ausente	iepe PRON
 treebank	poemas-0003		sem-traducao-por	
 treebank	poemas-0003		sem-traducao-eng	
 treebank	poemas-0003	6	lema-ausente	toroʔekatu
-treebank	poemas-0004		sem-traducao-por	
-treebank	poemas-0004		sem-traducao-eng	
-treebank	poemas-0004	17	lema-ausente	nesunesupa
-treebank	poemas-0004	20	valor-automatico	nererupa Auto=lemma
-treebank	poemas-0005		sem-traducao-por	
-treebank	poemas-0005		sem-traducao-eng	
-treebank	poemas-0005	4	valor-automatico	paβẽ Auto=xpos
 treebank	poemas-0006		sem-traducao-por	
 treebank	poemas-0006		sem-traducao-eng	
 treebank	poemas-0006	20	valor-automatico	nererupa Auto=lemma
