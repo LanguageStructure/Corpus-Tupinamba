@@ -3643,7 +3643,7 @@
 
 # sent_id = teatro-0005
 # text = Aβa serã ʃejaβe ?
-# text_por = Quem sera que e como eu?
+# text_por =
 # text_eng = Who, then, is like me?
 # source = teatro
 # source_ref = v. 32, p. 8
@@ -3656,7 +3656,7 @@
 
 # sent_id = teatro-0006
 # text = ise seroβiarɨpɨra , ʃeajaŋusumisɨra , Waisara serɨβaʔe , kʷepe imoerapʷanɨmɨra
-# text_por = Eu, aquele em que se deve acreditar, eu, o diabão assado, o que tem nome Guaixara, o que e afamado por ai.
+# text_por =
 # text_eng = I, who must be believed, big cooked devil, whose name is Guaixara, made famous everywhere.
 # source = teatro
 # source_ref = v. 33-36, p. 6
@@ -3675,7 +3675,7 @@
 
 # sent_id = teatro-0007
 # text = ʃereko iporaŋete
-# text_por = Minha lei e muito bela
+# text_por =
 # text_eng = My law is very nice.
 # source = teatro
 # source_ref = v. 37, p. 8
@@ -3686,7 +3686,7 @@
 
 # sent_id = teatro-0008
 # text = naipotari aβa sejtɨka
-# text_por = não quero que os homens a lancem fora.
+# text_por =
 # text_eng = I dont't want the men to throw it away.
 # source = teatro
 # source_ref = v. 37, p. 8
@@ -3698,7 +3698,7 @@
 
 # sent_id = teatro-0009
 # text = naipotari aβa imomɨka .
-# text_por = não quero que os homens a façam cessar.
+# text_por =
 # text_eng = I dont't want the men to throw it away.
 # source = teatro
 # source_ref = v. 37, p. 8
@@ -3759,7 +3759,7 @@
 
 # sent_id = teatro-0013
 # text = Serapʷan ko mosakara , ikawĩwasuβaʔe .
-# text_por = São famosos esses moçacaras, que são uns beberrões.
+# text_por =
 # text_eng = These important men are famous, they are real drunkard
 # source = teatro
 # source_ref = v. 47, p. 8
@@ -3774,7 +3774,7 @@
 
 # sent_id = teatro-0014
 # text = Moraseja e ikatu , jewaka , jemopɨraŋa , samoŋɨ , jetɨmãwaŋa , jemouna , petɨmu , karaimojaŋa
-# text_por = dança e que e boa, enfeitar-se, pintar-se de vermelho, untar as penas, tingir-se as pernas com urucu , pintar-se de preto, fumar, ficar fazendo feitiços
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 52, p. 8
@@ -3800,7 +3800,7 @@
 
 # sent_id = teatro-0015
 # text = Jemoɨrõ , morapiti , joʔu , tapuja rara , awasa , moropotara , majana , sɨwarajɨ , najpotari aβa sejara
-# text_por = Enraivecer-se , trucidar gente , comer um ao outro , prender tapuias , a mancebia , o desejo sensual , a alcovitice , a prostituição - não quero que ninguem os deixe .
+# text_por =
 # text_eng =
 # source = teatro
 # source_inferred = yes
@@ -3829,7 +3829,7 @@
 
 # sent_id = teatro-0016
 # text = Aŋari , ajosuβ aβa kotɨ , taʃereroβjar wiʔiaβo . 0u tejẽ ʃepeʔaβo aβare ʔiaβa , kori , Tupã reko momewaβo .
-# text_por = Por causa disso, visito os aposentos dos indios, dizendo: - "que acreditem em mim". Vêm em vão para me afastar os ditos "padres", hoje, proclamando a lei de Deus.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 62, p. 10
@@ -3859,7 +3859,7 @@
 
 # sent_id = teatro-0017
 # text = Ojkoβe ʃepɨtɨβõanamete , ʃepɨri marãtekoara , ʃeirunamo okajβaʔe , tuβisakatu Aimire , apɨaβa moaŋaipapara .
-# text_por = O grande chefe Aimbere vive, o que sera meu verdadeiro auxiliar, o que trabalha junto de mim, o que arde comigo, o pervertedor dos indios
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 68, p. 10
@@ -3883,7 +3883,7 @@
 
 # sent_id = teatro-0018
 # text = Ju , Ajaŋap iko ri !
-# text_por = o, sera que isto e o diabo?
+# text_por =
 # text_eng = Oh, is this perhaps the devil?
 # source = teatro
 # source_ref = v. 74, p. 10
@@ -3898,7 +3898,7 @@
 
 # sent_id = teatro-0019
 # text = ʃemenwera ipo reʔĩ , Pirakaʔẽamɨrĩ !
-# text_por = É meu marido, com certeza
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 74, p. 10
@@ -3915,7 +3915,7 @@
 
 # sent_id = teatro-0020
 # text = Aʔe ko isupe βiã
-# text_por = eis que diria a ele
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 74, p. 10
@@ -3928,7 +3928,7 @@
 
 # sent_id = teatro-0021
 # text = Nepoʃɨ wĩ ! Nereʔui ʃo kori ʃereminuʔune !
-# text_por = Tu es mau! Não beberas hoje o que eu mastigo!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 79, p. 12
@@ -3945,7 +3945,7 @@
 
 # sent_id = teatro-0022
 # text = ʃe jõ aʔupakatune . Kweiseβe , nako airumõ . Tasone , wɨ ! Takaʔune !
-# text_por = Eu somente beberei tudo. Eis que o ajunto ha dias. o, hei de ir! Vou beber cauim!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 79, p. 12
@@ -3969,7 +3969,7 @@
 
 # sent_id = teatro-0023
 # text = To ! Mamõpe ahẽ rekow ?
-# text_por = Eh, onde ele esta?
+# text_por =
 # text_eng = Oh, where is he?
 # source = teatro
 # source_ref = v. 84, p. 12
@@ -3984,7 +3984,7 @@
 
 # sent_id = teatro-0024
 # text = Erekepe ipo ejupa ?
-# text_por = Você estava realmente dormindo?
+# text_por =
 # text_eng = were you really lying sleeping?
 # source = teatro
 # source_ref = v. 85, p. 12
@@ -3997,7 +3997,7 @@
 
 # sent_id = teatro-0025
 # text = Erekepe ipo ejupa ?
-# text_por = Você estava realmente dormindo?
+# text_por =
 # text_eng = were you really lying sleeping?
 # source = teatro
 # source_ref = v. 85, p. 12
@@ -4010,7 +4010,7 @@
 
 # sent_id = teatro-0026
 # text = Erimã e . Taβa supa , ɨβɨtɨrɨpe ʃesow , janeβoja rerosupa .
-# text_por = De modo algum. Fui à serra para visitar aldeias, para encontrar-me com nossos suditos.
+# text_por =
 # text_eng = No way! I went to the mountains to visit vilages and to meet our subjects
 # source = teatro
 # source_ref = v. 86, p. 12
@@ -4031,7 +4031,7 @@
 
 # sent_id = teatro-0027
 # text = Sorɨkatu ʃerepʲaka , ʃeajuβan ʃemomɨtaβo koʔarapukuj okawaβo , oporaseja , ojewaka , Tupã reko momuruwabo
-# text_por = Estavam muito felizes ao ver-me' abraçaram-me, fazendo-me ficar, o dia todo bebendo cauim, dançando, enfeitando-se, desafiando a lei de Deus.
+# text_por =
 # text_eng = They were very happy to see me, they hug me, making me stay, drinking beer all day, dancing, preening myself, curson god's law
 # source = teatro
 # source_ref = v. 89, p. 12
@@ -4055,7 +4055,7 @@
 
 # sent_id = teatro-0028
 # text = Te , ʃeresemõ torɨβa , sekopoʃɨ repʲakape .
-# text_por = Ah, sobra-me alegria ao ver sua vida ruim.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 94, p. 12
@@ -4074,7 +4074,7 @@
 
 # sent_id = teatro-0029
 # text = ʃeapɨsɨkatu sekoape .
-# text_por = Eu fiquei muito satisfeito na morada deles
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 96, p. 12
@@ -4086,7 +4086,7 @@
 
 # sent_id = teatro-0030
 # text = Opaβĩ tekoaiβa moneβikatu opɨʔape .
-# text_por = Colocaram bem todos os seus vicios em seus corações.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 97, p. 12
@@ -4102,7 +4102,7 @@
 
 # sent_id = teatro-0031
 # text = Naʔei teʔe , neratãŋatu rese wijekoka , wijeroβja .
-# text_por = Por isso mesmo em tua grande força apoio-me, confio.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 99, p. 14
@@ -4120,7 +4120,7 @@
 
 # sent_id = teatro-0032
 # text = Jori , esenõj aŋa kʷejβo neremimoawje . Aβape eremoaŋajpa ?
-# text_por = Vem, nomeia pois os que derrotaste por ai. A quem fizeste pecar ?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 102, p. 14
@@ -4139,7 +4139,7 @@
 
 # sent_id = teatro-0033
 # text = Maratawame tekʷara oweroβja ʃejeʔeŋa , opa ʔɨpaʔũmenwara , opa Paraiβɨwara ʃepope oʔaŋa meʔeŋa .
-# text_por = Os que moram em Marataua acreditam em minhas palavras, todos os que estão na ilha, todos os habitantes do Paraiba em minhas mãos entregando suas almas.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 105, p. 14
@@ -4162,7 +4162,7 @@
 
 # sent_id = teatro-0034
 # text = Kwejse , rako , amõ kajemi , owejɨpa Maweape .
-# text_por = Ontem, e certo, alguns sumiram, descendo para Maguea
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 110, p. 14
@@ -4181,7 +4181,7 @@
 
 # sent_id = teatro-0035
 # text = Aβare owerasoape , nasawsuβi , ijewasemi , tupi supa ʃerekoape .
-# text_por = Por os levarem os padres, não os amo, fugiram, visitando os tupis14 na minha morada.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 110, p. 14
@@ -4201,7 +4201,7 @@
 
 # sent_id = teatro-0036
 # text = Aʔe re , opɨtaβaʔe rese aβare rekoaʔuβi , ike serupota jẽ .
-# text_por = Depois disso, com os que ficam os padres estão, sem resultado, querendo trazê-los aqui
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 115, p. 14
@@ -4224,7 +4224,7 @@
 
 # sent_id = teatro-0037
 # text = Erĩ , aani !
-# text_por = Ah, não!
+# text_por =
 # text_eng = Oh,no!
 # source = teatro
 # source_ref = v. 115, p. 14
@@ -4237,7 +4237,7 @@
 
 # sent_id = teatro-0038
 # text = Amoramwe ; opa ʃejeʔeŋ enuβi .
-# text_por = Frustrei-os; ouviram-me as palavras todas.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 119, p. 14
@@ -4252,7 +4252,7 @@
 
 # sent_id = teatro-0039
 # text = Mosaŋape erejpuru tureʔɨmawama ri ?
-# text_por = Usaste feitiço para que não viessem?
+# text_por =
 # text_eng = Did you use poison for them not to come?
 # source = teatro
 # source_ref = v. 121, p. 14
@@ -4266,7 +4266,7 @@
 
 # sent_id = teatro-0040
 # text = Tapujpewajβĩ aru amõ Mawea swi
-# text_por = Trouxe escravas tapuias velhas de alem de Maguea
+# text_por =
 # text_eng = I have brought old Tapuja slave-women from Mawea
 # source = teatro
 # source_ref = v. 123, p. 14
@@ -4282,7 +4282,7 @@
 
 # sent_id = teatro-0041
 # text = Aʔereme aputuʔu
-# text_por = Então eu descansei
+# text_por =
 # text_eng = Then I rested
 # source = teatro
 # source_ref = v. 125, p. 14
@@ -4293,7 +4293,7 @@
 
 # sent_id = teatro-0042
 # text = Aʔe , rako , iaŋajpa , ojemopajepajeβo , apɨaβa moʔemoʔebo Tupana reko reja , ʃejõ ʃemomaʔeteβo .
-# text_por = Elas, de fato, são mas, ficando a fazer pajelança, ficando a ensinar os homens a deixar a lei de Deus, a honrar somente a mim.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 126, p. 16
@@ -4319,7 +4319,7 @@
 
 # sent_id = teatro-0043
 # text = Tapujpepoʃɨ morɨpa , tupotareʔɨmi ike ; oporasej pɨsare , ojemopajeaŋaipa , tatape oso janone .
-# text_por = Divertzindo-se com as escravas tapuias, não quiseram vir aqui; dançaram a noite toda, fazendo feitiçarias, antes de irem para o fogo.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 131, p. 16
@@ -4347,7 +4347,7 @@
 
 # sent_id = teatro-0044
 # text = Erĩ , awje . ʃemoorɨkatu jepe , inã teko momewaβo .
-# text_por = Bem, basta. Tu me alegras muito, narrando os fatos assim.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 136, p. 16
@@ -4367,7 +4367,7 @@
 
 # sent_id = teatro-0045
 # text = Ajepɨk ajẽ sese , ianamakatu rire , ʃeremiaramo ipeʔaβo
-# text_por = Vingo-me deles, na verdade, apos tornar-se boa sua nação, como minhas presas afastando-os.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 139, p. 16
@@ -4385,7 +4385,7 @@
 
 # sent_id = teatro-0046
 # text = Maʔene , Tupinama , Paraguasupenarwera , iTupã osɨβaʔepʷera opakatu jamoma .
-# text_por = Olha, os tupinambas que estavam no Paraguaçu, que esfregavam seu Deus, todos arrasamos
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 142, p. 16
@@ -4405,7 +4405,7 @@
 
 # sent_id = teatro-0047
 # text = Nitɨβetei semɨrwera
-# text_por = Não ha mutiso restos deles
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 146, p. 16
@@ -4416,7 +4416,7 @@
 
 # sent_id = teatro-0048
 # text = Jaʔupa Mosupɨroka , jekei , Watapɨtɨβa , jeterõja , Paraiβa , Wajajo , Karijooka , Pakukaja , Arasatɨβa .
-# text_por = Comemos toda a Moçupiroca, Jequei, Guatapitiba, Niteroi, Paraiba, Guajajo, Carioca, Pacucaia, Araçatiba
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 147, p. 16
@@ -4444,7 +4444,7 @@
 
 # sent_id = teatro-0049
 # text = Opa umã tamũja sow , okaja tatape oupa
-# text_por = Ja todos os tamoios foram, estando a queimar no fogo.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 152, p. 18
@@ -4461,7 +4461,7 @@
 
 # sent_id = teatro-0050
 # text = Mokojõ , Tupã rawsupa , ko taβa pupe sekow , ojepɨsɨrõmo okupa .
-# text_por = Poucos, amando a Deus, nesta aldeia moram, estando a salvar-se.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 154, p. 18
@@ -4483,7 +4483,7 @@
 
 # sent_id = teatro-0051
 # text = Ko Temiminopoʃɨ janereko oweroɨrõ
-# text_por = Esses temiminos malvados nossa lei detestam
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 157, p. 18
@@ -4498,7 +4498,7 @@
 
 # sent_id = teatro-0052
 # text = Ejori saʔaŋa , rõ , totupãjeʔeŋaβɨ , tokaʔu , tomonarõ , toporepejan oikoβo , tojpuru tekopoʃɨ , toso ko taβa swi .
-# text_por = Vem para prova-los, pois, para que transgridam a palavra de Deus, para que bebam cauim, para que roubem, para que estejam atacando gente, para que pratiquem a lei ma, para que vão para fora desta aldeia.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 159, p. 18
@@ -4531,7 +4531,7 @@
 
 # sent_id = teatro-0053
 # text = Ejori muru moiŋoβo janejeʔeŋa rupi
-# text_por = Vem para colocar os malditos conforme nossas palavras.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 165, p. 18
@@ -4545,7 +4545,7 @@
 
 # sent_id = teatro-0054
 # text = Iaβai ʃeβo saʔaŋa ; serekoara iaβaete , ʃemonɨja .
-# text_por = e dificil para mim tenta-los; seu guardião e terrivel, espantando-me.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 167, p. 18
@@ -4563,7 +4563,7 @@
 
 # sent_id = teatro-0055
 # text = Aβapaʔe ?
-# text_por = Quem e ele?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 169, p. 18
@@ -4576,7 +4576,7 @@
 
 # sent_id = teatro-0056
 # text = Lourenço Santoporaŋa , Tupã pɨri ojkoβaʔe .
-# text_por = São Lourenço belo,o que esta junto de Deus.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 170, p. 18
@@ -4594,7 +4594,7 @@
 
 # sent_id = teatro-0057
 # text = Umã ?
-# text_por = Qual?
+# text_por =
 # text_eng = Which (one)?
 # source = teatro
 # source_ref = v. 172, p. 18
@@ -4605,7 +4605,7 @@
 
 # sent_id = teatro-0058
 # text = Ako Rorekaʔe , janerapisamisɨra ?
-# text_por = Aquele Lourenço tostado, nosso companheiro assado.
+# text_por =
 # text_eng = Which (one)?
 # source = teatro
 # source_ref = v. 172, p. 18
@@ -4623,7 +4623,7 @@
 
 # sent_id = teatro-0059
 # text = Aʔe ko !
-# text_por = Esse mesmo!
+# text_por =
 # text_eng = This one!
 # source = teatro
 # source_ref = v. 174, p. 18
@@ -4635,7 +4635,7 @@
 
 # sent_id = teatro-0060
 # text = Neputuẽ ! Nasatãŋatuj maira !
-# text_por = Sossega. Não e muito forte o maira!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 175, p. 18
@@ -4649,7 +4649,7 @@
 
 # sent_id = teatro-0061
 # text = Kori βe timokajẽ !
-# text_por = Hoje mesmo havemos de fazê-lo sumir!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 176, p. 18
@@ -4662,7 +4662,7 @@
 
 # sent_id = teatro-0062
 # text = ise ae sapɨsarwera , sekoβeaβa rese .
-# text_por = Eu mesmo sou quem o queimou, no tempo em que ele vivia.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 177, p. 20
@@ -4678,7 +4678,7 @@
 
 # sent_id = teatro-0063
 # text = Neʔi teʔe , ipo , koʔɨ opa nerawsuparwera pɨsɨrõmo neswi
-# text_por = Não e à toa, certamente, que agora, todos os que te amavam liberta de ti
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 179, p. 20
@@ -4697,7 +4697,7 @@
 
 # sent_id = teatro-0064
 # text = Imaranirũ aβe Bastião , uʔuβorwera
-# text_por = Seu companheiro de guerra tambem e Bastião, o flechado.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 182, p. 20
@@ -4713,7 +4713,7 @@
 
 # sent_id = teatro-0065
 # text = Ako ʃeremiɨβõmuera ?
-# text_por = Esse e o que eu flechei?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 184, p. 20
@@ -4725,7 +4725,7 @@
 
 # sent_id = teatro-0066
 # text = Erĩ , ʃerorɨ sese . Tojepun ʃemaranwera !
-# text_por = o! Eu estou feliz por causa disso. Que recrudesça minha maldade!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 185, p. 20
@@ -4742,7 +4742,7 @@
 
 # sent_id = teatro-0067
 # text = Karaiβa nasetaj , São Sebastião aʔe omonɨk tata sese , imonɨja
-# text_por = Os cristãos não eram muitos; São Sebastião, porem, ateou fogo nelas, espantando-os
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 22
@@ -4790,7 +4790,7 @@
 
 # sent_id = teatro-0070
 # text = Awje , ko Temiminõ nowari Tupã reko , nosawsuβi , nomotɨβi
-# text_por = Enfim, esses temiminos não tomam a lei de Deus, não a amam, não a acatam
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 22
@@ -4810,7 +4810,7 @@
 
 # sent_id = teatro-0071
 # text = Ekʷãj moʃɨ moʔa janejusana pupe !
-# text_por = Vai para fazer cair os malditos em nossos laços!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 22
@@ -4825,7 +4825,7 @@
 
 # sent_id = teatro-0072
 # text = Iʔaŋa toʔa tawje , omojaŋara reja , rõ obɨʔa janerese
-# text_por = Que suas almas caiam logo, deixando seu criador, apegando-se, pois, a nos.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 22
@@ -4844,7 +4844,7 @@
 
 # sent_id = teatro-0073
 # text = taso saʔaŋa teje ; eʔi e tipo ʃerapiane
-# text_por = Hei de ir para tenta-los; tempo vira em que me obedecerão
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 22
@@ -4861,7 +4861,7 @@
 
 # sent_id = teatro-0074
 # text = Eame , ʃeraje takʷane
-# text_por = Espera, eu hei de ir primeiro.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 22
@@ -4874,7 +4874,7 @@
 
 # sent_id = teatro-0075
 # text = ʃeporoitɨka jaβe , apɨaβa eresepejãne
-# text_por = Assim como eu derroto as pessoas, os indios atacaras.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 22
@@ -4888,7 +4888,7 @@
 
 # sent_id = teatro-0076
 # text = Ejemorɨrɨj ume , tiajekotɨruŋ jajupa
-# text_por = Não te preocupes; estejamos pondo armadilhas.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 22
@@ -4902,7 +4902,7 @@
 
 # sent_id = teatro-0077
 # text = janemajana raje toso janerenone , opa ok ɨbɨ̃ja supa
-# text_por = Nosso espião va primeiro, adiante de nos, visitando o interior de todas as casa.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 22
@@ -4920,7 +4920,7 @@
 
 # sent_id = teatro-0078
 # text = Awje ipo !
-# text_por = Muito bem!
+# text_por =
 # text_eng = Well done!
 # source = teatro
 # source_ref = p. 24
@@ -4932,7 +4932,7 @@
 
 # sent_id = teatro-0079
 # text = Ajpo je pipo ereiko , Sarawai , majanaiβa ?
-# text_por = Fazes isso, porventura, Sarauaia, espião maldoso?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -4952,7 +4952,7 @@
 
 # sent_id = teatro-0080
 # text = Oiko βe ʃetaɨgaɨβa
-# text_por = Minha coragem ainda existe
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -4964,7 +4964,7 @@
 
 # sent_id = teatro-0081
 # text = Eneʔĩ ! taso mamõ , ise , Sarawaiorɨβa , ise , Sarawaiusu !
-# text_por = Eia, hei de ir longe, eu, o alegre Sarauaia,
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -4988,7 +4988,7 @@
 
 # sent_id = teatro-0082
 # text = Marãpipo moranuβa ?
-# text_por = Quais as novidades?
+# text_por =
 # text_eng = What are the news?
 # source = teatro
 # source_ref = p. 24
@@ -5002,7 +5002,7 @@
 
 # sent_id = teatro-0083
 # text = Ajpotaretekatu okɨbɨja neisusupa ; isuβire tereju
-# text_por = Quero muitissimo que tu fiques visitando o interior das ocas; apos visita-las, que venhas.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -5019,7 +5019,7 @@
 
 # sent_id = teatro-0084
 # text = taso kori , nerejape , apɨaβa pɨsɨka pa
-# text_por = Hei de ir hoje, ao deixar-te, para apanhar os indios todos
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -5036,7 +5036,7 @@
 
 # sent_id = teatro-0085
 # text = je tasone ʃemonoape . Memetise , ʃepɨʔape , emonã teko pota
-# text_por = Esta bem, hei de ir para onde me mandam. Mesmo porque, em meu coração, assim quero as coisas
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -5058,7 +5058,7 @@
 
 # sent_id = teatro-0086
 # text = ʃerapisa sarawaia , apɨaba ʃepokʷa , sese je ajekotɨa
-# text_por = Os selvagens são semelhantes a mim, os homens estão acostumados comigo, com eles me alio
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -5076,7 +5076,7 @@
 
 # sent_id = teatro-0087
 # text = taraso ko ɨgaporaja ;
-# text_por = Hei de levar esta vasilha
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -5089,7 +5089,7 @@
 
 # sent_id = teatro-0088
 # text = ʃepotaβa kauĩ ra
-# text_por = O que eu quero e tomar cauim
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -5101,7 +5101,7 @@
 
 # sent_id = teatro-0089
 # text = Neʔĩ ! Tereso tawje ! Neapʷan !
-# text_por = Eia, que vas logo! Apressa-te!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -5117,7 +5117,7 @@
 
 # sent_id = teatro-0090
 # text = Ajãŋatune
-# text_por = Correrei muito
+# text_por =
 # text_eng = I shall run a lot
 # source = teatro
 # source_ref = p. 24
@@ -5127,7 +5127,7 @@
 
 # sent_id = teatro-0091
 # text = jajebɨjebɨ raje ; Sarawaja rurire , jamoma taβa janune
-# text_por = Vamos dar uma volta, primeiro; apos vir Sarawaia, destruiremos a aldeia, como de costume
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5147,7 +5147,7 @@
 
 # sent_id = teatro-0092
 # text = Ke muru ruri oβeβo ?
-# text_por = Voando ja veio o maldito?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5161,7 +5161,7 @@
 
 # sent_id = teatro-0093
 # text = Irõ , niateʔɨmaŋaj !
-# text_por = Portanto, não e preguiçoso
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5176,7 +5176,7 @@
 
 # sent_id = teatro-0094
 # text = Erejupe , Sarawaj ?
-# text_por = Vieste, Sarauaia?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5189,7 +5189,7 @@
 
 # sent_id = teatro-0095
 # text = Eẽ , janemoeteβo apɨaβa jemosaraj
-# text_por = Sim, os homens celebram para nos honrar
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5203,7 +5203,7 @@
 
 # sent_id = teatro-0096
 # text = nerorɨ : tɨnɨsẽ umã kawĩ ; seta jẽ ɨgasaβusu ; ojoenõj umã muru imoapɨawama ri
-# text_por = Alegra-te: ja transborda o cauim; são muitas as grandes igaçabas; ja chamam uns aos outros os malditos
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5227,7 +5227,7 @@
 
 # sent_id = teatro-0097
 # text = Sajkatupe ?
-# text_por = Estava bem azedo?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5248,7 +5248,7 @@
 
 # sent_id = teatro-0099
 # text = Ojeɨjaŋ umã sese kunumĩeta kawara , ko taβa moaŋajpapara , wajbĩ tujβaʔe aβe , kujãmuku imoreʔɨmara
-# text_por = Ja se juntaram por causa disso muitos moços bebedores de cauim, os que fazem pecar essa aldeia, as velhas e os velhos tambem, as moças que dão de beber às pessoas
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5275,7 +5275,7 @@
 
 # sent_id = teatro-0100
 # text = Te , awjekatuteje !
-# text_por = Oh, otimo!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5288,7 +5288,7 @@
 
 # sent_id = teatro-0101
 # text = tjaso , mewe , japuʔama , tisapɨ moʃɨ retama
-# text_por = Vamos, devagar, para fazer o assalto, queimemos a terra dos malditos
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5306,7 +5306,7 @@
 
 # sent_id = teatro-0102
 # text = Ke aβa rekow ajẽ ʃerenopuʔãpuʔama
-# text_por = Aqui uns homens estão, na verdade, me ameaçando
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5320,7 +5320,7 @@
 
 # sent_id = teatro-0103
 # text = Kaj ! Rorekaʔepiã ?
-# text_por = Ai! Por acaso e o Lourenço tostado?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5336,7 +5336,7 @@
 
 # sent_id = teatro-0104
 # text = aʔe ! Bastião aβe !
-# text_por = e ele! E Bastião tambem!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5350,7 +5350,7 @@
 
 # sent_id = teatro-0105
 # text = aʔepe ke amoae ?
-# text_por = E o outro, aqui?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5363,7 +5363,7 @@
 
 # sent_id = teatro-0106
 # text = Karaiβeβe serã , ko taβa rarõanete
-# text_por = Talvez seja o anjo, guardião verdadeiro desta aldeia
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5380,7 +5380,7 @@
 
 # sent_id = teatro-0107
 # text = ʃerejtɨk korine mã !
-# text_por = Ah, vencer-me-ão hoje!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5393,7 +5393,7 @@
 
 # sent_id = teatro-0108
 # text = Iaβaete sepʲaka iseβo
-# text_por = Para mim e terrivel vê-los
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5405,7 +5405,7 @@
 
 # sent_id = teatro-0109
 # text = Aani ʃo ! nepɨatã !
-# text_por = Não! Sê corajoso!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5419,7 +5419,7 @@
 
 # sent_id = teatro-0110
 # text = Eiori , tisepejan , imosɨkɨjekɨjeβo
-# text_por = Vem, para que os ataquemos, ficando a amendronta-los.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5433,7 +5433,7 @@
 
 # sent_id = teatro-0111
 # text = jamoŋwa moʃɨ ruʔuba , isupe iaiemoitɨamo
-# text_por = Fazemos passar as flechas dos malditos, diante delas esquivando-nos.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5448,7 +5448,7 @@
 
 # sent_id = teatro-0112
 # text = Ke turi jane nupãmo !
-# text_por = Aqui vêm para nos castigar!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5462,7 +5462,7 @@
 
 # sent_id = teatro-0113
 # text = Arɨrɨi , opa ʃeuβa iesɨi , oiemoatãmo
-# text_por = Tremo, as minhas coxas adormeceram completamente imobilizando-se
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5478,7 +5478,7 @@
 
 # sent_id = teatro-0114
 # text = Aβape ne ?
-# text_por = Quem e você?
+# text_por =
 # text_eng = Who are you?
 # source = teatro
 # source_ref = p. 28
@@ -5490,7 +5490,7 @@
 
 # sent_id = teatro-0115
 # text = Waisara kawara ise , moitiniŋusu , jawara , morwara , moroapɨara , anɨrawasuβeβe , Ajaŋa morapitiara
-# text_por = Guaixara bebedor de cauim eu sou, grande cascavel, onça, comedor de gente, queimador de gente morcegão voador, diabo assassino.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5518,7 +5518,7 @@
 
 # sent_id = teatro-0116
 # text = aʔepe iko ?
-# text_por = e este?
+# text_por =
 # text_eng = Is it this one?
 # source = teatro
 # source_ref = p. 30
@@ -5530,7 +5530,7 @@
 
 # sent_id = teatro-0117
 # text = ʃejɨβoja , ʃesoko , ʃetamũjusu Aimire , sukuriju , tawato , tamanwaatɨraβeβo ; ʃeajaŋa morope !
-# text_por = Eu sou uma jiboia, eu sou um soco, eu sou o grande tamoio Aimbirê, sucuriju, gavião, tamandua topetudo; eu sou um diabo esquentador de gente
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 30
@@ -5557,7 +5557,7 @@
 
 # sent_id = teatro-0118
 # text = Maʔetepe peseka ko ʃeretama pupe ?
-# text_por = Que e que procurais nesta minha terra?
+# text_por =
 # text_eng = Who do you seek in my land ?
 # source = teatro
 # source_ref = p. 30
@@ -5572,7 +5572,7 @@
 
 # sent_id = teatro-0119
 # text = Apɨaβa rawsupa je , orerapiara pota , oreputupa sese
-# text_por = Amando os homens, querendo que nos obedeçam, nos nos preocupamos com eles
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 30
@@ -5590,7 +5590,7 @@
 
 # sent_id = teatro-0120
 # text = Omaʔe , nipo , ase opɨʔa pupe sawsuβi
-# text_por = Suas proprias coisas, na verdade, a gente ama em seu coração
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 30
@@ -5607,7 +5607,7 @@
 
 # sent_id = teatro-0121
 # text = Abatepe , erimaʔe , pemaʔerama rese apɨaβa meʔeŋaʔubi ?
-# text_por = Mas quem entrgou os indios como coisas vossas ?
+# text_por =
 # text_eng = Who gave you the men as your things?
 # source = teatro
 # source_ref = p. 30
@@ -5625,7 +5625,7 @@
 
 # sent_id = teatro-0122
 # text = Tupã ae , okaraiβa pupe , iʔaŋa sete mojaŋi
-# text_por = O proprio Deus, com sua santidade, suas almas e seus corpos fez
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 30
@@ -5643,7 +5643,7 @@
 
 # sent_id = teatro-0123
 # text = Tupã ? Te nipo , ajẽ
-# text_por = Deus? Ah, por certo e verdade...
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 30
@@ -5658,7 +5658,7 @@
 
 # sent_id = teatro-0124
 # text = Sekote ipoʃɨete , seko aʔe niporaŋi
-# text_por = Mas sua vida e muito ma, seus atos não são belos.
+# text_por =
 # text_eng = Their lives are very bad, their deeds also are not nice
 # source = teatro
 # source_ref = p. 30
@@ -5673,7 +5673,7 @@
 
 # sent_id = teatro-0125
 # text = Iaŋaipa ;
-# text_por = Eles são pecadores
+# text_por =
 # text_eng = They are sinners
 # source = teatro
 # source_ref = p. 30
@@ -5684,7 +5684,7 @@
 
 # sent_id = teatro-0126
 # text = Tupã osawsupeʔa , sese ojeroβjaβeβuja
-# text_por = Deus deixou de ama-los, tendo pouca confiança neles.
+# text_por =
 # text_eng = God
 # source = teatro
 # source_ref = p. 30
@@ -5702,7 +5702,7 @@
 
 # sent_id = teatro-0127
 # text = ɨgasape kawituja , aʔe re iamomota , ojoja waibĩ rekuia
-# text_por = Nas igaçabas o cauim transbordante, alem disso, os atrai, e, igualmente, as cuias das velhas
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 30
@@ -5723,7 +5723,7 @@
 
 # sent_id = teatro-0128
 # text = Ojmoapɨ aβa kujaβa ; ʔaŋa e semimotara
-# text_por = Esvaziam os homens as cuias· sombra e o que eles desejam
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5739,7 +5739,7 @@
 
 # sent_id = teatro-0129
 # text = Moraseja reroβjara ipɨʔa jajporakar ; nomoetej omojaŋara
-# text_por = A crença na dança enche seus corações; não honram seu criador.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5755,7 +5755,7 @@
 
 # sent_id = teatro-0130
 # text = Nosaʔaŋitepe ako jemoʔe koʔarapukuj ?
-# text_por = Mas não tentam esses aprender sempre?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5769,7 +5769,7 @@
 
 # sent_id = teatro-0131
 # text = Oso meemo mamõ ?
-# text_por = Teriam ido longe?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5782,7 +5782,7 @@
 
 # sent_id = teatro-0132
 # text = Ajẽ ijurupe jõ , Tupã rerobjara ruj
-# text_por = e verdade. Somente nas suas bocas esta a crença em Deus
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5798,7 +5798,7 @@
 
 # sent_id = teatro-0133
 # text = Neʔi teʔe , opɨʔa pupe , ojemoŋetaŋetaβo , Tupã momurukatuaβo , Sesapɨsoaʔupe e Tupã ʃerepʲaka ? oʔiaβo
-# text_por = Por isso mesmo e que, em seus corações, ficando a rezar, desafiam muito a Deus, dizendo: "- tem Deus vista aguda para me ver?"
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5824,7 +5824,7 @@
 
 # sent_id = teatro-0134
 # text = wabiru ruãpe iko konipo sarigweinema ?
-# text_por = Sera que isto e um guabiru4o ou um sarigüê fedorento?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5841,7 +5841,7 @@
 
 # sent_id = teatro-0135
 # text = Pɨsare serã ereiko arijama mokajema , apɨaβa monɨaβo ?
-# text_por = Sera que a noite toda ages para fazer sumir as galinhas, os indios empobrecendo?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5859,7 +5859,7 @@
 
 # sent_id = teatro-0136
 # text = Iʔaŋa ʔupota e , pɨsare nakeraŋai
-# text_por = Querendo devorar suas almas, a noite toda não dormi
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5874,7 +5874,7 @@
 
 # sent_id = teatro-0137
 # text = Awje ! Ajeʔeŋ , Sarawaj !
-# text_por = Basta! Falo eu, Sarauaia!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5889,7 +5889,7 @@
 
 # sent_id = teatro-0138
 # text = ʃerenõi umẽ jepe isupe , naʃejukaj !
-# text_por = Não digas meu nome para ele, senão me mata
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5905,7 +5905,7 @@
 
 # sent_id = teatro-0139
 # text = ʃemĩte jepe isui ! nemajanamo tojkone !
-# text_por = Mas esconde-me tu dele! Ele ha de ser teu espião!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -5921,7 +5921,7 @@
 
 # sent_id = teatro-0140
 # text = noromomeʔui ʃone . Ejemi , nekɨriri . Kori e toromonone .
-# text_por = Não te denunciarei. Esconde-te, fica quieto. Hoje mesmo hei de te mandar embora.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -5941,7 +5941,7 @@
 
 # sent_id = teatro-0141
 # text = noromomeʔui ʃone . Ejemi , nekɨriri . Kori e toromonone .
-# text_por = Não te denunciaremos. Esconde-te, fica quieto. Hoje mesmo te mandaremos embora.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -5961,7 +5961,7 @@
 
 # sent_id = teatro-0142
 # text = Ajemiŋatupe ka ; awjete naʃerepʲaki !
-# text_por = Hei de me esconder bem; ainda bem que não me viu
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -5976,7 +5976,7 @@
 
 # sent_id = teatro-0143
 # text = Tajɨβõne ! Ejepeʔa ! Ekʷa ke swi raa !
-# text_por = Hei de flecha-lo. Afasta-te! Vai-te daqui ja!
+# text_por =
 # text_eng =
 # source = teatro
 # tudet_id = 0044.82
@@ -5993,7 +5993,7 @@
 
 # sent_id = teatro-0144
 # text = Okerĩ , neremomaki !
-# text_por = Ele dorme. Não o acordes!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -6006,7 +6006,7 @@
 
 # sent_id = teatro-0145
 # text = Pɨsare ko ikereʔɨmi , apɨaβa poβupoβu .
-# text_por = Eis que a noite toda ele não dormiu, para ficar perturbando os indios.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -6022,7 +6022,7 @@
 
 # sent_id = teatro-0146
 # text = Ajpo ere supikatu .
-# text_por = Isso dizes com razão!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -6035,7 +6035,7 @@
 
 # sent_id = teatro-0147
 # text = Marãpe nerejemimi ? Ereipotape neʔu ?
-# text_por = Por que não te escondes? Queres que ele te coma?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -6050,7 +6050,7 @@
 
 # sent_id = teatro-0148
 # text = Akaiwa ! Marãpe ʃeri erepʷa ? Ajemiŋatu ko witupa .
-# text_por = Ai! Por que bates em mim? Bem me escondo, estando deitado aqui.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -6069,7 +6069,7 @@
 
 # sent_id = teatro-0149
 # text = Ajẽ , pekʷa esapɨʔa ! ʃemoaje ko ʃeβoja , jei ʃerepʲakaʔupa .
-# text_por = Ide depressa! Apressam-me estes meus suditos, tendo, hoje, saudades de mim
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -6090,7 +6090,7 @@
 
 # sent_id = teatro-0150
 # text = Umãβaʔe ?
-# text_por = Quais?
+# text_por =
 # text_eng = Which?
 # source = teatro
 # source_ref = p. 36
@@ -6101,7 +6101,7 @@
 
 # sent_id = teatro-0151
 # text = Tapijara , tuiβaʔe , waiβi , kunumĩwasu , apɨaβa , kujãmuku , ʃeβoiaramo paβe , ʃepope arekokatu .
-# text_por = Os moradores da aldeia, velhos, velhas, moços,homens, moças, todos como meus suditos em minhas mãos bem os tenho.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 36
@@ -6130,7 +6130,7 @@
 
 # sent_id = teatro-0152
 # text = tajpapane iaŋaipaβa taʃereroβja jepe .
-# text_por = Hei de contar seus pecados para que tu me acredites.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 36
@@ -6144,7 +6144,7 @@
 
 # sent_id = teatro-0153
 # text = Neʔĩ ! tasenu teje
-# text_por = Eia! Hei de ouvir em vão...
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 36
@@ -6157,7 +6157,7 @@
 
 # sent_id = teatro-0154
 # text = Tɨnɨse memẽ ɨgasaβa , niapori kawĩ rese , saβeɨpora swi βe ojoapisapisapa .
-# text_por = Estão sempre cheias as igaçabas... Não abrem mão do cauim por embriaguez tambem
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 36
@@ -6179,7 +6179,7 @@
 
 # sent_id = teatro-0155
 # text = Moruβisaβa tuiβaʔe ojeʔeŋ meme isupe , senojena , iakakapa .
-# text_por = Os chefes e os velhos falam sempre a eles, repreendendo-os, censurando-os.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 36
@@ -6198,7 +6198,7 @@
 
 # sent_id = teatro-0156
 # text = Oporakakaβ ? Aβa ? Aʔete kawĩ pʷajtara apɨaβa sowaβopa , Moruβisamosakara teʔi iseβo , oʔiaβo aŋa .
-# text_por = Censuram? Quem? Mas são eles os que mandam fazer cauim, convidando os homens todos, dizendo, sim: "Que estejam os chefes moçacaras junto a mim"
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 36
@@ -6224,7 +6224,7 @@
 
 # sent_id = teatro-0157
 # text = neʔi teʔe kunumĩwasu , moruβisaβa osowape , oikeβo meme kawape , aʔepe kujãmuku repejana , ipotasape .
-# text_por = Por isso mesmo os moços, por os convidarem os chefes, entram sempre no lugar de beber cauim, as moças ali atacando, por deseja-las.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 36
@@ -6252,7 +6252,7 @@
 
 # sent_id = teatro-0158
 # text = Emonã seko swi Arakaja sapekow ; munepe iporerasow .
-# text_por = Assim, por causa de seu procedimento os aracajas os freqüentam para as armadilhas eles levam gente.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 38
@@ -6270,7 +6270,7 @@
 
 # sent_id = teatro-0159
 # text = Arakajate omorɨ ; ojoja marã sekow .
-# text_por = Mas os aracajas deleitam-se com eles; igualmente fazem o mal.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 38
@@ -6286,7 +6286,7 @@
 
 # sent_id = teatro-0160
 # text = Ojepeĩome , nipo , iaŋajpaβ amõme e .
-# text_por = Um ou outro, pois, foi mau, algumas vezes.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 38
@@ -6303,7 +6303,7 @@
 
 # sent_id = teatro-0161
 # text = Namoʔaŋi , Seta je ; ʃe ae aporomoiŋo moropotara rese .
-# text_por = Não o penso, Eles são muitos; eu mesmo pus gente no desejo sensual.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 38
@@ -6323,7 +6323,7 @@
 
 # sent_id = teatro-0162
 # text = jame , toropɨtɨβõne
-# text_por = Espera, hei de te ajudar
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 38
@@ -6335,7 +6335,7 @@
 
 # sent_id = teatro-0163
 # text = Oioaʔoaʔo wajβĩ , ojoamotareʔɨ̃ , marã ʔe nopɨkisone ; marã eʔjara omorɨβi .
-# text_por = Insultam-se as velhas, não se querem bem, não cessarão de dizer maldades; as maledicentes se comprazem com isso
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 38
@@ -6357,7 +6357,7 @@
 
 # sent_id = teatro-0164
 # text = Iaŋajpa ko kenaʔĩ , eʔi moʔema mojaŋa , mosaŋa raʔãraʔaŋa , oawsuβa ojpotarĩ , ojemomorãmoraŋa .
-# text_por = São mas essas folgadas, mostram-se a urdir mentiras; ficando a experimentar poções, querem que as amem, ficando a enfeitar-se.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 38
@@ -6382,7 +6382,7 @@
 
 # sent_id = teatro-0165
 # text = aʔepe kunumĩwasu kujã ojmomosemaʔe , miawsuβa pota jẽ karaiβokɨpekatu , ojewasema meme ?
-# text_por = E os rapazes que perseguem mulheres, querendo escravas bem nas casas de cristãos, fugindo sempre?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 38
@@ -6406,7 +6406,7 @@
 
 # sent_id = teatro-0166
 # text = To ! Ajpo nipapasaβi , kʷarasɨmo ojke jepemo .
-# text_por = o! Isso não seria possivel contar, ainda que o sol se pusesse.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6424,7 +6424,7 @@
 
 # sent_id = teatro-0167
 # text = Opa taβa moaŋajpaβi !
-# text_por = Toda a aldeia faz pecar
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6437,7 +6437,7 @@
 
 # sent_id = teatro-0168
 # text = Ajẽ , nitekokʷaβi , janemomuru meemo .
-# text_por = Na verdade, não têm discernimento, ter-nos-iam amaldiçoado
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6453,7 +6453,7 @@
 
 # sent_id = teatro-0169
 # text = Ojkoβe jemomeʔu , mosaŋa mweiraβɨjara .
-# text_por = Existe a confissão, remedio portador de cura.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6468,7 +6468,7 @@
 
 # sent_id = teatro-0170
 # text = Aβa ʔaŋa maraʔara ipupe opʷeirakatu , sakɨpʷeri tupãrara .
-# text_por = As doenças da alma do homem saram bem com ela; em seguida a ela, a comunhão.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6486,7 +6486,7 @@
 
 # sent_id = teatro-0171
 # text = Oeko moasɨ rire , aβa sow jemomewaβo , ʃekatupe ka oʔjaβo .
-# text_por = Apos arrependerem-se de seus atos, os indios vão confessar-se, dizendo: Hei de ser bom
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6507,7 +6507,7 @@
 
 # sent_id = teatro-0172
 # text = Osoβasaβ aβare , Tupã mojɨrõŋatuaβo .
-# text_por = Benze-os o padre, aplacando bem a Deus.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6522,7 +6522,7 @@
 
 # sent_id = teatro-0173
 # text = aŋajpaβeʔɨmame , ojemomeʔukatu !
-# text_por = Por serem sem pecados, confessam-se muito!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6535,7 +6535,7 @@
 
 # sent_id = teatro-0174
 # text = Awje kunumĩwasu oeko aiβete ojomim , ojkʷaku .
-# text_por = Enfim, os moços escondem seus atos muito maus, calam-nos.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6552,7 +6552,7 @@
 
 # sent_id = teatro-0175
 # text = Sesemõ jepe , teʔõ reroβɨka e , ʃeaŋaipatuβisawera amosene eʔi jẽ .
-# text_por = Embora eles sobejem, dizem: - aproximando-me da morte, meus grandes pecados farei sair.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6575,7 +6575,7 @@
 
 # sent_id = teatro-0176
 # text = Esenute , supi e , asekɨj ipoʃɨpʷera .
-# text_por = Mas ouve, na verdade, evoquei suas antigas maldades
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6592,7 +6592,7 @@
 
 # sent_id = teatro-0177
 # text = Iamotareʔɨmeteβo , pereko aiai .
-# text_por = Detestando-os muito, tratai-os muito mal.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 42
@@ -6606,7 +6606,7 @@
 
 # sent_id = teatro-0178
 # text = ise najejɨj iswi , Tupã supe wijerureβo , ipɨtɨβõmo jepi .
-# text_por = Eu não me afasto deles, orando para Deus , ajudando-os sempre.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 42
@@ -6626,7 +6626,7 @@
 
 # sent_id = teatro-0179
 # text = ʃerese ojeroβja ; ojmojaŋ ko tupãoka tekopʷera rekoaβoka , oarõanamo ʃera , ʃeresekatu ojekoka .
-# text_por = Em mim confiam; fizeram esta igreja, modificando a vida antiga, tomando-me como seu guardião, bem em mim apoiando-se.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 42
@@ -6650,7 +6650,7 @@
 
 # sent_id = teatro-0180
 # text = eʔi tejẽ nereroβja ; erejpɨsɨrõ jepene , nepo swi anosene .
-# text_por = Em vão crêem em ti; ainda que os libertes, de tua mão retira-los-ei.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 42
@@ -6670,7 +6670,7 @@
 
 # sent_id = teatro-0181
 # text = Aβeβe ko ɨβɨtu ja ; anojan , aroβeβene .
-# text_por = Vôo como este vento;fa-los-ei correr comigo, fa-los-ei voar comigo
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 42
@@ -6688,7 +6688,7 @@
 
 # sent_id = teatro-0182
 # text = Aimire , jaraso muru , tawje , janeroɨpɨra moesãja .
-# text_por = Aimbirê, levemos os malditos, logo, para alegrar os que ficaram em nossa casa
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 42
@@ -6707,7 +6707,7 @@
 
 # sent_id = teatro-0183
 # text = Ko ʃeʔakusu , ʃerãja . Je , ko βe ʃepʷape , ʃeruaj puku , ʃetɨãia
-# text_por = Eis aqui meus chifrões, meus dentes sim, eis aqui tambem minhas garras, meu rabo comprido, meus ganchos
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 42
@@ -6731,7 +6731,7 @@
 
 # sent_id = teatro-0184
 # text = Aikoβe nise sarõana , São Seβastião irũ , São Lourenço pɨtɨβõana .
-# text_por = Eu permaneço seu guardião, companheiro de São Sebastião, ajudante de São Lourenço.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 42
@@ -6752,7 +6752,7 @@
 
 # sent_id = teatro-0185
 # text = Napeapɨsaj , janu , iko taβa apamonana .
-# text_por = Não tendes ouvidos, como de costume, esta aldeia confundindo.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6769,7 +6769,7 @@
 
 # sent_id = teatro-0186
 # text = Peporeawsu korine ; pemoɨrõ paʔi Jesu , ko taβa poβupoβu . perapɨ tataenɨne !
-# text_por = Estareis aflitos hoje; irritastes o Senhor Jesus, ficando a revirar esta aldeia. Queimar-vos-ão as chamas!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 44
@@ -6792,7 +6792,7 @@
 
 # sent_id = teatro-0187
 # text = Peʔĩ , pejpʷa muru !
-# text_por = Eia, amarrai os malditos!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 44
@@ -6806,7 +6806,7 @@
 
 # sent_id = teatro-0188
 # text = Awje rõ !
-# text_por = Basta, pois!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 44
@@ -6818,7 +6818,7 @@
 
 # sent_id = teatro-0189
 # text = Aani ! Ajemoɨrõ .
-# text_por = Não! Irritei-me.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 44
@@ -6831,7 +6831,7 @@
 
 # sent_id = teatro-0190
 # text = Ene ae erejekoa ʃeroka poβupota .
-# text_por = Tu mesmo es causa de teu dano querendo revirar minha casa.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 44
@@ -6846,7 +6846,7 @@
 
 # sent_id = teatro-0191
 # text = nerase , ejeapirõ ! Oropɨsɨk !
-# text_por = Grita tu, lamenta-te! Prendo-te!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 44
@@ -6861,7 +6861,7 @@
 
 # sent_id = teatro-0192
 # text = Akajwa !
-# text_por = Ai!
+# text_por =
 # text_eng = Oh!
 # source = teatro
 # source_ref = p. 44
@@ -6872,7 +6872,7 @@
 
 # sent_id = teatro-0193
 # text = Maʔepe ke tuj opɨka ?
-# text_por = Que aqui esta deitado, aquietando-se?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 44
@@ -6886,7 +6886,7 @@
 
 # sent_id = teatro-0194
 # text = Anɨra rwãpe e , Panama kojpo gajkujka ?
-# text_por = Sera que e um morcego, uma borboleta ou uma doninha?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 44
@@ -6903,7 +6903,7 @@
 
 # sent_id = teatro-0195
 # text = Ene , rõ , kururuasɨka ! Erĩ , sarigweja e !
-# text_por = Eia, pois, sapo maneta! Irra, gamba!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 44
@@ -6925,7 +6925,7 @@
 
 # sent_id = teatro-0196
 # text = Ejori , maʔenem , maʔepoʃɨ , mora , miaratakaka , seβoʔi , tamarutaka !
-# text_por = Vem, coisa fedorenta, coisa nojenta, bora, maritacaca, sanguessuga, tamarutaca!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 46
@@ -6952,7 +6952,7 @@
 
 # sent_id = teatro-0197
 # text = ʃepʷeraj , ʃeropesɨi . Awje ! Teume ʃemomaka !
-# text_por = Eu estou cansado, eu estou com sono. Basta! Não me despertes!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 46
@@ -6970,7 +6970,7 @@
 
 # sent_id = teatro-0198
 # text = Aβape ne ?
-# text_por = Quem e você?
+# text_por =
 # text_eng = Who are you?
 # source = teatro
 # source_ref = p. 46
@@ -6982,7 +6982,7 @@
 
 # sent_id = teatro-0199
 # text = Sarawaja , ajurujuβupiarwera .
-# text_por = Sarauaia, inimigo dos franceses
+# text_por =
 # text_eng = Sarawaja,
 # source = teatro
 # source_ref = p. 46
@@ -6998,7 +6998,7 @@
 
 # sent_id = teatro-0200
 # text = Ajpo jõpipo nerera ?
-# text_por = Este somente e o seu nome?
+# text_por =
 # text_eng = Is your name only this?
 # source = teatro
 # source_ref = p. 46
@@ -7011,7 +7011,7 @@
 
 # sent_id = teatro-0201
 # text = ʃeaβe tajasuwaia , ʃemajana , manemwera .
-# text_por = Eu tambem sou um porco; eu sou um espião, um velho poltrão
+# text_por =
 # text_eng = I too am a pig, a spy, an old coward
 # source = teatro
 # source_ref = p. 46
@@ -7029,7 +7029,7 @@
 
 # sent_id = teatro-0202
 # text = neʔi teʔe neruʔumusu aβa ʔaŋa momoʃɨaβo . Maʔeuʔuma , tajasu , oroapɨ kori , ianu !
-# text_por = Por isso mesmo tua muita sujeira estraga as almas dos indios. Coisa enlameada, porco, queimo-te hoje, como de costume!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 46
@@ -7056,7 +7056,7 @@
 
 # sent_id = teatro-0203
 # text = Akai ! Teumẽ ʃerapɨaβo !
-# text_por = Ai! Guarda-te de me queimar!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 46
@@ -7070,7 +7070,7 @@
 
 # sent_id = teatro-0204
 # text = tameʔẽne pira ruβa eneβo , wijepɨmeʔeŋa .
-# text_por = Hei de dar ovas de peixe para ti, retribuindo
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 46
@@ -7086,7 +7086,7 @@
 
 # sent_id = teatro-0205
 # text = Ereiuseipe uʔipuβa ? Ereipotape itajuβa ?
-# text_por = Queres comer farinha puba? Queres ouro ?
+# text_por =
 # text_eng = Do you want to eat manioc-flour? Do you want gold?
 # source = teatro
 # source_ref = p. 46
@@ -7103,7 +7103,7 @@
 
 # sent_id = teatro-0206
 # text = neremimimwera , ajẽ , umãmepe nemona ?
-# text_por = O que tu escondeste, na verdade, onde tu roubaste?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 46
@@ -7119,7 +7119,7 @@
 
 # sent_id = teatro-0207
 # text = nasenuβi nejeʔeŋa !
-# text_por = Não ouço tuas palavras!
+# text_por =
 # text_eng = I do not hear your words!
 # source = teatro
 # source_ref = p. 46
@@ -7131,7 +7131,7 @@
 
 # sent_id = teatro-0208
 # text = Aβa rokɨpe erekʷa , ta , jemimɨjanone ?
-# text_por = Na casa de quem passaste, tomando-as, antes de te esconderes?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 46
@@ -7150,7 +7150,7 @@
 
 # sent_id = teatro-0209
 # text = Ererureta serã ?
-# text_por = Acaso trouxeste muitas coisas?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 46
@@ -7162,7 +7162,7 @@
 
 # sent_id = teatro-0210
 # text = Aani , mosapɨ jõ .
-# text_por = Não so três!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7176,7 +7176,7 @@
 
 # sent_id = teatro-0211
 # text = Karaiβokɨpe witekoβo , ʃepope jõte araso .
-# text_por = Estando eu em casa de cristãos, nas minhas mãos, somente, levei-as .
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7194,7 +7194,7 @@
 
 # sent_id = teatro-0212
 # text = Wiporaβɨkɨaβo gwisoβo , nipori βeʔĩ ʃeajo .
-# text_por = Indo eu para trabalhar, não contem mais nada minha bolsa.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7210,7 +7210,7 @@
 
 # sent_id = teatro-0213
 # text = Irumwera , akʷejme βe , kawĩ repɨrama ri , ajmeʔeŋ aβa supe .
-# text_por = Seus antigos companheiros, outrora, em troca de cauim, dei para os indios
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7232,7 +7232,7 @@
 
 # sent_id = teatro-0214
 # text = Kawjaja useja e , opakatu amoapɨ .
-# text_por = Querendo beber vinho,tudo esgotei.
+# text_por =
 # text_eng = I consumed it all wanting to drink beer
 # source = teatro
 # source_ref = p. 48
@@ -7248,7 +7248,7 @@
 
 # sent_id = teatro-0215
 # text = jori , tereja seko . Tasepɨ nemonagwera .
-# text_por = Vem, para que recebas a lei deles. Que tenha reparação o teu roubo.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7265,7 +7265,7 @@
 
 # sent_id = teatro-0216
 # text = jori , tereja seko . Tasepɨ nemonagwera .
-# text_por = Vem, para que recebas a lei deles. Que tenha reparação o teu roubo.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7282,7 +7282,7 @@
 
 # sent_id = teatro-0217
 # text = Aanumẽne ! Asaβeɨpo .
-# text_por = Não! Estou bêbado
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7295,7 +7295,7 @@
 
 # sent_id = teatro-0218
 # text = Okaʔu βe ʃerajʃo , wajβimarãserãserã .
-# text_por = Bebe cauim tambem minha sogra, velha muito maldosa
+# text_por =
 # text_eng = My mother-in-law also drinks beer, the very evil oldwoman
 # source = teatro
 # source_ref = p. 48
@@ -7313,7 +7313,7 @@
 
 # sent_id = teatro-0219
 # text = ʃerɨβɨt , nejɨrõ ʃeβo ; ʃerasɨ , ʃemaraʔa .
-# text_por = Meu irmão, perdoa tu a mim; eu tenho dor, eu estou doente.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7331,7 +7331,7 @@
 
 # sent_id = teatro-0220
 # text = Ko βe ʃeremiareta tameʔene amõ eneβo , iakaŋa terejoka .
-# text_por = Eis que tambem minhas muitas presas hei de dar algumas para ti, para que quebres suas cabeças
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7350,7 +7350,7 @@
 
 # sent_id = teatro-0221
 # text = Ejerok moʃɨ rese tanererapʷãŋatu .
-# text_por = Arranca-te o nome por causa dos malditos, para que sejas muito famoso
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7364,7 +7364,7 @@
 
 # sent_id = teatro-0222
 # text = Mɨpe ereβase isupe ?
-# text_por = Achaste-os por perto?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7377,7 +7377,7 @@
 
 # sent_id = teatro-0223
 # text = Ajke jãjmjara pupe ; aŋajpaβa ajpokosu .
-# text_por = Entrei nos caminhos das fontes; surpreendi os pecadores
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7393,7 +7393,7 @@
 
 # sent_id = teatro-0224
 # text = Aβa raʔɨrape wĩ ?
-# text_por = Filhos de quem eram esses?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 50
@@ -7406,7 +7406,7 @@
 
 # sent_id = teatro-0225
 # text = Se . Aβa raʔɨra , ipo . Ijɨsapuku sãma amõ iakaŋusuj . Oporakɨpʷemono .
-# text_por = Sei la! Filhos de indios, certamente. Eram compridas algumas cordas nas grandes cabeças deles. Seguiam as pessoas
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 50
@@ -7429,7 +7429,7 @@
 
 # sent_id = teatro-0226
 # text = Kotɨpe muru amoiŋe , kujã ajukaʔĩ sekoape .
-# text_por = Fiz entrar os malditos nas armadilhas, as mulheres matei por matar, nas moradas delas
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 50
@@ -7446,7 +7446,7 @@
 
 # sent_id = teatro-0227
 # text = ʃemajaneʔɨmete , nakeraŋaj sekasape ʃeremiaramo memẽ .
-# text_por = Não tendo eu um verdadeiro espião, não dormi absolutamente, para procura-los, como minhas presas para sempre
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 50
@@ -7464,7 +7464,7 @@
 
 # sent_id = teatro-0228
 # text = nepoʃɨpotaraʔuβ . tereso rõ neratape , awjerama terejuβ moreawsuβa mojaŋape . Irõ , oropokosuβ !
-# text_por = Tu queres ser mau, sem resultado. Que vas, pois, para teu fogo, para que estejas para sempre prostrado no lugar em que se faz sofrer. Portanto, apanho-te!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 50
@@ -7491,7 +7491,7 @@
 
 # sent_id = teatro-0229
 # text = Ajmire !
-# text_por = Aimbere!
+# text_por =
 # text_eng = Aimbere !
 # source = teatro
 # source_ref = p. 50
@@ -7502,7 +7502,7 @@
 
 # sent_id = teatro-0230
 # text = Oj !
-# text_por = Hei!
+# text_por =
 # text_eng = Hey!
 # source = teatro
 # source_ref = p. 50
@@ -7529,7 +7529,7 @@
 
 # sent_id = teatro-0232
 # text = ʃeaβe ijɨβõmɨrwera βastião ʃemoawje . Nitɨβi ʃeaβaetepʷera
-# text_por = A mim, tambem, o flechado Bastião derrotou-me. Não existe mais minha antiga terribilidade
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 50
@@ -7547,7 +7547,7 @@
 
 # sent_id = teatro-0233
 # text = Akajwa !
-# text_por = Ai!
+# text_por =
 # text_eng = Oh!
 # source = teatro
 # source_ref = p. 52
@@ -7558,7 +7558,7 @@
 
 # sent_id = teatro-0234
 # text = Erekepe , Wajʃara ? Nerejuri ʃerepɨka ?
-# text_por = Dormes, Guaixara? Não vens para me vingar?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 52
@@ -7574,7 +7574,7 @@
 
 # sent_id = teatro-0235
 # text = Tete marã ejaβo mã ? Rorekaʔẽ ʃepopʷa , ʃerapɨaβo , ʃeapɨpɨka .
-# text_por = Ah, que dizes? Lourenço tostado minhas mãos atou, queimando-me, oprimindo-me.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 52
@@ -7599,7 +7599,7 @@
 
 # sent_id = teatro-0236
 # text = Ija mosapɨrɨ βe pekaj ojepewasune .
-# text_por = Ainda bem que os três, novamente, queimareis todos juntos.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 52
@@ -7614,7 +7614,7 @@
 
 # sent_id = teatro-0237
 # text = Iaŋaturã , koʔɨre , paʔi Tupã rawsupa jẽ , ʃeremiarõ janune .
-# text_por = Serão bons, doravante, amando ao Senhor Deus, os que eu guardo de costume.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 52
@@ -7635,7 +7635,7 @@
 
 # sent_id = teatro-0238
 # text = Perorɨ , ʃeraʔɨreta , ʃeri . Ko ajko pepɨsɨrõmo .
-# text_por = Alegrai-vos, meus filhos, por minha causa. Eis que aqui estou para vos libertar.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 52
@@ -7654,7 +7654,7 @@
 
 # sent_id = teatro-0239
 # text = Ajur ɨβaka swi perokɨβɨja rupi jepi je pepɨtɨβõmo .
-# text_por = Vim do ceu pelo interior das vossas ocas para vos ajudar sempre.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 52
@@ -7672,7 +7672,7 @@
 
 # sent_id = teatro-0240
 # text = Ko taβa renɨreme , pepɨri jẽ ʃerekow . narojaj mamõ ʃesow taβa raroanamo jẽ janejara ʃemoiŋow .
-# text_por = Por esta aldeia luzir, junto de vos eu estou. Nem por isso vou para longe; como guardião da aldeia Nosso Senhor me constituiu.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 52
@@ -7698,7 +7698,7 @@
 
 # sent_id = teatro-0241
 # text = Pejaβiʔõ paʔi Tupã karaiβeβe moiŋow .
-# text_por = De cada um de vos o Senhor Deus um anjo encarregou.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 52
@@ -7715,7 +7715,7 @@
 
 # sent_id = teatro-0242
 # text = aʔe pemopɨatã ; aʔe ko pesumarã peʔaŋa swi imonow .
-# text_por = Ele vos encoraja; ele, esses vossos inimigos, de vossas almas enxota-os.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 52
@@ -7734,7 +7734,7 @@
 
 # sent_id = teatro-0243
 # text = Ojoja , ko janejara βoja , São Lourençoaŋaturama , osarõ jẽ peretama , Ajaŋa reitɨka pa , peẽte , pemopuʔama .
-# text_por = Igualmente, este sudito de Nosso Senhor, o bondoso São Lourenço, guarda vossa terra, o diabo lançando fora completamente, mas a vos, elevando-vos.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 54
@@ -7766,7 +7766,7 @@
 
 # sent_id = teatro-0244
 # text = São Seβastião aβe , marana rerekoarwera , tamũja , kɨreʔɨmβawera , omopaβ erimaʔe ; nitɨβaŋai setãmβwera .
-# text_por = São Sebastião tambem, o que cuidava das guerras, os tamoios, os valentes, destruiu; não existem mais absolutamente suas antigas terras
+# text_por =
 # text_eng =
 # source = teatro
 # tudet_id = 0044.196
@@ -7793,7 +7793,7 @@
 
 # sent_id = teatro-0245
 # text = Opa , Paranapuku , Jakutiŋa , Moroʔɨ , Sariweia , wirɨrɨ , Pinoβa , Parigtiasu , Kurusa , Miapeʔɨ , Jaβeβirasɨka tapera akʷeime niporetai .
-# text_por = Todas - Paranapucu, Jacutinga, Moroi, Sarigüeia, Güiriri, Pindoba, Pariguaçu, Curuça, Miapei a tapera de Jabebiracica - ha tempo não contêm mais muita coisa
+# text_por =
 # text_eng =
 # source = teatro
 # tudet_id = 0044.197
@@ -7826,7 +7826,7 @@
 
 # sent_id = teatro-0246
 # text = Iawje muʔamarwera ; ojoɨβɨri seʔõmβwera paranã ɨβɨri ikʷaj .
-# text_por = Renderam-se os oponentes; ao lado uns dos outros seus cadaveres ao longo do mar estavam
+# text_por =
 # text_eng =
 # source = teatro
 # tudet_id = 0044.198
@@ -7843,7 +7843,7 @@
 
 # sent_id = teatro-0247
 # text = sawsupara , ajurujuβa , mokaβa oweru tejẽ
-# text_por = Seus amigos, os franceses, polvora trouxeram em vão
+# text_por =
 # text_eng =
 # source = teatro
 # tudet_id = 0044.199
@@ -7858,7 +7858,7 @@
 
 # sent_id = teatro-0248
 # text = iaβaete muru supe São Seβastião ruʔuβa , São Lourenço pɨri βe .
-# text_por = foram terriveis contra os malditos as flechas de São Sebastião, junto de São Lourenço tambem
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 54
@@ -7879,7 +7879,7 @@
 
 # sent_id = teatro-0249
 # text = Memẽte nipo , peʔaŋa amota , iporawsuβ oka , koʔarapukuj ipokoka , imoaɨsoβo , imomoraŋa , tekopʷera rekoaβoka .
-# text_por = Mas sempre, com certeza, a vossas almas querendo bem, arrancando suas aflições, sempre guiando-as, aformoseando-as, embelezando-as, modificando o velho modo de ser
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 56
@@ -7907,7 +7907,7 @@
 
 # sent_id = teatro-0250
 # text = Peatõja nojpotari . Peʔaŋa rawsukatuape , oβojaramo perari .
-# text_por = Não querem que vos toquem. Por amar muito vossas almas,como seus discipulos vos tomaram.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 56
@@ -7925,7 +7925,7 @@
 
 # sent_id = teatro-0251
 # text = Peteumẽ pepoʃɨramo aŋire , tokajẽ perekopʷera : kaʔu , awasanemwera , temoʔema , marã ʔe , joapisaβa , maranwera .
-# text_por = Guardai-vos de serdes maus doravante, para que desapareçam vossas praticas antigas - bebedeira, a velha mancebia fetida, mentiras, dizer maldades, ferimentos mutuos, antigas guerras.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 56
@@ -7956,7 +7956,7 @@
 
 # sent_id = teatro-0252
 # text = Pesawsu pemojaŋara , peimoete paʔi Jesu .
-# text_por = Amai vosso criador, honrai o Senhor Jesus.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 56
@@ -7972,7 +7972,7 @@
 
 # sent_id = teatro-0253
 # text = Sekoaŋaturãŋatu peretama rerekoara , São Lourenço , ajẽ ojpuru .
-# text_por = Sua lei muito santa o guardião de vossa terra, São Lourenço, verdadeiramente praticou-a.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 56
@@ -7993,7 +7993,7 @@
 
 # sent_id = teatro-0254
 # text = Ijasear apɨaβaiβa sekoβe aβe rapɨaβo .
-# text_por = Uniram-se os homens maus para queima-lo vivo, tambem.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 56
@@ -8010,7 +8010,7 @@
 
 # sent_id = teatro-0255
 # text = Sosaŋ , tata poraraβo , omanõ rire torɨβa rerekoβo , oputuwaβo .
-# text_por = Sofreu, o fogo suportando, tendo alegria apos sua morte, descansando
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 56

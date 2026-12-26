@@ -13,6 +13,9 @@ O arquivo parte da [UD_Tupinamba-TuDeT](https://github.com/UniversalDependencies
 (581 sentenças, 4.508 palavras) e é o arquivo em que a anotação continua. A importação não mudou
 formas, lemas, traços nem dependências; só reorganizou os comentários.
 
+As 244 traduções do teatro para o português que a TuDeT traz foram retiradas, porque muitas parecem vir da
+edição de Navarro (2006). O campo `text_por` dessas sentenças está vazio.
+
 Depois, `scripts/improve_treebank.py` corrigiu o que se decide por regra: XPOS que faltava ou tinha dois
 nomes, lemas e `PronType` de palavras conhecidas, demonstrativos como `det` e cinco predicados com dois
 objetos. Para recusar uma dessas mudanças, volte o valor na treebank e escreva `recusada` na coluna

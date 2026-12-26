@@ -21,3 +21,5 @@ foram revisadas.
   todas as leituras.
 - Novo desenho do site, com um sistema visual descrito em `docs/design.html`. A ortografia do livro é
   sempre o texto principal, e a grafia da fonte vem depois, em segundo plano.
+- Retiradas as 244 traduções do teatro de Anchieta para o português, vindas da TuDeT: muitas parecem ser da
+  edição de Navarro (2006). As traduções para o inglês continuam.

@@ -84,9 +84,9 @@
   "no_punct": 3451,
   "lemmas": 1243,
   "linked": 205,
-  "por": 354,
+  "por": 110,
   "eng": 273,
-  "any_translation": 576,
+  "any_translation": 374,
   "by_source": [
    {
     "id": "araujo",
@@ -159,7 +159,7 @@
   "treebank/nota-do-anotador": 7,
   "treebank/prontype-ausente": 118,
   "treebank/sem-traducao-eng": 308,
-  "treebank/sem-traducao-por": 227,
+  "treebank/sem-traducao-por": 471,
   "treebank/xpos-ausente": 4,
   "treebank/xpos-upos-incoerentes": 84
  }
