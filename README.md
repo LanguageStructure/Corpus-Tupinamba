@@ -1,5 +1,7 @@
 # Corpus Tupinambá
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25659843.svg)](https://doi.org/10.5281/zenodo.25659843)
+
 Corpus digital de textos em tupinambá (ISO 639-3: `tpn`) dos séculos XVI e XVII, com uma treebank em
 Universal Dependencies. O modelo é o [CorBo, Corpus da Língua Bororo](https://github.com/LanguageStructure/Bororo-Corpus).
 
@@ -52,4 +54,11 @@ Em *Settings → Pages*, escolha *Deploy from a branch*, branch `main`, pasta `/
 
 ## Licença
 
-[CC BY-SA 4.0](LICENSE), a mesma da UD_Tupinamba-TuDeT. As fontes tipográficas em `docs/fonts/` têm licença SIL Open Font License 1.1. Para citar, veja [`CITATION.cff`](CITATION.cff).
+[CC BY-SA 4.0](LICENSE), a mesma da UD_Tupinamba-TuDeT. As fontes tipográficas em `docs/fonts/` têm licença SIL Open Font License 1.1.
+
+## Como citar
+
+> Ferraz Gerardi, Fabrício. *Corpus Tupinambá*. Versão 0.1. Zenodo, 2026. https://doi.org/10.5281/zenodo.25659844
+
+Esse DOI é o da versão 0.1. O DOI [10.5281/zenodo.25659843](https://doi.org/10.5281/zenodo.25659843) leva sempre à versão
+mais recente. Os dados para programas de referências estão em [`CITATION.cff`](CITATION.cff).
