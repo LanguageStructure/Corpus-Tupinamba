@@ -12,26 +12,28 @@
 <body>
 <main>
 <div class="head"><h1>Léxico da treebank</h1>
-<p>Lemas e formas das frases anotadas, com a classe de palavra. As classes e os lemas são os da anotação atual, ainda em revisão.</p>
+<p>Lemas e formas das frases anotadas, com a classe de palavra. As classes e os lemas são os da anotação atual, ainda em revisão. Clique num lema para ver a ficha dele.</p>
 </div>
 <div class="band tight">
-<div class="row"><label class="sr" for="q">Filtrar</label><input id="q" type="search" placeholder="Lema ou forma"><label class="sr" for="pos">Classe</label><select id="pos"><option value="">Todas as classes</option></select><label class="sr" for="order">Ordem</label><select id="order"><option value="n">Por frequência</option><option value="a">Alfabética</option></select></div>
+<div class="row"><label class="sr" for="q">Filtrar</label><input id="q" type="search" placeholder="Lema, forma ou sentido"><label class="sr" for="pos">Classe</label><select id="pos"><option value="">Todas as classes</option></select><label class="sr" for="order">Ordem</label><select id="order"><option value="n">Por frequência</option><option value="a">Alfabética</option></select></div>
 <p id="status" class="muted" role="status">Carregando…</p>
 <div class="scroll"><table class="lex"><thead><tr><th>Lema</th><th>Classe</th><th class="n">Ocorr.</th><th>Formas</th><th>Frases</th></tr></thead><tbody id="body"></tbody></table></div>
 <button class="btn" id="more" hidden>Mostrar mais</button>
 </div>
 </main>
 <script src="site.js"></script>
+<script src="palavra.js"></script>
 <script>
 let L, view = [], shown = 0;
-const line = x => `<tr><td lang="tpn"><b>${esc(x.l)}</b></td><td>${x.u}</td><td class="n">${x.n}</td><td lang="tpn">${x.f.slice(0, 8).map(([f, n]) => esc(f) + (n > 1 ? ` <span class="muted small">${n}</span>` : '')).join(', ')}${x.f.length > 8 ? ` <span class="muted">e mais ${x.f.length - 8}</span>` : ''}</td><td class="small"><a href="arvores.html?lemma=${encodeURIComponent(x.l)}&amp;pos=${x.u}">ver ${num(x.s.length)}</a></td></tr>`;
+const line = x => `<tr><td><button type="button" class="verbete" lang="tpn" data-ficha="${esc(x.l)}" data-pos="${x.u}">${esc(x.l)}</button>${x.g ? `<span class="small">${esc(x.g.replaceAll('|', '; '))}</span>` : ''}</td><td>${x.u}</td><td class="n">${x.n}</td><td lang="tpn">${x.f.slice(0, 8).map(([f, n]) => esc(f) + (n > 1 ? ` <span class="muted small">${n}</span>` : '')).join(', ')}${x.f.length > 8 ? ` <span class="muted">e mais ${x.f.length - 8}</span>` : ''}</td><td class="small"><a href="arvores.html?lemma=${encodeURIComponent(x.l)}&amp;pos=${x.u}">ver ${num(x.s.length)}</a></td></tr>`;
 function more() { $('#body').insertAdjacentHTML('beforeend', view.slice(shown, shown + 100).map(line).join('')); shown += 100; $('#more').hidden = shown >= view.length; }
 function run() {
-  const q = skeleton($('#q').value), pos = $('#pos').value;
-  view = L.filter(x => (!pos || x.u === pos) && (!q || skeleton(x.l).includes(q) || x.f.some(([f]) => skeleton(f).includes(q))));
+  const raw = $('#q').value.trim().toLowerCase(), q = skeleton(raw), pos = $('#pos').value;
+  view = L.filter(x => (!pos || x.u === pos) && (!raw || (x.g || '').toLowerCase().includes(raw) || (q && (skeleton(x.l).includes(q) || x.f.some(([f]) => skeleton(f).includes(q))))));
   view.sort($('#order').value === 'n' ? (a, b) => b.n - a.n || a.l.localeCompare(b.l) : (a, b) => a.l.localeCompare(b.l));
   $('#status').textContent = `${num(view.length)} lemas`; $('#body').innerHTML = ''; shown = 0; more();
 }
+$('#body').onclick = e => { const b = e.target.closest('[data-ficha]'); if (b) Palavra.lema(b, b.dataset.ficha, b.dataset.pos); };
 load('lexicon').then(d => {
   L = d;
   $('#pos').insertAdjacentHTML('beforeend', [...new Set(L.map(x => x.u))].sort().map(u => `<option>${u}</option>`).join(''));

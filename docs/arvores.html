@@ -12,7 +12,7 @@
 <body>
 <main>
 <div class="head"><h1>Treebank</h1>
-<p>Análise sintática em Universal Dependencies, a partir da UD_Tupinamba-TuDeT. As setas vão do núcleo ao dependente. O <a href="?src=catecismo">catecismo inteiro</a> e os <a href="?src=poemas-inteiros">poemas de Anchieta</a> têm uma primeira análise feita por regras, ainda não revista; as palavras em tom claro são as de menor confiança.</p>
+<p>Análise sintática em Universal Dependencies, a partir da UD_Tupinamba-TuDeT. As setas vão do núcleo ao dependente. Clique numa palavra para ver a glosa e a análise. O <a href="?src=catecismo">catecismo inteiro</a> e os <a href="?src=poemas-inteiros">poemas de Anchieta</a> têm uma primeira análise feita por regras, ainda não revista; as palavras em tom claro são as de menor confiança.</p>
 </div>
 <div class="band tight">
 <div class="row"><label class="sr" for="q">Buscar</label><input id="q" type="search" placeholder="Forma, lema ou tradução"><label class="sr" for="src">Texto</label><select id="src"><option value="">Todos os textos</option></select><label class="sr" for="pos">Classe</label><select id="pos"><option value="">Todas as classes</option></select><label class="sr" for="rel">Relação</label><select id="rel"><option value="">Todas as relações</option></select></div>
@@ -22,6 +22,7 @@
 </div>
 </main>
 <script src="site.js"></script>
+<script src="palavra.js"></script>
 <script>
 let D, MAIN, view = [], shown = 0, lemma = '', only = '';
 const SRC = {araujo: 'Araújo, Catecismo', teatro: 'Anchieta, Teatro', poemas: 'Anchieta, Poemas (treebank)', camaroes: 'Cartas dos Camarões', 'anchieta-arte': 'Anchieta, Arte', figueira: 'Figueira, Arte', catecismo: 'Catecismo inteiro (análise automática)', 'poemas-inteiros': 'Poemas inteiros (análise automática)'};
@@ -52,13 +53,23 @@ function graph(rows) {
   }).join('');
   const H = base + (joins ? 93 : 60);
   return `<svg width="${x}" height="${H}" viewBox="0 0 ${x} ${H}" role="img" aria-label="Árvore de dependências"><defs><marker id="ar" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>${lines}${w.map(t =>
-    `<text class="form${t.head ? '' : ' root'}${t.low ? ' low' : ''}" lang="tpn" x="${t.x}" y="${base + 17}" text-anchor="middle">${esc(t.form)}</text><text class="sub lem" lang="tpn" x="${t.x}" y="${base + 35}" text-anchor="middle">${esc(t.lemma)}</text><text class="sub" x="${t.x}" y="${base + 51}" text-anchor="middle">${esc(t.pos)}</text>`).join('')}${joins}</svg>`;
+    `<text${t.pos === 'PUNCT' ? '' : ` data-ficha="${t.id}" tabindex="0" role="button"`} class="form${t.head ? '' : ' root'}${t.low ? ' low' : ''}" lang="tpn" x="${t.x}" y="${base + 17}" text-anchor="middle">${esc(t.form)}</text><text class="sub lem" lang="tpn" x="${t.x}" y="${base + 35}" text-anchor="middle">${esc(t.lemma)}</text><text class="sub" x="${t.x}" y="${base + 51}" text-anchor="middle">${esc(t.pos)}</text>`).join('')}${joins}</svg>`;
 }
-const card = s => `<article class="tree" id="${s.id}"><div class="f" lang="tpn">${esc(s.text)}</div>${s.orig ? `<p class="small muted">${s.an ? 'na transcrição' : 'na TuDeT'}: <span lang="tpn">${esc(s.orig)}</span></p>` : ''}${translation(s.p, s.pa)}
+const card = s => `<article class="tree" id="${s.id}"><div class="f" lang="tpn" data-line>${esc(s.text)}</div>${s.orig ? `<p class="small muted">${s.an ? 'na transcrição' : 'na TuDeT'}: <span lang="tpn">${esc(s.orig)}</span></p>` : ''}${translation(s.p, s.pa)}
   <div class="graph" tabindex="0" role="group" aria-label="Árvore, role para o lado se for larga">${graph(s.rows)}</div>
   <p class="small muted"><a href="?#${s.id}">${s.id}</a> ${s.an ? ` · <span class="badge ${ORIGIN[s.an][0]}">${ORIGIN[s.an][1]}</span>` : ` · ${esc(SRC[s.src])}`}${s.ref ? ', ' + esc(s.ref) : ''}${s.units.length ? ` · <a href="textos.html#${s.units[0]}">${s.units[0].startsWith('poemas.') ? 'no poema' : 'no texto de 1618'}</a>` : ''}</p>
   <details class="small"><summary>Tabela CoNLL-U</summary><div class="scroll"><table><tr><th>ID</th><th>FORM</th><th>LEMMA</th><th>UPOS</th><th>XPOS</th><th>FEATS</th><th>HEAD</th><th>DEPREL</th>${s.an === 'automatico' ? '<th>Confiança</th>' : ''}</tr>${s.rows.map(r => `<tr>${(s.an === 'automatico' ? [...r.slice(0, 8), r[8] || (r[3] === 'PUNCT' || r[0].includes('-') ? '' : 'alta')] : r).map((c, i) => `<td${i === 1 || i === 2 ? ' lang="tpn"' : ''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div></details></article>`;
-function more() { $('#list').insertAdjacentHTML('beforeend', view.slice(shown, shown + 10).map(card).join('')); shown += 10; $('#more').hidden = shown >= view.length; }
+function more() { $('#list').insertAdjacentHTML('beforeend', view.slice(shown, shown + 10).map(card).join('')); 
+  for (const s of view.slice(shown, shown + 10)) Palavra.ligar($('[data-line]', document.getElementById(s.id)), {id: s.id, trees: WHOLE[s.src]?.file || 'trees'});
+  shown += 10; $('#more').hidden = shown >= view.length;
+}
+const drawn = e => {
+  const t = e.target.closest('[data-ficha]');
+  if (!t || (e.key && e.key !== 'Enter' && e.key !== ' ')) return;
+  e.preventDefault();
+  Palavra.token(t, view.find(s => s.id === t.closest('.tree').id), t.dataset.ficha);
+};
+$('#list').addEventListener('click', drawn); $('#list').addEventListener('keydown', drawn);
 async function pick() {
   const name = !only.includes('.') ? $('#src').value : only.startsWith('poemas.') ? 'poemas-inteiros' : 'catecismo', whole = WHOLE[name];
   if (whole && !whole.data) {
@@ -75,7 +86,7 @@ function run() {
     (!raw || (q && s.rows.some(r => skeleton(r[1]).includes(q) || skeleton(r[2]).includes(q))) || s.p.toLowerCase().includes(raw)) &&
     ((!pos && !rel && !lemma) || s.rows.some(r => (!pos || r[3] === pos) && (!rel || r[7] === rel) && (!lemma || r[2].toLowerCase() === lemma.toLowerCase()))));
   $('#status').innerHTML = `${num(view.length)} frase${view.length === 1 ? '' : 's'}${lemma ? ` com o lema <i lang="tpn">${esc(lemma)}</i>` : ''}${only || lemma ? ' · <a href="arvores.html">ver todas</a>' : ''}`;
-  $('#list').innerHTML = ''; shown = 0; more();
+  Palavra.fecha(); $('#list').innerHTML = ''; shown = 0; more();
 }
 Promise.all([load('trees'), ...['700 18px "Gentium Book Plus"', 'italic 14px "Gentium Book Plus"', '13px "Alegreya Sans"'].map(f => document.fonts.load(f, 'aʔɨŋ').catch(() => 0))]).then(([d]) => {
   D = MAIN = d;

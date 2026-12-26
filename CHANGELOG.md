@@ -2,6 +2,8 @@
 
 ## Não publicado
 
+- As palavras do site abrem uma ficha ao clicar: glosa, página no livro e no dicionário, análise na frase e frases com o mesmo
+  lema. As glosas de cerca de 600 lemas estão em `treebank/glossario.tsv`; são propostas e não foram revisadas.
 - Os 17 poemas em tupi de Anchieta (1.091 versos), na ortografia do livro e sem tradução, em
   `corpus/poemas-anchieta/`, com pré-anotação em `treebank/poemas.conllu` (444 sentenças, 12 delas da treebank). A
   conversão e a anotação são automáticas e não foram revisadas. O site mostra os poemas em Textos, Árvores e Busca.

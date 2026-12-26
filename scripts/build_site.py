@@ -61,6 +61,8 @@ def poem_texts(trees):
         if sid and sid not in first:
             first[sid] = v['id']
             item['s'], item['tree'] = sid, annotation[sid]
+        elif sid:
+            item['sv'] = sid  # continua a sentença de um verso anterior
         if v['lang'] != 'tpn':
             item['lang'] = v['lang']
         if v['note']:
@@ -70,6 +72,32 @@ def poem_texts(trees):
         {'id': f'poemas.{p["poem"]}', 'title': p['title'], 'pages': p['pages'], 'book': '', 'chapter': '', 'spelling': 'treebank',
          'note': p['note'], 'units': sections[p['poem']]} for p in C.read_tsv(C.POEMS / 'poems.tsv')]}
     return text, first
+
+
+def word_cards(files, glossary):
+    """O que a ficha de uma palavra mostra de cada lema: glosa, referências, formas e número de frases por arquivo."""
+    count, forms = defaultdict(lambda: [0] * len(files)), defaultdict(Counter)
+    for i, sents in enumerate(files):
+        for rows in sents:
+            seen = [r for r in rows if r[0].isdigit() and r[3] != 'PUNCT' and r[2] != '_']
+            for lemma in {r[2].lower() for r in seen}:
+                count[lemma][i] += 1
+            for r in seen:
+                forms[lemma_key(r)][r[1] if r[3] == 'PROPN' else r[1].lower()] += 1
+    out = {}
+    for lemma in sorted(forms):
+        g = glossary.get(lemma, {})
+        card = {'n': count[lemma.lower()], 'f': [f for f, _ in sorted(forms[lemma].items(), key=lambda x: (-x[1], x[0]))[:8]]}
+        for key, val in (('g', g.get('glosa')), ('b', g.get('livro') and [g['livro'], g['livro_p']]),
+                         ('d', g.get('navarro') and [g['navarro'], g['navarro_p']]), ('r', int(g.get('status') == 'revisado'))):
+            if val:
+                card[key] = val
+        out[lemma] = card
+    return out
+
+
+def lemma_key(r):
+    return r[2] if r[3] == 'PROPN' else r[2].lower()
 
 
 def build():
@@ -134,18 +162,20 @@ def build():
             {'id': f'tb-{src}', 'title': name, 'book': '', 'chapter': '', 'spelling': 'treebank', 'note': '',
              'units': extra[src]}]})
 
+    glossary = {g['lemma']: g for g in C.read_tsv(C.GLOSSARY)}
     lemmas = defaultdict(lambda: {'n': 0, 'forms': Counter(), 'sents': []})
     for s in sents:
         for r in s.words:
             if r[3] in ('PUNCT', 'X') or r[2] == '_':
                 continue
-            entry = lemmas[(r[2].lower() if r[3] != 'PROPN' else r[2], r[3])]
+            entry = lemmas[(lemma_key(r), r[3])]
             entry['n'] += 1
             entry['forms'][r[1].lower() if r[3] != 'PROPN' else r[1]] += 1
             if s.get('sent_id') not in entry['sents']:
                 entry['sents'].append(s.get('sent_id'))
     lexicon = [{'l': k[0], 'u': k[1], 'n': v['n'], 'f': sorted(v['forms'].items(), key=lambda x: (-x[1], x[0])),
-                's': v['sents']} for k, v in sorted(lemmas.items())]
+                's': v['sents'], **({'g': glossary[k[0]]['glosa']} if k[0] in glossary else {})} for k, v in sorted(lemmas.items())]
+    cards = word_cards([[t['rows'] for t in f] for f in (trees, auto_trees, poem_trees)], glossary)
 
     main_units = [u for u in units if not u['dup_of']]
     tokens = [w for u in main_units for w in words(C.strip_speaker(u['text_source']))]
@@ -180,11 +210,12 @@ def build():
     return {
         DOCS / 'data/texts.json': dump(texts), DOCS / 'data/trees.json': dump(trees),
         DOCS / 'data/trees-catecismo.json': dump(auto_trees), DOCS / 'data/trees-poemas.json': dump(poem_trees),
-        DOCS / 'data/lexicon.json': dump(lexicon), DOCS / 'data/stats.json': dump(stats, 1),
+        DOCS / 'data/lexicon.json': dump(lexicon), DOCS / 'data/palavras.json': dump(cards), DOCS / 'data/stats.json': dump(stats, 1),
         DOCS / 'downloads/tupinamba.conllu': '\n'.join(map(str, sents)) + '\n',
         DOCS / 'downloads/tupinamba-grafia-tudet.conllu': C.TREEBANK.read_text(encoding='utf-8'),
         DOCS / 'downloads/catecismo-araujo.conllu': C.CATECHISM_TREES.read_text(encoding='utf-8'),
         DOCS / 'downloads/poemas-anchieta.conllu': C.POEM_TREES.read_text(encoding='utf-8'),
+        DOCS / 'downloads/glossario.tsv': C.GLOSSARY.read_text(encoding='utf-8'),
         DOCS / 'downloads/poemas-anchieta-versos.tsv': C.VERSES.read_text(encoding='utf-8'),
         DOCS / 'downloads/catecismo-araujo-unidades.tsv': C.tsv_text(C.UNIT_FIELDS, unit_rows),
         DOCS / 'downloads/catecismo-araujo-secoes.tsv': C.SECTIONS.read_text(encoding='utf-8'),

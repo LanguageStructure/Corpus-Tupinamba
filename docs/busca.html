@@ -12,7 +12,7 @@
 <body>
 <main>
 <div class="head"><h1>Busca</h1>
-<p>A busca aproxima as grafias: <i lang="tpn">jekʷapaβa</i>, <i>yecuapaba</i> e <i>jekwapaba</i> encontram as mesmas palavras. Para procurar uma sequência exata de letras, marque a opção abaixo.</p>
+<p>A busca aproxima as grafias: <i lang="tpn">jekʷapaβa</i>, <i>yecuapaba</i> e <i>jekwapaba</i> encontram as mesmas palavras. Para procurar uma sequência exata de letras, marque a opção abaixo. Nos resultados, clique numa palavra para ver a glosa e a análise.</p>
 </div>
 <div class="band tight">
 <form id="form" role="search"><div class="search"><label class="sr" for="q">Buscar</label><input id="q" type="search" placeholder="Palavra ou sequência de palavras" autocomplete="off"><button class="btn main">Buscar</button></div>
@@ -23,6 +23,7 @@
 </div>
 </main>
 <script src="site.js"></script>
+<script src="palavra.js"></script>
 <script>
 const WORD = /[\p{L}\p{M}]+(?:[’'‘-][\p{L}\p{M}]+)*/gu;
 let ROWS, found = [], shown = 0, rx = null;
@@ -31,12 +32,12 @@ function rows(texts, trees) {
   // A frase da treebank que já serve de texto da unidade não aparece uma segunda vez.
   for (const t of texts) for (const s of t.sections) for (const u of s.units) if (u.by === 'treebank') shown.add(u.ud[0][0]);
   for (const t of texts) if (t.id === 'araujo') for (const s of t.sections) for (const u of s.units) if (!u.dup)
-    out.push({text: u.b || u.t, alt: u.b && u.b !== u.t ? u.t : '', tr: [u.p, ...(u.ud || []).map(([id]) => BY[id].p)].filter(Boolean).join(' / '), where: `Araújo · ${s.title}`, href: `textos.html#${u.id}`, kind: !u.b ? 'ainda na grafia da fonte' : u.st === 'automatico' ? 'conversão automática' : ''});
+    out.push({text: u.b || u.t, alt: u.b && u.b !== u.t ? u.t : '', tr: [u.p, ...(u.ud || []).map(([id]) => BY[id].p)].filter(Boolean).join(' / '), where: `Araújo · ${s.title}`, href: `textos.html#${u.id}`, ref: u.b && [u.id, 'trees-catecismo'], kind: !u.b ? 'ainda na grafia da fonte' : u.st === 'automatico' ? 'conversão automática' : ''});
   for (const t of texts) if (t.id === 'poemas') for (const s of t.sections) for (const u of s.units)
-    out.push({text: u.b, alt: '', tr: '', where: `Anchieta, Poemas · ${s.title}, v. ${u.v}`, href: `textos.html#${u.id}`, kind: u.st === 'automatico' ? 'conversão automática' : ''});
+    out.push({text: u.b, alt: '', tr: '', where: `Anchieta, Poemas · ${s.title}, v. ${u.v}`, href: `textos.html#${u.id}`, ref: (u.s || u.sv) && [u.s || u.sv, 'trees-poemas'], kind: u.st === 'automatico' ? 'conversão automática' : ''});
   for (const s of trees) if (s.units[0]?.startsWith('poemas.')) shown.add(s.id);   // já estão nos versos
   const NAME = Object.fromEntries(texts.map(t => [t.id.replace('tb-', ''), t.title.split(' · ')[0].split(' (')[0]]));
-  for (const s of trees) if (!shown.has(s.id)) out.push({text: s.text, alt: '', tr: s.p || '', where: `${NAME[s.src] || s.src}${s.ref ? ', ' + s.ref : ''}`, href: `arvores.html#${s.id}`, kind: 'treebank'});
+  for (const s of trees) if (!shown.has(s.id)) out.push({text: s.text, alt: '', tr: s.p || '', where: `${NAME[s.src] || s.src}${s.ref ? ', ' + s.ref : ''}`, href: `arvores.html#${s.id}`, ref: [s.id, 'trees'], kind: 'treebank'});
   return out;
 }
 /* Palavras de um texto, cada uma com todas as suas leituras. `p` e `r` localizam a leitura no texto. */
@@ -75,13 +76,17 @@ function mark(text, spans) {
 function more() {
   $('#hits').insertAdjacentHTML('beforeend', found.slice(shown, shown + 50).map(({r, spans, alt, tr}) =>
     `<li><div class="f" lang="tpn">${mark(r.text, tr ? [] : spans)}</div>${r.alt ? `<div class="alt" lang="tpn">${mark(r.alt, alt)}</div>` : ''}${r.tr ? `<div>${tr ? mark(r.tr, spans) : esc(r.tr)}</div>` : ''}<div class="small muted"><a href="${r.href}">${esc(r.where)}</a>${r.kind ? ' · ' + r.kind : ''}</div></li>`).join(''));
+  [...$('#hits').children].slice(shown).forEach((li, i) => {
+    const ref = found[shown + i].r.ref;
+    if (ref) Palavra.ligar($('.f', li), {id: ref[0], trees: ref[1]});
+  });
   shown += 50;
   $('#more').hidden = shown >= found.length;
 }
 function run() {
   const q = $('#q').value.trim(), tr = $('[name=field]:checked').value === 'tr';
   const url = new URL(location); q ? url.searchParams.set('q', q) : url.searchParams.delete('q'); history.replaceState(null, '', url);
-  $('#hits').innerHTML = ''; shown = 0; $('#more').hidden = true;
+  Palavra.fecha(); $('#hits').innerHTML = ''; shown = 0; $('#more').hidden = true;
   if (!q) { $('#status').textContent = ''; return; }
   found = ROWS.map(r => {
     const look = field => matches(field, q, tr || $('#exact').checked, $('#whole').checked);

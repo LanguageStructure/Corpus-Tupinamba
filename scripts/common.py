@@ -15,6 +15,8 @@ VERSES = POEMS / 'verses.tsv'
 POEM_LINKS = POEMS / 'treebank-links.tsv'
 POEM_TREES = ROOT / 'treebank' / 'poemas.conllu'               # os poemas inteiros, pré-anotados
 
+GLOSSARY = ROOT / 'treebank' / 'glossario.tsv'                 # glosa de cada lema, em português
+
 UNIT_FIELDS = ['id', 'section', 'n', 'speaker', 'text_source', 'text_book', 'status',
                'text_por', 'text_eng', 'ref', 'dup_of', 'note', 'source_id', 'source_line']
 SECTION_FIELDS = ['section', 'title', 'book', 'chapter', 'spelling', 'note', 'source_prefix']
