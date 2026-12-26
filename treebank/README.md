@@ -5,6 +5,7 @@
 | `tupinamba.conllu` | A treebank anotada à mão |
 | `catecismo.conllu` | O catecismo inteiro, pré-anotado por regras. Veja [`regras/README.md`](regras/README.md) |
 | `poemas.conllu` | Os poemas em tupi de Anchieta inteiros, pré-anotados pelas mesmas regras |
+| `glossario.tsv` | A glosa em português de cada lema, mostrada ao clicar numa palavra no site |
 | `mudancas.tsv` | Cada valor mudado na `tupinamba.conllu` depois da importação, com o anterior |
 | `sugestoes.tsv` | Casos que dependem de análise, com a proposta das regras. Agora vazio |
 | `revisao/` | O arquivo com os casos em aberto entregue ao autor. `scripts/review_cases.py` o gera e lê as decisões |
@@ -48,6 +49,21 @@ objetos. Para recusar uma dessas mudanças, volte o valor na treebank e escreva 
 Enquanto `status` for `fonte`, o site e `docs/downloads/tupinamba.conllu` mostram as formas e os lemas
 convertidos por regra. As outras intervenções da importação, como traduções em campo trocado, estão em
 [`validation/import_log.tsv`](../validation/import_log.tsv).
+
+## `glossario.tsv`
+
+Uma linha por lema, com o lema escrito como na coluna LEMMA depois da conversão para a ortografia do livro.
+
+| Coluna | Conteúdo |
+|---|---|
+| `glosa` | Glosa curta em português. `\|` separa sentidos ou homônimos; `;`, sinônimos |
+| `livro`, `livro_p` | Glosa em inglês dos exemplos de Gerardi (2023) e a primeira página em que aparece, tiradas por programa |
+| `navarro`, `navarro_p` | O verbete correspondente em Navarro (2013) e a página, achados por programa. As definições não são copiadas |
+| `status` | `proposta` ou `revisado` |
+
+As glosas foram redigidas por programa com apoio no livro e no dicionário, e ninguém as conferiu. Ao conferir uma, corrija-a e
+mude `status` para `revisado`: o aviso some da ficha. Um lema sem linha aparece no site como “ainda sem glosa”. Se um lema mudar
+na treebank, mude-o também aqui.
 
 ## Valores por conferir
 
