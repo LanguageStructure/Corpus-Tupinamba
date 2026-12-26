@@ -52,7 +52,7 @@ function graph(rows) {
   return `<svg width="${x}" height="${H}" viewBox="0 0 ${x} ${H}" role="img" aria-label="Árvore de dependências"><defs><marker id="ar" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>${lines}${w.map(t =>
     `<text class="form${t.head ? '' : ' root'}${t.low ? ' low' : ''}" lang="tpn" x="${t.x}" y="${base + 17}" text-anchor="middle">${esc(t.form)}</text><text class="sub lem" lang="tpn" x="${t.x}" y="${base + 35}" text-anchor="middle">${esc(t.lemma)}</text><text class="sub" x="${t.x}" y="${base + 51}" text-anchor="middle">${esc(t.pos)}</text>`).join('')}${joins}</svg>`;
 }
-const card = s => `<article class="tree" id="${s.id}"><div class="f" lang="tpn">${esc(s.text)}</div>${s.orig ? `<p class="small muted">${s.an ? 'na transcrição' : 'na TuDeT'}: <span lang="tpn">${esc(s.orig)}</span></p>` : ''}${s.p ? `<p>${esc(s.p)}</p>` : ''}${s.e ? `<p${s.p ? ' class="muted"' : ''}>${esc(s.e)}</p>` : ''}
+const card = s => `<article class="tree" id="${s.id}"><div class="f" lang="tpn">${esc(s.text)}</div>${s.orig ? `<p class="small muted">${s.an ? 'na transcrição' : 'na TuDeT'}: <span lang="tpn">${esc(s.orig)}</span></p>` : ''}${translation(s.p, s.pa)}
   <div class="graph" tabindex="0" role="group" aria-label="Árvore, role para o lado se for larga">${graph(s.rows)}</div>
   <p class="small muted"><a href="?#${s.id}">${s.id}</a> ${s.an ? ` · <span class="badge ${ORIGIN[s.an][0]}">${ORIGIN[s.an][1]}</span>` : ` · ${esc(SRC[s.src])}`}${s.ref ? ', ' + esc(s.ref) : ''}${s.units.length ? ` · <a href="textos.html#${s.units[0]}">no texto de 1618</a>` : ''}</p>
   <details class="small"><summary>Tabela CoNLL-U</summary><div class="scroll"><table><tr><th>ID</th><th>FORM</th><th>LEMMA</th><th>UPOS</th><th>XPOS</th><th>FEATS</th><th>HEAD</th><th>DEPREL</th>${s.an === 'automatico' ? '<th>Confiança</th>' : ''}</tr>${s.rows.map(r => `<tr>${(s.an === 'automatico' ? [...r.slice(0, 8), r[8] || (r[3] === 'PUNCT' || r[0].includes('-') ? '' : 'alta')] : r).map((c, i) => `<td${i === 1 || i === 2 ? ' lang="tpn"' : ''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div></details></article>`;
@@ -71,7 +71,7 @@ const go = () => pick().catch(failed($('#status')));
 function run() {
   const raw = $('#q').value.trim().toLowerCase(), q = skeleton(raw), src = $('#src').value, pos = $('#pos').value, rel = $('#rel').value;
   view = only ? D.filter(s => s.id === only) : D.filter(s => (!src || s.src === src) &&
-    (!raw || (q && s.rows.some(r => skeleton(r[1]).includes(q) || skeleton(r[2]).includes(q))) || `${s.p} ${s.e}`.toLowerCase().includes(raw)) &&
+    (!raw || (q && s.rows.some(r => skeleton(r[1]).includes(q) || skeleton(r[2]).includes(q))) || s.p.toLowerCase().includes(raw)) &&
     ((!pos && !rel && !lemma) || s.rows.some(r => (!pos || r[3] === pos) && (!rel || r[7] === rel) && (!lemma || r[2].toLowerCase() === lemma.toLowerCase()))));
   $('#status').innerHTML = `${num(view.length)} frase${view.length === 1 ? '' : 's'}${lemma ? ` com o lema <i lang="tpn">${esc(lemma)}</i>` : ''}${only || lemma ? ' · <a href="arvores.html">ver todas</a>' : ''}`;
   $('#list').innerHTML = ''; shown = 0; more();

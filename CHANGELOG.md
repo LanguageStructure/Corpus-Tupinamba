@@ -1,7 +1,17 @@
 # Registro de mudanças
 
-## Não publicado
+## 0.1 (26/12/2026)
 
+Versão preliminar. A conversão ortográfica do catecismo e quase toda a sua anotação são automáticas e não
+foram revisadas.
+
+- Importação do *Catecismo* de Araújo (1618): 2.844 unidades em 151 seções, com identificadores
+  estáveis; 35 unidades repetidas na transcrição estão marcadas e fora das contagens.
+- Importação da UD_Tupinamba-TuDeT: 581 sentenças, com identificadores novos e a fonte de cada uma
+  separada da tradução.
+- Correspondência automática entre 205 sentenças da treebank e as unidades do catecismo.
+- Conversão automática para a ortografia do livro: toda a treebank e 282 unidades do catecismo.
+- Site de consulta: textos, busca, léxico, árvores, andamento e downloads.
 - Catecismo inteiro em CoNLL-U (`treebank/catecismo.conllu`, 2.809 sentenças), pré-anotado por regras a
   partir da gramática. É um rascunho: a origem de cada árvore e a confiança de cada palavra estão marcadas.
 - Correções mecânicas na treebank, registradas uma a uma em `treebank/mudancas.tsv`, e casos por decidir
@@ -11,13 +21,8 @@
   todas as leituras.
 - Novo desenho do site, com um sistema visual descrito em `docs/design.html`. A ortografia do livro é
   sempre o texto principal, e a grafia da fonte vem depois, em segundo plano.
-
-## 0.1.0 (26/12/2026)
-
-- Importação do *Catecismo* de Araújo (1618): 2.844 unidades em 151 seções, com identificadores
-  estáveis; 35 unidades repetidas na transcrição estão marcadas e fora das contagens.
-- Importação da UD_Tupinamba-TuDeT: 581 sentenças, com identificadores novos e a fonte de cada uma
-  separada da tradução.
-- Correspondência automática entre 205 sentenças da treebank e as unidades do catecismo.
-- Conversão automática para a ortografia do livro: toda a treebank e 282 unidades do catecismo.
-- Site de consulta: textos, busca, léxico, árvores, andamento e downloads.
+- Retiradas as 244 traduções do teatro de Anchieta para o português, vindas da TuDeT: muitas parecem ser da
+  edição de Navarro (2006). As traduções para o inglês continuam.
+- 260 frases da treebank que só tinham tradução para o inglês receberam uma em português, feita por programa
+  e não revisada, com `text_por_status = automatico`. Outras 4 tinham o português no campo do inglês. O site
+  mostra só o português.

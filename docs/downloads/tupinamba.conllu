@@ -1,6 +1,7 @@
 # sent_id = araujo-0001
 # text = Mokõj ojoirunɨk , oito , ʔara sɨkeme , Tupã taʔɨra osɨ swi iʔarire , judeus ekomojaŋaβo iʔapira monoki
-# text_por =
+# text_por = Quando chegou o oitavo dia depois que o filho de Deus nasceu de sua mãe, cortaram-lhe o prepúcio, segundo a lei dos judeus.
+# text_por_status = automatico
 # text_eng = Having arrived the eighth day, after the son of God was born from his mother, they cut his foreskin according to the law of the jews
 # source = araujo
 # source_ref = calendário, 1 de janeiro
@@ -29,8 +30,8 @@
 
 # sent_id = araujo-0002
 # text = Ã teko aʔereme moreroka kʷe βɨa Iesus noŋi seramo
-# text_por =
-# text_eng = Eis que era lei, então, batizar: puseram como nome dele aquele de JESUS
+# text_por = Eis que era lei, então, batizar: puseram como nome dele aquele de JESUS
+# text_eng =
 # source = araujo
 # source_ref = calendário, 1 de janeiro
 # tudet_id = 0011.02
@@ -47,7 +48,8 @@
 
 # sent_id = araujo-0003
 # text = Opa ko mo mosapɨr mɨsã ʔara sɨkeme , apɨaβamo osɨ rɨge swi Tupã taʔɨra ʔarire , mosapɨr moruβisaβa , Reis ʔiaβa , kʷarasɨ semaβa kotɨ swi ourɨβaʔe , jasɨtata serekoarama rese , Tupã remimojaŋa pɨsasu pe jaramo isupe ogueru jetanoŋaβamo itajuβa , ɨsɨkatã sɨapʷanɨβaʔe , mirra , mosaŋa toʔo swi
-# text_por =
+# text_por = Quando chegou o décimo terceiro dia depois que o filho de Deus nasceu, como homem, do ventre de sua mãe, três chefes, chamados Reis, que vieram do lado do nascente guiados por uma estrela que Deus fizera nova para lhes indicar o caminho, trouxeram-lhe como oferenda ouro, incenso e mirra.
+# text_por_status = automatico
 # text_eng = Three chiefs, said to be king, who came from the orient through the guardian star that god had made new as indicator of the path, brought him as offering: gold, incense and myhrr, after god's son was born from his mother's womb, when the thirteenth day came
 # source = araujo
 # source_ref = calendário, 6 de janeiro
@@ -106,7 +108,8 @@
 
 # sent_id = araujo-0004
 # text = Itajuβa moruβisaβa Rejamo seko momewaβa , ɨsɨkatãsɨapʷana Tupanamo seko kʷapaβa , toʔo swi mirra moroese seʔõawama momewaβa
-# text_por =
+# text_por = O ouro era um modo de anunciar que ele era chefe, por ser rei; o incenso, um modo de reconhecer que ele era Deus; a mirra, um modo de anunciar que ele morreria pela gente.
+# text_por_status = automatico
 # text_eng = Gold was a way of announcing his being a chief as a king, the incense was a way of recogninzing him to be god, the pulp myrrh was a way of announcing he would die for the people.
 # source = araujo
 # source_ref = calendário, 6 de janeiro
@@ -132,7 +135,8 @@
 
 # sent_id = araujo-0005
 # text = SãoSebastião ʔara , seʔõawera , Cristãos ojmoete ojemotupana
-# text_por =
+# text_por = Os cristãos honram o dia de São Sebastião, o de sua morte, e fazem dele dia santo.
+# text_por_status = automatico
 # text_eng = The christians honour Saint Sebastian's day, of his death, making it (a) holy(day)
 # source = araujo
 # source_ref = calendário, 20 de janeiro
@@ -149,7 +153,8 @@
 
 # sent_id = araujo-0006
 # text = Janejara momeʔureme , serobβjasareʔɨma potɨrõw ijɨβõijjɨβõmo , ijukaβo
-# text_por =
+# text_por = Quando ele anunciava nosso senhor, os que não acreditavam nele se juntaram para flechá-lo e o mataram.
+# text_por_status = automatico
 # text_eng = Those who did not believe him worked together shooting arrows at him, killing him, for announcing our lord
 # source = araujo
 # source_ref = calendário, 20 de janeiro
@@ -182,7 +187,8 @@
 
 # sent_id = araujo-0008
 # text = ʃepo ʃepɨ aβa po ipɨ ʔara omemɨrawera kʷaβire , SantaMaria omemɨra Iesus rerasow Tupã okɨpe , Tupã tuβape ikʷaβeʔeŋa judeus rekomojaŋaβa rupi
-# text_por =
+# text_por = Quarenta dias depois do nascimento de seu filho, Santa Maria levou Jesus à casa de Deus para apresentá-lo a Deus Pai, segundo a lei dos judeus.
+# text_por_status = automatico
 # text_eng = Saint Mary took her son to the house of god, after forty days had passed form his birth, in order to present him to god the father, according to the law of the jews.
 # source = araujo
 # source_ref = calendário, 2 de fevereiro
@@ -215,7 +221,8 @@
 
 # sent_id = araujo-0009
 # text = Mokõj pɨkasuaʔɨra isɨ oweraso jetanoŋaβamo
-# text_por =
+# text_por = Sua mãe levou dois pombinhos como oferenda.
+# text_por_status = automatico
 # text_eng = His mother brought two small pigeons as offering.
 # source = araujo
 # source_ref = calendário, 2 de fevereiro
@@ -229,7 +236,8 @@
 
 # sent_id = araujo-0010
 # text = oporomoʔeβo ã sekow
-# text_por =
+# text_por = Ela estava, na verdade, ensinando as pessoas.
+# text_por_status = automatico
 # text_eng = She was actually teaching people.
 # source = araujo
 # source_ref = calendário, 2 de fevereiro
@@ -241,7 +249,8 @@
 
 # sent_id = araujo-0011
 # text = maʔepe cristãos jekʷapaβa ?
-# text_por =
+# text_por = Qual é o sinal dos cristãos?
+# text_por_status = automatico
 # text_eng = What is the sign of the christians?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -254,7 +263,8 @@
 
 # sent_id = araujo-0012
 # text = Santa Cruz .
-# text_por =
+# text_por = A santa cruz.
+# text_por_status = automatico
 # text_eng = The holy cross.
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -266,7 +276,8 @@
 
 # sent_id = araujo-0013
 # text = Marãnamope ?
-# text_por =
+# text_por = Por quê?
+# text_por_status = automatico
 # text_eng = Why?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -277,7 +288,8 @@
 
 # sent_id = araujo-0014
 # text = iʔarɨβo omanõmo janejara janerepɨmeʔeŋawera rese , Ajaŋa rata swi janepɨsɨrõ rese βe
-# text_por =
+# text_por = Porque nela morreu nosso senhor para nos resgatar e também para nos livrar do fogo do diabo.
+# text_por_status = automatico
 # text_eng = By dying on it our lord for our rescue, for our liberation from the fire of the devil also.
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -298,7 +310,8 @@
 
 # sent_id = araujo-0015
 # text = Marã eʔipe ase ojoβasapa ?
-# text_por =
+# text_por = O que a gente diz ao se benzer?
+# text_por_status = automatico
 # text_eng = What do people say crossing the face?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -312,7 +325,9 @@
 
 # sent_id = araujo-0016
 # text = SantaCruz raʔaŋaβa rese , orepɨsɨrõ jepe , Tupã orejar , oreamotareʔɨmara swi . Tuβa , Taʔɨra , EspiritoSanto rera pupe eʔi
-# text_por =
+# text_por = Pelo sinal da santa cruz, livra-nos, Deus, nosso senhor, dos nossos inimigos. Em nome do Pai, do Filho e do Espírito Santo, é o que se diz.
+# text_por_status = automatico
+# text_por_note = O inglês traz "from our lord" onde o tupinambá diz "dos nossos inimigos"
 # text_eng = They say, by the sign of the holy cross, free us, God, our lord, from our lord. In the name of the father, of the son, of the holy ghost.
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -342,7 +357,8 @@
 
 # sent_id = araujo-0017
 # text = Marãnamope ase osɨβape joβasaβa moini ?
-# text_por =
+# text_por = Por que a gente faz o sinal da cruz na testa?
+# text_por_status = automatico
 # text_eng = Why do we put the crossing of the face on the forehead?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -357,7 +373,8 @@
 
 # sent_id = araujo-0018
 # text = Taʃepɨsɨrõ Tupã , maʔenwasaβaiβa swi ojaβo
-# text_por =
+# text_por = Para dizer: que Deus me livre dos maus pensamentos.
+# text_por_status = automatico
 # text_eng = (By) saying, may god save me from bad memories
 # source = araujo
 # source_inferred = yes
@@ -372,7 +389,8 @@
 
 # sent_id = araujo-0019
 # text = Marãnamope ase ojurupe saʔãŋino ?
-# text_por =
+# text_por = Por que a gente faz o sinal também na boca?
+# text_por_status = automatico
 # text_eng = Why do we also make the sign on our mouths?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -386,7 +404,8 @@
 
 # sent_id = araujo-0020
 # text = tojpeʔa Tupã jeʔẽmemwã ʃejuru swi ojaβo
-# text_por =
+# text_por = Para dizer: que Deus afaste da minha boca as más palavras.
+# text_por_status = automatico
 # text_eng = By) saying may god remove evil words away from my mouth.
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -401,7 +420,8 @@
 
 # sent_id = araujo-0021
 # text = Marãnamope ase opotiʔape imoini ?
-# text_por =
+# text_por = Por que a gente o faz no peito?
+# text_por_status = automatico
 # text_eng = Why do they put it on their chests?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -415,7 +435,8 @@
 
 # sent_id = araujo-0022
 # text = Taʃepeʔa Tupã tekoaŋajpaβa swi , ase jɨʔã swi osemaʔe ojaβo
-# text_por =
+# text_por = Para dizer: que Deus me afaste dos pecados, que saem do coração da gente.
+# text_por_status = automatico
 # text_eng = by) saying, may god keep me apart from the evil acting, which comes from people's hearts.
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -434,7 +455,8 @@
 
 # sent_id = araujo-0023
 # text = Marãnamo βepe ase joβasaβi ?
-# text_por =
+# text_por = Por que a gente se benze também?
+# text_por_status = automatico
 # text_eng = Why do we also cross our faces?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -448,7 +470,8 @@
 
 # sent_id = araujo-0024
 # text = SantissimaTrinade Tuβa , Taʔɨra , EspiritoSanto mosapɨr aβa , ojepe Tupã momewaβo jẽ
-# text_por =
+# text_por = Para proclamar a Santíssima Trindade, Pai, Filho e Espírito Santo, três pessoas e um só Deus.
+# text_por_status = automatico
 # text_eng = Proclaiming in fact the holy trinity, father, son, holy ghost, three persons, one god.
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -470,7 +493,8 @@
 
 # sent_id = araujo-0025
 # text = Marãnemetepe ase joβasaβine ?
-# text_por =
+# text_por = Quando a gente faz o sinal da cruz?
+# text_por_status = automatico
 # text_eng = When do poeple make the sign of the cross?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -483,7 +507,9 @@
 
 # sent_id = araujo-0026
 # text = maʔe ɨpɨruŋa jaβiʔõ , kʷepe marãteko omoʔaŋekoaime
-# text_por =
+# text_por = Cada vez que alguma coisa começa, e quando em algum lugar algo nos perturba.
+# text_por_status = automatico
+# text_por_note = O fim da frase inglesa ("whenever the word upsets") é obscuro
 # text_eng = Each time something begins somewhere, whenever the word upsets
 # source = araujo
 # source_inferred = yes
@@ -499,7 +525,8 @@
 
 # sent_id = araujo-0027
 # text = Marãneme βepe ?
-# text_por =
+# text_por = E quando mais?
+# text_por_status = automatico
 # text_eng = When else?
 # source = araujo
 # source_inferred = yes
@@ -511,7 +538,8 @@
 
 # sent_id = araujo-0028
 # text = Oker janone , opakawerɨpe , oka swi osema βe
-# text_por =
+# text_por = Antes de dormir, ao acordar e também ao sair de casa.
+# text_por_status = automatico
 # text_eng = Before sleeping, in waking up, also when leaving the house.
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -529,7 +557,8 @@
 
 # sent_id = araujo-0029
 # text = Osoβasape ase oemiʔurama ?
-# text_por =
+# text_por = A gente benze o que vai comer?
+# text_por_status = automatico
 # text_eng = Do we bless what we are going to eat?
 # source = araujo
 # source_inferred = yes
@@ -542,7 +571,8 @@
 
 # sent_id = araujo-0030
 # text = Osoβasaβ
-# text_por =
+# text_por = Benze.
+# text_por_status = automatico
 # text_eng = The do make the sign of the cross
 # source = araujo
 # source_inferred = yes
@@ -552,7 +582,8 @@
 
 # sent_id = araujo-0031
 # text = Marãnamope ?
-# text_por =
+# text_por = Por quê?
+# text_por_status = automatico
 # text_eng = Why?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -563,7 +594,8 @@
 
 # sent_id = araujo-0032
 # text = Taʃemaran umẽ iʔwaβo ojaβo
-# text_por =
+# text_por = Para dizer: que eu não adoeça ao comer isto.
+# text_por_status = automatico
 # text_eng = By) saying may I not fall ill eating it.
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -576,7 +608,8 @@
 
 # sent_id = araujo-0033
 # text = Marãnamope ase joβasaβetaetawne ?
-# text_por =
+# text_por = Por que a gente faz tantas vezes o sinal da cruz?
+# text_por_status = automatico
 # text_eng = Why will we make the cign of the cross more and more?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -589,8 +622,8 @@
 
 # sent_id = araujo-0034
 # text = Taʃepɨsɨrõ Tupã ʃesumarã swi , kʷepe marã ʃerekoape , ojaβo
-# text_por =
-# text_eng = Que me livre Deus de meus inimigos, em toda parte, em minhas dificuldades.
+# text_por = Que me livre Deus de meus inimigos, em toda parte, em minhas dificuldades.
+# text_eng =
 # source = araujo
 # source_ref = livro 1, cap. 2
 # tudet_id = 24
@@ -608,7 +641,8 @@
 
 # sent_id = araujo-0035
 # text = Aβape ase sumarã ?
-# text_por =
+# text_por = Quem é o nosso inimigo?
+# text_por_status = automatico
 # text_eng = Who is our enemy?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -621,7 +655,8 @@
 
 # sent_id = araujo-0036
 # text = Ajaŋa .
-# text_por =
+# text_por = O diabo.
+# text_por_status = automatico
 # text_eng = The Devil.
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -632,7 +667,8 @@
 
 # sent_id = araujo-0037
 # text = Ojerokɨpe ase Cruz supe ?
-# text_por =
+# text_por = A gente se inclina diante da cruz?
+# text_por_status = automatico
 # text_eng = Do we bow to the cross?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -646,7 +682,8 @@
 
 # sent_id = araujo-0038
 # text = Ojerokɨ .
-# text_por =
+# text_por = Inclina-se.
+# text_por_status = automatico
 # text_eng = We bow ourselves.
 # source = araujo
 # source_inferred = yes
@@ -657,7 +694,8 @@
 
 # sent_id = araujo-0039
 # text = Marã ɨβɨra supe jẽpe ase jerokɨw ?
-# text_por =
+# text_por = Como? É diante da madeira que a gente se inclina?
+# text_por_status = automatico
 # text_eng = How is it to wood then that we bow?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -673,7 +711,8 @@
 
 # sent_id = araujo-0040
 # text = Aʔãni , saʔaŋaβɨjara supe e sese omaʔenwaramo
-# text_por =
+# text_por = Não, só diante daquele que ela representa, lembrando-se dele.
+# text_por_status = automatico
 # text_eng = No, only to the meaning of the symbol, remembering him.
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -689,7 +728,8 @@
 
 # sent_id = araujo-0041
 # text = Aβape Cruz raʔaŋaβɨjara ?
-# text_por =
+# text_por = Quem é que a cruz representa?
+# text_por_status = automatico
 # text_eng = Who is the meaning of the symbol?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -702,7 +742,8 @@
 
 # sent_id = araujo-0042
 # text = janejara JesusCristo .
-# text_por =
+# text_por = Nosso senhor Jesus Cristo.
+# text_por_status = automatico
 # text_eng = Our lord Jesus Christ.
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -714,7 +755,8 @@
 
 # sent_id = araujo-0043
 # text = Marãnamope ?
-# text_por =
+# text_por = Por quê?
+# text_por_status = automatico
 # text_eng = Why?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -725,7 +767,8 @@
 
 # sent_id = araujo-0044
 # text = Sese imojarɨpɨramo omanõmo ojemoatãawera rese .
-# text_por =
+# text_por = Porque foi pregado nela e nela morreu crucificado.
+# text_por_status = automatico
 # text_eng = Because he was laid on the cross, dying as a crucified on it.
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -740,7 +783,8 @@
 
 # sent_id = araujo-0045
 # text = Ojerokɨpe ase janejara raʔaŋaβa supe , SantaMaria raʔaŋaβa supe , santos ɨβakɨpenwara raʔaŋaβa supe βe ?
-# text_por =
+# text_por = A gente se inclina diante da imagem de nosso senhor, da imagem de Santa Maria e também da imagem dos santos que estão no céu?
+# text_por_status = automatico
 # text_eng = Do we bow to the image of our lord, to the image of holy Mary, also to the image of the saints that are in heaven?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -765,7 +809,8 @@
 
 # sent_id = araujo-0046
 # text = Ojerokɨ .
-# text_por =
+# text_por = Inclina-se.
+# text_por_status = automatico
 # text_eng = We bow!
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -776,7 +821,8 @@
 
 # sent_id = araujo-0047
 # text = ɨβakɨpe ojkoβaʔe moete jaβepe ase saʔaŋaβa moetew ?
-# text_por =
+# text_por = A gente honra as imagens deles do mesmo modo que honra os que estão no céu?
+# text_por_status = automatico
 # text_eng = Do people honour their images the same way they honour those who are in heaven?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -793,7 +839,8 @@
 
 # sent_id = araujo-0048
 # text = ijaβe
-# text_por =
+# text_por = Do mesmo modo.
+# text_por_status = automatico
 # text_eng = in the same way!
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -804,7 +851,8 @@
 
 # sent_id = araujo-0049
 # text = Marã ita jẽpe , kojpo ɨβɨra , jauʔuma imojaŋɨmɨra jẽpe ase ojmoete ?
-# text_por =
+# text_por = Como? É a pedra, ou a madeira, ou o que é feito de barro que a gente honra?
+# text_por_status = automatico
 # text_eng = How do people in fact honor metal or wood, something made of clay?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -827,7 +875,8 @@
 
 # sent_id = araujo-0050
 # text = Aʔãni , saʔaŋaβɨjara e . Saʔaŋaβamo sekoreme , sese omaʔenwaramo
-# text_por =
+# text_por = Não, é aquele que a imagem representa. Por ser imagem dele, a gente o recorda.
+# text_por_status = automatico
 # text_eng = No, actually the meaning of the symbol (they honour)! When being as image of something, as a remimder of it.
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -846,7 +895,8 @@
 
 # sent_id = araujo-0051
 # text = Marãpe imoŋaraiβɨpɨra renõjnaβete ?
-# text_por =
+# text_por = Qual é o verdadeiro nome dos batizados?
+# text_por_status = automatico
 # text_eng = What is the real way of designation the baptized?
 # source = araujo
 # source_ref = livro 1, cap. 3
@@ -859,7 +909,8 @@
 
 # sent_id = araujo-0052
 # text = Cristãos .
-# text_por =
+# text_por = Cristãos.
+# text_por_status = automatico
 # text_eng = Christians.
 # source = araujo
 # source_ref = livro 1, cap. 3
@@ -870,7 +921,8 @@
 
 # sent_id = araujo-0053
 # text = Marãnamope ?
-# text_por =
+# text_por = Por quê?
+# text_por_status = automatico
 # text_eng = Why?
 # source = araujo
 # source_ref = livro 1, cap. 3
@@ -881,7 +933,8 @@
 
 # sent_id = araujo-0054
 # text = Cristo janejara reroβjasaramo sekoreme , seko momewaramo sekoreme
-# text_por =
+# text_por = Por acreditarem em Cristo, nosso senhor, e por anunciarem a sua lei.
+# text_por_status = automatico
 # text_eng = For being believers in Christ our lord, for being anouncers of his law
 # source = araujo
 # source_inferred = yes
@@ -898,7 +951,8 @@
 
 # sent_id = araujo-0055
 # text = Niapɨsɨki ʃwepemo seroβjasara opɨʔape jõte seroβjamo ?
-# text_por =
+# text_por = Não bastaria que os fiéis acreditassem nele só no coração?
+# text_por_status = automatico
 # text_eng = Wouldn't it suffice the believers believed him only in their hearts?
 # source = araujo
 # source_ref = livro 1, cap. 3
@@ -914,7 +968,8 @@
 
 # sent_id = araujo-0056
 # text = Niapɨsɨki ʃwemo , omanõmo tiruã seroβjamo
-# text_por =
+# text_por = Não bastaria, nem que morressem acreditando nele.
+# text_por_status = automatico
 # text_eng = It would not suffice, they would die even believing it.
 # source = araujo
 # source_ref = livro 1, cap. 3
@@ -929,7 +984,8 @@
 
 # sent_id = araujo-0057
 # text = Aβa swipe Cristãos ajpo owerama rari ?
-# text_por =
+# text_por = De quem os cristãos tomaram esse nome?
+# text_por_status = automatico
 # text_eng = From whom do the christians take their name?
 # source = araujo
 # source_ref = livro 1, cap. 3
@@ -945,7 +1001,8 @@
 
 # sent_id = araujo-0058
 # text = janejara JesusCristo swi
-# text_por =
+# text_por = De nosso senhor Jesus Cristo.
+# text_por_status = automatico
 # text_eng = From our lord JC.
 # source = araujo
 # source_ref = livro 1, cap. 3
@@ -957,7 +1014,8 @@
 
 # sent_id = araujo-0059
 # text = Aβape JesusCristo ?
-# text_por =
+# text_por = Quem é Jesus Cristo?
+# text_por_status = automatico
 # text_eng = Who is Jesus Christ?
 # source = araujo
 # source_ref = livro 1, cap. 3
@@ -969,7 +1027,8 @@
 
 # sent_id = araujo-0060
 # text = Tupãete , apɨaβete , janejara aβe
-# text_por =
+# text_por = Verdadeiro Deus, verdadeiro homem e também nosso senhor.
+# text_por_status = automatico
 # text_eng = Real god, real man, and also our lord.
 # source = araujo
 # source_ref = livro 1, cap. 3
@@ -984,7 +1043,8 @@
 
 # sent_id = araujo-0061
 # text = Marãnamope ase Tupãete iʔew isupe ?
-# text_por =
+# text_por = Por que a gente o chama verdadeiro Deus?
+# text_por_status = automatico
 # text_eng = Why do we call him real god?
 # source = araujo
 # source_ref = livro 1, cap. 3
@@ -999,7 +1059,8 @@
 
 # sent_id = araujo-0062
 # text = Tupã Tuβa raʔɨrete ojepeβaʔeramo sekoreme
-# text_por =
+# text_por = Por ser o verdadeiro filho, o único, de Deus Pai.
+# text_por_status = automatico
 # text_eng = For being the real son which is the unique one of god the father.
 # source = araujo
 # source_ref = livro 1, cap. 3
@@ -1013,7 +1074,8 @@
 
 # sent_id = araujo-0063
 # text = Aʔepe marã apɨaβeteramo sekow jane jaβe ?
-# text_por =
+# text_por = E como é que ele é verdadeiro homem, como nós?
+# text_por_status = automatico
 # text_eng = How is he as a human like us?
 # source = araujo
 # source_ref = livro 1, cap. 2
@@ -1029,7 +1091,8 @@
 
 # sent_id = araujo-0064
 # text = kujãaŋaturama aβa βɨkawereʔɨma SantaMaria serɨβaʔe memɨramo sekoreme
-# text_por =
+# text_por = Por ser filho de uma boa mulher, não tocada por homem, chamada Santa Maria.
+# text_por_status = automatico
 # text_eng = When being as the son of a good woman, untouched, Saint Mary is her name.
 # source = araujo
 # source_ref = livro 1, cap. 3
@@ -1045,7 +1108,8 @@
 
 # sent_id = araujo-0065
 # text = Nisɨjtepe Tupãeteramo ojkoβo ?
-# text_por =
+# text_por = Ele não tem mãe, sendo verdadeiro Deus?
+# text_por_status = automatico
 # text_eng = Doesn't he have a mother, being the real god?
 # source = araujo
 # source_ref = livro 1, cap. 3
@@ -1058,7 +1122,8 @@
 
 # sent_id = araujo-0066
 # text = Nisɨj , nasetej , nijɨpɨj , Tupãeteramo ojkoβo
-# text_por =
+# text_por = Não tem mãe, não tem corpo, não tem princípio, sendo verdadeiro Deus.
+# text_por_status = automatico
 # text_eng = He doesn't have a mother,doesn't have a body, does not have a begin, being the real god.
 # source = araujo
 # source_ref = livro 1, cap. 3
@@ -1075,7 +1140,9 @@
 
 # sent_id = araujo-0067
 # text = Natuβitepe apɨaβeteramo ojkoβo ?
-# text_por =
+# text_por = Ele não tem pai, sendo verdadeiro homem?
+# text_por_status = automatico
+# text_por_note = O inglês repete "real god"; o tupinambá diz "verdadeiro homem"
 # text_eng = Doens't he have a father being real god?
 # source = araujo
 # source_ref = livro 1, cap. 3
@@ -1088,7 +1155,8 @@
 
 # sent_id = araujo-0068
 # text = Natuβi , ojemojaŋ e osɨ iatõjmɨreʔɨma rɨgepe
-# text_por =
+# text_por = Não tem pai; ele mesmo se fez no ventre de sua mãe virgem.
+# text_por_status = automatico
 # text_eng = He doesn't have a father, in fact he made himself in the womb of his mother
 # source = araujo
 # source_inferred = yes
@@ -1143,7 +1211,9 @@
 
 # sent_id = araujo-0072
 # text = Maʔerama resepe Tupã imeʔeŋi aseβe ?
-# text_por =
+# text_por = Para que Deus os dá a nós?
+# text_por_status = automatico
+# text_por_note = O inglês traz o singular ("it"); pela frase anterior, trata-se dos anjos da guarda
 # text_eng = Why will God give it to us?
 # source = araujo
 # source_ref = livro 1, cap. 4, f. 23v
@@ -1158,7 +1228,8 @@
 
 # sent_id = araujo-0073
 # text = Ase sumarã swi
-# text_por =
+# text_por = Para nos proteger dos nossos inimigos.
+# text_por_status = automatico
 # text_eng = For our protection
 # source = araujo
 # source_ref = livro 1, cap. 4, f. 23v
@@ -1170,7 +1241,8 @@
 
 # sent_id = araujo-0074
 # text = ase rarõawama rese
-# text_por =
+# text_por = Para nos guardar.
+# text_por_status = automatico
 # text_eng = To guard us / for our protection
 # source = araujo
 # source_ref = livro 1, cap. 4, f. 23v
@@ -1182,7 +1254,8 @@
 
 # sent_id = araujo-0075
 # text = Maʔemaʔe swipe ase rarõw ?
-# text_por =
+# text_por = De que eles nos guardam?
+# text_por_status = automatico
 # text_eng = From what do we protect us
 # source = araujo
 # source_ref = livro 1, cap. 4, f. 23v
@@ -1196,7 +1269,8 @@
 
 # sent_id = araujo-0076
 # text = Ajaŋa swi tekoaŋajpaβa swi maʔeaiβa swi βe
-# text_por =
+# text_por = Do diabo, do pecado e também das coisas más.
+# text_por_status = automatico
 # text_eng = From the devil, from the sin, from evil things also
 # source = araujo
 # source_ref = livro 1, cap. 4, f. 23v
@@ -1212,7 +1286,8 @@
 
 # sent_id = araujo-0077
 # text = Marã eʔipe ase karaiβeβe oarõana moŋetabo ?
-# text_por =
+# text_por = O que a gente diz ao falar com o anjo da guarda?
+# text_por_status = automatico
 # text_eng = What do we sa, when we talk to the guard angel?
 # source = araujo
 # source_ref = livro 1, cap. 4, f. 23v
@@ -1228,7 +1303,8 @@
 
 # sent_id = araujo-0078
 # text = Karaiβeβe ʃeraroã ʃepeʔa jepe maʔeaiβa swi kori Tupã remimomotara rupi ʃemoiŋoβo , eʔi
-# text_por =
+# text_por = Anjo, meu guardião, afasta-me hoje das coisas más e faze-me viver segundo a vontade de Deus, é o que se diz.
+# text_por_status = automatico
 # text_eng = Oh guar angel, my protector, guard me from evil things today, making me according the will of God
 # source = araujo
 # source_ref = livro 1, cap. 4, f. 23v
@@ -1250,7 +1326,8 @@
 
 # sent_id = araujo-0079
 # text = Aβaaβape ase rese Tupã moŋetasaramo sekow ?
-# text_por =
+# text_por = Quem são os que rezam a Deus por nós?
+# text_por_status = automatico
 # text_eng = Who are the ones who pray to god for us?
 # source = araujo
 # source_ref = livro 1, cap. 4, f. 23v
@@ -1266,7 +1343,8 @@
 
 # sent_id = araujo-0080
 # text = maʔepe imoŋaraiβɨpɨra jeroβjasaβete Tupã mojɨrõ potasaβamo ?
-# text_por =
+# text_por = Em que os batizados mais acreditam, como meio de reconciliar-se com Deus?
+# text_por_status = automatico
 # text_eng = In what do the baptized firmly believe as a mean of wishing to reconcile with God?
 # source = araujo
 # source_ref = livro 3, cap. 1 (1)
@@ -1282,7 +1360,8 @@
 
 # sent_id = araujo-0081
 # text = Janejara JesusCristo reʔõawera
-# text_por =
+# text_por = Na morte de nosso senhor Jesus Cristo.
+# text_por_status = automatico
 # text_eng = The death of our lord JC
 # source = araujo
 # source_ref = livro 3, cap. 1 (1)
@@ -1294,7 +1373,8 @@
 
 # sent_id = araujo-0082
 # text = Tekoaŋaipaβokaramo janejara JesusCristo rekoreme
-# text_por =
+# text_por = Porque nosso senhor Jesus Cristo é quem arranca os pecados.
+# text_por_status = automatico
 # text_eng = For being our lord JC the one who pulls out /rips the sins.
 # source = araujo
 # source_ref = livro 3, cap. 1 (3)
@@ -1312,7 +1392,8 @@
 
 # sent_id = araujo-0083
 # text = Marã ojkoβope tekoaŋaipaβa ʔoki ?
-# text_por =
+# text_por = O que ele fez para arrancar os pecados?
+# text_por_status = automatico
 # text_eng = Acting how did he remove the bad habits?
 # source = araujo
 # source_ref = livro 3, cap. 1 (4)
@@ -1330,7 +1411,8 @@
 
 # sent_id = araujo-0084
 # text = Seʔõawera resepe Tupã Tuβa jɨrõkaturamo aseβe ?
-# text_por =
+# text_por = Foi por sua morte que Deus Pai nos perdoou a todos?
+# text_por_status = automatico
 # text_eng = Was it through his death, that God the father rescued/forgave us all?
 # source = araujo
 # source_ref = livro 3, cap. 1 (5)
@@ -1346,7 +1428,8 @@
 
 # sent_id = araujo-0085
 # text = Oemimotarɨβo epe erimaʔe ijemeʔẽŋi ogupʲarama supe ojeraneʔɨma ?
-# text_por =
+# text_por = Foi por sua própria vontade que ele se entregou, manso, aos que seriam seus inimigos?
+# text_por_status = automatico
 # text_eng = Was it by his own will that he surrendered to his future enemies being peaceful?
 # source = araujo
 # source_ref = livro 3, cap. 1 (7)
@@ -1363,7 +1446,8 @@
 
 # sent_id = araujo-0086
 # text = O emimotarɨβo e
-# text_por =
+# text_por = Foi por sua própria vontade.
+# text_por_status = automatico
 # text_eng = It was in fact by his own will
 # source = araujo
 # source_ref = livro 3, cap. 1 (8)
@@ -1375,7 +1459,8 @@
 
 # sent_id = araujo-0087
 # text = Ojpotakatupe oeʔõawera rese ase maʔenwara ?
-# text_por =
+# text_por = Ele quis mesmo que a gente se lembrasse da sua morte?
+# text_por_status = automatico
 # text_eng = Did he really want people to remember his death?
 # source = araujo
 # source_ref = livro 3, cap. 1 (9)
@@ -1390,7 +1475,8 @@
 
 # sent_id = araujo-0088
 # text = Ojpotakatu , sese omaʔenwaramo e ase Tupã rawsuβi opɨʔape seko aβɨpotareʔɨma
-# text_por =
+# text_por = Quis. É lembrando-se dela que a gente ama a Deus no coração, sem querer desobedecer à sua lei.
+# text_por_status = automatico
 # text_eng = He really wanted it! It is by loving god that one remembers it, not willing to disobey his law in ones heart.
 # source = araujo
 # source_ref = livro 3, cap. 1 (10)
@@ -1410,7 +1496,8 @@
 
 # sent_id = araujo-0089
 # text = Omaʔeʔu wemimoʔeeta pɨri karukeme , Santo-Sacramento meʔeŋa janone .
-# text_por =
+# text_por = Ele comeu à tarde com os seus muitos discípulos, antes de dar o Santíssimo Sacramento.
+# text_por_status = automatico
 # text_eng = He ate together with his many disciples, in the afternoon, before giving the holy sacrament
 # source = araujo
 # source_ref = livro 3, cap. 1 (12)
@@ -1428,7 +1515,8 @@
 
 # sent_id = araujo-0090
 # text = Mamõpe isow omaʔeʔupaβire ?
-# text_por =
+# text_por = Para onde ele foi depois de comer tudo?
+# text_por_status = automatico
 # text_eng = Where did he go after eating everything?
 # source = araujo
 # source_ref = livro 3, cap. 1 (13)
@@ -1444,7 +1532,8 @@
 
 # sent_id = araujo-0091
 # text = Sese o maʔenwaramo e ase Tupã rawsuβi o pɨʔape seko aβɨpotareʔɨma
-# text_por =
+# text_por = É lembrando-se dela que a gente ama a Deus no coração, sem querer desobedecer à sua lei.
+# text_por_status = automatico
 # text_eng = by remembering it, people love God not wishing to break his law in their hearts
 # source = araujo
 # source_ref = livro 3, cap. 1 (14)
@@ -1464,7 +1553,8 @@
 
 # sent_id = araujo-0092
 # text = Sorɨβete rako aβa tegwama porarasara moroposanoŋara mosaŋa tekoβe jara rerekoara supe ogwasema
-# text_por =
+# text_por = Muito se alegra o homem que padece de uma ferida mortal ao encontrar quem o cure, portador de um remédio que dá a vida.
+# text_por_status = automatico
 # text_eng = The man, which faces a mortal wound, greatly rejoyces when he encounters a healer, carrier of a medicine master of life.
 # source = araujo
 # source_ref = livro 6, p. 97
@@ -1485,7 +1575,8 @@
 
 # sent_id = araujo-0093
 # text = aʔe ipo maʔe repɨramo ojmoariβeukar ʃeswi , ʃemomwerapane rea , ojaβo
-# text_por =
+# text_por = Este, certamente, com a paga de alguma coisa me aliviará e me curará, diz ele.
+# text_por_status = automatico
 # text_eng = certainly, he will releieve (from me) me as a reward of something, healing me, saying
 # source = araujo
 # source_inferred = yes
@@ -1505,7 +1596,8 @@
 
 # sent_id = araujo-0094
 # text = Ojaoβok serã ɨβɨa katupe jẽ imoiŋoβo inupãnupã janone ?
-# text_por =
+# text_por = Tiraram-lhe a roupa antes de açoitá-lo muitas vezes?
+# text_por_status = automatico
 # text_eng = Did they then undress him before continuously hitting him?
 # source = araujo
 # source_ref = livro 3, cap. 7
@@ -1523,7 +1615,8 @@
 
 # sent_id = araujo-0095
 # text = Ojaoβok , ita okɨta rese ipopʷa , imoʔama
-# text_por =
+# text_por = Tiraram-lhe a roupa, ataram-lhe as mãos a uma coluna de pedra e o puseram de pé.
+# text_por_status = automatico
 # text_eng = They undressed him, making him stand, tying his hans on a column.
 # source = araujo
 # source_ref = livro 3, cap. 7
@@ -1540,7 +1633,9 @@
 
 # sent_id = araujo-0096
 # text = Setape inupãnupãsara ?
-# text_por =
+# text_por = Os que o açoitavam eram muitos?
+# text_por_status = automatico
+# text_por_note = O inglês traz "killers"; o tupinambá fala dos que açoitavam
 # text_eng = His killers, were they many?
 # source = araujo
 # source_ref = livro 3, cap. 7
@@ -1552,7 +1647,8 @@
 
 # sent_id = araujo-0097
 # text = Seta , sese ojoporuporwaβo okaneʔõneʔõnamo
-# text_por =
+# text_por = Eram muitos e se revezavam à medida que se cansavam.
+# text_por_status = automatico
 # text_eng = They were many, taking turns among them as they got ired.
 # source = araujo
 # source_ref = livro 3, cap. 7
@@ -1566,7 +1662,8 @@
 
 # sent_id = araujo-0098
 # text = Sete jakatupe ɨβɨa imoperepereβi , imouwɨsɨrɨka ?
-# text_por =
+# text_por = Feriram-no por todo o corpo, fazendo-o sangrar?
+# text_por_status = automatico
 # text_eng = Were they causing wound thorugh all his body?
 # source = araujo
 # source_ref = livro 3, cap. 7
@@ -1582,7 +1679,8 @@
 
 # sent_id = araujo-0099
 # text = Sete jakatu .
-# text_por =
+# text_por = Por todo o corpo.
+# text_por_status = automatico
 # text_eng = Through all his body.
 # source = araujo
 # source_ref = livro 3, cap. 7
@@ -1594,7 +1692,8 @@
 
 # sent_id = araujo-0100
 # text = ɨβɨ rupi βepe suwɨ sɨrɨki ?
-# text_por =
+# text_por = O sangue dele correu até pelo chão?
+# text_por_status = automatico
 # text_eng = Even through the floor did his blood flow?
 # source = araujo
 # source_ref = livro 3, cap. 7
@@ -1609,7 +1708,8 @@
 
 # sent_id = araujo-0101
 # text = ɨβɨ rupi βe .
-# text_por =
+# text_por = Até pelo chão.
+# text_por_status = automatico
 # text_eng = Through the floor indeed.
 # source = araujo
 # source_ref = livro 3, cap. 7
@@ -1622,7 +1722,8 @@
 
 # sent_id = araujo-0102
 # text = Marãpe ɨβɨa janejara rerekow , inupãnupã re ?
-# text_por =
+# text_por = Como trataram nosso senhor depois de açoitá-lo?
+# text_por_status = automatico
 # text_eng = How was our lord treated after his flogging?
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1639,7 +1740,8 @@
 
 # sent_id = araujo-0103
 # text = Oweraso amõ okusupe , serojkjaβo , aʔepe maranaritekoaratã reʔɨjaŋa sese
-# text_por =
+# text_por = Levaram-no para um palácio e ali reuniram muitos soldados fortes contra ele.
+# text_por_status = automatico
 # text_eng = They took him to a certain palace, gathering there strong soldiers because of him
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1658,7 +1760,8 @@
 
 # sent_id = araujo-0104
 # text = Marã serekoβope ?
-# text_por =
+# text_por = O que fizeram com ele?
+# text_por_status = automatico
 # text_eng = How was he treated?
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1670,7 +1773,8 @@
 
 # sent_id = araujo-0105
 # text = Ijaoβoka , amõ aopiraŋa monepa sese
-# text_por =
+# text_por = Tiraram-lhe a roupa e o vestiram com um pano vermelho.
+# text_por_status = automatico
 # text_eng = Ripping his clothes, dressein him woth a red garment
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1685,7 +1789,8 @@
 
 # sent_id = araujo-0106
 # text = maʔepe ojonoŋ iakaŋa ʔarɨβo ?
-# text_por =
+# text_por = O que lhe puseram na cabeça?
+# text_por_status = automatico
 # text_eng = What did they place through his head ?
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1699,7 +1804,8 @@
 
 # sent_id = araujo-0107
 # text = juatĩ emoapɨja , iakaŋ kutukutuka , sasapa
-# text_por =
+# text_por = Uma coroa de espinhos, que lhe furava a cabeça e a atravessava.
+# text_por_status = automatico
 # text_eng = A ring of thorn sticks, looming over his head, going through it.
 # source = araujo
 # source_inferred = yes
@@ -1715,7 +1821,8 @@
 
 # sent_id = araujo-0108
 # text = Suwɨsɨrɨk serã soβa rupi , iatukupe rupi βe ?
-# text_por =
+# text_por = O sangue lhe corria pelo rosto e também pelas costas?
+# text_por_status = automatico
 # text_eng = Did he, by the way, have blood running down his face and also down his back?
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1733,7 +1840,8 @@
 
 # sent_id = araujo-0109
 # text = Suwɨsɨrɨk
-# text_por =
+# text_por = Corria.
+# text_por_status = automatico
 # text_eng = H had blood running down!
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1743,7 +1851,8 @@
 
 # sent_id = araujo-0110
 # text = maʔepe ojmeʔeŋ iʔekatwape ?
-# text_por =
+# text_por = O que lhe deram na mão direita?
+# text_por_status = automatico
 # text_eng = What did they give to/in his right hand?
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1756,7 +1865,8 @@
 
 # sent_id = araujo-0111
 # text = Takʷara , oenɨpɨãeʔɨjβo soβake omemwãnamo , imouβisaβisaβa aʔupa
-# text_por =
+# text_por = Uma taquara, zombando dele de joelhos à sua frente e fingindo que ele era o chefe.
+# text_por_status = automatico
 # text_eng = A scpeter, mocking him on their knees in front of him , pretending he is the king/chief
 # source = araujo
 # source_inferred = yes
@@ -1773,7 +1883,8 @@
 
 # sent_id = araujo-0112
 # text = Marãpe serekow aʔe takʷara meʔeŋire ?
-# text_por =
+# text_por = Como o trataram depois de lhe darem aquela taquara?
+# text_por_status = automatico
 # text_eng = How was he treated after given a scepter ?
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1790,7 +1901,8 @@
 
 # sent_id = araujo-0113
 # text = Ojenomũnomũ soβa rese , ipetepeteka , iakaŋa rese aʔe takʷara reropʷa
-# text_por =
+# text_por = Cuspiram-lhe muitas vezes no rosto, esbofetearam-no e bateram-lhe na cabeça com aquela taquara.
+# text_por_status = automatico
 # text_eng = They spit on his face, hitting it, beating his head with that scepter.
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1810,7 +1922,8 @@
 
 # sent_id = araujo-0114
 # text = Mamõpe Pilatos senosemi aʔereme ?
-# text_por =
+# text_por = Para onde Pilatos saiu com ele depois disso?
+# text_por_status = automatico
 # text_eng = Where to did Pilatos exit with him
 # source = araujo
 # source_inferred = yes
@@ -1824,7 +1937,8 @@
 
 # sent_id = araujo-0115
 # text = Okarɨpe moroepʲakape judeus supe sepʲakuka , imono jẽ mota
-# text_por =
+# text_por = Para fora, para um estrado, para mostrá-lo aos judeus, querendo soltá-lo.
+# text_por_status = automatico
 # text_eng = to the outside, to the stage, making him see the jews, wanting to send him.
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1842,7 +1956,8 @@
 
 # sent_id = araujo-0116
 # text = Marãeteʔĩpe Jesus oenoseme ?
-# text_por =
+# text_por = Como estava Jesus quando saíram com ele?
+# text_por_status = automatico
 # text_eng = How was Jesus when he exited with him?
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1855,7 +1970,8 @@
 
 # sent_id = araujo-0117
 # text = Aopiraŋa , ju aβe owerur ojoese , oporeawsuβetekaturamo
-# text_por =
+# text_por = Trazia sobre si a roupa vermelha e também os espinhos, em grande sofrimento.
+# text_por_status = automatico
 # text_eng = He brought red clothes, and thorns also on himself, he was suffering a great deal.
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1872,7 +1988,8 @@
 
 # sent_id = araujo-0118
 # text = Marã eʔipe Pilatos judeus supe ?
-# text_por =
+# text_por = O que Pilatos disse aos judeus?
+# text_por_status = automatico
 # text_eng = How (what) did Pilatos say to the jews?
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1887,7 +2004,8 @@
 
 # sent_id = araujo-0119
 # text = iko aβa arur ike okarɨpe senosema , tapejkʷaβ sekopʷera amõ ise sekara jepe , ijukaukar janone wijaβo eʔi
-# text_por =
+# text_por = Trago aqui fora este homem para que saibais que em vão procurei nele alguma culpa antes de mandar matá-lo, disse ele.
+# text_por_status = automatico
 # text_eng = Saying I bring this man here, coming out with him, may you know that I have searched in vain for a previous act of his, before ordaining his death, he said it.
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1914,7 +2032,8 @@
 
 # sent_id = araujo-0120
 # text = Marãpe judeus rekow aʔereme ?
-# text_por =
+# text_por = O que fizeram então os judeus?
+# text_por_status = automatico
 # text_eng = How did the jews act afterwards?
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1928,7 +2047,8 @@
 
 # sent_id = araujo-0121
 # text = Oposẽposem paβẽ jẽ sese , ejmojarukar ɨβɨrajoasaβa rese ojaβo , imonoβo jẽ , nerejkoj Cesar neruβisaβa rawsuparamo ojaβo
-# text_por =
+# text_por = Todos gritaram muitas vezes contra ele: manda pregá-lo na cruz! Se o soltas, não és amigo de César, teu imperador.
+# text_por_status = automatico
 # text_eng = They all yelled repeatedly saying: nail him against the cross, saying: by letting him go, you do not act as a friend of Cesar, your Emperor.
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1955,7 +2075,8 @@
 
 # sent_id = araujo-0122
 # text = Osapʲape Pilatos ijeʔeŋa aʔereme koʔɨte ?
-# text_por =
+# text_por = Pilatos obedeceu enfim à palavra deles?
+# text_por_status = automatico
 # text_eng = Did Pilatos then finally obey their words?
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1970,7 +2091,8 @@
 
 # sent_id = araujo-0123
 # text = Osapʲar , judeus swi osɨkɨjeβo jẽ , ʃekʷaukamo ʃeruβisaβa supemo ojaβo
-# text_por =
+# text_por = Obedeceu, com medo dos judeus, dizendo: eles me denunciariam ao meu imperador.
+# text_por_status = automatico
 # text_eng = He did obey, saying: they would make my Emperor aware of me.
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -1990,7 +2112,8 @@
 
 # sent_id = araujo-0124
 # text = Marãpe Pilatos rekow aʔereme ?
-# text_por =
+# text_por = O que Pilatos fez então?
+# text_por_status = automatico
 # text_eng = How did Pilatos act afterwards?
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -2004,7 +2127,8 @@
 
 # sent_id = araujo-0125
 # text = Ojepoej , teʔɨja remiepʲakamo .
-# text_por =
+# text_por = Lavou as mãos à vista da multidão.
+# text_por_status = automatico
 # text_eng = He washed his own hands, as seen by the crowd.
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -2018,7 +2142,8 @@
 
 # sent_id = araujo-0126
 # text = Marã ojaβope ?
-# text_por =
+# text_por = Dizendo o quê?
+# text_por_status = automatico
 # text_eng = By saying what ?
 # source = araujo
 # source_inferred = yes
@@ -2030,8 +2155,8 @@
 
 # sent_id = araujo-0127
 # text = Naʃeremimotara rupi ruã ajukaukane ojaβo ; naʃerese ruã ijukasaβa ʔarine ojaβo .
-# text_por =
-# text_eng = Não por minha vontade o farei matar» dizendo; «não sobre mim sua morte caira» dizendo.
+# text_por = Não por minha vontade o farei matar» dizendo; «não sobre mim sua morte caira» dizendo.
+# text_eng =
 # source = araujo
 # source_inferred = yes
 # tudet_id = 2357
@@ -2051,7 +2176,8 @@
 
 # sent_id = araujo-0128
 # text = Marãpe janejara rerekow aʔe rojre ?
-# text_por =
+# text_por = Como trataram nosso senhor depois disso?
+# text_por_status = automatico
 # text_eng = How did they treat our Lord afterwards?
 # source = araujo
 # source_inferred = yes
@@ -2066,7 +2192,8 @@
 
 # sent_id = araujo-0129
 # text = Ojmeʔeŋ ipopekatu , pereko potasaβo e , pereko ijukaβo ojaβo
-# text_por =
+# text_por = Ele o entregou nas mãos deles, dizendo: ficai com ele, à vossa vontade, para matá-lo.
+# text_por_status = automatico
 # text_eng = He gave him right in their hands, saying you may have him by your will, you may have him to kill him.
 # source = araujo
 # source_ref = livro 3, cap. 8
@@ -2085,7 +2212,8 @@
 
 # sent_id = araujo-0130
 # text = Marãpe judeus janejara rerekow ojoupe Pilatos imeʔeŋire ?
-# text_por =
+# text_por = O que os judeus fizeram com nosso senhor depois que Pilatos o entregou a eles?
+# text_por_status = automatico
 # text_eng = How did the Jews treat our lord after Pilatus delivered him to them?
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2102,7 +2230,8 @@
 
 # sent_id = araujo-0131
 # text = Okarɨpe senosẽmi cruz noŋa iatiʔɨβ ʔari
-# text_por =
+# text_por = Saíram com ele para fora, pondo-lhe uma cruz no ombro.
+# text_por_status = automatico
 # text_eng = They went to the patio placing a cross on his shoulder
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2117,7 +2246,8 @@
 
 # sent_id = araujo-0132
 # text = Turusukatupe aʔe cruz erimaʔe ?
-# text_por =
+# text_por = Aquela cruz era muito grande?
+# text_por_status = automatico
 # text_eng = Was the cross then very big?
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2131,7 +2261,8 @@
 
 # sent_id = araujo-0133
 # text = Turusukatu , neʔiteʔe seroʔaroʔa serasoβo iposɨja swi
-# text_por =
+# text_por = Era muito grande; por isso ele caía muitas vezes ao carregá-la, por causa do peso.
+# text_por_status = automatico
 # text_eng = It was very big, for this reason he kept on falling while carrying it, from its wheight
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2147,7 +2278,8 @@
 
 # sent_id = araujo-0134
 # text = Nowarukaripe judeus aʔe cruz aβa supe ipɨtɨβõmo ?
-# text_por =
+# text_por = Os judeus não fizeram um homem carregar aquela cruz para ajudá-lo?
+# text_por_status = automatico
 # text_eng = Didn't the Jews made a man take the cross, helping him?
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2164,7 +2296,8 @@
 
 # sent_id = araujo-0135
 # text = Owarukar Simão Cirineu serɨβaʔe supe
-# text_por =
+# text_por = Fizeram carregá-la um homem chamado Simão Cireneu.
+# text_por_status = automatico
 # text_eng = They made Simon Cirineu carry
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2178,7 +2311,8 @@
 
 # sent_id = araujo-0136
 # text = iporeawsuβerekoβope emonã sekow ?
-# text_por =
+# text_por = Fizeram isso por piedade dele?
+# text_por_status = automatico
 # text_eng = Did they act this way having mercy of him
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2191,7 +2325,8 @@
 
 # sent_id = araujo-0137
 # text = Aʔãni , toβasem esapɨʔa ojukawame ojaβo e
-# text_por =
+# text_por = Não, mas para que ele chegasse depressa ao lugar em que o matariam.
+# text_por_status = automatico
 # text_eng = No, instead, so that he could quickly arrive at the place of his killing, the said
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2207,7 +2342,8 @@
 
 # sent_id = araujo-0138
 # text = Nojkojpe amõ aβa sakɨpʷeri iporeawsuβerekosaramo ?
-# text_por =
+# text_por = Não havia outros que o seguiam com piedade dele?
+# text_por_status = automatico
 # text_eng = Weren't there others having mercy of him?
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2222,7 +2358,8 @@
 
 # sent_id = araujo-0139
 # text = Oso kujã semimoʔeeta sapirõmo
-# text_por =
+# text_por = As mulheres, suas muitas discípulas, foram atrás dele, chorando.
+# text_por_status = automatico
 # text_eng = The women, his many disciples, went mourning him
 # source = araujo
 # source_inferred = yes
@@ -2235,7 +2372,8 @@
 
 # sent_id = araujo-0140
 # text = Marã eʔipe janejara isupe ?
-# text_por =
+# text_por = O que nosso senhor lhes disse?
+# text_por_status = automatico
 # text_eng = What did our lord tell them?
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2249,7 +2387,8 @@
 
 # sent_id = araujo-0141
 # text = Peteumẽ ʃerapirõmo eʔi peẽ aete pejeapirõ eʔi pememɨrate pesapirõ eʔi
-# text_por =
+# text_por = Não choreis por mim, disse ele; chorai por vós mesmas, chorai por vossos filhos.
+# text_por_status = automatico
 # text_eng = Don't cry for me, he said, but you, cry fro yourselves, he said, cry for your children, he said
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2268,7 +2407,8 @@
 
 # sent_id = araujo-0142
 # text = Marã ojaβope ajpo iʔew ?
-# text_por =
+# text_por = O que ele quis dizer com isso?
+# text_por_status = automatico
 # text_eng = What did he mean by saying this? (How saying, did he say this?)
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2282,7 +2422,8 @@
 
 # sent_id = araujo-0143
 # text = Ojukaawera repɨramo amõ apɨaβa toβajara marana ri tekoara irã akʷe taβusu Jerusalem ʔiaβa pora momeβawama kʷapa jẽ ajpo iʔew
-# text_por =
+# text_por = Disse isso porque sabia que, em paga da sua morte, homens inimigos, soldados, viriam destruir os moradores daquela cidade grande chamada Jerusalém.
+# text_por_status = automatico
 # text_eng = He said this futurely knowing of the smashing (to come) of some men, enemies, soldiers, inhabitants of this city called Jerusalem, as a way of paying for his death
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2310,7 +2451,8 @@
 
 # sent_id = araujo-0144
 # text = Osoβasɨpe amõ kujã ?
-# text_por =
+# text_por = Alguma mulher lhe limpou o rosto?
+# text_por_status = automatico
 # text_eng = Did any woman wash his face?
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2323,7 +2465,8 @@
 
 # sent_id = araujo-0145
 # text = Osoβasɨβ aotiŋa pupe , aʔe rese soβa raʔaŋaβa jari
-# text_por =
+# text_por = Limpou-lhe o rosto com um pano branco, e nele ficou a imagem do seu rosto.
+# text_por_status = automatico
 # text_eng = She washed his face wih a white fabric, the image of his face satyed on it.
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2341,7 +2484,8 @@
 
 # sent_id = araujo-0146
 # text = Mamõpe ɨβɨa janejara reroβasẽmi koʔɨte ?
-# text_por =
+# text_por = Aonde chegaram, enfim, com nosso senhor?
+# text_por_status = automatico
 # text_eng = Where did they finally show up with our lord?
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2356,7 +2500,8 @@
 
 # sent_id = araujo-0147
 # text = ɨβɨtɨrɨpe MonteCalvario jape , aʔepe imoja cruz rese
-# text_por =
+# text_por = Ao monte chamado Calvário, e ali o pregaram na cruz.
+# text_por_status = automatico
 # text_eng = To the mount called Calvary, there he was naild on the cross
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2374,7 +2519,8 @@
 
 # sent_id = araujo-0148
 # text = Ojaoβok rajẽpe ɨβɨa ?
-# text_por =
+# text_por = Tiraram-lhe a roupa antes?
+# text_por_status = automatico
 # text_eng = Were his clothes tore apart before ?
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2387,7 +2533,8 @@
 
 # sent_id = araujo-0149
 # text = Ojaoβok
-# text_por =
+# text_por = Tiraram.
+# text_por_status = automatico
 # text_eng = They tore his clothes.
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2397,7 +2544,8 @@
 
 # sent_id = araujo-0150
 # text = Ojaratã serã iaoβa inupãsawera imoperepereβawera rese ?
-# text_por =
+# text_por = A roupa estava muito grudada nas feridas dos açoites?
+# text_por_status = automatico
 # text_eng = Did his clothes stick hard to his whips, to his wounds ?
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2413,7 +2561,8 @@
 
 # sent_id = araujo-0151
 # text = Ojaratã , neʔi teʔe aʔereme judeus sekɨjatãmo ipira βe reru , suwɨ mosɨrɨka iswi
-# text_por =
+# text_por = Estava muito grudada; por isso os judeus a puxaram com força, arrancando-lhe também a pele e fazendo correr o sangue.
+# text_por_status = automatico
 # text_eng = It stick hard, that's why the jews then pulled it hard, ripping his skin, making him bleed
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2436,7 +2585,8 @@
 
 # sent_id = araujo-0152
 # text = iaowerape , marã serekow ?
-# text_por =
+# text_por = E o que fizeram com a roupa dele?
+# text_por_status = automatico
 # text_eng = What was done with his clothes
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2450,7 +2600,8 @@
 
 # sent_id = araujo-0153
 # text = ijukasarama ojmojaʔok ojoupe
-# text_por =
+# text_por = Os que iam matá-lo a repartiram entre si.
+# text_por_status = automatico
 # text_eng = Those who would kill him divided them among themselves.
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2462,7 +2613,8 @@
 
 # sent_id = araujo-0154
 # text = Ikatupe jẽpe sekow teʔɨjpe ?
-# text_por =
+# text_por = Ele ficou nu diante da multidão?
+# text_por_status = automatico
 # text_eng = Was he, as a matter of fact, naked in public?
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2476,7 +2628,8 @@
 
 # sent_id = araujo-0155
 # text = Ikatupe jẽ , isɨ aʔe ipo opʲa oakaŋaoβĩ pupe
-# text_por =
+# text_por = Ficou nu; dizem que sua mãe o cobriu com o véu da cabeça.
+# text_por_status = automatico
 # text_eng = He was naked, his mother even covered him with her veil
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2494,7 +2647,8 @@
 
 # sent_id = araujo-0156
 # text = Marãpe ɨβɨa serekow aʔe rire ?
-# text_por =
+# text_por = O que fizeram com ele depois disso?
+# text_por_status = automatico
 # text_eng = How did they treat him after tzhat?
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2509,7 +2663,8 @@
 
 # sent_id = araujo-0157
 # text = Ojpɨso ɨβɨrajoasaβa ʔarɨβo , itapɨwa pupe ipo kutuka , imoja
-# text_por =
+# text_por = Estenderam-no sobre a cruz, furando-lhe as mãos com cravos e pregando-as.
+# text_por_status = automatico
 # text_eng = They laid him on along the cross, nailing his hands with nails, piercing them
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2528,7 +2683,8 @@
 
 # sent_id = araujo-0158
 # text = Owata jepe serã ijɨβamokõja itapɨwa soarama rese ?
-# text_por =
+# text_por = O segundo braço não alcançou o lugar onde o cravo devia entrar?
+# text_por_status = automatico
 # text_eng = Didn't his second arm, by the way, reach the place where the nails had to go?
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2545,7 +2701,8 @@
 
 # sent_id = araujo-0159
 # text = Owata jepe
-# text_por =
+# text_por = Não alcançou.
+# text_por_status = automatico
 # text_eng = It certainly didn't reach!
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2556,7 +2713,8 @@
 
 # sent_id = araujo-0160
 # text = Marãpe ɨβɨa serekow imonɨka pota ?
-# text_por =
+# text_por = O que fizeram com ele para fazê-lo alcançar?
+# text_por_status = automatico
 # text_eng = How did they treat him, wanting his arrival (at the place where he would be crucified)
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2571,7 +2729,8 @@
 
 # sent_id = araujo-0161
 # text = Opa sama pupe iapɨtĩw , sekɨjsekɨjeteβo , ikaŋa jepotasaβa peʔaβo ojoswi
-# text_por =
+# text_por = Ataram-no com uma corda e puxaram muitas vezes, separando-lhe as juntas dos ossos.
+# text_por_status = automatico
 # text_eng = They tied him with whole rope, pulling over and over, breaking the joints of his bones
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2591,7 +2750,8 @@
 
 # sent_id = araujo-0162
 # text = aʔe rameʔĩpe ɨβɨa ipɨ rerekow , itapɨwa pupe imojano ?
-# text_por =
+# text_por = Fizeram o mesmo com os pés, pregando-os também com cravos?
+# text_por_status = automatico
 # text_eng = Similar to this, they did with his feet, also nailing them with nails?
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2611,7 +2771,8 @@
 
 # sent_id = araujo-0163
 # text = aʔe rameʔĩ
-# text_por =
+# text_por = O mesmo.
+# text_por_status = automatico
 # text_eng = Similar to this!
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2622,7 +2783,8 @@
 
 # sent_id = araujo-0164
 # text = Aʔejβepe ɨβɨa cruz moʔãmi iatɨkaβo ?
-# text_por =
+# text_por = Logo levantaram a cruz e a fincaram no chão?
+# text_por_status = automatico
 # text_eng = Did they manage soon to lift the cross, putin it down?
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2638,7 +2800,8 @@
 
 # sent_id = araujo-0165
 # text = aʔejβe .
-# text_por =
+# text_por = Logo.
+# text_por_status = automatico
 # text_eng = They did!
 # source = araujo
 # source_inferred = yes
@@ -2649,7 +2812,8 @@
 
 # sent_id = araujo-0166
 # text = Aβaaβape ojmoʔam iirũnamo amõ ae cruz rese ?
-# text_por =
+# text_por = Quem levantaram com ele em outras cruzes?
+# text_por_status = automatico
 # text_eng = Who did they lift with him in other crosses?
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2666,7 +2830,8 @@
 
 # sent_id = araujo-0167
 # text = Mokõj mona iʔekatwaβa kotɨ amõ , ae amõ iasu kotɨ
-# text_por =
+# text_por = Dois ladrões, um à sua direita e outro à sua esquerda.
+# text_por_status = automatico
 # text_eng = Two thives, on on his right, the other on his left side
 # source = araujo
 # source_ref = livro 3, cap. 9
@@ -2686,7 +2851,8 @@
 
 # sent_id = araujo-0168
 # text = Marã eʔipe janejara ojukasara ri oguβa moŋetaβo ?
-# text_por =
+# text_por = O que nosso senhor disse ao pai sobre os que o matavam?
+# text_por_status = automatico
 # text_eng = What did our lord say seus about his killers talking to his father?
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2703,7 +2869,8 @@
 
 # sent_id = araujo-0169
 # text = nejɨrõ isupe ʃeruβɨwe eʔi . Otekokʷaβeʔɨ̃mamo jẽ emonã ʃererekow eʔi
-# text_por =
+# text_por = Perdoa-lhes, meu pai, disse ele; é por ignorância que me tratam assim.
+# text_por_status = automatico
 # text_eng = Forgive them, oh my father! As ignorants, they treat me this way.
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2722,7 +2889,8 @@
 
 # sent_id = araujo-0170
 # text = Ojtɨkɨpe ɨβɨɨa erimaʔe jeʔeŋa sese ?
-# text_por =
+# text_por = Lançaram palavras contra ele?
+# text_por_status = automatico
 # text_eng = Have words been trhown at him?
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2737,7 +2905,8 @@
 
 # sent_id = araujo-0171
 # text = Ojtɨk , judeuseta cruz roβaβo pe rupi owataβaʔe aβe .
-# text_por =
+# text_por = Lançaram-nas os muitos judeus que estavam diante da cruz e também os que andavam pelo caminho.
+# text_por_status = automatico
 # text_eng = The threw them, the many jews by the cross, that were walking on the way
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2756,7 +2925,8 @@
 
 # sent_id = araujo-0172
 # text = Aβa aβepeno ?
-# text_por =
+# text_por = E quem mais?
+# text_por_status = automatico
 # text_eng = Who else?
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2768,7 +2938,8 @@
 
 # sent_id = araujo-0173
 # text = Ajpo ipɨri imojarɨpɨrwera aβe
-# text_por =
+# text_por = Também os que foram crucificados ao lado dele.
+# text_por_status = automatico
 # text_eng = Those who were crucified next to him as well
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2781,7 +2952,8 @@
 
 # sent_id = araujo-0174
 # text = Nojmoasɨipe amõ ojeʔeŋaiβawera , ijaʔo re ?
-# text_por =
+# text_por = Nenhum deles se arrependeu de suas más palavras depois de insultá-lo?
+# text_por_status = automatico
 # text_eng = Didn't anyone regret his/her evil words after insulting him?
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2797,7 +2969,8 @@
 
 # sent_id = araujo-0175
 # text = Ojmoasɨ , iʔekatwaβa kotɨ ojkoβaʔe neʔiteʔe oapisara akakapa , sepɨka
-# text_por =
+# text_por = Arrependeu-se o que estava à sua direita; por isso repreendeu o companheiro e defendeu nosso senhor.
+# text_por_status = automatico
 # text_eng = He regret it, the one who as on his right side, for this reason he censured his companion defending him
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2816,7 +2989,8 @@
 
 # sent_id = araujo-0176
 # text = aʔepe janejara supe marã eʔi ?
-# text_por =
+# text_por = E o que este disse a nosso senhor?
+# text_por_status = automatico
 # text_eng = This one, what did he tell our lord?
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2831,7 +3005,8 @@
 
 # sent_id = araujo-0177
 # text = nemaʔenwar ʃerese nerorɨpape nereko rojre eʔi
-# text_por =
+# text_por = Lembra-te de mim quando estiveres no lugar da tua alegria, disse ele.
+# text_por_status = automatico
 # text_eng = He said remember me after you are in the place of your happiness.
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2846,7 +3021,8 @@
 
 # sent_id = araujo-0178
 # text = Kori erejko ʃerorɨpape ʃepɨrine eʔi
-# text_por =
+# text_por = Hoje estarás comigo no lugar da minha alegria, disse ele.
+# text_por_status = automatico
 # text_eng = He said, you will be in the place of my happiness today.
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2860,7 +3036,8 @@
 
 # sent_id = araujo-0179
 # text = Aβa aβepe oʔam cruz ɨpɨpe aʔereme ?
-# text_por =
+# text_por = Quem mais estava então de pé junto da cruz?
+# text_por_status = automatico
 # text_eng = Who else was standing near the cross afther that
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2876,7 +3053,8 @@
 
 # sent_id = araujo-0180
 # text = isɨ , S.João aβe , kujãaŋaturameta aβe
-# text_por =
+# text_por = Sua mãe, São João e também muitas boas mulheres.
+# text_por_status = automatico
 # text_eng = His mother, saint John, and may good women
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2892,7 +3070,8 @@
 
 # sent_id = araujo-0181
 # text = Marã eʔipe Jesus osɨ supe oeʔõ janone ?
-# text_por =
+# text_por = O que Jesus disse à sua mãe antes de morrer?
+# text_por_status = automatico
 # text_eng = What did he say to his mother before his death?
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2909,7 +3088,8 @@
 
 # sent_id = araujo-0182
 # text = Eβokʷe nememɨra , kujã we eʔi , S.João meʔeŋa imemɨramo
-# text_por =
+# text_por = Eis aí teu filho, mulher, disse ele, dando-lhe São João por filho.
+# text_por_status = automatico
 # text_eng = He said: oh woman, that is your son, considering S. John as her son
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2928,7 +3108,8 @@
 
 # sent_id = araujo-0183
 # text = aʔepe S.João supe marã eʔi ?
-# text_por =
+# text_por = E a São João, o que disse?
+# text_por_status = automatico
 # text_eng = And what did he say to S. John?
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2943,7 +3124,8 @@
 
 # sent_id = araujo-0184
 # text = Eβokʷe nesɨ eʔi , isɨramo osɨ meʔeŋa
-# text_por =
+# text_por = Eis aí tua mãe, disse ele, dando-lhe a própria mãe por mãe.
+# text_por_status = automatico
 # text_eng = there's your morther, he said, considering his own mother his
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2959,7 +3141,8 @@
 
 # sent_id = araujo-0185
 # text = Ojmoŋeta βepe paʔi Jesus oguβa ?
-# text_por =
+# text_por = O senhor Jesus falou também com o pai?
+# text_por_status = automatico
 # text_eng = Did Jesus speake to his fahter?
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2974,7 +3157,9 @@
 
 # sent_id = araujo-0186
 # text = Ojmoŋeta βe , osapukaja oasẽŋaturamo , marãnamopʲã ʃepeʔa jepe , ʃeruβɨwe , ojaβo
-# text_por =
+# text_por = Falou também, gritando alto: por que me abandonaste, meu pai?
+# text_por_status = automatico
+# text_por_note = A tradução inglesa não inclui a fala
 # text_eng = He did it also, yellling lourd
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -2998,7 +3183,8 @@
 
 # sent_id = araujo-0187
 # text = Marã eʔipe aʔe rire ?
-# text_por =
+# text_por = O que ele disse depois disso?
+# text_por_status = automatico
 # text_eng = What did he say after that?
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -3012,7 +3198,8 @@
 
 # sent_id = araujo-0188
 # text = Oguwɨ jemobokaβawera swi oʔusejamo , ʃeʔusej ã , eʔi
-# text_por =
+# text_por = Tenho sede, disse ele, sedento por ter perdido todo o sangue.
+# text_por_status = automatico
 # text_eng = He said, I am thirsty, (being) thirsty due to the exhausting of his blood
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -3030,7 +3217,8 @@
 
 # sent_id = araujo-0189
 # text = Ojmoʔɨʔupe ɨβɨa ?
-# text_por =
+# text_por = Deram-lhe de beber?
+# text_por_status = automatico
 # text_eng = Did someone made him drink
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -3042,7 +3230,8 @@
 
 # sent_id = araujo-0190
 # text = Ojmoʔɨʔu
-# text_por =
+# text_por = Deram-lhe de beber.
+# text_por_status = automatico
 # text_eng = The made him drink
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -3052,7 +3241,8 @@
 
 # sent_id = araujo-0191
 # text = maʔe pupepe ?
-# text_por =
+# text_por = Com quê?
+# text_por_status = automatico
 # text_eng = With what?
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -3064,7 +3254,8 @@
 
 # sent_id = araujo-0192
 # text = maʔepɨʔauwpʲara kawiajasɨ rese imonani ipupe seʔɨma
-# text_por =
+# text_por = Com uma bebida amarga misturada com vinho azedo.
+# text_por_status = automatico
 # text_eng = Giving him something bitter to drink, mixed with vinegar.
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -3079,7 +3270,8 @@
 
 # sent_id = araujo-0193
 # text = Marã eʔipe saʔaŋire ?
-# text_por =
+# text_por = O que ele disse depois de prová-la?
+# text_por_status = automatico
 # text_eng = What did he say after tasting it?
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -3094,7 +3286,8 @@
 
 # sent_id = araujo-0194
 # text = Awje ã koʔɨte eʔi
-# text_por =
+# text_por = Enfim, está acabado, disse ele.
+# text_por_status = automatico
 # text_eng = He said it's enough, finally
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -3107,7 +3300,8 @@
 
 # sent_id = araujo-0195
 # text = Marã eʔipe oguβa supe ojekɨjjanone ?
-# text_por =
+# text_por = O que ele disse ao pai antes de expirar?
+# text_por_status = automatico
 # text_eng = What did he say to his father before expiring
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -3124,7 +3318,8 @@
 
 # sent_id = araujo-0196
 # text = Nepopekatu ʃeʔaŋa ajmeʔeŋ , ʃeruβɨwe , eʔi
-# text_por =
+# text_por = Em tuas mãos entrego a minha alma, meu pai, disse ele.
+# text_por_status = automatico
 # text_eng = I give my soul to your hands, oh father, he said
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -3140,7 +3335,8 @@
 
 # sent_id = araujo-0197
 # text = Marãpe sekow aʔerire ?
-# text_por =
+# text_por = O que ele fez depois disso?
+# text_por_status = automatico
 # text_eng = How did he act after that?
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -3155,7 +3351,8 @@
 
 # sent_id = araujo-0198
 # text = Ojeaɨβɨk owasẽasẽmamo , omanõŋatwaβo koʔɨte
-# text_por =
+# text_por = Baixou a cabeça, gritando muito, e enfim morreu.
+# text_por_status = automatico
 # text_eng = He lowered his head yelling loud, finally dying
 # source = araujo
 # source_ref = livro 3, cap. 10
@@ -3169,7 +3366,8 @@
 
 # sent_id = araujo-0199
 # text = Kwarasɨ ojemopɨtun , ɨβɨ oβuoβur , otumũtumuŋa , ita ojekajeka ojopɨterɨβo
-# text_por =
+# text_por = O sol escureceu, a terra se agitou e tremeu, e as pedras se racharam ao meio.
+# text_por_status = automatico
 # text_eng = The sun darkened, the earth bubbled up, shooking, the stones were splitting in half.
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3189,7 +3387,9 @@
 
 # sent_id = araujo-0200
 # text = Marã eʔipe supʲarwera osoβo seʔõmwera reja ?
-# text_por =
+# text_por = O que disseram seus inimigos ao ir embora, deixando o corpo?
+# text_por_status = automatico
+# text_por_note = O inglês traz "dispose his corpse"; o tupinambá diz "deixando o corpo"
 # text_eng = What did his enemies say going to dispose his corpse.
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3205,7 +3405,8 @@
 
 # sent_id = araujo-0201
 # text = Tupã raʔɨra jẽ iko aβa eʔi , amõamõ opotiʔa rese opʷaopʷa , oaŋajpawera moasɨaβo
-# text_por =
+# text_por = Este homem é mesmo o filho de Deus, disseram eles, e outros batiam no peito, arrependidos de seus pecados.
+# text_por_status = automatico
 # text_eng = They said: this man is really the son of god, others beating their chests, regreting their evil acting.
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3228,7 +3429,8 @@
 
 # sent_id = araujo-0202
 # text = Aβape opɨta aʔepe ?
-# text_por =
+# text_por = Quem ficou ali?
+# text_por_status = automatico
 # text_eng = Who remained there?
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3241,8 +3443,8 @@
 
 # sent_id = araujo-0203
 # text = isɨ , iirũeta aβe ojaseʔõerekoβo oina
-# text_por =
-# text_eng = Sua mãe, muitos companheiros seus tambem pranteando estando.
+# text_por = Sua mãe, muitos companheiros seus tambem pranteando estando.
+# text_eng =
 # source = araujo
 # source_ref = livro 3, cap. 11
 # tudet_id = 95
@@ -3256,7 +3458,8 @@
 
 # sent_id = araujo-0204
 # text = Oso βepe amõ aβa aʔepeno ?
-# text_por =
+# text_por = Quem mais foi até lá?
+# text_por_status = automatico
 # text_eng = Who else went there ?
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3271,7 +3474,9 @@
 
 # sent_id = araujo-0205
 # text = Oso βe amõ marana ri tekoara aʔe mokõj mona retɨmã mopena , serojɨpa
-# text_por =
+# text_por = Foram também alguns soldados para quebrar as pernas dos dois ladrões e descê-los da cruz.
+# text_por_status = automatico
+# text_por_note = O inglês traz "soldiers"; o tupinambá diz "ladrões"
 # text_eng = Some soldiers went again to break the legs of the two soldiers, and bring them dowm.
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3293,7 +3498,8 @@
 
 # sent_id = araujo-0206
 # text = aʔepe janejara reʔõmwera marã serekow ?
-# text_por =
+# text_por = E o que fizeram com o corpo de nosso senhor?
+# text_por_status = automatico
 # text_eng = And how did they treat the corpse of our lodr?
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3308,7 +3514,8 @@
 
 # sent_id = araujo-0207
 # text = Itamina pupe iɨke kutuki , ijɨʔã momoka , awjejẽ ʔɨ , suwɨ aβe iswi iẽawama
-# text_por =
+# text_por = Furaram-lhe o lado com uma lança de ferro e abriram-lhe o coração; logo saíram dele água e sangue.
+# text_por_status = automatico
 # text_eng = The perfurated his side with a metal spear, fending his heart, immediately water and his blood drained.
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3332,7 +3539,8 @@
 
 # sent_id = araujo-0208
 # text = aʔepe aʔe marana ri tekoara so re , marã ?
-# text_por =
+# text_por = E depois que os soldados foram embora, o que houve?
+# text_por_status = automatico
 # text_eng = After the soldiers went there, how was it?
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3351,7 +3559,8 @@
 
 # sent_id = araujo-0209
 # text = Amõ mokõj janejara βoja , Jose , Nicodemos serɨβaʔe , oso aʔepe
-# text_por =
+# text_por = Foram até lá outros dois discípulos de nosso senhor, chamados José e Nicodemos.
+# text_por_status = automatico
 # text_eng = Other two disciples of our lord, named Joseph and Nicodemos went there.
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3372,7 +3581,8 @@
 
 # sent_id = araujo-0210
 # text = maʔe resepe isow ?
-# text_por =
+# text_por = Para que eles foram?
+# text_por_status = automatico
 # text_eng = Becasue of what did they go (there)?
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3385,7 +3595,8 @@
 
 # sent_id = araujo-0211
 # text = Seʔõmwera rerojɨpa , itɨma mota
-# text_por =
+# text_por = Para descer o corpo e sepultá-lo.
+# text_por_status = automatico
 # text_eng = In order to bring down his corpse, to burry him.
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3399,7 +3610,8 @@
 
 # sent_id = araujo-0212
 # text = Marãpe serekow itɨmɨ janone ?
-# text_por =
+# text_por = O que fizeram com ele antes de sepultá-lo?
+# text_por_status = automatico
 # text_eng = What did they do with him before burying?
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3413,7 +3625,8 @@
 
 # sent_id = araujo-0213
 # text = Aotiŋa pupe ijuβãni , itakaramemwã aβa tɨmawereʔɨma pupe imonepa
-# text_por =
+# text_por = Envolveram-no num pano branco e o puseram num túmulo de pedra em que ninguém fora sepultado.
+# text_por_status = automatico
 # text_eng = They covered him with a white cloth, putting him in a stone box box with no person buried (in it).
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3431,7 +3644,8 @@
 
 # sent_id = araujo-0214
 # text = Aβa aβepe ipɨri itɨmaramo ?
-# text_por =
+# text_por = Quem mais estava ali junto para sepultá-lo?
+# text_por_status = automatico
 # text_eng = Who else was near as his buriers?
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3445,7 +3659,8 @@
 
 # sent_id = araujo-0215
 # text = isɨ , iirũeta aβe
-# text_por =
+# text_por = Sua mãe e suas companheiras.
+# text_por_status = automatico
 # text_eng = His mother and his companions.
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3458,7 +3673,8 @@
 
 # sent_id = araujo-0216
 # text = Marãpe sekow ipupe imoneβ ire isui osoβo ?
-# text_por =
+# text_por = O que fizeram ao ir embora, depois de colocá-lo ali?
+# text_por_status = automatico
 # text_eng = What did they do going from there after puttin him in it?
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3475,7 +3691,8 @@
 
 # sent_id = araujo-0217
 # text = Osokenaβ aʔe karamemwã itawasu pupe
-# text_por =
+# text_por = Fecharam aquele túmulo com uma pedra grande.
+# text_por_status = automatico
 # text_eng = They closed the box with a big stone.
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3489,7 +3706,8 @@
 
 # sent_id = araujo-0218
 # text = Ojaseʔõereko aβe serã oweraso ogokɨpe ?
-# text_por =
+# text_por = Foram para casa ainda em pranto?
+# text_por_status = automatico
 # text_eng = Did they take home their mourning as well?
 # source = araujo
 # source_inferred = yes
@@ -3504,7 +3722,8 @@
 
 # sent_id = araujo-0219
 # text = Ojaseʔõereko aβe , paʔi Jesus rekoβejeβɨsawama rese ojemosakojaβo βete
-# text_por =
+# text_por = Ainda em pranto, mas preparando-se para a ressurreição do senhor Jesus.
+# text_por_status = automatico
 # text_eng = Their mourning also, but preparing for the return to life of the lord Jesus.
 # source = araujo
 # source_ref = livro 3, cap. 11
@@ -3573,7 +3792,8 @@
 
 # sent_id = teatro-0001
 # text = ʃemoajumaraŋatu , ʃemoɨrõetekatuaβo , ajpo tekopɨsasu
-# text_por =
+# text_por = Essa lei nova me incomoda muito e me irrita.
+# text_por_status = automatico
 # text_eng = That new law bothers me a lot, repugnating me.
 # source = teatro
 # source_ref = v. 21-23, p. 6
@@ -3588,7 +3808,8 @@
 
 # sent_id = teatro-0002
 # text = Aβa serã oweru , ʃeretama momoʃɨaβo ?
-# text_por =
+# text_por = Quem a teria trazido, para arruinar a minha terra?
+# text_por_status = automatico
 # text_eng = Who would have brought it, ruining my country?
 # source = teatro
 # source_ref = v. 24-25, p. 6
@@ -3604,7 +3825,8 @@
 
 # sent_id = teatro-0003
 # text = ʃe ajõ ko taβa pupe ajko , serekoaramo witekoβo , ʃereko rupi imoiŋoβo
-# text_por =
+# text_por = Só eu vivia nesta aldeia, como seu guardião, fazendo-a seguir a minha lei.
+# text_por_status = automatico
 # text_eng = I alone lived in this city, being as its guardian, causing it to be according to my law.
 # source = teatro
 # source_ref = v. 26-29, p. 6
@@ -3626,7 +3848,8 @@
 
 # sent_id = teatro-0004
 # text = Kwe swi aso mamõ , amõ taβa rapekoβo
-# text_por =
+# text_por = Daqui eu ia longe, visitando outras aldeias.
+# text_por_status = automatico
 # text_eng = From there I went afar, visiting other villages.
 # source = teatro
 # source_ref = v. 30-31, p. 6
@@ -3643,7 +3866,8 @@
 
 # sent_id = teatro-0005
 # text = Aβa serã ʃejaβe ?
-# text_por = Quem sera que e como eu?
+# text_por = Quem é como eu?
+# text_por_status = automatico
 # text_eng = Who, then, is like me?
 # source = teatro
 # source_ref = v. 32, p. 8
@@ -3656,7 +3880,8 @@
 
 # sent_id = teatro-0006
 # text = ise seroβiarɨpɨra , ʃeajaŋusumisɨra , Waisara serɨβaʔe , kʷepe imoerapʷanɨmɨra
-# text_por = Eu, aquele em que se deve acreditar, eu, o diabão assado, o que tem nome Guaixara, o que e afamado por ai.
+# text_por = Eu, em quem se deve crer, o grande diabo assado, chamado Guaixará, de quem se fala por toda parte.
+# text_por_status = automatico
 # text_eng = I, who must be believed, big cooked devil, whose name is Guaixara, made famous everywhere.
 # source = teatro
 # source_ref = v. 33-36, p. 6
@@ -3675,7 +3900,8 @@
 
 # sent_id = teatro-0007
 # text = ʃereko iporaŋete
-# text_por = Minha lei e muito bela
+# text_por = A minha lei é muito bonita.
+# text_por_status = automatico
 # text_eng = My law is very nice.
 # source = teatro
 # source_ref = v. 37, p. 8
@@ -3686,7 +3912,8 @@
 
 # sent_id = teatro-0008
 # text = naipotari aβa sejtɨka
-# text_por = não quero que os homens a lancem fora.
+# text_por = Não quero que ninguém a jogue fora.
+# text_por_status = automatico
 # text_eng = I dont't want the men to throw it away.
 # source = teatro
 # source_ref = v. 37, p. 8
@@ -3698,7 +3925,9 @@
 
 # sent_id = teatro-0009
 # text = naipotari aβa imomɨka .
-# text_por = não quero que os homens a façam cessar.
+# text_por = Não quero que ninguém a jogue fora.
+# text_por_status = automatico
+# text_por_note = O inglês é igual ao da frase anterior, mas o verbo tupinambá é outro
 # text_eng = I dont't want the men to throw it away.
 # source = teatro
 # source_ref = v. 37, p. 8
@@ -3711,7 +3940,8 @@
 
 # sent_id = teatro-0010
 # text = Aipotakatu tejẽ opaβĩ taβa monɨka .
-# text_por =
+# text_por = Só quero destruir todas as aldeias.
+# text_por_status = automatico
 # text_eng = I want for nor reason destroy all villages.
 # source = teatro
 # source_ref = v. 37, p. 8
@@ -3726,7 +3956,8 @@
 
 # sent_id = teatro-0011
 # text = Maʔeete kaʔuwasu , kawĩ mojeβɨjeβɨra .
-# text_por =
+# text_por = É bom beber muito e vomitar cauim.
+# text_por_status = automatico
 # text_eng = It is good to be really drunk, vomiting beer
 # source = teatro
 # source_ref = v. 42, p. 8
@@ -3741,7 +3972,8 @@
 
 # sent_id = teatro-0012
 # text = Ajpo sawsukatupɨra , ajpo ajẽ jamomeʔu ajpo imomoraŋɨpɨra .
-# text_por =
+# text_por = É isso que se deve amar, é isso que dizemos, é isso que se deve celebrar.
+# text_por_status = automatico
 # text_eng = This is what must be liked, this really we assert, this must be celebrated.
 # source = teatro
 # source_ref = v. 42, p. 8
@@ -3759,7 +3991,8 @@
 
 # sent_id = teatro-0013
 # text = Serapʷan ko mosakara , ikawĩwasuβaʔe .
-# text_por = São famosos esses moçacaras, que são uns beberrões.
+# text_por = São famosos estes homens importantes, grandes bebedores de cauim.
+# text_por_status = automatico
 # text_eng = These important men are famous, they are real drunkard
 # source = teatro
 # source_ref = v. 47, p. 8
@@ -3774,7 +4007,7 @@
 
 # sent_id = teatro-0014
 # text = Moraseja e ikatu , jewaka , jemopɨraŋa , samoŋɨ , jetɨmãwaŋa , jemouna , petɨmu , karaimojaŋa
-# text_por = dança e que e boa, enfeitar-se, pintar-se de vermelho, untar as penas, tingir-se as pernas com urucu , pintar-se de preto, fumar, ficar fazendo feitiços
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 52, p. 8
@@ -3800,7 +4033,7 @@
 
 # sent_id = teatro-0015
 # text = Jemoɨrõ , morapiti , joʔu , tapuja rara , awasa , moropotara , majana , sɨwarajɨ , najpotari aβa sejara
-# text_por = Enraivecer-se , trucidar gente , comer um ao outro , prender tapuias , a mancebia , o desejo sensual , a alcovitice , a prostituição - não quero que ninguem os deixe .
+# text_por =
 # text_eng =
 # source = teatro
 # source_inferred = yes
@@ -3829,7 +4062,7 @@
 
 # sent_id = teatro-0016
 # text = Aŋari , ajosuβ aβa kotɨ , taʃereroβjar wiʔiaβo . 0u tejẽ ʃepeʔaβo aβare ʔiaβa , kori , Tupã reko momewaβo .
-# text_por = Por causa disso, visito os aposentos dos indios, dizendo: - "que acreditem em mim". Vêm em vão para me afastar os ditos "padres", hoje, proclamando a lei de Deus.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 62, p. 10
@@ -3859,7 +4092,7 @@
 
 # sent_id = teatro-0017
 # text = Ojkoβe ʃepɨtɨβõanamete , ʃepɨri marãtekoara , ʃeirunamo okajβaʔe , tuβisakatu Aimire , apɨaβa moaŋaipapara .
-# text_por = O grande chefe Aimbere vive, o que sera meu verdadeiro auxiliar, o que trabalha junto de mim, o que arde comigo, o pervertedor dos indios
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 68, p. 10
@@ -3883,7 +4116,8 @@
 
 # sent_id = teatro-0018
 # text = Ju , Ajaŋap iko ri !
-# text_por = o, sera que isto e o diabo?
+# text_por = Oh, será este o diabo?
+# text_por_status = automatico
 # text_eng = Oh, is this perhaps the devil?
 # source = teatro
 # source_ref = v. 74, p. 10
@@ -3898,7 +4132,7 @@
 
 # sent_id = teatro-0019
 # text = ʃemenwera ipo reʔĩ , Pirakaʔẽamɨrĩ !
-# text_por = É meu marido, com certeza
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 74, p. 10
@@ -3915,7 +4149,7 @@
 
 # sent_id = teatro-0020
 # text = Aʔe ko isupe βiã
-# text_por = eis que diria a ele
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 74, p. 10
@@ -3928,7 +4162,7 @@
 
 # sent_id = teatro-0021
 # text = Nepoʃɨ wĩ ! Nereʔui ʃo kori ʃereminuʔune !
-# text_por = Tu es mau! Não beberas hoje o que eu mastigo!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 79, p. 12
@@ -3945,7 +4179,7 @@
 
 # sent_id = teatro-0022
 # text = ʃe jõ aʔupakatune . Kweiseβe , nako airumõ . Tasone , wɨ ! Takaʔune !
-# text_por = Eu somente beberei tudo. Eis que o ajunto ha dias. o, hei de ir! Vou beber cauim!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 79, p. 12
@@ -3969,7 +4203,8 @@
 
 # sent_id = teatro-0023
 # text = To ! Mamõpe ahẽ rekow ?
-# text_por = Eh, onde ele esta?
+# text_por = Ora, onde está ele?
+# text_por_status = automatico
 # text_eng = Oh, where is he?
 # source = teatro
 # source_ref = v. 84, p. 12
@@ -3984,7 +4219,8 @@
 
 # sent_id = teatro-0024
 # text = Erekepe ipo ejupa ?
-# text_por = Você estava realmente dormindo?
+# text_por = Estavas mesmo deitado, dormindo?
+# text_por_status = automatico
 # text_eng = were you really lying sleeping?
 # source = teatro
 # source_ref = v. 85, p. 12
@@ -3997,7 +4233,8 @@
 
 # sent_id = teatro-0025
 # text = Erekepe ipo ejupa ?
-# text_por = Você estava realmente dormindo?
+# text_por = Estavas mesmo deitado, dormindo?
+# text_por_status = automatico
 # text_eng = were you really lying sleeping?
 # source = teatro
 # source_ref = v. 85, p. 12
@@ -4010,7 +4247,8 @@
 
 # sent_id = teatro-0026
 # text = Erimã e . Taβa supa , ɨβɨtɨrɨpe ʃesow , janeβoja rerosupa .
-# text_por = De modo algum. Fui à serra para visitar aldeias, para encontrar-me com nossos suditos.
+# text_por = De jeito nenhum! Fui à serra visitar as aldeias e encontrar os nossos súditos.
+# text_por_status = automatico
 # text_eng = No way! I went to the mountains to visit vilages and to meet our subjects
 # source = teatro
 # source_ref = v. 86, p. 12
@@ -4031,7 +4269,8 @@
 
 # sent_id = teatro-0027
 # text = Sorɨkatu ʃerepʲaka , ʃeajuβan ʃemomɨtaβo koʔarapukuj okawaβo , oporaseja , ojewaka , Tupã reko momuruwabo
-# text_por = Estavam muito felizes ao ver-me' abraçaram-me, fazendo-me ficar, o dia todo bebendo cauim, dançando, enfeitando-se, desafiando a lei de Deus.
+# text_por = Ficaram muito contentes de me ver. Abraçaram-me e me fizeram ficar, bebendo cauim o dia inteiro, dançando, enfeitando-se e maldizendo a lei de Deus.
+# text_por_status = automatico
 # text_eng = They were very happy to see me, they hug me, making me stay, drinking beer all day, dancing, preening myself, curson god's law
 # source = teatro
 # source_ref = v. 89, p. 12
@@ -4055,7 +4294,7 @@
 
 # sent_id = teatro-0028
 # text = Te , ʃeresemõ torɨβa , sekopoʃɨ repʲakape .
-# text_por = Ah, sobra-me alegria ao ver sua vida ruim.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 94, p. 12
@@ -4074,7 +4313,7 @@
 
 # sent_id = teatro-0029
 # text = ʃeapɨsɨkatu sekoape .
-# text_por = Eu fiquei muito satisfeito na morada deles
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 96, p. 12
@@ -4086,7 +4325,7 @@
 
 # sent_id = teatro-0030
 # text = Opaβĩ tekoaiβa moneβikatu opɨʔape .
-# text_por = Colocaram bem todos os seus vicios em seus corações.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 97, p. 12
@@ -4102,7 +4341,7 @@
 
 # sent_id = teatro-0031
 # text = Naʔei teʔe , neratãŋatu rese wijekoka , wijeroβja .
-# text_por = Por isso mesmo em tua grande força apoio-me, confio.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 99, p. 14
@@ -4120,7 +4359,7 @@
 
 # sent_id = teatro-0032
 # text = Jori , esenõj aŋa kʷejβo neremimoawje . Aβape eremoaŋajpa ?
-# text_por = Vem, nomeia pois os que derrotaste por ai. A quem fizeste pecar ?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 102, p. 14
@@ -4139,7 +4378,7 @@
 
 # sent_id = teatro-0033
 # text = Maratawame tekʷara oweroβja ʃejeʔeŋa , opa ʔɨpaʔũmenwara , opa Paraiβɨwara ʃepope oʔaŋa meʔeŋa .
-# text_por = Os que moram em Marataua acreditam em minhas palavras, todos os que estão na ilha, todos os habitantes do Paraiba em minhas mãos entregando suas almas.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 105, p. 14
@@ -4162,7 +4401,7 @@
 
 # sent_id = teatro-0034
 # text = Kwejse , rako , amõ kajemi , owejɨpa Maweape .
-# text_por = Ontem, e certo, alguns sumiram, descendo para Maguea
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 110, p. 14
@@ -4181,7 +4420,7 @@
 
 # sent_id = teatro-0035
 # text = Aβare owerasoape , nasawsuβi , ijewasemi , tupi supa ʃerekoape .
-# text_por = Por os levarem os padres, não os amo, fugiram, visitando os tupis14 na minha morada.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 110, p. 14
@@ -4201,7 +4440,7 @@
 
 # sent_id = teatro-0036
 # text = Aʔe re , opɨtaβaʔe rese aβare rekoaʔuβi , ike serupota jẽ .
-# text_por = Depois disso, com os que ficam os padres estão, sem resultado, querendo trazê-los aqui
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 115, p. 14
@@ -4224,7 +4463,8 @@
 
 # sent_id = teatro-0037
 # text = Erĩ , aani !
-# text_por = Ah, não!
+# text_por = Oh, não!
+# text_por_status = automatico
 # text_eng = Oh,no!
 # source = teatro
 # source_ref = v. 115, p. 14
@@ -4237,7 +4477,7 @@
 
 # sent_id = teatro-0038
 # text = Amoramwe ; opa ʃejeʔeŋ enuβi .
-# text_por = Frustrei-os; ouviram-me as palavras todas.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 119, p. 14
@@ -4252,7 +4492,8 @@
 
 # sent_id = teatro-0039
 # text = Mosaŋape erejpuru tureʔɨmawama ri ?
-# text_por = Usaste feitiço para que não viessem?
+# text_por = Usaste veneno para que eles não viessem?
+# text_por_status = automatico
 # text_eng = Did you use poison for them not to come?
 # source = teatro
 # source_ref = v. 121, p. 14
@@ -4266,7 +4507,8 @@
 
 # sent_id = teatro-0040
 # text = Tapujpewajβĩ aru amõ Mawea swi
-# text_por = Trouxe escravas tapuias velhas de alem de Maguea
+# text_por = Trouxe de Mauéa umas velhas tapuias.
+# text_por_status = automatico
 # text_eng = I have brought old Tapuja slave-women from Mawea
 # source = teatro
 # source_ref = v. 123, p. 14
@@ -4282,7 +4524,8 @@
 
 # sent_id = teatro-0041
 # text = Aʔereme aputuʔu
-# text_por = Então eu descansei
+# text_por = Então descansei.
+# text_por_status = automatico
 # text_eng = Then I rested
 # source = teatro
 # source_ref = v. 125, p. 14
@@ -4293,7 +4536,7 @@
 
 # sent_id = teatro-0042
 # text = Aʔe , rako , iaŋajpa , ojemopajepajeβo , apɨaβa moʔemoʔebo Tupana reko reja , ʃejõ ʃemomaʔeteβo .
-# text_por = Elas, de fato, são mas, ficando a fazer pajelança, ficando a ensinar os homens a deixar a lei de Deus, a honrar somente a mim.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 126, p. 16
@@ -4319,7 +4562,7 @@
 
 # sent_id = teatro-0043
 # text = Tapujpepoʃɨ morɨpa , tupotareʔɨmi ike ; oporasej pɨsare , ojemopajeaŋaipa , tatape oso janone .
-# text_por = Divertzindo-se com as escravas tapuias, não quiseram vir aqui; dançaram a noite toda, fazendo feitiçarias, antes de irem para o fogo.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 131, p. 16
@@ -4347,7 +4590,7 @@
 
 # sent_id = teatro-0044
 # text = Erĩ , awje . ʃemoorɨkatu jepe , inã teko momewaβo .
-# text_por = Bem, basta. Tu me alegras muito, narrando os fatos assim.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 136, p. 16
@@ -4367,7 +4610,7 @@
 
 # sent_id = teatro-0045
 # text = Ajepɨk ajẽ sese , ianamakatu rire , ʃeremiaramo ipeʔaβo
-# text_por = Vingo-me deles, na verdade, apos tornar-se boa sua nação, como minhas presas afastando-os.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 139, p. 16
@@ -4385,7 +4628,7 @@
 
 # sent_id = teatro-0046
 # text = Maʔene , Tupinama , Paraguasupenarwera , iTupã osɨβaʔepʷera opakatu jamoma .
-# text_por = Olha, os tupinambas que estavam no Paraguaçu, que esfregavam seu Deus, todos arrasamos
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 142, p. 16
@@ -4405,7 +4648,7 @@
 
 # sent_id = teatro-0047
 # text = Nitɨβetei semɨrwera
-# text_por = Não ha mutiso restos deles
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 146, p. 16
@@ -4416,7 +4659,7 @@
 
 # sent_id = teatro-0048
 # text = Jaʔupa Mosupɨroka , jekei , Watapɨtɨβa , jeterõja , Paraiβa , Wajajo , Karijooka , Pakukaja , Arasatɨβa .
-# text_por = Comemos toda a Moçupiroca, Jequei, Guatapitiba, Niteroi, Paraiba, Guajajo, Carioca, Pacucaia, Araçatiba
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 147, p. 16
@@ -4444,7 +4687,7 @@
 
 # sent_id = teatro-0049
 # text = Opa umã tamũja sow , okaja tatape oupa
-# text_por = Ja todos os tamoios foram, estando a queimar no fogo.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 152, p. 18
@@ -4461,7 +4704,7 @@
 
 # sent_id = teatro-0050
 # text = Mokojõ , Tupã rawsupa , ko taβa pupe sekow , ojepɨsɨrõmo okupa .
-# text_por = Poucos, amando a Deus, nesta aldeia moram, estando a salvar-se.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 154, p. 18
@@ -4483,7 +4726,7 @@
 
 # sent_id = teatro-0051
 # text = Ko Temiminopoʃɨ janereko oweroɨrõ
-# text_por = Esses temiminos malvados nossa lei detestam
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 157, p. 18
@@ -4498,7 +4741,7 @@
 
 # sent_id = teatro-0052
 # text = Ejori saʔaŋa , rõ , totupãjeʔeŋaβɨ , tokaʔu , tomonarõ , toporepejan oikoβo , tojpuru tekopoʃɨ , toso ko taβa swi .
-# text_por = Vem para prova-los, pois, para que transgridam a palavra de Deus, para que bebam cauim, para que roubem, para que estejam atacando gente, para que pratiquem a lei ma, para que vão para fora desta aldeia.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 159, p. 18
@@ -4531,7 +4774,7 @@
 
 # sent_id = teatro-0053
 # text = Ejori muru moiŋoβo janejeʔeŋa rupi
-# text_por = Vem para colocar os malditos conforme nossas palavras.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 165, p. 18
@@ -4545,7 +4788,7 @@
 
 # sent_id = teatro-0054
 # text = Iaβai ʃeβo saʔaŋa ; serekoara iaβaete , ʃemonɨja .
-# text_por = e dificil para mim tenta-los; seu guardião e terrivel, espantando-me.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 167, p. 18
@@ -4563,7 +4806,7 @@
 
 # sent_id = teatro-0055
 # text = Aβapaʔe ?
-# text_por = Quem e ele?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 169, p. 18
@@ -4576,7 +4819,7 @@
 
 # sent_id = teatro-0056
 # text = Lourenço Santoporaŋa , Tupã pɨri ojkoβaʔe .
-# text_por = São Lourenço belo,o que esta junto de Deus.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 170, p. 18
@@ -4595,6 +4838,7 @@
 # sent_id = teatro-0057
 # text = Umã ?
 # text_por = Qual?
+# text_por_status = automatico
 # text_eng = Which (one)?
 # source = teatro
 # source_ref = v. 172, p. 18
@@ -4605,7 +4849,9 @@
 
 # sent_id = teatro-0058
 # text = Ako Rorekaʔe , janerapisamisɨra ?
-# text_por = Aquele Lourenço tostado, nosso companheiro assado.
+# text_por = Aquele Lourenço, o nosso assado?
+# text_por_status = automatico
+# text_por_note = O inglês repete "Which (one)?" da frase anterior; traduzido do tupinambá, a conferir
 # text_eng = Which (one)?
 # source = teatro
 # source_ref = v. 172, p. 18
@@ -4623,7 +4869,8 @@
 
 # sent_id = teatro-0059
 # text = Aʔe ko !
-# text_por = Esse mesmo!
+# text_por = Este!
+# text_por_status = automatico
 # text_eng = This one!
 # source = teatro
 # source_ref = v. 174, p. 18
@@ -4635,7 +4882,7 @@
 
 # sent_id = teatro-0060
 # text = Neputuẽ ! Nasatãŋatuj maira !
-# text_por = Sossega. Não e muito forte o maira!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 175, p. 18
@@ -4649,7 +4896,7 @@
 
 # sent_id = teatro-0061
 # text = Kori βe timokajẽ !
-# text_por = Hoje mesmo havemos de fazê-lo sumir!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 176, p. 18
@@ -4662,7 +4909,7 @@
 
 # sent_id = teatro-0062
 # text = ise ae sapɨsarwera , sekoβeaβa rese .
-# text_por = Eu mesmo sou quem o queimou, no tempo em que ele vivia.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 177, p. 20
@@ -4678,7 +4925,7 @@
 
 # sent_id = teatro-0063
 # text = Neʔi teʔe , ipo , koʔɨ opa nerawsuparwera pɨsɨrõmo neswi
-# text_por = Não e à toa, certamente, que agora, todos os que te amavam liberta de ti
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 179, p. 20
@@ -4697,7 +4944,7 @@
 
 # sent_id = teatro-0064
 # text = Imaranirũ aβe Bastião , uʔuβorwera
-# text_por = Seu companheiro de guerra tambem e Bastião, o flechado.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 182, p. 20
@@ -4713,7 +4960,7 @@
 
 # sent_id = teatro-0065
 # text = Ako ʃeremiɨβõmuera ?
-# text_por = Esse e o que eu flechei?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 184, p. 20
@@ -4725,7 +4972,7 @@
 
 # sent_id = teatro-0066
 # text = Erĩ , ʃerorɨ sese . Tojepun ʃemaranwera !
-# text_por = o! Eu estou feliz por causa disso. Que recrudesça minha maldade!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = v. 185, p. 20
@@ -4742,7 +4989,7 @@
 
 # sent_id = teatro-0067
 # text = Karaiβa nasetaj , São Sebastião aʔe omonɨk tata sese , imonɨja
-# text_por = Os cristãos não eram muitos; São Sebastião, porem, ateou fogo nelas, espantando-os
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 22
@@ -4790,7 +5037,7 @@
 
 # sent_id = teatro-0070
 # text = Awje , ko Temiminõ nowari Tupã reko , nosawsuβi , nomotɨβi
-# text_por = Enfim, esses temiminos não tomam a lei de Deus, não a amam, não a acatam
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 22
@@ -4810,7 +5057,7 @@
 
 # sent_id = teatro-0071
 # text = Ekʷãj moʃɨ moʔa janejusana pupe !
-# text_por = Vai para fazer cair os malditos em nossos laços!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 22
@@ -4825,7 +5072,7 @@
 
 # sent_id = teatro-0072
 # text = Iʔaŋa toʔa tawje , omojaŋara reja , rõ obɨʔa janerese
-# text_por = Que suas almas caiam logo, deixando seu criador, apegando-se, pois, a nos.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 22
@@ -4844,7 +5091,7 @@
 
 # sent_id = teatro-0073
 # text = taso saʔaŋa teje ; eʔi e tipo ʃerapiane
-# text_por = Hei de ir para tenta-los; tempo vira em que me obedecerão
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 22
@@ -4861,7 +5108,7 @@
 
 # sent_id = teatro-0074
 # text = Eame , ʃeraje takʷane
-# text_por = Espera, eu hei de ir primeiro.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 22
@@ -4874,7 +5121,7 @@
 
 # sent_id = teatro-0075
 # text = ʃeporoitɨka jaβe , apɨaβa eresepejãne
-# text_por = Assim como eu derroto as pessoas, os indios atacaras.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 22
@@ -4888,7 +5135,7 @@
 
 # sent_id = teatro-0076
 # text = Ejemorɨrɨj ume , tiajekotɨruŋ jajupa
-# text_por = Não te preocupes; estejamos pondo armadilhas.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 22
@@ -4902,7 +5149,7 @@
 
 # sent_id = teatro-0077
 # text = janemajana raje toso janerenone , opa ok ɨbɨ̃ja supa
-# text_por = Nosso espião va primeiro, adiante de nos, visitando o interior de todas as casa.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 22
@@ -4921,6 +5168,7 @@
 # sent_id = teatro-0078
 # text = Awje ipo !
 # text_por = Muito bem!
+# text_por_status = automatico
 # text_eng = Well done!
 # source = teatro
 # source_ref = p. 24
@@ -4932,7 +5180,7 @@
 
 # sent_id = teatro-0079
 # text = Ajpo je pipo ereiko , Sarawai , majanaiβa ?
-# text_por = Fazes isso, porventura, Sarauaia, espião maldoso?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -4952,7 +5200,7 @@
 
 # sent_id = teatro-0080
 # text = Oiko βe ʃetaɨgaɨβa
-# text_por = Minha coragem ainda existe
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -4964,7 +5212,7 @@
 
 # sent_id = teatro-0081
 # text = Eneʔĩ ! taso mamõ , ise , Sarawaiorɨβa , ise , Sarawaiusu !
-# text_por = Eia, hei de ir longe, eu, o alegre Sarauaia,
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -4988,7 +5236,8 @@
 
 # sent_id = teatro-0082
 # text = Marãpipo moranuβa ?
-# text_por = Quais as novidades?
+# text_por = Quais são as notícias?
+# text_por_status = automatico
 # text_eng = What are the news?
 # source = teatro
 # source_ref = p. 24
@@ -5002,7 +5251,7 @@
 
 # sent_id = teatro-0083
 # text = Ajpotaretekatu okɨbɨja neisusupa ; isuβire tereju
-# text_por = Quero muitissimo que tu fiques visitando o interior das ocas; apos visita-las, que venhas.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -5019,7 +5268,7 @@
 
 # sent_id = teatro-0084
 # text = taso kori , nerejape , apɨaβa pɨsɨka pa
-# text_por = Hei de ir hoje, ao deixar-te, para apanhar os indios todos
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -5036,7 +5285,7 @@
 
 # sent_id = teatro-0085
 # text = je tasone ʃemonoape . Memetise , ʃepɨʔape , emonã teko pota
-# text_por = Esta bem, hei de ir para onde me mandam. Mesmo porque, em meu coração, assim quero as coisas
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -5058,7 +5307,7 @@
 
 # sent_id = teatro-0086
 # text = ʃerapisa sarawaia , apɨaba ʃepokʷa , sese je ajekotɨa
-# text_por = Os selvagens são semelhantes a mim, os homens estão acostumados comigo, com eles me alio
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -5076,7 +5325,7 @@
 
 # sent_id = teatro-0087
 # text = taraso ko ɨgaporaja ;
-# text_por = Hei de levar esta vasilha
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -5089,7 +5338,7 @@
 
 # sent_id = teatro-0088
 # text = ʃepotaβa kauĩ ra
-# text_por = O que eu quero e tomar cauim
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -5101,7 +5350,7 @@
 
 # sent_id = teatro-0089
 # text = Neʔĩ ! Tereso tawje ! Neapʷan !
-# text_por = Eia, que vas logo! Apressa-te!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 24
@@ -5117,7 +5366,8 @@
 
 # sent_id = teatro-0090
 # text = Ajãŋatune
-# text_por = Correrei muito
+# text_por = Vou correr muito.
+# text_por_status = automatico
 # text_eng = I shall run a lot
 # source = teatro
 # source_ref = p. 24
@@ -5127,7 +5377,7 @@
 
 # sent_id = teatro-0091
 # text = jajebɨjebɨ raje ; Sarawaja rurire , jamoma taβa janune
-# text_por = Vamos dar uma volta, primeiro; apos vir Sarawaia, destruiremos a aldeia, como de costume
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5147,7 +5397,7 @@
 
 # sent_id = teatro-0092
 # text = Ke muru ruri oβeβo ?
-# text_por = Voando ja veio o maldito?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5161,7 +5411,7 @@
 
 # sent_id = teatro-0093
 # text = Irõ , niateʔɨmaŋaj !
-# text_por = Portanto, não e preguiçoso
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5176,7 +5426,7 @@
 
 # sent_id = teatro-0094
 # text = Erejupe , Sarawaj ?
-# text_por = Vieste, Sarauaia?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5189,7 +5439,7 @@
 
 # sent_id = teatro-0095
 # text = Eẽ , janemoeteβo apɨaβa jemosaraj
-# text_por = Sim, os homens celebram para nos honrar
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5203,7 +5453,7 @@
 
 # sent_id = teatro-0096
 # text = nerorɨ : tɨnɨsẽ umã kawĩ ; seta jẽ ɨgasaβusu ; ojoenõj umã muru imoapɨawama ri
-# text_por = Alegra-te: ja transborda o cauim; são muitas as grandes igaçabas; ja chamam uns aos outros os malditos
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5227,7 +5477,7 @@
 
 # sent_id = teatro-0097
 # text = Sajkatupe ?
-# text_por = Estava bem azedo?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5248,7 +5498,7 @@
 
 # sent_id = teatro-0099
 # text = Ojeɨjaŋ umã sese kunumĩeta kawara , ko taβa moaŋajpapara , wajbĩ tujβaʔe aβe , kujãmuku imoreʔɨmara
-# text_por = Ja se juntaram por causa disso muitos moços bebedores de cauim, os que fazem pecar essa aldeia, as velhas e os velhos tambem, as moças que dão de beber às pessoas
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5275,7 +5525,7 @@
 
 # sent_id = teatro-0100
 # text = Te , awjekatuteje !
-# text_por = Oh, otimo!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5288,7 +5538,7 @@
 
 # sent_id = teatro-0101
 # text = tjaso , mewe , japuʔama , tisapɨ moʃɨ retama
-# text_por = Vamos, devagar, para fazer o assalto, queimemos a terra dos malditos
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 26
@@ -5306,7 +5556,7 @@
 
 # sent_id = teatro-0102
 # text = Ke aβa rekow ajẽ ʃerenopuʔãpuʔama
-# text_por = Aqui uns homens estão, na verdade, me ameaçando
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5320,7 +5570,7 @@
 
 # sent_id = teatro-0103
 # text = Kaj ! Rorekaʔepiã ?
-# text_por = Ai! Por acaso e o Lourenço tostado?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5336,7 +5586,7 @@
 
 # sent_id = teatro-0104
 # text = aʔe ! Bastião aβe !
-# text_por = e ele! E Bastião tambem!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5350,7 +5600,7 @@
 
 # sent_id = teatro-0105
 # text = aʔepe ke amoae ?
-# text_por = E o outro, aqui?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5363,7 +5613,7 @@
 
 # sent_id = teatro-0106
 # text = Karaiβeβe serã , ko taβa rarõanete
-# text_por = Talvez seja o anjo, guardião verdadeiro desta aldeia
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5380,7 +5630,7 @@
 
 # sent_id = teatro-0107
 # text = ʃerejtɨk korine mã !
-# text_por = Ah, vencer-me-ão hoje!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5393,7 +5643,7 @@
 
 # sent_id = teatro-0108
 # text = Iaβaete sepʲaka iseβo
-# text_por = Para mim e terrivel vê-los
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5405,7 +5655,7 @@
 
 # sent_id = teatro-0109
 # text = Aani ʃo ! nepɨatã !
-# text_por = Não! Sê corajoso!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5419,7 +5669,7 @@
 
 # sent_id = teatro-0110
 # text = Eiori , tisepejan , imosɨkɨjekɨjeβo
-# text_por = Vem, para que os ataquemos, ficando a amendronta-los.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5433,7 +5683,7 @@
 
 # sent_id = teatro-0111
 # text = jamoŋwa moʃɨ ruʔuba , isupe iaiemoitɨamo
-# text_por = Fazemos passar as flechas dos malditos, diante delas esquivando-nos.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5448,7 +5698,7 @@
 
 # sent_id = teatro-0112
 # text = Ke turi jane nupãmo !
-# text_por = Aqui vêm para nos castigar!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5462,7 +5712,7 @@
 
 # sent_id = teatro-0113
 # text = Arɨrɨi , opa ʃeuβa iesɨi , oiemoatãmo
-# text_por = Tremo, as minhas coxas adormeceram completamente imobilizando-se
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5478,7 +5728,8 @@
 
 # sent_id = teatro-0114
 # text = Aβape ne ?
-# text_por = Quem e você?
+# text_por = Quem és tu?
+# text_por_status = automatico
 # text_eng = Who are you?
 # source = teatro
 # source_ref = p. 28
@@ -5490,7 +5741,7 @@
 
 # sent_id = teatro-0115
 # text = Waisara kawara ise , moitiniŋusu , jawara , morwara , moroapɨara , anɨrawasuβeβe , Ajaŋa morapitiara
-# text_por = Guaixara bebedor de cauim eu sou, grande cascavel, onça, comedor de gente, queimador de gente morcegão voador, diabo assassino.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 28
@@ -5518,7 +5769,8 @@
 
 # sent_id = teatro-0116
 # text = aʔepe iko ?
-# text_por = e este?
+# text_por = É este?
+# text_por_status = automatico
 # text_eng = Is it this one?
 # source = teatro
 # source_ref = p. 30
@@ -5530,7 +5782,7 @@
 
 # sent_id = teatro-0117
 # text = ʃejɨβoja , ʃesoko , ʃetamũjusu Aimire , sukuriju , tawato , tamanwaatɨraβeβo ; ʃeajaŋa morope !
-# text_por = Eu sou uma jiboia, eu sou um soco, eu sou o grande tamoio Aimbirê, sucuriju, gavião, tamandua topetudo; eu sou um diabo esquentador de gente
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 30
@@ -5557,7 +5809,9 @@
 
 # sent_id = teatro-0118
 # text = Maʔetepe peseka ko ʃeretama pupe ?
-# text_por = Que e que procurais nesta minha terra?
+# text_por = O que procuras na minha terra?
+# text_por_status = automatico
+# text_por_note = O inglês traz "who"; o tupinambá pergunta "o quê"
 # text_eng = Who do you seek in my land ?
 # source = teatro
 # source_ref = p. 30
@@ -5572,7 +5826,7 @@
 
 # sent_id = teatro-0119
 # text = Apɨaβa rawsupa je , orerapiara pota , oreputupa sese
-# text_por = Amando os homens, querendo que nos obedeçam, nos nos preocupamos com eles
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 30
@@ -5590,7 +5844,7 @@
 
 # sent_id = teatro-0120
 # text = Omaʔe , nipo , ase opɨʔa pupe sawsuβi
-# text_por = Suas proprias coisas, na verdade, a gente ama em seu coração
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 30
@@ -5607,7 +5861,8 @@
 
 # sent_id = teatro-0121
 # text = Abatepe , erimaʔe , pemaʔerama rese apɨaβa meʔeŋaʔubi ?
-# text_por = Mas quem entrgou os indios como coisas vossas ?
+# text_por = Quem foi que vos deu os homens como coisa vossa?
+# text_por_status = automatico
 # text_eng = Who gave you the men as your things?
 # source = teatro
 # source_ref = p. 30
@@ -5625,7 +5880,7 @@
 
 # sent_id = teatro-0122
 # text = Tupã ae , okaraiβa pupe , iʔaŋa sete mojaŋi
-# text_por = O proprio Deus, com sua santidade, suas almas e seus corpos fez
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 30
@@ -5643,7 +5898,7 @@
 
 # sent_id = teatro-0123
 # text = Tupã ? Te nipo , ajẽ
-# text_por = Deus? Ah, por certo e verdade...
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 30
@@ -5658,7 +5913,8 @@
 
 # sent_id = teatro-0124
 # text = Sekote ipoʃɨete , seko aʔe niporaŋi
-# text_por = Mas sua vida e muito ma, seus atos não são belos.
+# text_por = A vida deles é muito má, e também não é bonito o que fazem.
+# text_por_status = automatico
 # text_eng = Their lives are very bad, their deeds also are not nice
 # source = teatro
 # source_ref = p. 30
@@ -5673,7 +5929,8 @@
 
 # sent_id = teatro-0125
 # text = Iaŋaipa ;
-# text_por = Eles são pecadores
+# text_por = São pecadores.
+# text_por_status = automatico
 # text_eng = They are sinners
 # source = teatro
 # source_ref = p. 30
@@ -5684,7 +5941,9 @@
 
 # sent_id = teatro-0126
 # text = Tupã osawsupeʔa , sese ojeroβjaβeβuja
-# text_por = Deus deixou de ama-los, tendo pouca confiança neles.
+# text_por = Deixaram de amar a Deus e confiam nele levianamente.
+# text_por_status = automatico
+# text_por_note = O inglês traz só "God"; traduzido do tupinambá, a conferir
 # text_eng = God
 # source = teatro
 # source_ref = p. 30
@@ -5702,7 +5961,7 @@
 
 # sent_id = teatro-0127
 # text = ɨgasape kawituja , aʔe re iamomota , ojoja waibĩ rekuia
-# text_por = Nas igaçabas o cauim transbordante, alem disso, os atrai, e, igualmente, as cuias das velhas
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 30
@@ -5723,7 +5982,7 @@
 
 # sent_id = teatro-0128
 # text = Ojmoapɨ aβa kujaβa ; ʔaŋa e semimotara
-# text_por = Esvaziam os homens as cuias· sombra e o que eles desejam
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5739,7 +5998,7 @@
 
 # sent_id = teatro-0129
 # text = Moraseja reroβjara ipɨʔa jajporakar ; nomoetej omojaŋara
-# text_por = A crença na dança enche seus corações; não honram seu criador.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5755,7 +6014,7 @@
 
 # sent_id = teatro-0130
 # text = Nosaʔaŋitepe ako jemoʔe koʔarapukuj ?
-# text_por = Mas não tentam esses aprender sempre?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5769,7 +6028,7 @@
 
 # sent_id = teatro-0131
 # text = Oso meemo mamõ ?
-# text_por = Teriam ido longe?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5782,7 +6041,7 @@
 
 # sent_id = teatro-0132
 # text = Ajẽ ijurupe jõ , Tupã rerobjara ruj
-# text_por = e verdade. Somente nas suas bocas esta a crença em Deus
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5798,7 +6057,7 @@
 
 # sent_id = teatro-0133
 # text = Neʔi teʔe , opɨʔa pupe , ojemoŋetaŋetaβo , Tupã momurukatuaβo , Sesapɨsoaʔupe e Tupã ʃerepʲaka ? oʔiaβo
-# text_por = Por isso mesmo e que, em seus corações, ficando a rezar, desafiam muito a Deus, dizendo: "- tem Deus vista aguda para me ver?"
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5824,7 +6083,7 @@
 
 # sent_id = teatro-0134
 # text = wabiru ruãpe iko konipo sarigweinema ?
-# text_por = Sera que isto e um guabiru4o ou um sarigüê fedorento?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5841,7 +6100,7 @@
 
 # sent_id = teatro-0135
 # text = Pɨsare serã ereiko arijama mokajema , apɨaβa monɨaβo ?
-# text_por = Sera que a noite toda ages para fazer sumir as galinhas, os indios empobrecendo?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5859,7 +6118,7 @@
 
 # sent_id = teatro-0136
 # text = Iʔaŋa ʔupota e , pɨsare nakeraŋai
-# text_por = Querendo devorar suas almas, a noite toda não dormi
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5874,7 +6133,7 @@
 
 # sent_id = teatro-0137
 # text = Awje ! Ajeʔeŋ , Sarawaj !
-# text_por = Basta! Falo eu, Sarauaia!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5889,7 +6148,7 @@
 
 # sent_id = teatro-0138
 # text = ʃerenõi umẽ jepe isupe , naʃejukaj !
-# text_por = Não digas meu nome para ele, senão me mata
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 32
@@ -5905,7 +6164,7 @@
 
 # sent_id = teatro-0139
 # text = ʃemĩte jepe isui ! nemajanamo tojkone !
-# text_por = Mas esconde-me tu dele! Ele ha de ser teu espião!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -5921,7 +6180,7 @@
 
 # sent_id = teatro-0140
 # text = noromomeʔui ʃone . Ejemi , nekɨriri . Kori e toromonone .
-# text_por = Não te denunciarei. Esconde-te, fica quieto. Hoje mesmo hei de te mandar embora.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -5941,7 +6200,7 @@
 
 # sent_id = teatro-0141
 # text = noromomeʔui ʃone . Ejemi , nekɨriri . Kori e toromonone .
-# text_por = Não te denunciaremos. Esconde-te, fica quieto. Hoje mesmo te mandaremos embora.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -5961,7 +6220,7 @@
 
 # sent_id = teatro-0142
 # text = Ajemiŋatupe ka ; awjete naʃerepʲaki !
-# text_por = Hei de me esconder bem; ainda bem que não me viu
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -5976,7 +6235,7 @@
 
 # sent_id = teatro-0143
 # text = Tajɨβõne ! Ejepeʔa ! Ekʷa ke swi raa !
-# text_por = Hei de flecha-lo. Afasta-te! Vai-te daqui ja!
+# text_por =
 # text_eng =
 # source = teatro
 # tudet_id = 0044.82
@@ -5993,7 +6252,7 @@
 
 # sent_id = teatro-0144
 # text = Okerĩ , neremomaki !
-# text_por = Ele dorme. Não o acordes!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -6006,7 +6265,7 @@
 
 # sent_id = teatro-0145
 # text = Pɨsare ko ikereʔɨmi , apɨaβa poβupoβu .
-# text_por = Eis que a noite toda ele não dormiu, para ficar perturbando os indios.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -6022,7 +6281,7 @@
 
 # sent_id = teatro-0146
 # text = Ajpo ere supikatu .
-# text_por = Isso dizes com razão!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -6035,7 +6294,7 @@
 
 # sent_id = teatro-0147
 # text = Marãpe nerejemimi ? Ereipotape neʔu ?
-# text_por = Por que não te escondes? Queres que ele te coma?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -6050,7 +6309,7 @@
 
 # sent_id = teatro-0148
 # text = Akaiwa ! Marãpe ʃeri erepʷa ? Ajemiŋatu ko witupa .
-# text_por = Ai! Por que bates em mim? Bem me escondo, estando deitado aqui.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -6069,7 +6328,7 @@
 
 # sent_id = teatro-0149
 # text = Ajẽ , pekʷa esapɨʔa ! ʃemoaje ko ʃeβoja , jei ʃerepʲakaʔupa .
-# text_por = Ide depressa! Apressam-me estes meus suditos, tendo, hoje, saudades de mim
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 34
@@ -6090,7 +6349,8 @@
 
 # sent_id = teatro-0150
 # text = Umãβaʔe ?
-# text_por = Quais?
+# text_por = Qual?
+# text_por_status = automatico
 # text_eng = Which?
 # source = teatro
 # source_ref = p. 36
@@ -6101,7 +6361,7 @@
 
 # sent_id = teatro-0151
 # text = Tapijara , tuiβaʔe , waiβi , kunumĩwasu , apɨaβa , kujãmuku , ʃeβoiaramo paβe , ʃepope arekokatu .
-# text_por = Os moradores da aldeia, velhos, velhas, moços,homens, moças, todos como meus suditos em minhas mãos bem os tenho.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 36
@@ -6130,7 +6390,7 @@
 
 # sent_id = teatro-0152
 # text = tajpapane iaŋaipaβa taʃereroβja jepe .
-# text_por = Hei de contar seus pecados para que tu me acredites.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 36
@@ -6144,7 +6404,7 @@
 
 # sent_id = teatro-0153
 # text = Neʔĩ ! tasenu teje
-# text_por = Eia! Hei de ouvir em vão...
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 36
@@ -6157,7 +6417,7 @@
 
 # sent_id = teatro-0154
 # text = Tɨnɨse memẽ ɨgasaβa , niapori kawĩ rese , saβeɨpora swi βe ojoapisapisapa .
-# text_por = Estão sempre cheias as igaçabas... Não abrem mão do cauim por embriaguez tambem
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 36
@@ -6179,7 +6439,7 @@
 
 # sent_id = teatro-0155
 # text = Moruβisaβa tuiβaʔe ojeʔeŋ meme isupe , senojena , iakakapa .
-# text_por = Os chefes e os velhos falam sempre a eles, repreendendo-os, censurando-os.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 36
@@ -6198,7 +6458,7 @@
 
 # sent_id = teatro-0156
 # text = Oporakakaβ ? Aβa ? Aʔete kawĩ pʷajtara apɨaβa sowaβopa , Moruβisamosakara teʔi iseβo , oʔiaβo aŋa .
-# text_por = Censuram? Quem? Mas são eles os que mandam fazer cauim, convidando os homens todos, dizendo, sim: "Que estejam os chefes moçacaras junto a mim"
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 36
@@ -6224,7 +6484,7 @@
 
 # sent_id = teatro-0157
 # text = neʔi teʔe kunumĩwasu , moruβisaβa osowape , oikeβo meme kawape , aʔepe kujãmuku repejana , ipotasape .
-# text_por = Por isso mesmo os moços, por os convidarem os chefes, entram sempre no lugar de beber cauim, as moças ali atacando, por deseja-las.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 36
@@ -6252,7 +6512,7 @@
 
 # sent_id = teatro-0158
 # text = Emonã seko swi Arakaja sapekow ; munepe iporerasow .
-# text_por = Assim, por causa de seu procedimento os aracajas os freqüentam para as armadilhas eles levam gente.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 38
@@ -6270,7 +6530,7 @@
 
 # sent_id = teatro-0159
 # text = Arakajate omorɨ ; ojoja marã sekow .
-# text_por = Mas os aracajas deleitam-se com eles; igualmente fazem o mal.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 38
@@ -6286,7 +6546,7 @@
 
 # sent_id = teatro-0160
 # text = Ojepeĩome , nipo , iaŋajpaβ amõme e .
-# text_por = Um ou outro, pois, foi mau, algumas vezes.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 38
@@ -6303,7 +6563,7 @@
 
 # sent_id = teatro-0161
 # text = Namoʔaŋi , Seta je ; ʃe ae aporomoiŋo moropotara rese .
-# text_por = Não o penso, Eles são muitos; eu mesmo pus gente no desejo sensual.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 38
@@ -6323,7 +6583,7 @@
 
 # sent_id = teatro-0162
 # text = jame , toropɨtɨβõne
-# text_por = Espera, hei de te ajudar
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 38
@@ -6335,7 +6595,7 @@
 
 # sent_id = teatro-0163
 # text = Oioaʔoaʔo wajβĩ , ojoamotareʔɨ̃ , marã ʔe nopɨkisone ; marã eʔjara omorɨβi .
-# text_por = Insultam-se as velhas, não se querem bem, não cessarão de dizer maldades; as maledicentes se comprazem com isso
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 38
@@ -6357,7 +6617,7 @@
 
 # sent_id = teatro-0164
 # text = Iaŋajpa ko kenaʔĩ , eʔi moʔema mojaŋa , mosaŋa raʔãraʔaŋa , oawsuβa ojpotarĩ , ojemomorãmoraŋa .
-# text_por = São mas essas folgadas, mostram-se a urdir mentiras; ficando a experimentar poções, querem que as amem, ficando a enfeitar-se.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 38
@@ -6382,7 +6642,7 @@
 
 # sent_id = teatro-0165
 # text = aʔepe kunumĩwasu kujã ojmomosemaʔe , miawsuβa pota jẽ karaiβokɨpekatu , ojewasema meme ?
-# text_por = E os rapazes que perseguem mulheres, querendo escravas bem nas casas de cristãos, fugindo sempre?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 38
@@ -6406,7 +6666,7 @@
 
 # sent_id = teatro-0166
 # text = To ! Ajpo nipapasaβi , kʷarasɨmo ojke jepemo .
-# text_por = o! Isso não seria possivel contar, ainda que o sol se pusesse.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6424,7 +6684,7 @@
 
 # sent_id = teatro-0167
 # text = Opa taβa moaŋajpaβi !
-# text_por = Toda a aldeia faz pecar
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6437,7 +6697,7 @@
 
 # sent_id = teatro-0168
 # text = Ajẽ , nitekokʷaβi , janemomuru meemo .
-# text_por = Na verdade, não têm discernimento, ter-nos-iam amaldiçoado
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6453,7 +6713,7 @@
 
 # sent_id = teatro-0169
 # text = Ojkoβe jemomeʔu , mosaŋa mweiraβɨjara .
-# text_por = Existe a confissão, remedio portador de cura.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6468,7 +6728,7 @@
 
 # sent_id = teatro-0170
 # text = Aβa ʔaŋa maraʔara ipupe opʷeirakatu , sakɨpʷeri tupãrara .
-# text_por = As doenças da alma do homem saram bem com ela; em seguida a ela, a comunhão.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6486,7 +6746,7 @@
 
 # sent_id = teatro-0171
 # text = Oeko moasɨ rire , aβa sow jemomewaβo , ʃekatupe ka oʔjaβo .
-# text_por = Apos arrependerem-se de seus atos, os indios vão confessar-se, dizendo: Hei de ser bom
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6507,7 +6767,7 @@
 
 # sent_id = teatro-0172
 # text = Osoβasaβ aβare , Tupã mojɨrõŋatuaβo .
-# text_por = Benze-os o padre, aplacando bem a Deus.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6522,7 +6782,7 @@
 
 # sent_id = teatro-0173
 # text = aŋajpaβeʔɨmame , ojemomeʔukatu !
-# text_por = Por serem sem pecados, confessam-se muito!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6535,7 +6795,7 @@
 
 # sent_id = teatro-0174
 # text = Awje kunumĩwasu oeko aiβete ojomim , ojkʷaku .
-# text_por = Enfim, os moços escondem seus atos muito maus, calam-nos.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6552,7 +6812,7 @@
 
 # sent_id = teatro-0175
 # text = Sesemõ jepe , teʔõ reroβɨka e , ʃeaŋaipatuβisawera amosene eʔi jẽ .
-# text_por = Embora eles sobejem, dizem: - aproximando-me da morte, meus grandes pecados farei sair.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6575,7 +6835,7 @@
 
 # sent_id = teatro-0176
 # text = Esenute , supi e , asekɨj ipoʃɨpʷera .
-# text_por = Mas ouve, na verdade, evoquei suas antigas maldades
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6592,7 +6852,7 @@
 
 # sent_id = teatro-0177
 # text = Iamotareʔɨmeteβo , pereko aiai .
-# text_por = Detestando-os muito, tratai-os muito mal.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 42
@@ -6606,7 +6866,7 @@
 
 # sent_id = teatro-0178
 # text = ise najejɨj iswi , Tupã supe wijerureβo , ipɨtɨβõmo jepi .
-# text_por = Eu não me afasto deles, orando para Deus , ajudando-os sempre.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 42
@@ -6626,7 +6886,7 @@
 
 # sent_id = teatro-0179
 # text = ʃerese ojeroβja ; ojmojaŋ ko tupãoka tekopʷera rekoaβoka , oarõanamo ʃera , ʃeresekatu ojekoka .
-# text_por = Em mim confiam; fizeram esta igreja, modificando a vida antiga, tomando-me como seu guardião, bem em mim apoiando-se.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 42
@@ -6650,7 +6910,7 @@
 
 # sent_id = teatro-0180
 # text = eʔi tejẽ nereroβja ; erejpɨsɨrõ jepene , nepo swi anosene .
-# text_por = Em vão crêem em ti; ainda que os libertes, de tua mão retira-los-ei.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 42
@@ -6670,7 +6930,7 @@
 
 # sent_id = teatro-0181
 # text = Aβeβe ko ɨβɨtu ja ; anojan , aroβeβene .
-# text_por = Vôo como este vento;fa-los-ei correr comigo, fa-los-ei voar comigo
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 42
@@ -6688,7 +6948,7 @@
 
 # sent_id = teatro-0182
 # text = Aimire , jaraso muru , tawje , janeroɨpɨra moesãja .
-# text_por = Aimbirê, levemos os malditos, logo, para alegrar os que ficaram em nossa casa
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 42
@@ -6707,7 +6967,7 @@
 
 # sent_id = teatro-0183
 # text = Ko ʃeʔakusu , ʃerãja . Je , ko βe ʃepʷape , ʃeruaj puku , ʃetɨãia
-# text_por = Eis aqui meus chifrões, meus dentes sim, eis aqui tambem minhas garras, meu rabo comprido, meus ganchos
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 42
@@ -6731,7 +6991,7 @@
 
 # sent_id = teatro-0184
 # text = Aikoβe nise sarõana , São Seβastião irũ , São Lourenço pɨtɨβõana .
-# text_por = Eu permaneço seu guardião, companheiro de São Sebastião, ajudante de São Lourenço.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 42
@@ -6752,7 +7012,7 @@
 
 # sent_id = teatro-0185
 # text = Napeapɨsaj , janu , iko taβa apamonana .
-# text_por = Não tendes ouvidos, como de costume, esta aldeia confundindo.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 40
@@ -6769,7 +7029,7 @@
 
 # sent_id = teatro-0186
 # text = Peporeawsu korine ; pemoɨrõ paʔi Jesu , ko taβa poβupoβu . perapɨ tataenɨne !
-# text_por = Estareis aflitos hoje; irritastes o Senhor Jesus, ficando a revirar esta aldeia. Queimar-vos-ão as chamas!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 44
@@ -6792,7 +7052,7 @@
 
 # sent_id = teatro-0187
 # text = Peʔĩ , pejpʷa muru !
-# text_por = Eia, amarrai os malditos!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 44
@@ -6806,7 +7066,7 @@
 
 # sent_id = teatro-0188
 # text = Awje rõ !
-# text_por = Basta, pois!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 44
@@ -6818,7 +7078,7 @@
 
 # sent_id = teatro-0189
 # text = Aani ! Ajemoɨrõ .
-# text_por = Não! Irritei-me.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 44
@@ -6831,7 +7091,7 @@
 
 # sent_id = teatro-0190
 # text = Ene ae erejekoa ʃeroka poβupota .
-# text_por = Tu mesmo es causa de teu dano querendo revirar minha casa.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 44
@@ -6846,7 +7106,7 @@
 
 # sent_id = teatro-0191
 # text = nerase , ejeapirõ ! Oropɨsɨk !
-# text_por = Grita tu, lamenta-te! Prendo-te!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 44
@@ -6861,7 +7121,8 @@
 
 # sent_id = teatro-0192
 # text = Akajwa !
-# text_por = Ai!
+# text_por = Oh!
+# text_por_status = automatico
 # text_eng = Oh!
 # source = teatro
 # source_ref = p. 44
@@ -6872,7 +7133,7 @@
 
 # sent_id = teatro-0193
 # text = Maʔepe ke tuj opɨka ?
-# text_por = Que aqui esta deitado, aquietando-se?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 44
@@ -6886,7 +7147,7 @@
 
 # sent_id = teatro-0194
 # text = Anɨra rwãpe e , Panama kojpo gajkujka ?
-# text_por = Sera que e um morcego, uma borboleta ou uma doninha?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 44
@@ -6903,7 +7164,7 @@
 
 # sent_id = teatro-0195
 # text = Ene , rõ , kururuasɨka ! Erĩ , sarigweja e !
-# text_por = Eia, pois, sapo maneta! Irra, gamba!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 44
@@ -6925,7 +7186,7 @@
 
 # sent_id = teatro-0196
 # text = Ejori , maʔenem , maʔepoʃɨ , mora , miaratakaka , seβoʔi , tamarutaka !
-# text_por = Vem, coisa fedorenta, coisa nojenta, bora, maritacaca, sanguessuga, tamarutaca!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 46
@@ -6952,7 +7213,7 @@
 
 # sent_id = teatro-0197
 # text = ʃepʷeraj , ʃeropesɨi . Awje ! Teume ʃemomaka !
-# text_por = Eu estou cansado, eu estou com sono. Basta! Não me despertes!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 46
@@ -6970,7 +7231,8 @@
 
 # sent_id = teatro-0198
 # text = Aβape ne ?
-# text_por = Quem e você?
+# text_por = Quem és tu?
+# text_por_status = automatico
 # text_eng = Who are you?
 # source = teatro
 # source_ref = p. 46
@@ -6982,7 +7244,9 @@
 
 # sent_id = teatro-0199
 # text = Sarawaja , ajurujuβupiarwera .
-# text_por = Sarauaia, inimigo dos franceses
+# text_por = Sarauaia, antigo inimigo dos franceses.
+# text_por_status = automatico
+# text_por_note = O inglês traz só o nome; o resto foi traduzido do tupinambá, a conferir
 # text_eng = Sarawaja,
 # source = teatro
 # source_ref = p. 46
@@ -6998,7 +7262,8 @@
 
 # sent_id = teatro-0200
 # text = Ajpo jõpipo nerera ?
-# text_por = Este somente e o seu nome?
+# text_por = O teu nome é só esse?
+# text_por_status = automatico
 # text_eng = Is your name only this?
 # source = teatro
 # source_ref = p. 46
@@ -7011,7 +7276,8 @@
 
 # sent_id = teatro-0201
 # text = ʃeaβe tajasuwaia , ʃemajana , manemwera .
-# text_por = Eu tambem sou um porco; eu sou um espião, um velho poltrão
+# text_por = Também eu sou um porco, um espião, um velho covarde.
+# text_por_status = automatico
 # text_eng = I too am a pig, a spy, an old coward
 # source = teatro
 # source_ref = p. 46
@@ -7029,7 +7295,7 @@
 
 # sent_id = teatro-0202
 # text = neʔi teʔe neruʔumusu aβa ʔaŋa momoʃɨaβo . Maʔeuʔuma , tajasu , oroapɨ kori , ianu !
-# text_por = Por isso mesmo tua muita sujeira estraga as almas dos indios. Coisa enlameada, porco, queimo-te hoje, como de costume!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 46
@@ -7056,7 +7322,7 @@
 
 # sent_id = teatro-0203
 # text = Akai ! Teumẽ ʃerapɨaβo !
-# text_por = Ai! Guarda-te de me queimar!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 46
@@ -7070,7 +7336,7 @@
 
 # sent_id = teatro-0204
 # text = tameʔẽne pira ruβa eneβo , wijepɨmeʔeŋa .
-# text_por = Hei de dar ovas de peixe para ti, retribuindo
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 46
@@ -7086,7 +7352,8 @@
 
 # sent_id = teatro-0205
 # text = Ereiuseipe uʔipuβa ? Ereipotape itajuβa ?
-# text_por = Queres comer farinha puba? Queres ouro ?
+# text_por = Queres comer farinha de mandioca? Queres ouro?
+# text_por_status = automatico
 # text_eng = Do you want to eat manioc-flour? Do you want gold?
 # source = teatro
 # source_ref = p. 46
@@ -7103,7 +7370,7 @@
 
 # sent_id = teatro-0206
 # text = neremimimwera , ajẽ , umãmepe nemona ?
-# text_por = O que tu escondeste, na verdade, onde tu roubaste?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 46
@@ -7119,7 +7386,8 @@
 
 # sent_id = teatro-0207
 # text = nasenuβi nejeʔeŋa !
-# text_por = Não ouço tuas palavras!
+# text_por = Não ouço as tuas palavras!
+# text_por_status = automatico
 # text_eng = I do not hear your words!
 # source = teatro
 # source_ref = p. 46
@@ -7131,7 +7399,7 @@
 
 # sent_id = teatro-0208
 # text = Aβa rokɨpe erekʷa , ta , jemimɨjanone ?
-# text_por = Na casa de quem passaste, tomando-as, antes de te esconderes?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 46
@@ -7150,7 +7418,7 @@
 
 # sent_id = teatro-0209
 # text = Ererureta serã ?
-# text_por = Acaso trouxeste muitas coisas?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 46
@@ -7162,7 +7430,7 @@
 
 # sent_id = teatro-0210
 # text = Aani , mosapɨ jõ .
-# text_por = Não so três!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7176,7 +7444,7 @@
 
 # sent_id = teatro-0211
 # text = Karaiβokɨpe witekoβo , ʃepope jõte araso .
-# text_por = Estando eu em casa de cristãos, nas minhas mãos, somente, levei-as .
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7194,7 +7462,7 @@
 
 # sent_id = teatro-0212
 # text = Wiporaβɨkɨaβo gwisoβo , nipori βeʔĩ ʃeajo .
-# text_por = Indo eu para trabalhar, não contem mais nada minha bolsa.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7210,7 +7478,7 @@
 
 # sent_id = teatro-0213
 # text = Irumwera , akʷejme βe , kawĩ repɨrama ri , ajmeʔeŋ aβa supe .
-# text_por = Seus antigos companheiros, outrora, em troca de cauim, dei para os indios
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7232,7 +7500,8 @@
 
 # sent_id = teatro-0214
 # text = Kawjaja useja e , opakatu amoapɨ .
-# text_por = Querendo beber vinho,tudo esgotei.
+# text_por = Querendo beber cauim, acabei com tudo.
+# text_por_status = automatico
 # text_eng = I consumed it all wanting to drink beer
 # source = teatro
 # source_ref = p. 48
@@ -7248,7 +7517,7 @@
 
 # sent_id = teatro-0215
 # text = jori , tereja seko . Tasepɨ nemonagwera .
-# text_por = Vem, para que recebas a lei deles. Que tenha reparação o teu roubo.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7265,7 +7534,7 @@
 
 # sent_id = teatro-0216
 # text = jori , tereja seko . Tasepɨ nemonagwera .
-# text_por = Vem, para que recebas a lei deles. Que tenha reparação o teu roubo.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7282,7 +7551,7 @@
 
 # sent_id = teatro-0217
 # text = Aanumẽne ! Asaβeɨpo .
-# text_por = Não! Estou bêbado
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7295,7 +7564,8 @@
 
 # sent_id = teatro-0218
 # text = Okaʔu βe ʃerajʃo , wajβimarãserãserã .
-# text_por = Bebe cauim tambem minha sogra, velha muito maldosa
+# text_por = A minha sogra também bebe cauim, aquela velha muito má.
+# text_por_status = automatico
 # text_eng = My mother-in-law also drinks beer, the very evil oldwoman
 # source = teatro
 # source_ref = p. 48
@@ -7313,7 +7583,7 @@
 
 # sent_id = teatro-0219
 # text = ʃerɨβɨt , nejɨrõ ʃeβo ; ʃerasɨ , ʃemaraʔa .
-# text_por = Meu irmão, perdoa tu a mim; eu tenho dor, eu estou doente.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7331,7 +7601,7 @@
 
 # sent_id = teatro-0220
 # text = Ko βe ʃeremiareta tameʔene amõ eneβo , iakaŋa terejoka .
-# text_por = Eis que tambem minhas muitas presas hei de dar algumas para ti, para que quebres suas cabeças
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7350,7 +7620,7 @@
 
 # sent_id = teatro-0221
 # text = Ejerok moʃɨ rese tanererapʷãŋatu .
-# text_por = Arranca-te o nome por causa dos malditos, para que sejas muito famoso
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7364,7 +7634,7 @@
 
 # sent_id = teatro-0222
 # text = Mɨpe ereβase isupe ?
-# text_por = Achaste-os por perto?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7377,7 +7647,7 @@
 
 # sent_id = teatro-0223
 # text = Ajke jãjmjara pupe ; aŋajpaβa ajpokosu .
-# text_por = Entrei nos caminhos das fontes; surpreendi os pecadores
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 48
@@ -7393,7 +7663,7 @@
 
 # sent_id = teatro-0224
 # text = Aβa raʔɨrape wĩ ?
-# text_por = Filhos de quem eram esses?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 50
@@ -7406,7 +7676,7 @@
 
 # sent_id = teatro-0225
 # text = Se . Aβa raʔɨra , ipo . Ijɨsapuku sãma amõ iakaŋusuj . Oporakɨpʷemono .
-# text_por = Sei la! Filhos de indios, certamente. Eram compridas algumas cordas nas grandes cabeças deles. Seguiam as pessoas
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 50
@@ -7429,7 +7699,7 @@
 
 # sent_id = teatro-0226
 # text = Kotɨpe muru amoiŋe , kujã ajukaʔĩ sekoape .
-# text_por = Fiz entrar os malditos nas armadilhas, as mulheres matei por matar, nas moradas delas
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 50
@@ -7446,7 +7716,7 @@
 
 # sent_id = teatro-0227
 # text = ʃemajaneʔɨmete , nakeraŋaj sekasape ʃeremiaramo memẽ .
-# text_por = Não tendo eu um verdadeiro espião, não dormi absolutamente, para procura-los, como minhas presas para sempre
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 50
@@ -7464,7 +7734,7 @@
 
 # sent_id = teatro-0228
 # text = nepoʃɨpotaraʔuβ . tereso rõ neratape , awjerama terejuβ moreawsuβa mojaŋape . Irõ , oropokosuβ !
-# text_por = Tu queres ser mau, sem resultado. Que vas, pois, para teu fogo, para que estejas para sempre prostrado no lugar em que se faz sofrer. Portanto, apanho-te!
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 50
@@ -7491,7 +7761,8 @@
 
 # sent_id = teatro-0229
 # text = Ajmire !
-# text_por = Aimbere!
+# text_por = Aimbirê!
+# text_por_status = automatico
 # text_eng = Aimbere !
 # source = teatro
 # source_ref = p. 50
@@ -7502,7 +7773,8 @@
 
 # sent_id = teatro-0230
 # text = Oj !
-# text_por = Hei!
+# text_por = Ei!
+# text_por_status = automatico
 # text_eng = Hey!
 # source = teatro
 # source_ref = p. 50
@@ -7529,7 +7801,7 @@
 
 # sent_id = teatro-0232
 # text = ʃeaβe ijɨβõmɨrwera βastião ʃemoawje . Nitɨβi ʃeaβaetepʷera
-# text_por = A mim, tambem, o flechado Bastião derrotou-me. Não existe mais minha antiga terribilidade
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 50
@@ -7547,7 +7819,8 @@
 
 # sent_id = teatro-0233
 # text = Akajwa !
-# text_por = Ai!
+# text_por = Oh!
+# text_por_status = automatico
 # text_eng = Oh!
 # source = teatro
 # source_ref = p. 52
@@ -7558,7 +7831,7 @@
 
 # sent_id = teatro-0234
 # text = Erekepe , Wajʃara ? Nerejuri ʃerepɨka ?
-# text_por = Dormes, Guaixara? Não vens para me vingar?
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 52
@@ -7574,7 +7847,7 @@
 
 # sent_id = teatro-0235
 # text = Tete marã ejaβo mã ? Rorekaʔẽ ʃepopʷa , ʃerapɨaβo , ʃeapɨpɨka .
-# text_por = Ah, que dizes? Lourenço tostado minhas mãos atou, queimando-me, oprimindo-me.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 52
@@ -7599,7 +7872,7 @@
 
 # sent_id = teatro-0236
 # text = Ija mosapɨrɨ βe pekaj ojepewasune .
-# text_por = Ainda bem que os três, novamente, queimareis todos juntos.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 52
@@ -7614,7 +7887,7 @@
 
 # sent_id = teatro-0237
 # text = Iaŋaturã , koʔɨre , paʔi Tupã rawsupa jẽ , ʃeremiarõ janune .
-# text_por = Serão bons, doravante, amando ao Senhor Deus, os que eu guardo de costume.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 52
@@ -7635,7 +7908,7 @@
 
 # sent_id = teatro-0238
 # text = Perorɨ , ʃeraʔɨreta , ʃeri . Ko ajko pepɨsɨrõmo .
-# text_por = Alegrai-vos, meus filhos, por minha causa. Eis que aqui estou para vos libertar.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 52
@@ -7654,7 +7927,7 @@
 
 # sent_id = teatro-0239
 # text = Ajur ɨβaka swi perokɨβɨja rupi jepi je pepɨtɨβõmo .
-# text_por = Vim do ceu pelo interior das vossas ocas para vos ajudar sempre.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 52
@@ -7672,7 +7945,7 @@
 
 # sent_id = teatro-0240
 # text = Ko taβa renɨreme , pepɨri jẽ ʃerekow . narojaj mamõ ʃesow taβa raroanamo jẽ janejara ʃemoiŋow .
-# text_por = Por esta aldeia luzir, junto de vos eu estou. Nem por isso vou para longe; como guardião da aldeia Nosso Senhor me constituiu.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 52
@@ -7698,7 +7971,7 @@
 
 # sent_id = teatro-0241
 # text = Pejaβiʔõ paʔi Tupã karaiβeβe moiŋow .
-# text_por = De cada um de vos o Senhor Deus um anjo encarregou.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 52
@@ -7715,7 +7988,7 @@
 
 # sent_id = teatro-0242
 # text = aʔe pemopɨatã ; aʔe ko pesumarã peʔaŋa swi imonow .
-# text_por = Ele vos encoraja; ele, esses vossos inimigos, de vossas almas enxota-os.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 52
@@ -7734,7 +8007,7 @@
 
 # sent_id = teatro-0243
 # text = Ojoja , ko janejara βoja , São Lourençoaŋaturama , osarõ jẽ peretama , Ajaŋa reitɨka pa , peẽte , pemopuʔama .
-# text_por = Igualmente, este sudito de Nosso Senhor, o bondoso São Lourenço, guarda vossa terra, o diabo lançando fora completamente, mas a vos, elevando-vos.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 54
@@ -7766,7 +8039,7 @@
 
 # sent_id = teatro-0244
 # text = São Seβastião aβe , marana rerekoarwera , tamũja , kɨreʔɨmβawera , omopaβ erimaʔe ; nitɨβaŋai setãmβwera .
-# text_por = São Sebastião tambem, o que cuidava das guerras, os tamoios, os valentes, destruiu; não existem mais absolutamente suas antigas terras
+# text_por =
 # text_eng =
 # source = teatro
 # tudet_id = 0044.196
@@ -7793,7 +8066,7 @@
 
 # sent_id = teatro-0245
 # text = Opa , Paranapuku , Jakutiŋa , Moroʔɨ , Sariweia , wirɨrɨ , Pinoβa , Parigtiasu , Kurusa , Miapeʔɨ , Jaβeβirasɨka tapera akʷeime niporetai .
-# text_por = Todas - Paranapucu, Jacutinga, Moroi, Sarigüeia, Güiriri, Pindoba, Pariguaçu, Curuça, Miapei a tapera de Jabebiracica - ha tempo não contêm mais muita coisa
+# text_por =
 # text_eng =
 # source = teatro
 # tudet_id = 0044.197
@@ -7826,7 +8099,7 @@
 
 # sent_id = teatro-0246
 # text = Iawje muʔamarwera ; ojoɨβɨri seʔõmβwera paranã ɨβɨri ikʷaj .
-# text_por = Renderam-se os oponentes; ao lado uns dos outros seus cadaveres ao longo do mar estavam
+# text_por =
 # text_eng =
 # source = teatro
 # tudet_id = 0044.198
@@ -7843,7 +8116,7 @@
 
 # sent_id = teatro-0247
 # text = sawsupara , ajurujuβa , mokaβa oweru tejẽ
-# text_por = Seus amigos, os franceses, polvora trouxeram em vão
+# text_por =
 # text_eng =
 # source = teatro
 # tudet_id = 0044.199
@@ -7858,7 +8131,7 @@
 
 # sent_id = teatro-0248
 # text = iaβaete muru supe São Seβastião ruʔuβa , São Lourenço pɨri βe .
-# text_por = foram terriveis contra os malditos as flechas de São Sebastião, junto de São Lourenço tambem
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 54
@@ -7879,7 +8152,7 @@
 
 # sent_id = teatro-0249
 # text = Memẽte nipo , peʔaŋa amota , iporawsuβ oka , koʔarapukuj ipokoka , imoaɨsoβo , imomoraŋa , tekopʷera rekoaβoka .
-# text_por = Mas sempre, com certeza, a vossas almas querendo bem, arrancando suas aflições, sempre guiando-as, aformoseando-as, embelezando-as, modificando o velho modo de ser
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 56
@@ -7907,7 +8180,7 @@
 
 # sent_id = teatro-0250
 # text = Peatõja nojpotari . Peʔaŋa rawsukatuape , oβojaramo perari .
-# text_por = Não querem que vos toquem. Por amar muito vossas almas,como seus discipulos vos tomaram.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 56
@@ -7925,7 +8198,7 @@
 
 # sent_id = teatro-0251
 # text = Peteumẽ pepoʃɨramo aŋire , tokajẽ perekopʷera : kaʔu , awasanemwera , temoʔema , marã ʔe , joapisaβa , maranwera .
-# text_por = Guardai-vos de serdes maus doravante, para que desapareçam vossas praticas antigas - bebedeira, a velha mancebia fetida, mentiras, dizer maldades, ferimentos mutuos, antigas guerras.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 56
@@ -7956,7 +8229,7 @@
 
 # sent_id = teatro-0252
 # text = Pesawsu pemojaŋara , peimoete paʔi Jesu .
-# text_por = Amai vosso criador, honrai o Senhor Jesus.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 56
@@ -7972,7 +8245,7 @@
 
 # sent_id = teatro-0253
 # text = Sekoaŋaturãŋatu peretama rerekoara , São Lourenço , ajẽ ojpuru .
-# text_por = Sua lei muito santa o guardião de vossa terra, São Lourenço, verdadeiramente praticou-a.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 56
@@ -7993,7 +8266,7 @@
 
 # sent_id = teatro-0254
 # text = Ijasear apɨaβaiβa sekoβe aβe rapɨaβo .
-# text_por = Uniram-se os homens maus para queima-lo vivo, tambem.
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 56
@@ -8010,7 +8283,7 @@
 
 # sent_id = teatro-0255
 # text = Sosaŋ , tata poraraβo , omanõ rire torɨβa rerekoβo , oputuwaβo .
-# text_por = Sofreu, o fogo suportando, tendo alegria apos sua morte, descansando
+# text_por =
 # text_eng =
 # source = teatro
 # source_ref = p. 56

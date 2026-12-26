@@ -101,6 +101,8 @@ def check_treebank(add):
             bad('texto-diverge-das-formas')
         if not s.get('text_por'):
             bad('sem-traducao-por')
+        if s.get('text_por_status') == 'automatico':
+            bad('traducao-por-nao-revisada')
         if not s.get('text_eng'):
             bad('sem-traducao-eng')
         if s.get('source_inferred'):

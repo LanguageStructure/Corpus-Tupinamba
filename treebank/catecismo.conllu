@@ -2,7 +2,9 @@
 # text = Mokõj ojoirunɨk , oito , ʔara sɨkeme , Tupã taʔɨra osɨ swi iʔarire , judeus ekomojaŋaβo iʔapira monoki
 # text_orig = Mokõj ojoirudɨk oito ʔara sɨkeme, Tupã taʔɨra osɨ swi i‘ar’iré, iudeus ekomoɲaŋaβo iʔapira monoki.
 # treebank_id = araujo-0001
+# text_por = Quando chegou o oitavo dia depois que o filho de Deus nasceu de sua mãe, cortaram-lhe o prepúcio, segundo a lei dos judeus.
 # text_eng = Having arrived the eighth day, after the son of God was born from his mother, they cut his foreskin according to the law of the jews
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Mokõj	mokõj	NUM	num	NumType=Card	2	nmod	_	_
@@ -30,7 +32,7 @@
 # text = Ã teko aʔereme moreroka kʷe βɨa Iesus noŋi seramo
 # text_orig = Ã tekó a’ereme moreroka: kué βɨa IESUS noŋi seramo.
 # treebank_id = araujo-0002
-# text_eng = Eis que era lei, então, batizar: puseram como nome dele aquele de JESUS
+# text_por = Eis que era lei, então, batizar: puseram como nome dele aquele de JESUS
 # text_status = automatico
 # annotation = treebank
 1	Ã	ã	PART	prcl	_	2	discourse	_	_
@@ -153,7 +155,9 @@
 # text = SãoSebastião ʔara , seʔõawera , Cristãos ojmoete ojemotupana
 # text_orig = São Seβastião ʔara se’õawera Cristãos ojmoeté ojemotupana.
 # treebank_id = araujo-0005
+# text_por = Os cristãos honram o dia de São Sebastião, o de sua morte, e fazem dele dia santo.
 # text_eng = The christians honour Saint Sebastian's day, of his death, making it (a) holy(day)
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	SãoSebastião	SãoSebastião	PROPN	propn	_	2	nmod	_	_
@@ -4822,7 +4826,9 @@
 # speaker = M
 # text_orig = Baèpe Christamos yecuapába?
 # treebank_id = araujo-0011
+# text_por = Qual é o sinal dos cristãos?
 # text_eng = What is the sign of the christians?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	maʔepe	maʔe	PRON	pron	Int=Yes	3	nsubj	_	_
@@ -4835,7 +4841,9 @@
 # speaker = D
 # text_orig = Sancta Cruz
 # treebank_id = araujo-0012
+# text_por = A santa cruz.
 # text_eng = The holy cross.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Santa	santa	NOUN	n	_	2	nmod	_	_
@@ -4847,7 +4855,9 @@
 # speaker = M
 # text_orig = Maranámo pè?
 # treebank_id = araujo-0013
+# text_por = Por quê?
 # text_eng = Why?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãnamope	Marãnamo	ADV	adv	Int=Yes	0	root	_	_
@@ -4899,7 +4909,9 @@
 # speaker = M
 # text_orig = Marâ eî peacè oto baçapa?
 # treebank_id = araujo-0015
+# text_por = O que a gente diz ao se benzer?
 # text_eng = What do people say crossing the face?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marã	marã	PRON	pron	PronType=Int	2	obj	_	_
@@ -4988,7 +5000,9 @@
 # speaker = D
 # text_orig = Tàxe pîcîron Tûpa, maendua çabaîba çui
 # treebank_id = araujo-0018
+# text_por = Para dizer: que Deus me livre dos maus pensamentos.
 # text_eng = (By) saying, may god save me from bad memories
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Taʃepɨsɨrõ	pɨsɨrõ	NOUN	n	Mood=Per|Number=Sing|Person=1	2	obj	_	_
@@ -5003,7 +5017,9 @@
 # speaker = M
 # text_orig = Maranamopeacè ojorû pe çaag-ino?
 # treebank_id = araujo-0019
+# text_por = Por que a gente faz o sinal também na boca?
 # text_eng = Why do we also make the sign on our mouths?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãnamope	marãnamo	ADV	adv	Int=Yes	4	advmod	_	_
@@ -5041,7 +5057,9 @@
 # speaker = M
 # text_orig = Maranamope acè opotiape imoini?
 # treebank_id = araujo-0021
+# text_por = Por que a gente o faz no peito?
 # text_eng = Why do they put it on their chests?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãnamope	marãnamo	ADV	adv	Int=Yes	4	advmod	_	_
@@ -5081,7 +5099,9 @@
 # speaker = M
 # text_orig = Maranamobepè ace yobaçabi?
 # treebank_id = araujo-0023
+# text_por = Por que a gente se benze também?
 # text_eng = Why do we also cross our faces?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãnamo	marãnamo	ADV	adv	_	4	advmod	_	_
@@ -5139,7 +5159,9 @@
 # speaker = M
 # text_orig = Maránemetepe acè yo baçabi ne?
 # treebank_id = araujo-0025
+# text_por = Quando a gente faz o sinal da cruz?
 # text_eng = When do poeple make the sign of the cross?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãnemetepe	Marãneme	ADV	adv	Int=Yes	3	advmod	_	_
@@ -5176,7 +5198,9 @@
 # speaker = M
 # text_orig = Maranemebepe?
 # treebank_id = araujo-0027
+# text_por = E quando mais?
 # text_eng = When else?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãneme	Marãneme	ADV	adv	_	0	root	_	_
@@ -5211,7 +5235,9 @@
 # speaker = M
 # text_orig = Oçobaçâpe acè oèmiûrema?
 # treebank_id = araujo-0029
+# text_por = A gente benze o que vai comer?
 # text_eng = Do we bless what we are going to eat?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Osoβasape	oβasa	VERB	vt	Int=Yes|Person[obj]=3|Person[subj]=3	0	root	_	_
@@ -5234,7 +5260,9 @@
 # speaker = M
 # text_orig = Marânamopê?
 # treebank_id = araujo-0031
+# text_por = Por quê?
 # text_eng = Why?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãnamope	marãnamo	ADV	adv	Int=Yes	0	root	_	_
@@ -5245,7 +5273,9 @@
 # speaker = D
 # text_orig = Tâ xè maranume igoâbo, oyabo.
 # treebank_id = araujo-0032
+# text_por = Para dizer: que eu não adoeça ao comer isto.
 # text_eng = By) saying may I not fall ill eating it.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Taʃemaran	maran	NOUN	n	Mood=Per|Number=Sing|Person=1|Rel=Cont	4	ccomp	_	_
@@ -5258,7 +5288,9 @@
 # speaker = M
 # text_orig = Maranamopê ace yoba çab età etàone.
 # treebank_id = araujo-0033
+# text_por = Por que a gente faz tantas vezes o sinal da cruz?
 # text_eng = Why will we make the cign of the cross more and more?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãnamope	Marãnamo	ADV	adv	Int=Yes	3	advmod	_	_
@@ -5297,7 +5329,9 @@
 # speaker = M
 # text_orig = Abape ace çumara?
 # treebank_id = araujo-0035
+# text_por = Quem é o nosso inimigo?
 # text_eng = Who is our enemy?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Aβape	aβa	NOUN	n	Int=Yes	0	root	_	_
@@ -5319,7 +5353,9 @@
 # speaker = M
 # text_orig = Oyeroc-ipe acè Cruz çupe?
 # treebank_id = araujo-0037
+# text_por = A gente se inclina diante da cruz?
 # text_eng = Do we bow to the cross?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojerokɨpe	_	VERB	vt	Person[obj]=3|Person[subj]=3|Reflex=Yes|VerbForm=Ger	0	root	_	_
@@ -5333,7 +5369,9 @@
 # speaker = D
 # text_orig = Oyeroc-i.
 # treebank_id = araujo-0038
+# text_por = Inclina-se.
 # text_eng = We bow ourselves.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojerokɨ	jerokɨ	VERB	vt	Person[obj]=3|Person[subj]=3|Reflex=Yes|VerbForm=Ger	0	root	_	_
@@ -5344,7 +5382,9 @@
 # speaker = M
 # text_orig = Marâ igbîrà çupenhèpe aceyeroc-iû.
 # treebank_id = araujo-0039
+# text_por = Como? É diante da madeira que a gente se inclina?
 # text_eng = How is it to wood then that we bow?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marã	marã	ADV	pron	Int=Yes	6	advmod	_	_
@@ -5383,7 +5423,9 @@
 # speaker = M
 # text_orig = Marâpe imongaraîbîpîra, renoîdàbetè?
 # treebank_id = araujo-0051
+# text_por = Qual é o verdadeiro nome dos batizados?
 # text_eng = What is the real way of designation the baptized?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãpe	marã	ADV	adv	Int=Yes	3	advmod	_	_
@@ -5405,7 +5447,9 @@
 # speaker = M
 # text_orig = Maranamope?
 # treebank_id = araujo-0053
+# text_por = Por quê?
 # text_eng = Why?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãnamope	marãnamo	ADV	adv	Int=Yes	0	root	_	_
@@ -5416,7 +5460,9 @@
 # speaker = D
 # text_orig = Christo yandejàra rerobiàçaramo Cecôreme, cecòmombegoaramo Cecoreme.
 # treebank_id = araujo-0054
+# text_por = Por acreditarem em Cristo, nosso senhor, e por anunciarem a sua lei.
 # text_eng = For being believers in Christ our lord, for being anouncers of his law
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Cristo	Cristo	PROPN	propn	_	3	nmod	_	_
@@ -5433,7 +5479,9 @@
 # speaker = M
 # text_orig = Nia pîcic-ixoepemocerobiaçara Opîapenhote ceròbiamo?
 # treebank_id = araujo-0055
+# text_por = Não bastaria que os fiéis acreditassem nele só no coração?
 # text_eng = Wouldn't it suffice the believers believed him only in their hearts?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Niapɨsɨki	pɨsɨk	NOUN	n	Polarity=Neg|Rel=NCont	0	root	_	_
@@ -5449,7 +5497,9 @@
 # speaker = D
 # text_orig = Nia picîcixoemo, omanomo tiruã Cerobiamo.
 # treebank_id = araujo-0056
+# text_por = Não bastaria, nem que morressem acreditando nele.
 # text_eng = It would not suffice, they would die even believing it.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Niapɨsɨki	apɨsɨk	NOUN	n	Polarity=Neg|Rel=NCont	0	root	_	_
@@ -5464,7 +5514,9 @@
 # speaker = M
 # text_orig = Abâ çuîpe Christâos Ai pò ogoerama ràri?
 # treebank_id = araujo-0057
+# text_por = De quem os cristãos tomaram esse nome?
 # text_eng = From whom do the christians take their name?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Aβa	aβa	NOUN	n	_	6	obl	_	_
@@ -5480,7 +5532,9 @@
 # speaker = D
 # text_orig = Yande iàra IESV Christo çuî.
 # treebank_id = araujo-0058
+# text_por = De nosso senhor Jesus Cristo.
 # text_eng = From our lord JC.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number=Plur|Person=1|Rel=Cont	0	root	_	_
@@ -5504,7 +5558,9 @@
 # speaker = D
 # text_orig = Tûpâ etè, apiabetè yande yabè abê.
 # treebank_id = araujo-0060
+# text_por = Verdadeiro Deus, verdadeiro homem e também nosso senhor.
 # text_eng = Real god, real man, and also our lord.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Tupãete	Tupã	NOUN	n	_	0	root	_	_
@@ -5519,7 +5575,9 @@
 # speaker = M
 # text_orig = Maranamope ace Tupa etê yeu ixûpe?
 # treebank_id = araujo-0061
+# text_por = Por que a gente o chama verdadeiro Deus?
 # text_eng = Why do we call him real god?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãnamope	marãnamo	ADV	adv	Int=Yes	4	advmod	_	_
@@ -5534,7 +5592,9 @@
 # speaker = D
 # text_orig = Tupâ tuba Raîretè oyepêbaeramo cecô reme.
 # treebank_id = araujo-0062
+# text_por = Por ser o verdadeiro filho, o único, de Deus Pai.
 # text_eng = For being the real son which is the unique one of god the father.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Tupã	Tupã	PROPN	propn	_	3	nmod	_	_
@@ -5561,7 +5621,9 @@
 # speaker = D
 # text_orig = Cunhã angaturama abâ bî cagoereîma Sancta Maria ceribae, Membîaramo cecoreme.
 # treebank_id = araujo-0064
+# text_por = Por ser filho de uma boa mulher, não tocada por homem, chamada Santa Maria.
 # text_eng = When being as the son of a good woman, untouched, Saint Mary is her name.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	kujãaŋaturama	kujãaŋaturama	NOUN	n	Case=Ref|Tense=Fut	6	nmod	_	_
@@ -5577,7 +5639,9 @@
 # speaker = M
 # text_orig = Nixijtepe Tûpam e teramo oicobo?
 # treebank_id = araujo-0065
+# text_por = Ele não tem mãe, sendo verdadeiro Deus?
 # text_eng = Doesn't he have a mother, being the real god?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Nisɨjtepe	sɨ	NOUN	n	Int=Yes|Polarity=Neg	0	root	_	_
@@ -5590,7 +5654,9 @@
 # speaker = D
 # text_orig = Nixij, nacetey, ni ij pij, Tûpa eteramo oicabo.
 # treebank_id = araujo-0066
+# text_por = Não tem mãe, não tem corpo, não tem princípio, sendo verdadeiro Deus.
 # text_eng = He doesn't have a mother,doesn't have a body, does not have a begin, being the real god.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Nisɨj	sɨ	NOUN	n	Polarity=Neg	0	root	_	_
@@ -5607,7 +5673,9 @@
 # speaker = M
 # text_orig = Na tûbi te pe a pia beteramo oicabo?
 # treebank_id = araujo-0067
+# text_por = Ele não tem pai, sendo verdadeiro homem?
 # text_eng = Doens't he have a father being real god?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Natuβitepe	uβ	NOUN	n	Int=Yes|Polarity=Neg|Rel=NCont	0	root	_	_
@@ -5880,7 +5948,9 @@
 # speaker = M
 # text_orig = Mbae rama rece pe, Tupâ ymeeng i acebe?
 # treebank_id = araujo-0072
+# text_por = Para que Deus os dá a nós?
 # text_eng = Why will God give it to us?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Maʔerama	maʔe	PRON	pron	PronType=Int|Tense=Fut	2	nmod	_	_
@@ -5910,7 +5980,9 @@
 # speaker = M
 # text_orig = Mbaè mbae çui pe aceraronû?
 # treebank_id = araujo-0075
+# text_por = De que eles nos guardam?
 # text_eng = From what do we protect us
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Maʔemaʔe	maʔe	PRON	pron	PronType=Int	2	nmod	_	_
@@ -5941,7 +6013,9 @@
 # speaker = M
 # text_orig = Mara eype acè caraîbebe O ar oana mong etabo?
 # treebank_id = araujo-0077
+# text_por = O que a gente diz ao falar com o anjo da guarda?
 # text_eng = What do we sa, when we talk to the guard angel?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marã	marã	PRON	pron	_	2	obj	_	_
@@ -5957,7 +6031,9 @@
 # speaker = D
 # text_orig = Caraibebe exe raroa, xe pea yepe Mbae aiba çui cori, Túpâ remimomotara rupi, xemoigabo, ey
 # treebank_id = araujo-0078
+# text_por = Anjo, meu guardião, afasta-me hoje das coisas más e faze-me viver segundo a vontade de Deus, é o que se diz.
 # text_eng = Oh guar angel, my protector, guard me from evil things today, making me according the will of God
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Karaiβeβe	karaiβeβe	NOUN	n	_	3	vocative	_	_
@@ -5979,7 +6055,9 @@
 # speaker = M
 # text_orig = Aba aba pè acerece Tûpa mong etaçaramo cecou?
 # treebank_id = araujo-0079
+# text_por = Quem são os que rezam a Deus por nós?
 # text_eng = Who are the ones who pray to god for us?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Aβaaβape	aβa	PRON	pron	Int=Yes|Number=Plur|PronType=Int	5	nsubj	_	_
@@ -17889,7 +17967,9 @@
 # speaker = D
 # text_orig = Tečô angaî paboçaramo Yande jara IESV Christo recoremme.
 # treebank_id = araujo-0082
+# text_por = Porque nosso senhor Jesus Cristo é quem arranca os pecados.
 # text_eng = For being our lord JC the one who pulls out /rips the sins.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1-3	Tekoaŋaipaβokaramo	_	_	_	_	_	_	_	_
@@ -17907,7 +17987,9 @@
 # speaker = M
 # text_orig = Marã oicobope tecò angai pâba ôc-i
 # treebank_id = araujo-0083
+# text_por = O que ele fez para arrancar os pecados?
 # text_eng = Acting how did he remove the bad habits?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marã	marã	ADV	adv	_	0	root	_	_
@@ -17934,7 +18016,9 @@
 # speaker = M
 # text_orig = Ceõ agoera recepe Tupa tùba nhirõ catûramo acêbe?
 # treebank_id = araujo-0084
+# text_por = Foi por sua morte que Deus Pai nos perdoou a todos?
 # text_eng = Was it through his death, that God the father rescued/forgave us all?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Seʔõawera	eʔõ	NOUN	n	Case=Ref|Rel=NCont|Tense=Past	0	root	_	_
@@ -17959,7 +18043,9 @@
 # speaker = M
 # text_orig = Oemim otariboepe erimbaê synheeng î ogupiarama çupè Onheran eima?
 # treebank_id = araujo-0085
+# text_por = Foi por sua própria vontade que ele se entregou, manso, aos que seriam seus inimigos?
 # text_eng = Was it by his own will that he surrendered to his future enemies being peaceful?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Oemimotarɨβo	emimotar	NOUN	n	Case=Loc|Reflex=Yes	0	root	_	_
@@ -17976,7 +18062,9 @@
 # speaker = D
 # text_orig = Oemimotariboè.
 # treebank_id = araujo-0086
+# text_por = Foi por sua própria vontade.
 # text_eng = It was in fact by his own will
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	O	o	PRON	pron	PronType=Prs|Reflex=Yes	2	nmod	_	_
@@ -17988,7 +18076,9 @@
 # speaker = M
 # text_orig = Oipotâcâtupe oeõ agoèra rece Ace mbaenduara?
 # treebank_id = araujo-0087
+# text_por = Ele quis mesmo que a gente se lembrasse da sua morte?
 # text_eng = Did he really want people to remember his death?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojpotakatupe	potar	VERB	vt	Int=Yes|Intens=Yes|Person[obj]=3|Person[subj]=3	0	root	_	_
@@ -18003,7 +18093,9 @@
 # speaker = D
 # text_orig = Oiporâcâtu: cecè omaenduaramo è ace Tûpa rauçubi O pia pe cecô abî potareima.
 # treebank_id = araujo-0088
+# text_por = Quis. É lembrando-se dela que a gente ama a Deus no coração, sem querer desobedecer à sua lei.
 # text_eng = He really wanted it! It is by loving god that one remembers it, not willing to disobey his law in ones heart.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojpotakatu	potar	VERB	v	Intens=Yes|Person[obj]=3|Person[subj]=3	0	root	_	_
@@ -18038,7 +18130,9 @@
 # speaker = D
 # text_orig = Ombaèu goèmiboe etâ pîri caruqueme, Sancto Sacramento meenga yanonde.
 # treebank_id = araujo-0089
+# text_por = Ele comeu à tarde com os seus muitos discípulos, antes de dar o Santíssimo Sacramento.
 # text_eng = He ate together with his many disciples, in the afternoon, before giving the holy sacrament
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Omaʔeʔu	maʔeʔu	VERB	v	_	0	root	_	_
@@ -21015,7 +21109,9 @@
 # speaker = M
 # text_orig = Qyaoboc cera ibiâ catûpenhe ymoigabo ynupã nupã yanonde?
 # treebank_id = araujo-0094
+# text_por = Tiraram-lhe a roupa antes de açoitá-lo muitas vezes?
 # text_eng = Did they then undress him before continuously hitting him?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojaoβok	aoβok	VERB	vt	Person[obj]=3|Person[subj]=3	0	root	_	_
@@ -21049,7 +21145,9 @@
 # speaker = M
 # text_orig = Cetà pe ynupâ nupâ çara?
 # treebank_id = araujo-0096
+# text_por = Os que o açoitavam eram muitos?
 # text_eng = His killers, were they many?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Setape	eta	NOUN	n	Int=Yes|Rel=NCont	0	root	_	_
@@ -21061,7 +21159,9 @@
 # speaker = D
 # text_orig = Cerà, cecè oyò puru puruabo Ocaneõ neõamo.
 # treebank_id = araujo-0097
+# text_por = Eram muitos e se revezavam à medida que se cansavam.
 # text_eng = They were many, taking turns among them as they got ired.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Seta	eta	NOUN	n	Rel=NCont	0	root	_	_
@@ -21075,7 +21175,9 @@
 # speaker = M
 # text_orig = Cetê yâ cattûpe ibiâ ymopereperebi, symoügui cirica?
 # treebank_id = araujo-0098
+# text_por = Feriram-no por todo o corpo, fazendo-o sangrar?
 # text_eng = Were they causing wound thorugh all his body?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Sete	ete	NOUN	n	Rel=NCont	4	nmod	_	_
@@ -21091,7 +21193,9 @@
 # speaker = D
 # text_orig = Ceteya catû.
 # treebank_id = araujo-0099
+# text_por = Por todo o corpo.
 # text_eng = Through all his body.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Sete	ete	NOUN	n	Rel=NCont	0	root	_	_
@@ -21103,7 +21207,9 @@
 # speaker = M
 # text_orig = Igbi rupibepe çugui ciriqui?
 # treebank_id = araujo-0100
+# text_por = O sangue dele correu até pelo chão?
 # text_eng = Even through the floor did his blood flow?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	ɨβɨ	ɨβɨ	NOUN	n	_	5	obl	_	_
@@ -21118,7 +21224,9 @@
 # speaker = D
 # text_orig = Igbirupibè.
 # treebank_id = araujo-0101
+# text_por = Até pelo chão.
 # text_eng = Through the floor indeed.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	ɨβɨ	ɨβɨ	NOUN	n	_	0	root	_	_
@@ -21131,7 +21239,9 @@
 # speaker = M
 # text_orig = Marampe ibià yandejara rerecou, Aynupâ nupâ rè?
 # treebank_id = araujo-0102
+# text_por = Como trataram nosso senhor depois de açoitá-lo?
 # text_eng = How was our lord treated after his flogging?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãpe	marã	ADV	adv	Int=Yes	4	advmod	_	_
@@ -21148,7 +21258,9 @@
 # speaker = D
 # text_orig = Ogoeraçò amo ocuçupe ceroiquiâbo, aêpe maraneri tecoarâ tâ reinhanga cece.
 # treebank_id = araujo-0103
+# text_por = Levaram-no para um palácio e ali reuniram muitos soldados fortes contra ele.
 # text_eng = They took him to a certain palace, gathering there strong soldiers because of him
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Oweraso	so	VERB	v	Person=3|Voice=SCau	0	root	_	_
@@ -21167,7 +21279,9 @@
 # speaker = M
 # text_orig = Marã cerecobopè?
 # treebank_id = araujo-0104
+# text_por = O que fizeram com ele?
 # text_eng = How was he treated?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marã	marã	ADV	adv	_	2	advmod	_	_
@@ -21179,7 +21293,9 @@
 # speaker = D
 # text_orig = Y yaobôca, amô aôpiranga Mondêpa cecê,
 # treebank_id = araujo-0105
+# text_por = Tiraram-lhe a roupa e o vestiram com um pano vermelho.
 # text_eng = Ripping his clothes, dressein him woth a red garment
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ijaoβoka	aoβok	VERB	vi	Incorp=Yes|Rel=NCont|VerbForm=Ger	0	root	_	_
@@ -21194,7 +21310,9 @@
 # speaker = M
 # text_orig = Mbaepe onong yácanga aribo?
 # treebank_id = araujo-0106
+# text_por = O que lhe puseram na cabeça?
 # text_eng = What did they place through his head ?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	maʔepe	maʔe	PRON	pron	Int=Yes	2	obl	_	_
@@ -21208,7 +21326,9 @@
 # speaker = D
 # text_orig = Iuati embo a pinha, yacang cutûcutûca çaçâpa.
 # treebank_id = araujo-0107
+# text_por = Uma coroa de espinhos, que lhe furava a cabeça e a atravessava.
 # text_eng = A ring of thorn sticks, looming over his head, going through it.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	juatĩ	juatĩ	NOUN	n	_	2	nmod	_	_
@@ -21224,7 +21344,9 @@
 # speaker = M
 # text_orig = çuguiciriccerâ çobârûpî, yatucupê rupibê?
 # treebank_id = araujo-0108
+# text_por = O sangue lhe corria pelo rosto e também pelas costas?
 # text_eng = Did he, by the way, have blood running down his face and also down his back?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Suwɨsɨrɨk	uwɨsɨrɨk	NOUN	n	Rel=NCont	0	root	_	_
@@ -21242,7 +21364,9 @@
 # speaker = D
 # text_orig = çugui ciric.
 # treebank_id = araujo-0109
+# text_por = Corria.
 # text_eng = H had blood running down!
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Suwɨsɨrɨk	uwɨsɨrɨk	NOUN	n	Rel=NCont	0	root	_	_
@@ -21251,7 +21375,9 @@
 # text = maʔepe ojmeʔeŋ iʔekatwape ?
 # text_orig = Mbaepe oimeeng y ecatuâpê?
 # treebank_id = araujo-0110
+# text_por = O que lhe deram na mão direita?
 # text_eng = What did they give to/in his right hand?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	maʔepe	maʔe	PRON	pron	Int=Yes	2	obj	_	_
@@ -21264,7 +21390,9 @@
 # speaker = D
 # text_orig = Tacoâra, oendi piã eij bo cobâquê o memonamo, ymoubixabixabau pa.
 # treebank_id = araujo-0111
+# text_por = Uma taquara, zombando dele de joelhos à sua frente e fingindo que ele era o chefe.
 # text_eng = A scpeter, mocking him on their knees in front of him , pretending he is the king/chief
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Takʷara	_	NOUN	n	Case=Ref	0	root	_	_
@@ -21281,7 +21409,9 @@
 # speaker = M
 # text_orig = Marãpe cerecou aè tacoâra meengirè.
 # treebank_id = araujo-0112
+# text_por = Como o trataram depois de lhe darem aquela taquara?
 # text_eng = How was he treated after given a scepter ?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãpe	marã	ADV	adv	Int=Yes	2	advmod	_	_
@@ -21298,7 +21428,9 @@
 # speaker = D
 # text_orig = Onhe numunumu çobarecè, ypetè petêca, yacanga recè ae tacoâra reropoâ.
 # treebank_id = araujo-0113
+# text_por = Cuspiram-lhe muitas vezes no rosto, esbofetearam-no e bateram-lhe na cabeça com aquela taquara.
 # text_eng = They spit on his face, hitting it, beating his head with that scepter.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojenomũnomũ	_	VERB	v	Person=3|Reflex=Yes	0	root	_	_
@@ -21337,7 +21469,9 @@
 # speaker = M
 # text_orig = Marâ eteimpe IESVS oenoceme?
 # treebank_id = araujo-0116
+# text_por = Como estava Jesus quando saíram com ele?
 # text_eng = How was Jesus when he exited with him?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãeteʔĩpe	Marã	ADV	adv	_	0	root	_	_
@@ -21350,7 +21484,9 @@
 # speaker = D
 # text_orig = Aô piranga, iù abè ogoerur oyoêce O poreauçube tê caturamo.
 # treebank_id = araujo-0117
+# text_por = Trazia sobre si a roupa vermelha e também os espinhos, em grande sofrimento.
 # text_eng = He brought red clothes, and thorns also on himself, he was suffering a great deal.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Aopiraŋa	aoβ	NOUN	n	Case=Ref	5	obj	_	_
@@ -21367,7 +21503,9 @@
 # speaker = M
 # text_orig = Marâ eypê Pilatos Iudeos çupe?
 # treebank_id = araujo-0118
+# text_por = O que Pilatos disse aos judeus?
 # text_eng = How (what) did Pilatos say to the jews?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marã	marã	ADV	adv	_	2	advmod	_	_
@@ -21382,7 +21520,9 @@
 # speaker = D
 # text_orig = Yco abà arur ique ocari pè cenocema tapeicuab cecò poera amô yxê cecâra yepe, yiûcaucari yanonde gui yàbo, ey.
 # treebank_id = araujo-0119
+# text_por = Trago aqui fora este homem para que saibais que em vão procurei nele alguma culpa antes de mandar matá-lo, disse ele.
 # text_eng = Saying I bring this man here, coming out with him, may you know that I have searched in vain for a previous act of his, before ordaining his death, he said it.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	iko	iko	DET	dem	_	2	nmod	_	_
@@ -21409,7 +21549,9 @@
 # speaker = M
 # text_orig = Marãpe Iudeos recou aereme?
 # treebank_id = araujo-0120
+# text_por = O que fizeram então os judeus?
 # text_eng = How did the jews act afterwards?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãpe	marã	ADV	adv	Int=Yes	3	advmod	_	_
@@ -21423,7 +21565,9 @@
 # speaker = D
 # text_orig = Opocê pocë pabenhe cecè, eymoyarucar ibirà youçaba recè, oyabo, ymondobonne ndereicoi Cesar nde rubixàba rauçuparamo, oyabo.
 # treebank_id = araujo-0121
+# text_por = Todos gritaram muitas vezes contra ele: manda pregá-lo na cruz! Se o soltas, não és amigo de César, teu imperador.
 # text_eng = They all yelled repeatedly saying: nail him against the cross, saying: by letting him go, you do not act as a friend of Cesar, your Emperor.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Oposẽposem	posem	VERB	v	Aspect=Iter|Person=3	0	root	_	_
@@ -21450,7 +21594,9 @@
 # speaker = M
 # text_orig = Oçapiape Pilatos ynheenga, aereme coité?
 # treebank_id = araujo-0122
+# text_por = Pilatos obedeceu enfim à palavra deles?
 # text_eng = Did Pilatos then finally obey their words?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Osapʲape	apʲar	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
@@ -21480,7 +21626,9 @@
 # speaker = M
 # text_orig = Marape Pilatos recou aêreme?
 # treebank_id = araujo-0124
+# text_por = O que Pilatos fez então?
 # text_eng = How did Pilatos act afterwards?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãpe	marã	ADV	adv	Int=Yes	3	advmod	_	_
@@ -21506,7 +21654,9 @@
 # speaker = M
 # text_orig = Marã oyâbope?
 # treebank_id = araujo-0126
+# text_por = Dizendo o quê?
 # text_eng = By saying what ?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marã	marã	ADV	adv	_	2	advmod	_	_
@@ -21518,7 +21668,7 @@
 # speaker = D
 # text_orig = Naxe remimotara rupi ruã aiucaûcane, oyabo; naxe recê ruâ yiuca çaba arine oyabo.
 # treebank_id = araujo-0127
-# text_eng = Não por minha vontade o farei matar» dizendo; «não sobre mim sua morte caira» dizendo.
+# text_por = Não por minha vontade o farei matar» dizendo; «não sobre mim sua morte caira» dizendo.
 # text_status = automatico
 # annotation = treebank
 1	Naʃeremimotara	emimotar	NOUN	n	Case=Ref|Nomzr=DevPass|Number=Sing|Person=1|Polarity=Neg|Rel=Cont	4	discourse	_	_
@@ -21539,7 +21689,9 @@
 # speaker = M
 # text_orig = Marape yandejâra rerecou ae roire?
 # treebank_id = araujo-0128
+# text_por = Como trataram nosso senhor depois disso?
 # text_eng = How did they treat our Lord afterwards?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãpe	marã	ADV	adv	Int=Yes	3	advmod	_	_
@@ -21554,7 +21706,9 @@
 # speaker = D
 # text_orig = Oimeeng ypepe catû, pereco pota çaboè perecò, yiucabo, oyâbo.
 # treebank_id = araujo-0129
+# text_por = Ele o entregou nas mãos deles, dizendo: ficai com ele, à vossa vontade, para matá-lo.
 # text_eng = He gave him right in their hands, saying you may have him by your will, you may have him to kill him.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojmeʔeŋ	meʔeŋ	VERB	vt	Person[obj]=3|Person[subj]=3	0	root	_	_
@@ -21573,7 +21727,9 @@
 # speaker = M
 # text_orig = Marampe Iudeos yande jàra rerecou Oyoupe Pilatos ymeeng-irè?
 # treebank_id = araujo-0130
+# text_por = O que os judeus fizeram com nosso senhor depois que Pilatos o entregou a eles?
 # text_eng = How did the Jews treat our lord after Pilatus delivered him to them?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãpe	marã	ADV	adv	Int=Yes	4	advmod	_	_
@@ -21590,7 +21746,9 @@
 # speaker = D
 # text_orig = Ocaripe cenocêmi Cruz nonga yatijbari
 # treebank_id = araujo-0131
+# text_por = Saíram com ele para fora, pondo-lhe uma cruz no ombro.
 # text_eng = They went to the patio placing a cross on his shoulder
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Okarɨpe	okar	NOUN	n	Case=All	2	obl	_	_
@@ -21605,7 +21763,9 @@
 # speaker = M
 # text_orig = Turuçucatûpe aê Cruz erimbaê
 # treebank_id = araujo-0132
+# text_por = Aquela cruz era muito grande?
 # text_eng = Was the cross then very big?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Turusukatupe	eburusu	NOUN	n	Intens=Yes|Rel=NCont	3	nmod	_	_
@@ -21619,7 +21779,9 @@
 # speaker = D
 # text_orig = Turuçu câtu, ndeireê ceroâroà ceraçòbo, y pociya çui.
 # treebank_id = araujo-0133
+# text_por = Era muito grande; por isso ele caía muitas vezes ao carregá-la, por causa do peso.
 # text_eng = It was very big, for this reason he kept on falling while carrying it, from its wheight
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Turusukatu	(eb)urusu	NOUN	n	Intens=Yes|Rel=NCont	0	root	_	_
@@ -21635,7 +21797,9 @@
 # speaker = M
 # text_orig = Nagoarücaripe Iudeos aè Cruz Abà çupe y pitibomo?
 # treebank_id = araujo-0134
+# text_por = Os judeus não fizeram um homem carregar aquela cruz para ajudá-lo?
 # text_eng = Didn't the Jews made a man take the cross, helping him?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Nowarukaripe	jar	VERB	v	_	0	root	_	_
@@ -21652,7 +21816,9 @@
 # speaker = D
 # text_orig = Ogoarucar Simao Circneo ceribaè çupè.
 # treebank_id = araujo-0135
+# text_por = Fizeram carregá-la um homem chamado Simão Cireneu.
 # text_eng = They made Simon Cirineu carry
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Owarukar	jar	VERB	v	_	0	root	_	_
@@ -21666,7 +21832,9 @@
 # speaker = M
 # text_orig = Y poreauçuberecobope emòna cecou?
 # treebank_id = araujo-0136
+# text_por = Fizeram isso por piedade dele?
 # text_eng = Did they act this way having mercy of him
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	iporeawsuβerekoβope	poreawsuβereko	NOUN	n	Case=Per|Rel=NCont	3	dep	_	_
@@ -21679,7 +21847,9 @@
 # speaker = D
 # text_orig = Aani, tobacem eçapià oyucà ôâme oyabo ê.
 # treebank_id = araujo-0137
+# text_por = Não, mas para que ele chegasse depressa ao lugar em que o matariam.
 # text_eng = No, instead, so that he could quickly arrive at the place of his killing, the said
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Aʔãni	aʔãni	INTJ	intj	_	3	discourse	_	_
@@ -21695,7 +21865,9 @@
 # speaker = M
 # text_orig = Ndoicoipe amo abâ çaqui pueri yporeauçube recô caramo?
 # treebank_id = araujo-0138
+# text_por = Não havia outros que o seguiam com piedade dele?
 # text_eng = Weren't there others having mercy of him?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Nojkojpe	ojko	VERB	v	Person=3	0	root	_	_
@@ -21710,7 +21882,9 @@
 # speaker = D
 # text_orig = Oçô cunhâ cemimboe etâ çapirômo.
 # treebank_id = araujo-0139
+# text_por = As mulheres, suas muitas discípulas, foram atrás dele, chorando.
 # text_eng = The women, his many disciples, went mourning him
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Oso	so	VERB	vi	Person=3	0	root	_	gloss_port=3-ir
@@ -21722,7 +21896,9 @@
 # text = Marã eʔipe janejara isupe ?
 # text_orig = M Marâ eype yandejàra, y xupè?
 # treebank_id = araujo-0140
+# text_por = O que nosso senhor lhes disse?
 # text_eng = What did our lord tell them?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marã	marã	PRON	pron	PronType=Int	2	obj	_	_
@@ -21736,7 +21912,9 @@
 # speaker = D
 # text_orig = Peteûme xera piromo, ey, peè aètè Peyeapirõ, ey; pemembirate peca piro, ey.
 # treebank_id = araujo-0141
+# text_por = Não choreis por mim, disse ele; chorai por vós mesmas, chorai por vossos filhos.
 # text_eng = Don't cry for me, he said, but you, cry fro yourselves, he said, cry for your children, he said
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Peteumẽ	peteumẽ	PART	prcl	Number=Sing|Person=2|Polarity=Neg	2	dep	_	_
@@ -21755,7 +21933,9 @@
 # speaker = M
 # text_orig = Marã oyabope aipoyeû?
 # treebank_id = araujo-0142
+# text_por = O que ele quis dizer com isso?
 # text_eng = What did he mean by saying this? (How saying, did he say this?)
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marã	marã	ADV	adv	_	2	advmod	_	_
@@ -21769,7 +21949,9 @@
 # speaker = D
 # text_orig = Oiucâ agoera repiramo amoa piaba tobajara maranari tecoára irã â coè tabuçu Ierusalem y aba pöra mobebaoama cuapanhe, aipo y eu.
 # treebank_id = araujo-0143
+# text_por = Disse isso porque sabia que, em paga da sua morte, homens inimigos, soldados, viriam destruir os moradores daquela cidade grande chamada Jerusalém.
 # text_eng = He said this futurely knowing of the smashing (to come) of some men, enemies, soldiers, inhabitants of this city called Jerusalem, as a way of paying for his death
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojukaawera	juka	NOUN	n	Case=Ref|Reflex=Yes|Tense=Past	2	nmod	_	_
@@ -21797,7 +21979,9 @@
 # speaker = M
 # text_orig = Oçobâci pe amo cunhã?
 # treebank_id = araujo-0144
+# text_por = Alguma mulher lhe limpou o rosto?
 # text_eng = Did any woman wash his face?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Osoβasɨpe	oβasɨ	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
@@ -21824,7 +22008,9 @@
 # speaker = M
 # text_orig = Mamope ibiâ yandejâra rerobacemi coîtê?
 # treebank_id = araujo-0146
+# text_por = Aonde chegaram, enfim, com nosso senhor?
 # text_eng = Where did they finally show up with our lord?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Mamõpe	mamõ	ADV	adv	Int=Yes	4	advmod	_	_
@@ -21839,7 +22025,9 @@
 # speaker = D
 # text_orig = Igbîtiripe Monte Caluario jàpè, aepe ymoià Cruz recè.
 # treebank_id = araujo-0147
+# text_por = Ao monte chamado Calvário, e ali o pregaram na cruz.
 # text_eng = To the mount called Calvary, there he was naild on the cross
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	ɨβɨtɨrɨpe	ɨβɨtɨr	NOUN	n	Case=All	0	root	_	_
@@ -21856,7 +22044,9 @@
 # speaker = M
 # text_orig = Oyaoboc ranhepe ibià?
 # treebank_id = araujo-0148
+# text_por = Tiraram-lhe a roupa antes?
 # text_eng = Were his clothes tore apart before ?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojaoβok	aoβok	VERB	v	Incorp=Yes|Person[obj]=3|Person[subj]=3	0	root	_	_
@@ -21869,7 +22059,9 @@
 # speaker = D
 # text_orig = Oyaobòc.
 # treebank_id = araujo-0149
+# text_por = Tiraram.
 # text_eng = They tore his clothes.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojaoβok	aoβok	VERB	v	Incorp=Yes|Person[obj]=3|Person[subj]=3	0	root	_	_
@@ -21879,7 +22071,9 @@
 # speaker = M
 # text_orig = Ojaratã cerã y aòba ynupã çagoera ymopère perebagoerà rece?
 # treebank_id = araujo-0150
+# text_por = A roupa estava muito grudada nas feridas dos açoites?
 # text_eng = Did his clothes stick hard to his whips, to his wounds ?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojaratã	jaratã	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
@@ -21895,7 +22089,9 @@
 # speaker = D
 # text_orig = Oiaratã, ndeiteê aêreme ludeos ciquî j atamo ypirâbê rerû, cugui mocirica y xui.
 # treebank_id = araujo-0151
+# text_por = Estava muito grudada; por isso os judeus a puxaram com força, arrancando-lhe também a pele e fazendo correr o sangue.
 # text_eng = It stick hard, that's why the jews then pulled it hard, ripping his skin, making him bleed
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojaratã	jaratã	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
@@ -21918,7 +22114,9 @@
 # speaker = M
 # text_orig = Yaôgoera pe, marâ cerecou?
 # treebank_id = araujo-0152
+# text_por = E o que fizeram com a roupa dele?
 # text_eng = What was done with his clothes
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	iaowerape	aoβ	NOUN	n	Case=Ref|Rel=NCont|Tense=Past	4	dep	_	_
@@ -21932,7 +22130,9 @@
 # speaker = D
 # text_orig = Yiucaçaráma oimoiaòc oyoupê.
 # treebank_id = araujo-0153
+# text_por = Os que iam matá-lo a repartiram entre si.
 # text_eng = Those who would kill him divided them among themselves.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	ijukasarama	_	NOUN	n	Case=Ref|Rel=NCont|Tense=Fut	2	nsubj	_	gloss_port=RELNCONT-matar-NOMZR-REF
@@ -21944,7 +22144,9 @@
 # speaker = M
 # text_orig = Ycatupenhepe cecou teijpe?
 # treebank_id = araujo-0154
+# text_por = Ele ficou nu diante da multidão?
 # text_eng = Was he, as a matter of fact, naked in public?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ikatupe	katupe	NOUN	n	Rel=NCont	3	nmod	_	_
@@ -21958,7 +22160,9 @@
 # speaker = D
 # text_orig = Yca tu penhe, yxî aè ipô opiâ oacanga obi pupè.
 # treebank_id = araujo-0155
+# text_por = Ficou nu; dizem que sua mãe o cobriu com o véu da cabeça.
 # text_eng = He was naked, his mother even covered him with her veil
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ikatupe	katupe	NOUN	n	Rel=NCont	7	dep	_	_
@@ -21976,7 +22180,9 @@
 # speaker = M
 # text_orig = Marâpe ibià cerecou aê rirê?
 # treebank_id = araujo-0156
+# text_por = O que fizeram com ele depois disso?
 # text_eng = How did they treat him after tzhat?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãpe	marã	ADV	adv	Int=Yes	3	advmod	_	_
@@ -21991,7 +22197,9 @@
 # speaker = D
 # text_orig = Oi piçò ibirâ yoaçaba aribo, ita pigoà pupè, y pocutûca, ymojâ.
 # treebank_id = araujo-0157
+# text_por = Estenderam-no sobre a cruz, furando-lhe as mãos com cravos e pregando-as.
 # text_eng = They laid him on along the cross, nailing his hands with nails, piercing them
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojpɨso	pɨso	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
@@ -22026,7 +22234,9 @@
 # text = Owata jepe
 # text_orig = D Oata yepè.
 # treebank_id = araujo-0159
+# text_por = Não alcançou.
 # text_eng = It certainly didn't reach!
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Owata	watar	VERB	v	Person=3	0	root	_	_
@@ -22037,7 +22247,9 @@
 # speaker = M
 # text_orig = Marape ibiâ cerecou, ymondica potà?
 # treebank_id = araujo-0160
+# text_por = O que fizeram com ele para fazê-lo alcançar?
 # text_eng = How did they treat him, wanting his arrival (at the place where he would be crucified)
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãpe	marã	ADV	adv	Int=Yes	3	advmod	_	_
@@ -22052,7 +22264,9 @@
 # speaker = D
 # text_orig = Opaçama pupè yapitiu cequi cequij etebo ycanga yepotâcaba peabo oyò çul.
 # treebank_id = araujo-0161
+# text_por = Ataram-no com uma corda e puxaram muitas vezes, separando-lhe as juntas dos ossos.
 # text_eng = They tied him with whole rope, pulling over and over, breaking the joints of his bones
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Opa	opa	PART	prcl	_	2	nmod	_	_
@@ -22072,7 +22286,9 @@
 # speaker = M
 # text_orig = Aer ameimpe ibià y pî rerecou yta pigoapupè ymoiano?
 # treebank_id = araujo-0162
+# text_por = Fizeram o mesmo com os pés, pregando-os também com cravos?
 # text_eng = Similar to this, they did with his feet, also nailing them with nails?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	aʔe	aʔe	DET	dem	_	2	nmod	_	_
@@ -22091,7 +22307,9 @@
 # speaker = D
 # text_orig = Aerameim.
 # treebank_id = araujo-0163
+# text_por = O mesmo.
 # text_eng = Similar to this!
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	aʔe	aʔe	DET	dem	_	2	nsubj	_	_
@@ -22102,7 +22320,9 @@
 # speaker = M
 # text_orig = Ae ibê peibià Cruz moami y aticàbo?
 # treebank_id = araujo-0164
+# text_por = Logo levantaram a cruz e a fincaram no chão?
 # text_eng = Did they manage soon to lift the cross, putin it down?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Aʔejβepe	aʔejβe	ADV	adv	_	4	advmod	_	_
@@ -22117,7 +22337,9 @@
 # speaker = D
 # text_orig = Aeibè.
 # treebank_id = araujo-0165
+# text_por = Logo.
 # text_eng = They did!
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	aʔejβe	aʔejβe	ADV	adv	_	0	root	_	_
@@ -22128,7 +22350,9 @@
 # speaker = M
 # text_orig = Abâ abâpe oimoam irunamo amo aè Cruz recè?
 # treebank_id = araujo-0166
+# text_por = Quem levantaram com ele em outras cruzes?
 # text_eng = Who did they lift with him in other crosses?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Aβaaβape	aβa	PRON	pron	Number=Plur|PronType=Int	2	obj	_	_
@@ -22145,7 +22369,9 @@
 # speaker = D
 # text_orig = Mocôi monda y ecátuàba coti amo, aè amo y açu cotî
 # treebank_id = araujo-0167
+# text_por = Dois ladrões, um à sua direita e outro à sua esquerda.
 # text_eng = Two thives, on on his right, the other on his left side
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Mokõj	mokõj	NUM	num	NumType=Card	2	nummod	_	_
@@ -22164,7 +22390,9 @@
 # speaker = M
 # text_orig = Marã eype yande jara oiucâçara ri Oguba mong-etabo?
 # treebank_id = araujo-0168
+# text_por = O que nosso senhor disse ao pai sobre os que o matavam?
 # text_eng = What did our lord say seus about his killers talking to his father?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marã	marã	ADV	adv	Int=Yes	2	advmod	_	_
@@ -22181,7 +22409,9 @@
 # speaker = D
 # text_orig = Nde nhiron y xu pè xerubigoè, ey ot ecocuabeimamonhe emonã xere recou, ey
 # treebank_id = araujo-0169
+# text_por = Perdoa-lhes, meu pai, disse ele; é por ignorância que me tratam assim.
 # text_eng = Forgive them, oh my father! As ignorants, they treat me this way.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	nejɨrõ	jɨrõ	NOUN	n	Number=Sing|Person=2	0	root	_	_
@@ -22200,7 +22430,9 @@
 # speaker = M
 # text_orig = Oitic-pe ibià erimbaè nheenga cecè
 # treebank_id = araujo-0170
+# text_por = Lançaram palavras contra ele?
 # text_eng = Have words been trhown at him?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojtɨkɨpe	tɨk	VERB	v	Int=Yes|Person=3|Rel=NCont	0	root	_	_
@@ -22215,7 +22447,9 @@
 # speaker = D
 # text_orig = Oitic, ludeos età, Cruz robâbo Pérupi ogoatabaè abè.
 # treebank_id = araujo-0171
+# text_por = Lançaram-nas os muitos judeus que estavam diante da cruz e também os que andavam pelo caminho.
 # text_eng = The threw them, the many jews by the cross, that were walking on the way
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojtɨk	tɨk	VERB	vt	Person=3|Rel=NCont	0	root	_	_
@@ -22234,7 +22468,9 @@
 # speaker = M
 # text_orig = Abâ abèpeno?
 # treebank_id = araujo-0172
+# text_por = E quem mais?
 # text_eng = Who else?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Aβa	aβa	PRON	pron	PronType=Int	0	root	_	_
@@ -22246,7 +22482,9 @@
 # speaker = D
 # text_orig = Aipò y piri y moiaripi roera abè
 # treebank_id = araujo-0173
+# text_por = Também os que foram crucificados ao lado dele.
 # text_eng = Those who were crucified next to him as well
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ajpo	ajpo	DET	dem	_	3	det	_	_
@@ -22259,7 +22497,9 @@
 # speaker = M
 # text_orig = Doimoacijpe amo onheengaibagoêra, y yaore?
 # treebank_id = araujo-0174
+# text_por = Nenhum deles se arrependeu de suas más palavras depois de insultá-lo?
 # text_eng = Didn't anyone regret his/her evil words after insulting him?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Nojmoasɨipe	asɨ	VERB	v	Int=Yes|Person=3|Polarity=Neg|Rel=NCont|Voice=Cau	0	root	_	_
@@ -22275,7 +22515,9 @@
 # speaker = D
 # text_orig = Oimoacî, ye catuâba coti oicob aè ndeiteè oâpixâra cacâpa cepîca
 # treebank_id = araujo-0175
+# text_por = Arrependeu-se o que estava à sua direita; por isso repreendeu o companheiro e defendeu nosso senhor.
 # text_eng = He regret it, the one who as on his right side, for this reason he censured his companion defending him
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojmoasɨ	asɨ	VERB	v	Person=3|Rel=NCont|Voice=Cau	0	root	_	_
@@ -22294,7 +22536,9 @@
 # speaker = M
 # text_orig = Aèpe yandejâra çupê marâ ey?
 # treebank_id = araujo-0176
+# text_por = E o que este disse a nosso senhor?
 # text_eng = This one, what did he tell our lord?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	aʔepe	aʔe	DET	dem	Int=Yes	5	nsubj	_	_
@@ -22309,7 +22553,9 @@
 # speaker = D
 # text_orig = Nde maenduar xerecè nde rorîpape nde recô roirè, ey?
 # treebank_id = araujo-0177
+# text_por = Lembra-te de mim quando estiveres no lugar da tua alegria, disse ele.
 # text_eng = He said remember me after you are in the place of your happiness.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	nemaʔenwar	maʔenwar	NOUN	n	Number=Sing|Person=2	6	ccomp	_	_
@@ -22338,7 +22584,9 @@
 # speaker = D
 # text_orig = Cori ereicò xeroripape xepirine, ey.
 # treebank_id = araujo-0178
+# text_por = Hoje estarás comigo no lugar da minha alegria, disse ele.
 # text_eng = He said, you will be in the place of my happiness today.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Kori	kori	ADV	adv	AdvType=Temp	2	advmod	_	_
@@ -22352,7 +22600,9 @@
 # speaker = M
 # text_orig = Abà abepe oã Cruzipipe aereme?
 # treebank_id = araujo-0179
+# text_por = Quem mais estava então de pé junto da cruz?
 # text_eng = Who else was standing near the cross afther that
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Aβa	aβa	PRON	pron	PronType=Int	3	nsubj	_	_
@@ -22368,7 +22618,9 @@
 # speaker = D
 # text_orig = Y xî S. Ioao abè cunha angaturametà abe.
 # treebank_id = araujo-0180
+# text_por = Sua mãe, São João e também muitas boas mulheres.
 # text_eng = His mother, saint John, and may good women
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	isɨ	sɨ	NOUN	n	Number[psor]=Sing|Person[psor]=1|Rel=NCont	0	root	_	_
@@ -22384,7 +22636,9 @@
 # speaker = M
 # text_orig = Maraeppe lesus oci çupè oeon yanonde?
 # treebank_id = araujo-0181
+# text_por = O que Jesus disse à sua mãe antes de morrer?
 # text_eng = What did he say to his mother before his death?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marã	marã	ADV	adv	Int=Yes	2	advmod	_	_
@@ -22401,7 +22655,9 @@
 # speaker = D
 # text_orig = Eboquè nde membira cunhagoè, ey S. loao meenga ymembiramo.
 # treebank_id = araujo-0182
+# text_por = Eis aí teu filho, mulher, disse ele, dando-lhe São João por filho.
 # text_eng = He said: oh woman, that is your son, considering S. John as her son
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Eβokʷe	Eβokʷe	DET	dem	_	2	det	_	_
@@ -22420,7 +22676,9 @@
 # speaker = M
 # text_orig = Aepe S. Ioao ęupe mara ey?
 # treebank_id = araujo-0183
+# text_por = E a São João, o que disse?
 # text_eng = And what did he say to S. John?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	aʔepe	aʔe	PART	prcl	Int=Yes	5	discourse	_	_
@@ -22435,7 +22693,9 @@
 # speaker = D
 # text_orig = Eboque nde ci, ey, y xiramo oci meenga.
 # treebank_id = araujo-0184
+# text_por = Eis aí tua mãe, disse ele, dando-lhe a própria mãe por mãe.
 # text_eng = there's your morther, he said, considering his own mother his
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Eβokʷe	Eβokʷe	ADV	adv	_	3	advcl	_	_
@@ -22451,7 +22711,9 @@
 # speaker = M
 # text_orig = Oimongetabêpe Pay IESVS oguba?
 # treebank_id = araujo-0185
+# text_por = O senhor Jesus falou também com o pai?
 # text_eng = Did Jesus speake to his fahter?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojmoŋeta	moŋeta	VERB	v	Person[obj]=3|Person[subj]=3|Rel=NCont	0	root	_	_
@@ -22466,7 +22728,9 @@
 # speaker = D
 # text_orig = Oimong-erabe, oçapucaya oçacêgaturamo, maranamo piã xepeâ yepê xerubigoe, oyabo.
 # treebank_id = araujo-0186
+# text_por = Falou também, gritando alto: por que me abandonaste, meu pai?
 # text_eng = He did it also, yellling lourd
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojmoŋeta	moŋeta	VERB	v	Person[obj]=3|Person[subj]=3|Rel=NCont	0	root	_	_
@@ -22490,7 +22754,9 @@
 # speaker = M
 # text_orig = Marâ eype aèriré:
 # treebank_id = araujo-0187
+# text_por = O que ele disse depois disso?
 # text_eng = What did he say after that?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marã	marã	ADV	pron	Int=Yes	2	advmod	_	_
@@ -22504,7 +22770,9 @@
 # speaker = D
 # text_orig = Ogugui embabagoéra çui ou ceyamo, xeucei â, ey.
 # treebank_id = araujo-0188
+# text_por = Tenho sede, disse ele, sedento por ter perdido todo o sangue.
 # text_eng = He said, I am thirsty, (being) thirsty due to the exhausting of his blood
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Oguwɨ	uwɨ	NOUN	n	Reflex=Yes	2	nmod	_	_
@@ -22522,7 +22790,9 @@
 # speaker = M
 # text_orig = Oimoucûpeibiâ?
 # treebank_id = araujo-0189
+# text_por = Deram-lhe de beber?
 # text_eng = Did someone made him drink
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojmoʔɨʔupe	ʔu	VERB	vt	Incorp=Yes|Int=Yes|Person[obj]=3|Person[subj]=3|Voice=Cau	0	root	_	_
@@ -22544,7 +22814,9 @@
 # speaker = M
 # text_orig = Mbaê pupepe?
 # treebank_id = araujo-0191
+# text_por = Com quê?
 # text_eng = With what?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	maʔe	maʔe	NOUN	n	_	0	root	_	_
@@ -22556,7 +22828,9 @@
 # speaker = D
 # text_orig = Mbaepiâ vpiara caoiiay aci recê ymonani, y pupê ceîma.
 # treebank_id = araujo-0192
+# text_por = Com uma bebida amarga misturada com vinho azedo.
 # text_eng = Giving him something bitter to drink, mixed with vinegar.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	maʔepɨʔauwpʲara	maʔepɨʔauwpʲara	NOUN	n	_	6	obj	_	_
@@ -22571,7 +22845,9 @@
 # speaker = M
 # text_orig = Marã eypê çaang-irê?
 # treebank_id = araujo-0193
+# text_por = O que ele disse depois de prová-la?
 # text_eng = What did he say after tasting it?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marã	marã	PRON	pron	PronType=Int	2	nsubj	_	_
@@ -22586,7 +22862,9 @@
 # speaker = D
 # text_orig = Aug-eã coite, ey
 # treebank_id = araujo-0194
+# text_por = Enfim, está acabado, disse ele.
 # text_eng = He said it's enough, finally
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Awje	awje	INTJ	intj	_	4	obj	_	_
@@ -22599,7 +22877,9 @@
 # speaker = M
 # text_orig = Marã eype ogûba çupê oye quîj yanonde?
 # treebank_id = araujo-0195
+# text_por = O que ele disse ao pai antes de expirar?
 # text_eng = What did he say to his father before expiring
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marã	marã	PRON	pron	PronType=Int	2	nsubj	_	_
@@ -22616,7 +22896,9 @@
 # speaker = D
 # text_orig = Nde pope catû xe anga aimeeng xerubigoê, ey
 # treebank_id = araujo-0196
+# text_por = Em tuas mãos entrego a minha alma, meu pai, disse ele.
 # text_eng = I give my soul to your hands, oh father, he said
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Nepopekatu	po	NOUN	n	Case=Loc|Intens=Yes|Number=Sing|Person=2	3	obl	_	_
@@ -22632,7 +22914,9 @@
 # speaker = M
 # text_orig = Marâpe cecou aerirê?
 # treebank_id = araujo-0197
+# text_por = O que ele fez depois disso?
 # text_eng = How did he act after that?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãpe	marãpe	ADV	adv	Int=Yes	2	advmod	_	_
@@ -22647,7 +22931,9 @@
 # speaker = D
 # text_orig = Oye aîbic ogoacè acemamo, Omanò gatuâbo coite
 # treebank_id = araujo-0198
+# text_por = Baixou a cabeça, gritando muito, e enfim morreu.
 # text_eng = He lowered his head yelling loud, finally dying
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojeaɨβɨk	jeaɨβɨk	VERB	vt	Intens=Yes|Person=3|Reflex=Yes|VerbForm=Ger|Voice=Mid	0	root	_	_
@@ -22673,7 +22959,9 @@
 # speaker = D
 # text_orig = M Coaraci onhemopotu igbi obûôbur orumu tumunga itâ oyecâgecá oyo pitêribo.
 # treebank_id = araujo-0199
+# text_por = O sol escureceu, a terra se agitou e tremeu, e as pedras se racharam ao meio.
 # text_eng = The sun darkened, the earth bubbled up, shooking, the stones were splitting in half.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Kwarasɨ	kʷarasɨ	NOUN	n	_	2	obl	_	_
@@ -22693,7 +22981,9 @@
 # speaker = M
 # text_orig = Marâ eype cupiâroera oçobo ceõboera reya?
 # treebank_id = araujo-0200
+# text_por = O que disseram seus inimigos ao ir embora, deixando o corpo?
 # text_eng = What did his enemies say going to dispose his corpse.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marã	marã	ADV	adv	Int=Yes	2	advmod	_	_
@@ -22709,7 +22999,9 @@
 # speaker = D
 # text_orig = Tupa rai retê anheicô abà, ey amô amô opotiârecê opoà opoâ oangaipagoera moaciabo.
 # treebank_id = araujo-0201
+# text_por = Este homem é mesmo o filho de Deus, disseram eles, e outros batiam no peito, arrependidos de seus pecados.
 # text_eng = They said: this man is really the son of god, others beating their chests, regreting their evil acting.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Tupã	Tupã	PROPN	propn	_	2	nmod	_	_
@@ -22732,7 +23024,9 @@
 # speaker = M
 # text_orig = Abâpe opità aèpe?
 # treebank_id = araujo-0202
+# text_por = Quem ficou ali?
 # text_eng = Who remained there?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Aβape	aβa	NOUN	n	Int=Yes	2	obl	_	_
@@ -22745,7 +23039,7 @@
 # speaker = D
 # text_orig = Yxi yrûetá abê oyaceô erecobo õina.
 # treebank_id = araujo-0203
-# text_eng = Sua mãe, muitos companheiros seus tambem pranteando estando.
+# text_por = Sua mãe, muitos companheiros seus tambem pranteando estando.
 # text_status = automatico
 # annotation = treebank
 1	isɨ	sɨ	NOUN	n	Number[psor]=Sing|Person[psor]=1|Rel=NCont	5	nsubj	_	_
@@ -22760,7 +23054,9 @@
 # speaker = M
 # text_orig = Oçobêpeamoaba aêpeno?
 # treebank_id = araujo-0204
+# text_por = Quem mais foi até lá?
 # text_eng = Who else went there ?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Oso	so	VERB	vi	Person=3	0	root	_	_
@@ -22775,7 +23071,9 @@
 # speaker = D
 # text_orig = Ocôbè amô marânari tecoâra aè moconi mondà retimâmopena, ceroijpa.
 # treebank_id = araujo-0205
+# text_por = Foram também alguns soldados para quebrar as pernas dos dois ladrões e descê-los da cruz.
 # text_eng = Some soldiers went again to break the legs of the two soldiers, and bring them dowm.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Oso	so	VERB	vi	Person=3	0	root	_	_
@@ -22797,7 +23095,9 @@
 # speaker = M
 # text_orig = Aêpe yande jara reõboera marã cerecour
 # treebank_id = araujo-0206
+# text_por = E o que fizeram com o corpo de nosso senhor?
 # text_eng = And how did they treat the corpse of our lodr?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	aʔepe	aʔe	PART	prcl	Int=Yes	5	discourse	_	_
@@ -22837,7 +23137,9 @@
 # speaker = M
 # text_orig = Aepe aê maranari tecoâra çôre marã?
 # treebank_id = araujo-0208
+# text_por = E depois que os soldados foram embora, o que houve?
 # text_eng = After the soldiers went there, how was it?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	aʔepe	aʔe	PART	prcl	Int=Yes	6	discourse	_	_
@@ -22856,7 +23158,9 @@
 # speaker = D
 # text_orig = Amò mocoi yande jara boyà Ioseph, Nicodemos ceribae, oçò aepe;
 # treebank_id = araujo-0209
+# text_por = Foram até lá outros dois discípulos de nosso senhor, chamados José e Nicodemos.
 # text_eng = Other two disciples of our lord, named Joseph and Nicodemos went there.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Amõ	amõ	PRON	pron	PronType=Ind	4	nmod	_	_
@@ -22877,7 +23181,9 @@
 # speaker = M
 # text_orig = Mbaè recepè y xou?
 # treebank_id = araujo-0210
+# text_por = Para que eles foram?
 # text_eng = Becasue of what did they go (there)?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	maʔe	maʔe	NOUN	n	_	3	obl	_	_
@@ -22890,7 +23196,9 @@
 # speaker = D
 # text_orig = Ceõboera reroijpa, itîma motà.
 # treebank_id = araujo-0211
+# text_por = Para descer o corpo e sepultá-lo.
 # text_eng = In order to bring down his corpse, to burry him.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Seʔõmwera	eʔõ	NOUN	n	Case=Ref|Tense=Past	2	obj	_	_
@@ -22904,7 +23212,9 @@
 # speaker = M
 # text_orig = Marampe cerecou itîmi yanondê?
 # treebank_id = araujo-0212
+# text_por = O que fizeram com ele antes de sepultá-lo?
 # text_eng = What did they do with him before burying?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãpe	marãpe	ADV	adv	Int=Yes	2	advmod	_	_
@@ -22918,7 +23228,9 @@
 # speaker = D
 # text_orig = Aotinga pupê ynhubàni. itá caramemoâ abâ timagoereima pupè ymondèpa.
 # treebank_id = araujo-0213
+# text_por = Envolveram-no num pano branco e o puseram num túmulo de pedra em que ninguém fora sepultado.
 # text_eng = They covered him with a white cloth, putting him in a stone box box with no person buried (in it).
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Aotiŋa	Aotiŋ	NOUN	n	Case=Ref	3	obl	_	_
@@ -22936,7 +23248,9 @@
 # speaker = M
 # text_orig = Abà abêpe y piri ytimbaramo?
 # treebank_id = araujo-0214
+# text_por = Quem mais estava ali junto para sepultá-lo?
 # text_eng = Who else was near as his buriers?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Aβa	aβa	NOUN	n	_	3	nsubj	_	_
@@ -22950,7 +23264,9 @@
 # speaker = D
 # text_orig = Yxi, iru et à abê.
 # treebank_id = araujo-0215
+# text_por = Sua mãe e suas companheiras.
 # text_eng = His mother and his companions.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	isɨ	sɨ	NOUN	n	Number[psor]=Sing|Person[psor]=1|Rel=NCont	0	root	_	_
@@ -22963,7 +23279,9 @@
 # speaker = M
 # text_orig = Marâpe cecou y pupè ymondebirê y xui oçóbo?
 # treebank_id = araujo-0216
+# text_por = O que fizeram ao ir embora, depois de colocá-lo ali?
 # text_eng = What did they do going from there after puttin him in it?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Marãpe	marãpe	ADV	adv	Int=Yes	2	advmod	_	_
@@ -22980,7 +23298,9 @@
 # speaker = D
 # text_orig = Oçoquendab aêcaramemoã itá goaçupepè.
 # treebank_id = araujo-0217
+# text_por = Fecharam aquele túmulo com uma pedra grande.
 # text_eng = They closed the box with a big stone.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Osokenaβ	okenaβ	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
@@ -22994,7 +23314,9 @@
 # speaker = M
 # text_orig = Oyaceô erecô abè cerã ogoeraçò ogocupe?
 # treebank_id = araujo-0218
+# text_por = Foram para casa ainda em pranto?
 # text_eng = Did they take home their mourning as well?
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojaseʔõereko	jaseʔõereko	NOUN	n	Person=3	4	obl	_	_
@@ -23009,7 +23331,9 @@
 # speaker = D
 # text_orig = Dyaceô erecôabê, Pay IESVS recobe yebiragoáma rece onhemoęa coy abo bête.
 # treebank_id = araujo-0219
+# text_por = Ainda em pranto, mas preparando-se para a ressurreição do senhor Jesus.
 # text_eng = Their mourning also, but preparing for the return to life of the lord Jesus.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Ojaseʔõereko	jaseʔõereko	NOUN	n	Person=3	0	root	_	_
@@ -34630,7 +34954,9 @@
 # text = Sorɨβete rako aβa tegwama porarasara moroposanoŋara mosaŋa tekoβe jara rerekoara supe ogwasema
 # text_orig = Coribetê racô abá tegoáma poraraçara moro pôçanongara moçanga tecôbê jàra rerecoâra Çupê ogoácema:
 # treebank_id = araujo-0092
+# text_por = Muito se alegra o homem que padece de uma ferida mortal ao encontrar quem o cure, portador de um remédio que dá a vida.
 # text_eng = The man, which faces a mortal wound, greatly rejoyces when he encounters a healer, carrier of a medicine master of life.
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	Sorɨβete	orɨβ	VERB	v	_	0	root	_	_
@@ -34650,7 +34976,9 @@
 # text = aʔe ipo maʔe repɨramo ojmoariβeukar ʃeswi , ʃemomwerapane rea , ojaβo
 # text_orig = aei pô mbaé repiramo oimoaribé ucar Xeçui, xe mõboéra pane réá, oyábo.
 # treebank_id = araujo-0093
+# text_por = Este, certamente, com a paga de alguma coisa me aliviará e me curará, diz ele.
 # text_eng = certainly, he will releieve (from me) me as a reward of something, healing me, saying
+# text_por_status = automatico
 # text_status = automatico
 # annotation = treebank
 1	aʔe	aʔe	PART	prcl	_	2	discourse	_	_

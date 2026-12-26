@@ -2745,7 +2745,7 @@
 # sent_id = 198686
 # text = Aβa serã ʃejaβe ?
 # text_eng = Who, then, is like me? (Teatro 32 p 8)
-# text_por = Quem sera que e como eu?
+# text_por = 
 1	Aβa	Aβa	NOUN	n	_	0	root	_	_
 2	serã	serã	ADV	adv	_	1	discourse	_	_
 3	ʃejaβe	jaβe	NOUN	n	Number=Sing|Person=1	1	obl	_	_
@@ -2754,7 +2754,7 @@
 # sent_id = 7539746
 # text = ise seroβiarɨpɨra , ʃeajaŋusumisɨra , Waisara serɨβaʔe , kwepe imoerapwanɨmɨra
 # text_eng = I, who must be believed, big cooked devil, whose name is Guaixara, made famous everywhere. (Teatro 33-36, p 6)
-# text_por = Eu, aquele em que se deve acreditar, eu, o diabão assado, o que tem nome Guaixara, o que e afamado por ai.
+# text_por = 
 1	ise	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	_
 2	seroβiarɨpɨra	eroβjar	NOUN	n	Nomzr=Pas|Rel=NCont	1	appos	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
@@ -2769,14 +2769,14 @@
 # sent_id = 6836489
 # text = ʃereko iporaŋete
 # text_eng = My law is very nice. (Teatro 37, p 8)
-# text_por = Minha lei e muito bela
+# text_por = 
 1	ʃereko	eko	NOUN	n	Number=Sing|Person=1|Rel=Cont	2	nsubj	_	_
 2	iporaŋete	poraŋ	NOUN	n	Intens=Yes|Rel=NCont	0	root	_	_
 
 # sent_id = 68366489
 # text = naipotari aβa sejtɨka
 # text_eng = I dont't want the men to throw it away. (Teatro 37, p 8)
-# text_por = não quero que os homens a lancem fora.
+# text_por = 
 1	naipotari	potar	VERB	v	Number=Sing|Person[obj]=3|Person[subj]=1|Polarity=Neg	0	root	_	_
 2	aβa	aβa	NOUN	n	_	3	nmod	_	_
 3	sejtɨka	ejtɨk	VERB	v	Rel=NCont|VerbForm=Ger	1	obl	_	_
@@ -2784,7 +2784,7 @@
 # sent_id = 683639
 # text = naipotari aβa imomɨka .
 # text_eng = I dont't want the men to throw it away. (Teatro 37, p 8)
-# text_por = não quero que os homens a façam cessar.
+# text_por = 
 1	naipotari	potar	VERB	vt	Number=Sing|Person[obj]=3|Person[subj]=1|Polarity=Neg	0	root	_	_
 2	aβa	aβa	NOUN	n	_	3	nmod	_	_
 3	imomɨka	momɨka	VERB	v	Rel=NCont|VerbForm=Ger	1	obl	_	_
@@ -2829,7 +2829,7 @@
 # sent_id = 1090785346
 # text = Serapuan ko mosakara , ikawĩwasuβaʔe .
 # text_eng = These important men are famous, they are real drunkard (Teatro, 47, p. 8)
-# text_por = São famosos esses moçacaras, que são uns beberrões.
+# text_por = 
 1	Serapuan	apwan	VERB	v	_	0	root	_	_
 2	ko	ko	DET	dem	_	3	nmod	_	_
 3	mosakara	mosakar	NOUN	n	Case=Ref	1	nsubj	_	_
@@ -2840,7 +2840,7 @@
 # sent_id = 8284547276
 # text = Moraseja e ikatu , jewaka , jemopɨraŋa , samoŋɨ , jetɨmãwaŋa , jemouna , petɨmu , karaimojaŋa
 # text_eng = (Teatro, 52, p. 8)
-# text_por =  dança e que e boa, enfeitar-se, pintar-se de vermelho, untar as penas, tingir-se as pernas com urucu , pintar-se de preto, fumar, ficar fazendo feitiços
+# text_por = 
 1	Moraseja	morasej	NOUN	n	Case=Ref	3	nsubj	_	_
 2	e	e	PART	prcl	_	3	parataxis	_	_
 3	ikatu	katu	NOUN	n	Rel=NCont	0	root	_	_
@@ -2862,7 +2862,7 @@
 # sent_id = 63723984
 # text = Jemoɨrõ , morapiti , joʔu , tapuja rara , awasa , moropotara , majana , sɨwarajɨ , najpotari aβa sejara
 # text_eng =
-# text_por = Enraivecer-se , trucidar gente , comer um ao outro , prender tapuias , a mancebia , o desejo sensual , a alcovitice , a prostituição - não quero que ninguem os deixe .
+# text_por = 
 1	Jemoɨrõ	moɨrõ	NOUN	n	Reflex=Yes	20	nmod	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	morapiti	apiti	NOUN	n	_	1	conj	_	_
@@ -2887,7 +2887,7 @@
 # sent_id = 183839877
 # text = Aŋari , ajosuβ aβa kotɨ , taʃereroβjar wiʔiaβo . 0u tejẽ ʃepeʔaβo aβare ʔiaβa , kori , Tupã reko momewaβo .
 # text_eng =  (Teatro, 62, p. 10)
-# text_por = Por causa disso, visito os aposentos dos indios, dizendo: - "que acreditem em mim". Vêm em vão para me afastar os ditos "padres", hoje, proclamando a lei de Deus.
+# text_por = 
 1	Aŋari	aŋari	ADV	adv	_	3	advmod	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	ajosuβ	suβ	VERB	v	Person[obj]=3|Person[subj]=1	0	root	_	_
@@ -2913,7 +2913,7 @@
 # sent_id = 23847652
 # text = Ojkoβe ʃepɨtɨβõanamete , ʃepɨri marãtekoara , ʃeirunamo okajβaʔe , tuβisakatu Aimire , apɨaβa moaŋaipapara .
 # text_eng = (Teatro, 68, p 10)
-# text_por = O grande chefe Aimbere vive, o que sera meu verdadeiro auxiliar, o que trabalha junto de mim, o que arde comigo, o pervertedor dos indios
+# text_por = 
 1	Ojkoβe	ikoβe	VERB	vi	Number=Sing|Person=3	0	root	_	_
 2	ʃepɨtɨβõanamete	pɨtɨβõ	NOUN	n	Intens=Yes|Nomzr=Ag|Number=Sing|Person=1|Tense=Fut	1	nsubj	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
@@ -2933,7 +2933,7 @@
 # sent_id = 9184746
 # text = Ju , Ajaŋap iko ri !
 # text_eng = Oh, is this perhaps the devil? (Teatro, 74, p. 10)
-# text_por = o, sera que isto e o diabo?
+# text_por = 
 1	Ju	ju	INTJ	intj	_	3	discourse	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	Ajaŋap	Ajaŋa	NOUN	n	Int=Yes	0	root	_	_
@@ -2944,7 +2944,7 @@
 # sent_id = 19837637
 # text = ʃemenwera ipo reʔĩ , Pirakaʔẽamɨrĩ !
 # text_eng =         (Teatro, 74, p. 10)
-# text_por =    É meu marido, com certeza 
+# text_por = 
 1	ʃemenwera	men	NOUN	n	Case=Ref|Number=Sing|Person=1|Tense=Past	0	root	_	_
 2	ipo	ipo	ADV	adv	_	1	advmod	_	_
 3	reʔĩ	reʔĩ	PART	prcl	_	1	discourse	_	_
@@ -2957,7 +2957,7 @@
 # sent_id = 54823748
 # text = Aʔe ko isupe βiã
 # text_eng =         (Teatro, 74, p. 10)
-# text_por = eis que diria a ele
+# text_por = 
 1	Aʔe	ʔe	VERB	v	Number=Sing|Person=1	0	root	_	_
 2	ko	ko	PART	prcl	_	1	discourse	_	_
 3	isupe	supe	ADP	posp	Rel=NCont	1	iobj	_	_
@@ -2966,7 +2966,7 @@
 # sent_id = 4656456456
 # text = Nepoʃɨ wĩ ! Nereʔui ʃo kori ʃereminuʔune !
 # text_eng =         (Teatro, 79, p. 12)
-# text_por = Tu es mau! Não beberas hoje o que eu mastigo!
+# text_por = 
 1	Nepoʃɨ	poʃɨ	NOUN	n	Number=Sing|Person=2	0	root	_	_
 2	wĩ	wĩ	PART	prcl	_	1	discourse	_	_
 3	!	!	PUNCT	punct	_	1	punct	_	_
@@ -2979,7 +2979,7 @@
 # sent_id = 787878788
 # text = ʃe jõ aʔupakatune . Kweiseβe , nako airumõ . Tasone , wɨ ! Takaʔune !
 # text_eng =         (Teatro, 79, p. 12)
-# text_por = Eu somente beberei tudo. Eis que o ajunto ha dias. o, hei de ir! Vou beber cauim!
+# text_por = 
 1	ʃe	ʃe	PRON	pron	Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
 2	jõ	jõ	ADV	adv	_	3	advmod	_	_
 3	aʔupakatune	ʔu	VERB	v	Aspect=Compl|Intens=Yes|Number=Sing|Person=1|Tense=Fut	0	root	_	_
@@ -2999,7 +2999,7 @@
 # sent_id = 1849999
 # text = To ! Mamõpe ahẽ rekow ?
 # text_eng = Oh, where is he? (Teatro, 84, p. 12)
-# text_por = Eh, onde ele esta?
+# text_por = 
 1	To	to	INTJ	intj	_	5	discourse	_	_
 2	!	!	PUNCT	punct	_	1	punct	_	_
 3	Mamõpe	mamõ	ADV	adv	Int=Yes	5	advmod	_	_
@@ -3010,7 +3010,7 @@
 # sent_id = 565656565
 # text = Erekepe ipo ejupa ?
 # text_eng = were you really lying sleeping? (Teatro, 85, p. 12)
-# text_por = Você estava realmente dormindo?
+# text_por = 
 1	Erekepe	ker	VERB	vi	Int=Yes|Number=Sing|Person[subj]=2	0	root	_	_
 2	ipo	ipo	ADV	adv	_	1	advmod	_	_
 3	ejupa	juβ	VERB	v	Corf=Yes|Number=Sing|Person[subj]=2|VerbForm=Ger	1	xcomp	_	_
@@ -3019,7 +3019,7 @@
 # sent_id = 5656562135
 # text = Erekepe ipo ejupa ?
 # text_eng = were you really lying sleeping? (Teatro, 85, p. 12)
-# text_por = Você estava realmente dormindo?
+# text_por = 
 1	Erekepe	ker	VERB	vi	Int=Yes|Number=Sing|Person[subj]=2	0	root	_	_
 2	ipo	ipo	ADV	adv	_	1	advmod	_	_
 3	ejupa	juβ	VERB	v	Corf=Yes|Number=Sing|Person[subj]=2|VerbForm=Ger	1	xcomp	_	_
@@ -3028,7 +3028,7 @@
 # sent_id = 564499956565
 # text = Erimã e . Taβa supa , ɨβɨtɨrɨpe ʃesow , janeβoja rerosupa .
 # text_eng = No way! I went to the mountains to visit vilages and to meet our subjects (Teatro, 86, p. 12)
-# text_por = De modo algum. Fui à serra para visitar aldeias, para encontrar-me com nossos suditos.
+# text_por = 
 1	Erimã	erimã	INTJ	intj	_	8	discourse	_	_
 2	e	e	INTJ	intj	_	1	dep	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
@@ -3045,7 +3045,7 @@
 # sent_id = 564333456565
 # text = Sorɨkatu ʃerepjaka , ʃeajuβan ʃemomɨtaβo koʔarapukuj okawaβo , oporaseja , ojewaka , Tupã reko momuruwabo
 # text_eng = They were very happy to see me, they hug me, making me stay, drinking beer all day, dancing, preening myself, curson god's law (Teatro, 89, p. 12)
-# text_por = Estavam muito felizes ao ver-me' abraçaram-me, fazendo-me ficar, o dia todo bebendo cauim, dançando, enfeitando-se, desafiando a lei de Deus.
+# text_por = 
 1	Sorɨkatu	orɨβ	NOUN	n	Intens=Yes|Rel=NCont|VerbForm=Ger	0	root	_	_
 2	ʃerepjaka	epjak	VERB	v	Number=Sing|Person[psor]=1|Rel=Cont|VerbForm=Ger	1	advcl	_	_
 3	,	,	PUNCT	_	_	1	punct	_	_
@@ -3065,7 +3065,7 @@
 # sent_id = 1764443526
 # text = Te , ʃeresemõ torɨβa , sekopoʃɨ repjakape .
 # text_eng =         (Teatro, 94, p. 12)
-# text_por = Ah, sobra-me alegria ao ver sua vida ruim.
+# text_por = 
 1	Te	te	PART	prcl	_	3	discourse	_	_
 2	,	,	PUNCT	punct	_	3	punct	_	_
 3	ʃeresemõ	esemõ	NOUN	n	Number=Sing|Person[psor]=1|Rel=Cont	0	root	_	_
@@ -3080,7 +3080,7 @@
 # sent_id = 234875600
 # text = ʃeapɨsɨkatu sekoape .
 # text_eng =    (Teatro, 96, p. 12)
-# text_por = Eu fiquei muito satisfeito na morada deles
+# text_por = 
 1	ʃeapɨsɨkatu	apɨsɨk	NOUN	n	Intens=Yes|Number=Sing|Person[psor]=1	0	root	_	_
 2	sekoape	ekoaβ	NOUN	n	Case=Loc|Nomzr=Circ|Rel=NCont	1	obl	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
@@ -3088,7 +3088,7 @@
 # sent_id = 12345678666
 # text = Opaβĩ tekoaiβa moneβikatu opɨʔape .
 # text_eng =    (Teatro, 97, p. 12)
-# text_por = Colocaram bem todos os seus vicios em seus corações.
+# text_por = 
 1	Opaβĩ	opaβĩ	PRON	pron	PronType=Tot	2	nmod	_	_
 2-3	tekoaiβa	_	_	_	_	_	_	_	_
 2	teko	iko	NOUN	n	Rel=Hum	4	obj	_	_
@@ -3100,7 +3100,7 @@
 # sent_id = 1231145678666
 # text = Naʔei teʔe , neratãŋatu rese wijekoka , wijeroβja .
 # text_eng =    (Teatro, 99, p. 14)
-# text_por = Por isso mesmo em tua grande força apoio-me, confio.
+# text_por = 
 1	Naʔei	ʔi	VERB	v	Number=Sing|Person[subj]=1|Polarity=Neg	6	discourse	_	_
 2	teʔe	teʔe	PART	prcl	_	6	discourse	_	_
 3	,	,	PUNCT	punct	_	6	punct	_	_
@@ -3114,7 +3114,7 @@
 # sent_id = 999999499921
 # text = Jori , esenõj aŋa kwejβo neremimoawje . Aβape eremoaŋajpa ?
 # text_eng =    (Teatro, 102, p. 14)
-# text_por = Vem, nomeia pois os que derrotaste por ai. A quem fizeste pecar ?
+# text_por = 
 1	Jori	ur	VERB	vi	Mood=Imp	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	esenõj	enõj	VERB	vt	Mood=Imp|Number=Sing|Person[subj]=2|Rel=NCont	1	parataxis	_	_
@@ -3129,7 +3129,7 @@
 # sent_id = 44466655566712345
 # text = Maratawame tekwara oweroβja ʃejeʔeŋa , opa ʔɨpaʔũmenwara , opa Paraiβɨwara ʃepope oʔaŋa meʔeŋa .
 # text_eng =      (Teatro, 105, p. 14)
-# text_por = Os que moram em Marataua acreditam em minhas palavras, todos os que estão na ilha, todos os habitantes do Paraiba em minhas mãos entregando suas almas.
+# text_por = 
 1	Maratawame	Maratau	PROPN	propn	_	2	nmod	_	_
 2	tekwara	iko	NOUN	n	Case=Ref|Nomzr=CCirc|Rel=Hum	3	nsubj	_	_
 3	oweroβja	eroβjar	VERB	v	Person=3	0	root	_	_
@@ -3148,7 +3148,7 @@
 # sent_id = 908978776756
 # text = Kwejse , rako , amõ kajemi , owejɨpa Maweape .
 # text_eng =   (Teatro, 110, p. 14)
-# text_por = Ontem, e certo, alguns sumiram, descendo para Maguea
+# text_por = 
 1	Kwejse	kwejse	ADV	adv	_	6	advmod	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	rako	rako	PART	prcl	_	6	discourse	_	_
@@ -3163,7 +3163,7 @@
 # sent_id = 5555555551
 # text = Aβare owerasoape , nasawsuβi , ijewasemi , tupi supa ʃerekoape .
 # text_eng =        (Teatro, 110, p. 14)
-# text_por = Por os levarem os padres, não os amo, fugiram, visitando os tupis14 na minha morada.
+# text_por = 
 1	Aβare	aβare	NOUN	n	_	2	nmod	_	_
 2	owerasoape	so	NOUN	n	Case=Loc|Corf=Yes|Nomzr=Circ|Voice=SCau	4	obl	_	_
 3	,	,	PUNCT	punct	_	4	punct	_	_
@@ -3179,7 +3179,7 @@
 # sent_id = 88881882883
 # text = Aʔe re , opɨtaβaʔe rese aβare rekoaʔuβi , ike serupota jẽ .
 # text_eng =     (Teatro, 115, p. 14)
-# text_por = Depois disso, com os que ficam os padres estão, sem resultado, querendo trazê-los aqui
+# text_por = 
 1	Aʔe	aʔe	PRON	pron	PronType=Dem	7	obl	_	_
 2	re	re	ADP	posp	_	1	case	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
@@ -3198,7 +3198,7 @@
 # sent_id = 09090909901
 # text = Erĩ , aani !
 # text_eng =  Oh,no! (Teatro, 115, p. 14)
-# text_por = Ah, não!
+# text_por = 
 1	Erĩ	erĩ	INTJ	intj	_	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	aani	aani	ADV	adv	Polarity=Neg	1	discourse	_	_
@@ -3207,7 +3207,7 @@
 # sent_id = 172637
 # text = Amoramwe ; opa ʃejeʔeŋ enuβi .
 # text_eng =    (Teatro, 119, p. 14)
-# text_por = Frustrei-os; ouviram-me as palavras todas.
+# text_por = 
 1	Amoramwe	_	VERB	vt	Number=Plur|Person[subj]=1|Voice=Cau	0	root	_	_
 2	;	;	PUNCT	punct	_	1	punct	_	_
 3	opa	opa	PRON	pro	_	4	nmod	_	_
@@ -3218,7 +3218,7 @@
 # sent_id = 88888838281
 # text = Mosaŋape erejpuru tureʔɨmawama ri ?
 # text_eng =  Did you use poison for them not to come? (Teatro, 121, p. 14)
-# text_por = Usaste feitiço para que não viessem?
+# text_por = 
 1	Mosaŋape	posaŋ	NOUN	n	Int=Yes|Rel=Hum	2	obl	_	_
 2	erejpuru	puru	VERB	v	Person[obj]=3|Person[subj]=2	0	root	_	_
 3	tureʔɨmawama	ur	NOUN	n	Case=Ref|Priv=Yes|Rel=NCont|Tense=Past	2	obl	_	_
@@ -3228,7 +3228,7 @@
 # sent_id = 355311142
 # text = Tapujpewajβĩ aru amõ Mawea swi
 # text_eng = I have brought old Tapuja slave-women from Mawea (Teatro, 123, p.14)
-# text_por = Trouxe escravas tapuias velhas de alem de Maguea
+# text_por = 
 1-2	Tapujpewajβĩ	_	_	_	_	_	_	_	_
 1	Tapujpe	tapujper	NOUN	n	_	3	obj	_	_
 2	wajβĩ	wajβĩ	NOUN	n	_	1	nmod	_	_
@@ -3240,14 +3240,14 @@
 # sent_id = 09090900909
 # text = Aʔereme aputuʔu
 # text_eng = Then I rested (Teatro, 125, p.14)
-# text_por = Então eu descansei
+# text_por = 
 1	Aʔereme	aʔereme	ADV	adv	AdvType=Temp	2	advmod	_	_
 2	aputuʔu	putuʔu	VERB	v	Number=Sing|Person[subj]=1	0	root	_	_
 
 # sent_id = 81818182838
 # text = Aʔe , rako , iaŋajpa , ojemopajepajeβo , apɨaβa moʔemoʔebo Tupana reko reja , ʃejõ ʃemomaʔeteβo .
 # text_eng =   (Teatro, 126, p.16)
-# text_por = Elas, de fato, são mas, ficando a fazer pajelança, ficando a ensinar os homens a deixar a lei de Deus, a honrar somente a mim.
+# text_por = 
 1	Aʔe	aʔe	PRON	pron	PronType=Prs	5	nsubj	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	rako	rako	PART	prcl	Evident=Fh	5	discourse	_	_
@@ -3269,7 +3269,7 @@
 # sent_id = 7675747372
 # text = Tapujpepoʃɨ morɨpa , tupotareʔɨmi ike ; oporasej pɨsare , ojemopajeaŋaipa , tatape oso janone .
 # text_eng =         (Teatro, 131, p. 16)
-# text_por = Divertzindo-se com as escravas tapuias, não quiseram vir aqui; dançaram a noite toda, fazendo feitiçarias, antes de irem para o fogo.
+# text_por = 
 1-2	Tapujpepoʃɨ	_	_	_	_	_	_	_	_
 1	Tapujpe	tapujper	NOUN	n	_	3	obj	_	_
 2	poʃɨ	poʃɨ	NOUN	n	_	1	nmod	_	_
@@ -3293,7 +3293,7 @@
 # sent_id = 76733347372
 # text = Erĩ , awje . ʃemoorɨkatu jepe , inã teko momewaβo .
 # text_eng =         (Teatro, 136, p. 16)
-# text_por = Bem, basta. Tu me alegras muito, narrando os fatos assim.
+# text_por = 
 1	Erĩ	erĩ	INTJ	intj	_	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	awje	awje	INTJ	intj	_	1	parataxis	_	_
@@ -3309,7 +3309,7 @@
 # sent_id = 1111347372
 # text = Ajepɨk ajẽ sese , ianamakatu rire , ʃeremiaramo ipeʔaβo
 # text_eng =         (Teatro, 139, p. 16)
-# text_por = Vingo-me deles, na verdade, apos tornar-se boa sua nação, como minhas presas afastando-os.
+# text_por = 
 1	Ajepɨk	jepɨk	VERB	vi	Number=Sing|Person[subj]=1|Reflex=Yes	0	root	_	_
 2	ajẽ	ajẽ	ADV	adv	_	1	advmod	_	_
 3	sese	ese	ADP	posp	Rel=NCont	1	obl	_	_
@@ -3323,7 +3323,7 @@
 # sent_id = 22247372
 # text = Maʔene , Tupinama , Paraguasupenarwera , iTupã osɨβaʔepwera opakatu jamoma .
 # text_eng =  (Teatro, 142, p. 16)
-# text_por = Olha, os tupinambas que estavam no Paraguaçu, que esfregavam seu Deus, todos arrasamos
+# text_por = 
 1	Maʔene	maʔe	INTJ	intj	_	3	discourse	_	_
 2	,	,	PUNCT	punct	_	3	punct	_	_
 3	Tupinama	Tupinamba	PROPN	propn	_	10	dislocated	_	_
@@ -3339,14 +3339,14 @@
 # sent_id = 21234372
 # text = Nitɨβetei semɨrwera
 # text_eng =  (Teatro, 146, p. 16)
-# text_por = Não ha mutiso restos deles 
+# text_por = 
 1	Nitɨβetei	tɨβ	NOUN	n	Intens=Yes|Polarity=Neg|Rel=NCont	0	root	_	_
 2	semɨrwera	emɨr	NOUN	n	Case=Ref|Rel=NCont|Tense=Past	1	nsubj	_	_
 
 # sent_id = 21237372
 # text = Jaʔupa Mosupɨroka , jekei , Watapɨtɨβa , jeterõja , Paraiβa , Wajajo , Karijooka , Pakukaja , Arasatɨβa .
 # text_eng =  (Teatro, 147, p. 16)
-# text_por = Comemos toda a Moçupiroca, Jequei, Guatapitiba, Niteroi, Paraiba, Guajajo, Carioca, Pacucaia, Araçatiba
+# text_por = 
 # text_por = 
 1	Jaʔupa	ʔu	VERB	v	Aspect=Compl|Clusivity=In|Number=Plur|Person[subj]=1	0	root	_	_
 2	Mosupɨroka	Mosupɨroka	PROPN	_	_	1	obj	_	_
@@ -3371,7 +3371,7 @@
 # sent_id = 10237372
 # text = Opa umã tamũja sow , okaja tatape oupa
 # text_eng =  (Teatro, 152, p. 18)
-# text_por = Ja todos os tamoios foram, estando a queimar no fogo.
+# text_por = 
 1	Opa	opaβ	PRON	pron	PronType=Tot	3	nmod	_	_
 2	umã	umã	ADV	adv	_	4	advmod	_	_
 3	tamũja	amũj	NOUN	n	Case=Ref|Rel=Hum	4	nsubj	_	_
@@ -3384,7 +3384,7 @@
 # sent_id = 000333444
 # text = Mokojõ , Tupã rawsupa , ko taβa pupe sekow , ojepɨsɨrõmo okupa .
 # text_eng =  (Teatro, 154, p. 18)
-# text_por = Poucos, amando a Deus, nesta aldeia moram, estando a salvar-se.
+# text_por = 
 1	Mokojõ	mokojõ	PRON	pron	_	9	nsubj	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	Tupã	Tupã	NOUN	n	_	4	obj	_	_
@@ -3402,7 +3402,7 @@
 # sent_id = 8782222231
 # text = Ko Temiminopoʃɨ janereko oweroɨrõ
 # text_eng = (Teatro, 157, p. 18)
-# text_por = Esses temiminos malvados nossa lei detestam 
+# text_por = 
 1	Ko	ko	DET	dem	_	2	nmod	_	_
 2-3	Temiminopoʃɨ	_	_	_	_	_	_	_	_
 2	Temimino	Temimino	PROPN	propn	_	5	obl	_	_
@@ -3413,7 +3413,7 @@
 # sent_id = 8782111131
 # text = Ejori saʔaŋa , rõ , totupãjeʔeŋaβɨ , tokaʔu , tomonarõ , toporepejan oikoβo , tojpuru tekopoʃɨ , toso ko taβa swi .
 # text_eng = (Teatro, 159, p. 18)
-# text_por = Vem para prova-los, pois, para que transgridam a palavra de Deus, para que bebam cauim, para que roubem, para que estejam atacando gente, para que pratiquem a lei ma, para que vão para fora desta aldeia.
+# text_por = 
 1	Ejori	ur	VERB	v	Mood=Imp|Number=Sing|Person=2	0	root	_	_
 2	saʔaŋa	aʔaŋ	VERB	v	Rel=NCont|VerbForm=Ger	1	xcomp	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	punct
@@ -3442,7 +3442,7 @@
 # sent_id = 4f111131
 # text = Ejori muru moiŋoβo janejeʔeŋa rupi
 # text_eng = (Teatro, 165, p. 18)
-# text_por = Vem para colocar os malditos conforme nossas palavras.
+# text_por = 
 1	Ejori	ur	VERB	v	Mood=Imp|Number=Sing|Person=2	0	root	_	_
 2	muru	muru	NOUN	n	_	3	obj	_	_
 3	moiŋoβo	moiŋo	VERB	v	_	1	advcl	_	_
@@ -3452,7 +3452,7 @@
 # sent_id = 0708090704030
 # text = Iaβai ʃeβo saʔaŋa ; serekoara iaβaete , ʃemonɨja .
 # text_eng = (Teatro, 167, p. 18)
-# text_por = e dificil para mim tenta-los; seu guardião e terrivel, espantando-me.
+# text_por = 
 1	Iaβai	aβai	NOUN	n	Rel=NCont	0	root	_	_
 2	ʃeβo	ʃe	PRON	pron	Case=Dat	1	obl	_	_
 3	saʔaŋa	aʔaŋ	NOUN	n	Rel=NCont	1	nsubj	_	_
@@ -3466,7 +3466,7 @@
 # sent_id = 5555555572
 # text = Aβapaʔe ?
 # text_eng = (Teatro, 169, p. 18)
-# text_por = Quem e ele?
+# text_por = 
 1-2	Aβapaʔe	_	_	_	_	_	_	_	_
 1	Aβape	aβa	NOUN	n	Int=Yes	0	root	_	_
 2	aʔe	aʔe	PRON	dem	_	1	nsubj	_	_
@@ -3475,7 +3475,7 @@
 # sent_id = 7777747710
 # text = Lourenço Santoporaŋa , Tupã pɨri ojkoβaʔe .
 # text_eng = (Teatro, 170, p. 18)
-# text_por = São Lourenço belo,o que esta junto de Deus.
+# text_por = 
 1	Lourenço	Lourenço	PROPN	propn	_	0	root	_	_
 2-3	Santoporaŋa	_	_	_	_	_	_	_	_
 2	Santo	santo	NOUN	n	_	1	nmod	_	_
@@ -3489,14 +3489,14 @@
 # sent_id = 001001001221
 # text = Umã ?
 # text_eng = Which (one)? (Teatro, 172, p. 18)
-# text_por = Qual?
+# text_por = 
 1	Umã	umã	PRON	pron	PronType=Int	0	root	_	_
 2	?	?	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 0234001001221
 # text = Ako Rorekaʔe , janerapisamisɨra ?
 # text_eng = Which (one)? (Teatro, 172, p. 18)
-# text_por = Aquele Lourenço tostado, nosso companheiro assado.
+# text_por = 
 1	Ako	ako	DET	dem	_	2	det	_	_
 2-3	Rorekaʔe	_	_	_	_	_	_	_	_
 2	Rore	Rore	PROPN	propn	_	0	root	_	_
@@ -3510,7 +3510,7 @@
 # sent_id = 90990000902
 # text = Aʔe ko !
 # text_eng = This one! (Teatro, 174, p. 18)
-# text_por = Esse mesmo!
+# text_por = 
 1	Aʔe	aʔe	PART	prcl	_	2	discourse	_	_
 2	ko	ko	PRON	pron	PronType=Dem	0	root	_	_
 3	!	!	PUNCT	punct	_	2	punct	_	_
@@ -3518,7 +3518,7 @@
 # sent_id = 3333019
 # text = Neputuẽ ! Nasatãŋatuj maira !
 # text_eng = (Teatro, 175 p.18)
-# text_por = Sossega. Não e muito forte o maira!
+# text_por = 
 1	Neputuẽ	putuẽ	NOUN	n	Number=Sing|Person=2	0	root	_	_
 2	!	!	PUNCT	punct	_	1	punct	_	_
 3	Nasatãŋatuj	atã	VERB	v	Intens=Yes|Polarity=Neg|Rel=NCont	1	parataxis	_	_
@@ -3528,7 +3528,7 @@
 # sent_id = 3332019
 # text = Kori βe timokajẽ !
 # text_eng = (Teatro, 176 p.18)
-# text_por = Hoje mesmo havemos de fazê-lo sumir!
+# text_por = 
 1	Kori	kori	ADV	adv	AdvType=Temp	3	advmod	_	_
 2	βe	βe	PART	prcl	_	1	discourse	_	_
 3	timokajẽ	kaj	NOUN	n	Mood=Per|Rel=NCont|Voice=Cau	0	root	_	_
@@ -3537,7 +3537,7 @@
 # sent_id = 980000004
 # text = ise ae sapɨsarwera , sekoβeaβa rese .
 # text_eng = (Teatro, 177 p.20)
-# text_por = Eu mesmo sou quem o queimou, no tempo em que ele vivia.
+# text_por = 
 1	ise	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	_
 2	ae	ae	PART	prcl	_	1	discourse	_	_
 3	sapɨsarwera	apɨsar	NOUN	n	Case=Ref|Rel=NCont|Tense=Past	1	appos	_	_
@@ -3549,7 +3549,7 @@
 # sent_id = 88888288384
 # text = Neʔi teʔe , ipo , koʔɨ opa nerawsuparwera pɨsɨrõmo neswi
 # text_eng = (Teatro, 179 p.20)
-# text_por = Não e à toa, certamente, que agora, todos os que te amavam liberta de ti
+# text_por = 
 1	Neʔi	ʔi	VERB	v	Person=3|Polarity=Neg	0	root	_	_
 2	teʔe	teʔe	PART	pcl	_	1	discourse	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
@@ -3564,7 +3564,7 @@
 # sent_id = 1110112113
 # text = Imaranirũ aβe Bastião , uʔuβorwera
 # text_eng = (Teatro, 182 p.20)
-# text_por = Seu companheiro de guerra tambem e Bastião, o flechado. 
+# text_por = 
 1-2	Imaranirũ	_	_	_	_	_	_	_	_
 1	Imaran	marãn	NOUN	n	Rel=NCont	2	nmod	_	_
 2	irũ	irũ	NOUN	n	_	0	root	_	_
@@ -3576,7 +3576,7 @@
 # sent_id = 44342410999
 # text = Ako ʃeremiɨβõmuera ?
 # text_eng = (Teatro, 184, p. 20)
-# text_por = Esse e o que eu flechei?
+# text_por = 
 1	Ako	ako	DET	dem	_	2	det	_	_
 2	ʃeremiɨβõmuera	ɨβõ	NOUN	n	Case=Ref|Nomzr=DevPass|Number=Sing|Person[psor]=1|Rel=NCont|Tense=Past	0	root	_	_
 3	?	?	PUNCT	punct	_	2	punct	_	_
@@ -3584,7 +3584,7 @@
 # sent_id = 44342410099
 # text = Erĩ , ʃerorɨ sese . Tojepun ʃemaranwera !
 # text_eng = (Teatro, 185, p. 20)
-# text_por = o! Eu estou feliz por causa disso. Que recrudesça minha maldade!
+# text_por = 
 1	Erĩ	erĩ	PART	prcl	_	3	discourse	_	_
 2	,	,	PUNCT	punct	_	3	punct	_	_
 3	ʃerorɨ	orɨβ	NOUN	n	Number=Sing|Person[psor]=1|Rel=Cont	0	root	_	_
@@ -3597,7 +3597,7 @@
 # sent_id = 441
 # text = Karaiβa nasetaj , São Sebastião aʔe omonɨk tata sese , imonɨja
 # text_eng = (Teatro, 22)
-# text_por = Os cristãos não eram muitos; São Sebastião, porem, ateou fogo nelas, espantando-os
+# text_por = 
 1	Karaiβa	Karaiβ	NOUN	n	Case=Ref	2	nsubj	_	_
 2	nasetaj	eta	NOUN	n	Polarity=Neg|Rel=NCont	0	root	_	_
 3	,	,	PUNCT	punct	_	2	punct	_	_
@@ -3633,7 +3633,7 @@
 # sent_id = 444
 # text = Awje , ko Temiminõ nowari Tupã reko , nosawsuβi , nomotɨβi
 # text_eng = (Teatro, 22)
-# text_por = Enfim, esses temiminos não tomam a lei de Deus, não a amam, não a acatam
+# text_por = 
 1	Awje	awje	INTJ	intj	_	5	discourse	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	ko	ko	DET	dem	_	4	det	_	_
@@ -3649,7 +3649,7 @@
 # sent_id = 445
 # text = Ekwãj moʃɨ moʔa janejusana pupe !
 # text_eng = (Teatro, 22)
-# text_por = Vai para fazer cair os malditos em nossos laços!
+# text_por = 
 1	Ekwãj	kwãj	VERB	v	Mood=Imp|Number=Sing|Person=2	0	root	_	_
 2	moʃɨ	poʃɨ	NOUN	n	Rel=Hum	3	obj	_	_
 3	moʔa	ʔar	VERB	v	Voice=Cau	1	advcl	_	_
@@ -3660,7 +3660,7 @@
 # sent_id = 446
 # text = Iʔaŋa toʔa tawje , omojaŋara reja , rõ obɨʔa janerese
 # text_eng = (Teatro, 22)
-# text_por = Que suas almas caiam logo, deixando seu criador, apegando-se, pois, a nos.
+# text_por = 
 1	Iʔaŋa	ʔaŋ	NOUN	n	Case=Ref|Rel=NCont	2	nsubj	_	_
 2	toʔa	ʔa(r)	VERB	v	Mood=Per|Person[subj]=3	0	root	_	_
 3	tawje	tawje	ADV	adv	_	2	advmod	_	_
@@ -3675,7 +3675,7 @@
 # sent_id = 447
 # text = taso saʔaŋa teje ; eʔi e tipo ʃerapiane
 # text_eng = (Teatro, 22)
-# text_por = Hei de ir para tenta-los; tempo vira em que me obedecerão  
+# text_por = 
 1	taso	so	VERB	vi	Mood=Per|Number=Sing|Person[subj]=1	0	root	_	_
 2	saʔaŋa	aʔaŋ	VERB	_	Rel=NCont|VerbForm=Ger	1	advcl	_	_
 3	teje	teje	PART	prcl	_	1	discourse	_	_
@@ -3688,7 +3688,7 @@
 # sent_id = 448
 # text = Eame , ʃeraje takwane
 # text_eng = (Teatro, 22)
-# text_por =  Espera, eu hei de ir primeiro.
+# text_por = 
 1	Eame	ame	VERB	v	Mood=Imp|Number=Sing|Person=2	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	ʃeraje	raje	PART	prcl	Number=Sing|Person=1	4	dislocated	_	_
@@ -3697,7 +3697,7 @@
 # sent_id = 449
 # text = ʃeporoitɨka jaβe , apɨaβa eresepejãne
 # text_eng = (Teatro, 22)
-# text_por = Assim como eu derroto as pessoas, os indios atacaras. 
+# text_por = 
 1	ʃeporoitɨka	itɨk	NOUN	n	Case=Ref|Number=Sing|Person[psor]=1	0	root	_	_
 2	jaβe	jaβe	ADV	adv	_	1	advmod	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
@@ -3707,7 +3707,7 @@
 # sent_id = 4410
 # text = Ejemorɨrɨj ume , tiajekotɨruŋ jajupa
 # text_eng = (Teatro, 22)
-# text_por = Não te preocupes; estejamos pondo armadilhas.
+# text_por = 
 1	Ejemorɨrɨj	_	VERB	v	Number=Sing|Person[subj]=2|Reflex=Yes	0	root	_	_
 2	ume	ume	PART	prcl	_	1	dep	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
@@ -3717,7 +3717,7 @@
 # sent_id = 4411
 # text = janemajana raje toso janerenone , opa ok ɨbɨ̃ja supa
 # text_eng = (Teatro, 22)
-# text_por = Nosso espião va primeiro, adiante de nos, visitando o interior de todas as casa.
+# text_por = 
 1	janemajana	majan	NOUN	n	Case=Ref|Clusivity=In|Number=Plur|Person=1	3	obl	_	_
 2	raje	raje	ADV	adv	_	3	advmod	_	_
 3	toso	so	VERB	vi	Mood=Per|Number=Sing|Person[subj]=3	0	root	_	_
@@ -3731,7 +3731,7 @@
 # sent_id = 4412
 # text = Awje ipo !
 # text_eng = Well done! (Teatro, 24)
-# text_por = Muito bem!
+# text_por = 
 1	Awje	awje	INTJ	intj	_	2	discourse	_	_
 2	ipo	ipo	ADV	adv	_	0	root	_	_
 3	!	!	PUNCT	punct	_	2	punct	_	_
@@ -3739,7 +3739,7 @@
 # sent_id = 4413
 # text = Ajpo je pipo ereiko , Sarawai , majanaiβa ?
 # text_eng = (Teatro, 24)
-# text_por = Fazes isso, porventura, Sarauaia, espião maldoso?
+# text_por = 
 1	Ajpo	ajpo	PRON	pron	PronType=Dem	4	dep	_	_
 2	je	je	PART	prcl	_	4	discourse	_	_
 3	pipo	pipo	X	_	_	4	discourse	_	_
@@ -3755,7 +3755,7 @@
 # sent_id = 4414
 # text = Oiko βe ʃetaɨgaɨβa
 # text_eng = (Teatro, 24)
-# text_por = Minha coragem ainda existe
+# text_por = 
 1	Oiko	iko	VERB	v	Person[subj]=3	0	root	_	_
 2	βe	βe	ADV	adv	_	1	advmod	_	_
 3	ʃetaɨgaɨβa	aɨgaɨβ	NOUN	n	Case=Ref|Number=Sing|Person[psor]=1	1	obl	_	_
@@ -3763,7 +3763,7 @@
 # sent_id = 4415
 # text = Eneʔĩ ! taso mamõ , ise , Sarawaiorɨβa , ise , Sarawaiusu !
 # text_eng = (Teatro, 24)
-# text_por = Eia, hei de ir loŋe, eu, o alegre Sarauaia,
+# text_por = 
 1	Eneʔĩ	eneʔĩ	INTJ	intj	_	3	discourse	_	_
 2	!	!	PUNCT	punct	_	1	punct	_	_
 3	taso	so	VERB	vi	Mood=Per|Number=Sing|Person[subj]=1	0	root	_	_
@@ -3783,7 +3783,7 @@
 # sent_id = 4416
 # text = Marãpipo moranuβa ?
 # text_eng = What are the news? (Teatro, 24)
-# text_por = Quais as novidades?
+# text_por = 
 1-2	Marãpipo	_	_	_	_	_	_	_	_
 1	Marã	marã	PRON	pron	Int=Yes	0	root	_	_
 2	pipo	pipo	X	_	_	1	discourse	_	_
@@ -3793,7 +3793,7 @@
 # sent_id = 4417
 # text = Ajpotaretekatu okɨbɨja neisusupa ; isuβire tereju
 # text_eng = (Teatro, 24)
-# text_por = Quero muitissimo que tu fiques visitando o interior das ocas; apos visita-las, que venhas.
+# text_por = 
 1	Ajpotaretekatu	potar	VERB	v	Intens=Yes|Number=Sing|Person[obj]=3|Person[subj]=1	0	root	_	_
 2	okɨbɨja	okɨbɨj	NOUN	n	Case=Ref	3	obj	_	_
 3	neisusupa	suβ	VERB	v	Aspect=Iter|Number=Sing|Person=2|Red=Mo|VerbForm=Ger	1	obl	_	_
@@ -3806,7 +3806,7 @@
 # sent_id = 4418
 # text = taso kori , nerejape , apɨaβa pɨsɨka pa
 # text_eng = (Teatro, 24)
-# text_por = Hei de ir hoje, ao deixar-te, para apanhar os indios todos
+# text_por = 
 1	taso	so	VERB	vi	Mood=Per|Number=Sing|Person[subj]=1	0	root	_	_
 2	kori	kori	ADV	adv	AdvType=Temp	1	advmod	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
@@ -3819,7 +3819,7 @@
 # sent_id = 4419
 # text = je tasone ʃemonoape . Memetise , ʃepɨʔape , emonã teko pota
 # text_eng = (Teatro, 24)
-# text_por = Esta bem, hei de ir para onde me mandam. Mesmo porque, em meu coração, assim quero as coisas
+# text_por = 
 1	je	je	PART	prcl	_	2	discourse	_	_
 2	tasone	so	VERB	v	Mood=Per|Number=Sing|Person[subj]=1|Tense=Fut	0	root	_	_
 3	ʃemonoape	monoaβ	NOUN	n	Case=All|Nomzr=Circ|Number=Sing|Person=1|Person[psor]=1	2	obl	_	_
@@ -3837,7 +3837,7 @@
 # sent_id = 4420
 # text = ʃerapisa sarawaia , apɨaba ʃepokwa , sese je ajekotɨa
 # text_eng = (Teatro, 24)
-# text_por = Os selvagens são semelhantes a mim, os homens estão acostumados comigo, com eles me alio
+# text_por = 
 1	ʃerapisa	apisa	NOUN	n	Number=Sing|Person[psor]=1|Rel=Cont	0	root	_	_
 2	sarawaia	sarawai	NOUN	n	_	1	nsubj	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
@@ -3851,7 +3851,7 @@
 # sent_id = 4421
 # text = taraso ko ɨgaporaja ;
 # text_eng = (Teatro, 24)
-# text_por = Hei de levar esta vasilha
+# text_por = 
 1	taraso	eraso	VERB	v	Mood=Per|Number=Sing|Person[subj]=1|Voice=SCau	0	root	_	_
 2	ko	ko	DET	dem	_	3	det	_	_
 3	ɨgaporaja	ɨgaporaj	NOUN	n	Case=Ref	1	obj	_	_
@@ -3860,7 +3860,7 @@
 # sent_id = 4422
 # text = ʃepotaβa kauĩ ra
 # text_eng = (Teatro, 24)
-# text_por = O que eu quero e tomar cauim
+# text_por = 
 1	ʃepotaβa	potaβ	NOUN	n	Case=Ref|Nomzr=Circ|Number=Sing|Person[psor]=1	0	root	_	_
 2	kauĩ	kauĩ	NOUN	n	_	1	nsubj	_	_
 3	ra	ra	PART	prcl	_	1	discourse	_	_
@@ -3868,7 +3868,7 @@
 # sent_id = 4423
 # text = Neʔĩ ! Tereso tawje ! Neapwan !
 # text_eng = (Teatro, 24)
-# text_por = Eia, que vas logo! Apressa-te!
+# text_por = 
 1	Neʔĩ	neʔĩ	INTJ	intj	_	3	discourse	_	_
 2	!	!	PUNCT	punct	_	3	punct	_	_
 3	Tereso	so	VERB	vi	Mood=Per|Number=Sing|Person[subj]=2	0	root	_	_
@@ -3880,13 +3880,13 @@
 # sent_id = 4424
 # text = Ajãŋatune
 # text_eng = I shall run a lot (Teatro, 24)
-# text_por = Correrei muito
+# text_por = 
 1	Ajãŋatune	jãn	VERB	vi	Intens=Yes|Number=Sing|Person[subj]=1|Tense=Fut	0	root	_	_
 
 # sent_id = 4425
 # text = jajebɨjebɨ raje ; Sarawaja rurire , jamoma taβa janune
 # text_eng = (Teatro, 26)
-# text_por = Vamos dar uma volta, primeiro; apos vir Sarawaia, destruiremos a aldeia, como de costume
+# text_por = 
 1	jajebɨjebɨ	jebɨr	VERB	v	Clusivity=In|Number=Sing|Person[subj]=1|Red=Di	0	root	_	_
 2	raje	raje	ADV	adv	_	1	advmod	_	_
 3	;	;	PUNCT	punct	_	1	punct	_	_
@@ -3902,7 +3902,7 @@
 # sent_id = 4426
 # text = Ke muru ruri oβeβo ?
 # text_eng = (Teatro, 26)
-# text_por = Voando ja veio o maldito?
+# text_por = 
 1	Ke	ke	ADV	adv	_	3	advmod	_	_
 2	muru	muru	NOUN	n	_	3	nsubj	_	_
 3	ruri	ur	NOUN	n	NonFoc=Yes|Rel=Cont	0	root	_	_
@@ -3912,7 +3912,7 @@
 # sent_id = 4427
 # text = Irõ , niateʔɨmaŋaj !
 # text_eng = (Teatro, 26)
-# text_por = Portanto, não e preguiçoso
+# text_por = 
 1	Irõ	irõ	ADV	adv	_	3	advmod	_	_
 2	,	,	PUNCT	punct	_	3	punct	_	_
 3-4	niateʔɨmaŋaj	_	_	_	_	_	_	_	_
@@ -3923,7 +3923,7 @@
 # sent_id = 4428
 # text = Erejupe , Sarawaj ?
 # text_eng = (Teatro, 26)
-# text_por = Vieste, Sarauaia?
+# text_por = 
 1	Erejupe	ur	VERB	v1	Int=Yes|Number=Sing|Person[subj]=2	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	Sarawaj	Sarawaj	PROPN	propn	_	1	vocative	_	_
@@ -3932,7 +3932,7 @@
 # sent_id = 4429
 # text = Eẽ , janemoeteβo apɨaβa jemosaraj
 # text_eng = (Teatro, 26)
-# text_por = Sim, os homens celebram para nos honrar
+# text_por = 
 1	Eẽ	eẽ	PART	prcl	_	5	discourse	_	_
 2	,	,	PUNCT	_	_	5	punct	_	_
 3	janemoeteβo	moete	VERB	v	Clusivity=In|Number=Sing|Person[subj]=1|VerbForm=Ger|Voice=Cau	5	advcl	_	_
@@ -3942,7 +3942,7 @@
 # sent_id = 4431
 # text = nerorɨ : tɨnɨsẽ umã kawĩ ; seta jẽ ɨgasaβusu ; ojoenõj umã muru imoapɨawama ri
 # text_eng = (Teatro, 26) 
-# text_por = Alegra-te: ja transborda o cauim; são muitas as grandes igaçabas; ja chamam uns aos outros os malditos
+# text_por = 
 1	nerorɨ	orɨβ	NOUN	n	_	0	root	_	_
 2	:	:	PUNCT	punct	_	1	punct	_	_
 3	tɨnɨsẽ	ɨnɨsẽ	NOUN	n	_	1	parataxis	_	_
@@ -3962,7 +3962,7 @@
 # sent_id = 4432
 # text = Sajkatupe ?
 # text_eng = (Teatro, 26)
-# text_por = Estava bem azedo?
+# text_por = 
 1	Sajkatupe	aj	NOUN	n	Int=Yes|Intens=Yes|Rel=NCont	0	root	_	_
 2	?	?	PUNCT	punct	_	1	punct	_	_
 
@@ -3975,7 +3975,7 @@
 # sent_id = 4434
 # text = Ojeɨjaŋ umã sese kunumĩeta kawara , ko taβa moaŋajpapara , wajbĩ tujβaʔe aβe , kujãmuku imoreʔɨmara
 # text_eng = (Teatro, 26)
-# text_por = Ja se juntaram por causa disso muitos moços bebedores de cauim, os que fazem pecar essa aldeia, as velhas e os velhos tambem, as moças que dão de beber às pessoas
+# text_por = 
 1	Ojeɨjaŋ	jeɨjaŋ	VERB	v	Person=3|Reflex=Yes	0	root	_	_
 2	umã	umã	ADV	adv	_	1	advmod	_	_
 3	sese	ese	ADP	posp	Rel=NCont	1	case	_	_
@@ -3998,7 +3998,7 @@
 # sent_id = 4435
 # text = Te , awjekatuteje !
 # text_eng = (Teatro, 26)
-# text_por = Oh, otimo!
+# text_por = 
 1	Te	te	INTJ	intj	_	3	discourse	_	_
 2	,	,	PUNCT	punct	_	3	punct	_	_
 3	awjekatuteje	awje	ADV	adv	Intens=Yes	0	root	_	_
@@ -4007,7 +4007,7 @@
 # sent_id = 4436
 # text = tjaso , mewe , japuʔama , tisapɨ moʃɨ retama
 # text_eng = (Teatro, 26)
-# text_por = Vamos, devagar, para fazer o assalto, queimemos a terra dos malditos
+# text_por = 
 1	tjaso	so	VERB	vi	Clusivity=In|Mood=Per|Number=Plur|Person=1	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	mewe	mewe	ADV	adv	_	1	advmod	_	_
@@ -4021,7 +4021,7 @@
 # sent_id = 4437
 # text = Ke aβa rekow ajẽ ʃerenopuʔãpuʔama
 # text_eng = (Teatro, 28)
-# text_por = Aqui uns homens estão, na verdade, me ameaçando
+# text_por = 
 1	Ke	ke	ADV	adv	_	3	advmod	_	_
 2	aβa	aβa	NOUN	n	_	3	nmod	_	_
 3	rekow	iko	NOUN	n	NonFoc=Yes|Rel=NCont	0	root	_	_
@@ -4031,7 +4031,7 @@
 # sent_id = 4438
 # text = Kaj ! Rorekaʔepiã ?
 # text_eng = (Teatro, 28)
-# text_por = Ai! Por acaso e o Lourenço tostado? (Teatro, 28)
+# text_por = 
 1	Kaj	kaj	INTJ	intj	_	3	discourse	_	_
 2	!	!	PUNCT	punct	_	3	punct	_	_
 3-5	Rorekaʔepiã	_	_	_	_	_	_	_	_
@@ -4043,7 +4043,7 @@
 # sent_id = 4439
 # text = aʔe ! Bastião aβe !
 # text_eng = (Teatro, 28)
-# text_por = e ele! E Bastião tambem!
+# text_por = 
 1	aʔe	aʔe	PRON	pron	PronType=Dem	0	root	_	_
 2	!	!	PUNCT	punct	_	1	punct	_	_
 3	Bastião	Bastião	PROPN	propn	_	1	conj	_	_
@@ -4053,7 +4053,7 @@
 # sent_id = 4440
 # text = aʔepe ke amoae ?
 # text_eng = (Teatro, 28)
-# text_por = E o outro, aqui?
+# text_por = 
 1	aʔepe	aʔe	PART	prcl	Int=Yes	3	discourse	_	_
 2	ke	ke	ADV	adv	_	3	advmod	_	_
 3	amoae	amoae	PRON	pron	PronType=Dem	0	root	_	_
@@ -4062,7 +4062,7 @@
 # sent_id = 4441
 # text = Karaiβeβe serã , ko taβa rarõanete
 # text_eng = (Teatro, 28)
-# text_por = Talvez seja o anjo, guardião verdadeiro desta aldeia
+# text_por = 
 1-2	Karaiβeβe	_	_	_	_	_	_	_	_
 1	Karai	Karaiβ	NOUN	n	_	0	root	_	_
 2	βeβe	βeβe	NOUN	n	_	1	nmod	_	_
@@ -4075,7 +4075,7 @@
 # sent_id = 4442
 # text = ʃerejtɨk korine mã !
 # text_eng = (Teatro, 28)
-# text_por = Ah, vencer-me-ão hoje!
+# text_por = 
 1	ʃerejtɨk	_	NOUN	n	Number=Sing|Person[psor]=1|Rel=Cont	0	root	_	_
 2	korine	kori	ADV	adv	Tense=Fut	1	advmod	_	_
 3	mã	mã	PART	prcl	_	1	discourse	_	_
@@ -4084,7 +4084,7 @@
 # sent_id = 4443
 # text = Iaβaete sepjaka iseβo
 # text_eng = (Teatro, 28)
-# text_por = Para mim e terrivel vê-los
+# text_por = 
 1	Iaβaete	aβaete	NOUN	n	Rel=NCont	0	root	_	_
 2	sepjaka	epjak	NOUN	n	Case=Ref|Rel=NCont	1	nsubj	_	_
 3	iseβo	ise	PRON	pron	Case=Dat|Number=Sing|Person=1|PronType=Prs	1	obl	_	_
@@ -4092,7 +4092,7 @@
 # sent_id = 4444
 # text = Aani ʃo ! nepɨatã !
 # text_eng = (Teatro, 28)
-# text_por = Não! Sê corajoso!
+# text_por = 
 1	Aani	aani	ADV	adv	Polarity=Neg	4	discourse	_	_
 2	ʃo	ʃo	INTJ	intj	_	1	discourse	_	_
 3	!	!	PUNCT	punct	_	4	punct	_	_
@@ -4102,7 +4102,7 @@
 # sent_id = 4445
 # text = Eiori , tisepejan , imosɨkɨjekɨjeβo
 # text_eng = (Teatro, 28)
-# text_por = Vem, para que os ataquemos, ficando a amendronta-los.
+# text_por = 
 1	Eiori	ur	VERB	vi	Mood=Imp|Number=Sing|Person=2	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	tisepejan	epejan	NOUN	n	Mood=Per|Number=Sing|Person=1	1	parataxis	_	_
@@ -4112,7 +4112,7 @@
 # sent_id = 4446
 # text = jamoŋwa moʃɨ ruʔuba , isupe iaiemoitɨamo
 # text_eng = (Teatro, 28)
-# text_por = Fazemos passar as flechas dos malditos, diante delas esquivando-nos.
+# text_por = 
 1	jamoŋwa	moŋwa	VERB	v	Clusivity=In|Number=Plur|Person[subj]=1|Voice=Cau	0	root	_	_
 2	moʃɨ	poʃɨ	NOUN	n	Rel=Hum	3	nmod	_	_
 3	ruʔuba	uʔuβ	NOUN	n	Case=Ref|Rel=Cont	1	obj	_	_
@@ -4123,7 +4123,7 @@
 # sent_id = 4447
 # text = Ke turi jane nupãmo !
 # text_eng = (Teatro, 28)
-# text_por = Aqui vêm para nos castigar!
+# text_por = 
 1	Ke	ke	ADV	adv	_	2	advmod	_	_
 2	turi	ur	NOUN	n	NonFoc=Yes|Rel=NCont	0	root	_	_
 3	jane	jane	PRON	pron	Clusivity=In|Number=Plur|Person=1	4	obj	_	_
@@ -4133,7 +4133,7 @@
 # sent_id = 4448
 # text = Arɨrɨi , opa ʃeuβa iesɨi , oiemoatãmo
 # text_eng = (Teatro, 28)
-# text_por = Tremo, as minhas coxas adormeceram completamente imobilizando-se
+# text_por = 
 1	Arɨrɨi	rɨrɨ	VERB	v	Number=Sing|Person=1	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	opa	opa	PRON	pro	PronType=Tot	4	nmod	_	_
@@ -4145,7 +4145,7 @@
 # sent_id = 4449
 # text = Aβape ne ?
 # text_eng = Who are you? (Teatro, 28)
-# text_por = Quem e você?
+# text_por = 
 1	Aβape	aβa	NOUN	n	Int=Yes	0	root	_	_
 2	ne	ne	PRON	pron	Number=Sing|Person=2|PronType=Prs	1	nsubj	_	_
 3	?	?	PUNCT	punct	_	1	punct	_	_
@@ -4153,7 +4153,7 @@
 # sent_id = 4450
 # text = Waisara kawara ise , moitiniŋusu , jawara , morwara , moroapɨara , anɨrawasuβeβe , Ajaŋa morapitiara
 # text_eng =  (Teatro, 28)
-# text_por = Guaixara bebedor de cauim eu sou, grande cascavel, onça, comedor de gente, queimador de gente morcegão voador, diabo assassino.
+# text_por = 
 1	Waisara	Waisara	PROPN	propn	_	0	root	_	_
 2	kawara	kaʔu	NOUN	n	Case=Ref|Nomzr=Ag	1	nmod	_	_
 3	ise	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	nsubj	_	_
@@ -4177,7 +4177,7 @@
 # sent_id = 4451
 # text = aʔepe iko ?
 # text_eng = Is it this one? (Teatro, 30)
-# text_por = e este?
+# text_por = 
 1	aʔepe	aʔe	PRON	dem	Int=Yes	0	root	_	_
 2	iko	ko	PRON	dem	PronType=Dem	1	nsubj	_	_
 3	?	?	PUNCT	punct	_	1	punct	_	_
@@ -4185,7 +4185,7 @@
 # sent_id = 4452
 # text = ʃejɨβoja , ʃesoko , ʃetamũjusu Aimire , sukuriju , tawato , tamanwaatɨraβeβo ; ʃeajaŋa morope !
 # text_eng = (Teatro, 30)
-# text_por = Eu sou uma jiboia, eu sou um soco, eu sou o grande tamoio Aimbirê, sucuriju, gavião, tamandua topetudo; eu sou um diabo esquentador de gente
+# text_por = 
 1	ʃejɨβoja	jɨβoj	NOUN	n	Number=Sing|Person=1	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	ʃesoko	ko	NOUN	n	Number=Sing|Person=1	1	parataxis	_	_
@@ -4208,7 +4208,7 @@
 # sent_id = 4453
 # text = Maʔetepe peseka ko ʃeretama pupe ?
 # text_eng = Who do you seek in my land ? (Teatro, 30)
-# text_por = Que e que procurais nesta minha terra?
+# text_por = 
 1	Maʔetepe	Maʔe	PRON	pron	Int=Yes|PronType=Int	2	obl	_	_
 2	peseka	ekar	VERB	v	Number=Plur|Person[obj]=3|Person[subj]=2	0	root	_	_
 3	ko	ko	DET	dem	_	4	nmod	_	_
@@ -4219,7 +4219,7 @@
 # sent_id = 4454
 # text = Apɨaβa rawsupa je , orerapiara pota , oreputupa sese
 # text_eng = (Teatro, 30)
-# text_por = Amando os homens, querendo que nos obedeçam, nos nos preocupamos com eles
+# text_por = 
 1	Apɨaβa	apɨaβ	NOUN	n	Case=Ref	2	obj	_	_
 2	rawsupa	awsuβ	VERB	v	Rel=Cont|VerbForm=Ger	8	advcl	_	_
 3	je	je	PART	prcl	_	2	discourse	_	_
@@ -4233,7 +4233,7 @@
 # sent_id = 4455
 # text = Omaʔe , nipo , ase opɨʔa pupe sawsuβi
 # text_eng = (Teatro, 30)
-# text_por = Suas proprias coisas, na verdade, a gente ama em seu coração
+# text_por = 
 1	Omaʔe	maʔe	NOUN	n	Corf=Yes	8	obj	_	_
 2	,	,	PUNCT	punct	_	8	punct	_	_
 3	nipo	nipo	ADV	adv	_	8	advmod	_	_
@@ -4246,7 +4246,7 @@
 # sent_id = 4456
 # text = Abatepe , erimaʔe , pemaʔerama rese apɨaβa meʔeŋaʔubi ?
 # text_eng = Who gave you the men as your things? (Teatro, 30)
-# text_por = Mas quem entrgou os indios como coisas vossas ?
+# text_por = 
 1	Abatepe	_	PRON	pron	Int=Yes|PronType=Int	8	nsubj	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	erimaʔe	erimaʔe	ADV	adv	_	8	advmod	_	_
@@ -4260,7 +4260,7 @@
 # sent_id = 4457
 # text = Tupã ae , okaraiβa pupe , iʔaŋa sete mojaŋi
 # text_eng = (Teatro, 30)
-# text_por = O proprio Deus, com sua santidade, suas almas e seus corpos fez
+# text_por = 
 1	Tupã	Tupã	PROPN	propn	_	9	nsubj	_	_
 2	ae	ae	PART	prcl	_	9	discourse	_	_
 3	,	,	PUNCT	punct	_	9	punct	_	_
@@ -4274,7 +4274,7 @@
 # sent_id = 4458
 # text = Tupã ? Te nipo , ajẽ
 # text_eng = (Teatro, 30)
-# text_por = Deus? Ah, por certo e verdade...
+# text_por = 
 1	Tupã	Tupã	PROPN	propn	_	0	root	_	_
 2	?	?	PUNCT	punct	_	1	punct	_	_
 3	Te	te	INTJ	intj	_	1	discourse	_	_
@@ -4285,7 +4285,7 @@
 # sent_id = 4459
 # text = Sekote ipoʃɨete , seko aʔe niporaŋi
 # text_eng =  Their lives are very bad, their deeds also are not nice (Teatro, 30)
-# text_por = Mas sua vida e muito ma, seus atos não são belos.
+# text_por = 
 1	Sekote	iko	NOUN	n	Rel=NCont	2	nsubj	_	_
 2	ipoʃɨete	poʃɨ	NOUN	n	Intens=Yes|Rel=NCont	0	root	_	_
 3	,	,	PUNCT	punct	_	2	punct	_	_
@@ -4296,14 +4296,14 @@
 # sent_id = 4460
 # text = Iaŋaipa ;
 # text_eng =  They are sinners (Teatro, 30)
-# text_por = Eles são pecadores
+# text_por = 
 1	Iaŋaipa	aŋaipa(b)	NOUN	n	Rel=NCont	0	root	_	_
 2	;	;	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 4461
 # text = Tupã osawsupeʔa , sese ojeroβjaβeβuja
 # text_eng =  God (Teatro, 30)
-# text_por = Deus deixou de ama-los, tendo pouca confiança neles.
+# text_por = 
 1	Tupã	Tupã	PROPN	propn	_	2	nsubj	_	_
 2-3	osawsupeʔa	_	_	_	_	_	_	_	_
 2	osawsu	awsuβ	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
@@ -4317,7 +4317,7 @@
 # sent_id = 4462
 # text = ɨgasape kawituja , aʔe re iamomota , ojojá waibĩ rekuia
 # text_eng = 
-# text_por = Nas igaçabas o cauim transbordante, alem disso, os atrai, e, igualmente, as cuias das velhas (Teatro, 30)
+# text_por = 
 1	ɨgasape	ɨgasaβ	NOUN	n	Case=Loc|Nomzr=Circ	3	nmod	_	_
 2-3	kawituja	_	_	_	_	_	_	_	_
 2	kawi	kawi	NOUN	n	_	3	nmod	_	_
@@ -4334,7 +4334,7 @@
 # sent_id = 4463
 # text = Ojmoapɨ aβa kujaβa ; ʔaŋa e semimotara
 # text_eng = (Teatro, 32)
-# text_por = Esvaziam os homens as cuias· sombra e o que eles desejam
+# text_por = 
 1	Ojmoapɨ	moapɨ	VERB	v	Person[obj]=3|Person[subj]=3|Voice=Cau	0	root	_	_
 2	aβa	aβa	NOUN	n	_	1	nsubj	_	_
 3	kujaβa	aβa	NOUN	n	Case=Ref	1	obj	_	_
@@ -4346,7 +4346,7 @@
 # sent_id = 4464
 # text = Moraseja reroβjara ipɨʔa jajporakar ; nomoetej omojaŋara
 # text_eng = (Teatro, 32)
-# text_por = A crença na dança enche seus corações; não honram seu criador.
+# text_por = 
 1	Moraseja	porasej	NOUN	n	Case=Ref|Rel=Hum	2	nmod	_	_
 2	reroβjara	eroβjar	NOUN	n	Case=Ref|Rel=Cont	4	nsubj	_	_
 3	ipɨʔa	pɨʔa	NOUN	n	Rel=NCont	4	obj	_	_
@@ -4358,7 +4358,7 @@
 # sent_id = 4465
 # text = Nosaʔaŋitepe ako jemoʔe koʔarapukuj ?
 # text_eng = (Teatro, 32)
-# text_por = Mas não tentam esses aprender sempre?
+# text_por = 
 1	Nosaʔaŋitepe	aʔaŋ	VERB	v	Int=Yes|Person[obj]=3|Person[subj]=3|Polarity=Neg	0	root	_	_
 2	ako	ako	DET	dem	_	1	nsubj	_	_
 3	jemoʔe	jemoʔe	NOUN	n	Reflex=Yes	1	obj	_	_
@@ -4368,7 +4368,7 @@
 # sent_id = 4466
 # text = Oso meemo mamõ ?
 # text_eng = (Teatro, 32)
-# text_por = Teriam ido loŋe? 
+# text_por = 
 1	Oso	so	VERB	v	Person[subj]=3	0	root	_	_
 2	meemo	meemo	PART	prcl	Mood=Cnd	1	dep	_	_
 3	mamõ	mamõ	ADV	adv	_	1	advmod	_	_
@@ -4377,7 +4377,7 @@
 # sent_id = 4467
 # text = Ajẽ ijurupe jõ , Tupã rerobjara ruj
 # text_eng = (Teatro, 32)
-# text_por = e verdade. Somente nas suas bocas esta a crença em Deus
+# text_por = 
 1	Ajẽ	_	PART	prcl	_	7	discourse	_	_
 2	ijurupe	uru	NOUN	n	Case=Loc|Rel=NCont	7	obl	_	_
 3	jõ	jõ	ADV	adv	_	7	advmod	_	_
@@ -4389,7 +4389,7 @@
 # sent_id = 4468
 # text = Neʔi teʔe , opɨʔa pupe , ojemoŋetaŋetaβo , Tupã momurukatuaβo , Sesapɨsoaʔupe e Tupã ʃerepjaka ? oʔiaβo
 # text_eng = (teatro, 32)
-# text_por = Por isso mesmo e que, em seus corações, ficando a rezar, desafiam muito a Deus, dizendo: "- tem Deus vista aguda para me ver?"
+# text_por = 
 1	Neʔi	ʔi	VERB	v	Person=3|Polarity=Neg	0	root	_	_
 2	teʔe	teʔe	PART	prcl	_	1	dep	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
@@ -4411,7 +4411,7 @@
 # sent_id = 4469
 # text = wabiru ruãpe iko konipo sarigweinema ?
 # text_eng = (Teatro, 32)
-# text_por = Sera que isto e um guabiru4o ou um sarigüê fedorento?
+# text_por = 
 1	wabiru	wabiru	NOUN	n	_	0	root	_	_
 2	ruãpe	ko	PART	dem	Int=Yes	1	discourse	_	_
 3	iko	ko	DET	dem	_	1	nmod	_	_
@@ -4424,7 +4424,7 @@
 # sent_id = 44471
 # text = Pɨsare serã ereiko arijama mokajema , apɨaβa monɨaβo ?
 # text_eng = (Teatro, 32)
-# text_por = Sera que a noite toda ages para fazer sumir as galinhas, os indios empobrecendo?
+# text_por = 
 1	Pɨsare	pɨsare	ADV	propn	_	3	advmod	_	_
 2	serã	serã	ADV	adv	_	3	advmod	_	_
 3	ereiko	iko	VERB	v	Number=Sing|Person[subj]=2	0	root	_	_
@@ -4438,7 +4438,7 @@
 # sent_id = 44472
 # text = Iʔaŋa ʔupota e , pɨsare nakeraŋai
 # text_eng = (Teatro, 32)
-# text_por = Querendo devorar suas almas, a noite toda não dormi
+# text_por = 
 1	Iʔaŋa	ʔaŋ	NOUN	n	Case=Ref|Rel=NCont	2	obj	_	_
 2	ʔupota	ʔupotar	VERB	v	VerbForm=Ger	6	advcl	_	_
 3	e	e	PART	pcl	_	2	discourse	_	_
@@ -4449,7 +4449,7 @@
 # sent_id = 44474
 # text = Awje ! Ajeʔeŋ , Sarawaj !
 # text_eng = (Teatro, 32)
-# text_por = Basta! Falo eu, Sarauaia!
+# text_por = 
 1	Awje	awje	INTJ	intj	_	3	discourse	_	_
 2	!	!	PUNCT	punct	_	3	punct	_	_
 3	Ajeʔeŋ	Ajeʔeŋ	VERB	vi	Number=Sing|Person[subj]=1	0	root	_	_
@@ -4460,7 +4460,7 @@
 # sent_id = 44476
 # text = ʃerenõi umẽ jepe isupe , naʃejukaj !
 # text_eng = (Teatro, 32)
-# text_por = Não digas meu nome para ele, senão me mata
+# text_por = 
 1	ʃerenõi	renõi	NOUN	n	Number=Sing|Person=1|Rel=Cont	0	root	_	_
 2	umẽ	umẽ	PART	prcl	Polarity=Neg	1	advmod	_	_
 3	jepe	jepe	PRON	pron	_	1	nsubj	_	_
@@ -4472,7 +4472,7 @@
 # sent_id = 44477
 # text = ʃemĩte jepe isui ! nemajanamo tojkone !
 # text_eng = (Teatro, 34)
-# text_por = Mas esconde-me tu dele! Ele ha de ser teu espião!
+# text_por = 
 1	ʃemĩte	ʃemite	NOUN	n	_	0	root	_	_
 2	jepe	jepe	PRON	pron	_	1	nsubj	_	_
 3	isui	swi	ADP	posp	Rel=NCont	2	case	_	_
@@ -4484,7 +4484,7 @@
 # sent_id = 0044.78
 # text = noromomeʔui ʃone . Ejemi , nekɨriri . Kori e toromonone .
 # text_eng = (Teatro, 34)
-# text_por = Não te denunciarei. Esconde-te, fica quieto. Hoje mesmo hei de te mandar embora.
+# text_por = 
 1	noromomeʔui	noromomeʔu	VERB	v	Clusivity=Ex|Number=Plur|Person[subj]=1|Polarity=Neg	0	root	_	_
 2	ʃone	ʃo	ADV	adv	Polarity=Neg|Tense=Fut	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
@@ -4500,7 +4500,7 @@
 # sent_id = 0044.79
 # text = noromomeʔui ʃone . Ejemi , nekɨriri . Kori e toromonone .
 # text_eng = (Teatro, 34)
-# text_por = Não te denunciaremos. Esconde-te, fica quieto. Hoje mesmo te mandaremos embora.
+# text_por = 
 1	noromomeʔui	noromomeʔu	VERB	v	Clusivity=Ex|Number=Plur|Person=1	0	root	_	_
 2	ʃone	ʃo	ADV	adv	Tense=Fut	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
@@ -4516,7 +4516,7 @@
 # sent_id = 0044.81
 # text = Ajemiŋatupe ka ; awjete naʃerepjaki !
 # text_eng = (Teatro, 34)
-# text_por = Hei de me esconder bem; ainda bem que não me viu
+# text_por = 
 1	Ajemiŋatupe	mim	VERB	v	Intens=Yes|Number=Sing|Person=1|Reflex=Yes|Rel=NCont	0	root	_	_
 2	ka	ka	PART	prcl	Speech=Man	1	discourse	_	_
 3	;	;	PUNCT	punct	_	1	punct	_	_
@@ -4527,7 +4527,7 @@
 # sent_id = 0044.82
 # text = Tajɨβõne ! Ejepeʔa ! Ekwa ke swi raa !
 # text_eng = (Teatro, )
-# text_por = Hei de flecha-lo. Afasta-te! Vai-te daqui ja!
+# text_por = 
 1	Tajɨβõne	ɨβõ	VERB	v	Mood=Per|Person[obj]=3|Person[subj]=1|Tense=Fut	0	root	_	_
 2	!	!	PUNCT	punct	_	1	punct	_	_
 3	Ejepeʔa	Ejepeʔ	VERB	n	Mood=Imp|Number=Sing|Person=2|Reflex=Yes	1	parataxis	_	_
@@ -4541,7 +4541,7 @@
 # sent_id = 0044.84
 # text = Okerĩ , neremomaki !
 # text_eng = (Teatro, 34)
-# text_por = Ele dorme. Não o acordes!
+# text_por = 
 1	Okerĩ	kerĩ	VERB	v	Person[subj]=3	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	neremomaki	pak	NOUN	n	Number=Sing|Person=2|Rel=Cont|Voice=Cau	1	parataxis	_	_
@@ -4550,7 +4550,7 @@
 # sent_id = 0044.85
 # text = Pɨsare ko ikereʔɨmi , apɨaβa poβupoβu .
 # text_eng = (Teatro, 34)
-# text_por = Eis que a noite toda ele não dormiu, para ficar perturbando os indios.
+# text_por = 
 1	Pɨsare	pɨsare	ADV	adv	_	3	advmod	_	_
 2	ko	ko	DET	dem	_	3	discourse	_	_
 3	ikereʔɨmi	ker	NOUN	n	NonFoc=Yes|Priv=Yes|Rel=NCont	0	root	_	_
@@ -4562,7 +4562,7 @@
 # sent_id = 0044.86
 # text = Ajpo ere supikatu .
 # text_eng = (Teatro, 34)
-# text_por = Isso dizes com razão!
+# text_por = 
 1	Ajpo	ajpo	DET	dem	_	2	obj	_	_
 2	ere	ʔi	VERB	v	Number=Sing|Person=2	0	root	_	_
 3	supikatu	upikatu	ADV	adv	_	2	advmod	_	_
@@ -4571,7 +4571,7 @@
 # sent_id = 0044.87
 # text = Marãpe nerejemimi ? Ereipotape neʔu ?
 # text_eng = (Teatro, 34)
-# text_por = Por que não te escondes? Queres que ele te coma?
+# text_por = 
 1	Marãpe	marãpe	ADV	adv	Int=Yes	2	advmod	_	_
 2	nerejemimi	mim	VERB	v	Number=Sing|Person[subj]=2|Polarity=Neg|Reflex=Yes	0	root	_	_
 3	?	?	PUNCT	punct	_	2	punct	_	_
@@ -4582,7 +4582,7 @@
 # sent_id = 0044.88
 # text = Akaiwa ! Marãpe ʃeri erepwa ? Ajemiŋatu ko witupa .
 # text_eng = (Teatro, 34)
-# text_por = Ai! Por que bates em mim? Bem me escondo, estando deitado aqui.
+# text_por = 
 1	Akaiwa	Akaiwa	PROPN	propn	_	5	discourse	_	_
 2	!	!	PUNCT	punct	_	1	punct	_	_
 3	Marãpe	marãpe	ADV	adv	Int=Yes	5	advmod	_	_
@@ -4597,7 +4597,7 @@
 # sent_id = 0044.91
 # text = Ajẽ , pekwa esapɨʔa ! ʃemoaje ko ʃeβoja , jei ʃerepjakaʔupa .
 # text_eng = (Teatro, 34)
-# text_por = Ide depressa! Apressam-me estes meus suditos, tendo, hoje, saudades de mim
+# text_por = 
 1	Ajẽ	ajẽ	PART	prcl	_	3	discourse	_	_
 2	,	,	PUNCT	punct	_	3	punct	_	_
 3	pekwa	so	VERB	v	Mood=Imp|Number=Plur|Person=2	0	root	_	_
@@ -4614,14 +4614,14 @@
 # sent_id = 0044.93
 # text = Umãβaʔe ?
 # text_eng = Which? (Teatro, 36)
-# text_por = Quais?
+# text_por = 
 1	Umãβaʔe	Umãβaʔe	PRON	pron	PronType=Int	0	root	_	_
 2	?	?	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 0044.94
 # text = Tapijara , tuiβaʔe , waiβi , kunumĩwasu , apɨaβa , kujãmuku , ʃeβoiaramo paβe , ʃepope arekokatu .
 # text_eng =  (Teatro, 36)
-# text_por = Os moradores da aldeia, velhos, velhas, moços,homens, moças, todos como meus suditos em minhas mãos bem os tenho.
+# text_por = 
 1	Tapijara	Tapijara	NOUN	n	Case=Ref	18	obj	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	tuiβaʔe	tuiβaʔe	NOUN	n	_	1	appos	_	_
@@ -4646,7 +4646,7 @@
 # sent_id = 0044.95
 # text = tajpapane iaŋaipaβa taʃereroβja jepe .
 # text_eng = (Teatro, 36)
-# text_por = Hei de contar seus pecados para que tu me acredites.
+# text_por = 
 1	tajpapane	papar	VERB	v	Mood=Per|Number=Sing|Person[obj]=3|Person[subj]=1|Tense=Fut	0	root	_	_
 2	iaŋaipaβa	iaŋaipaβ	NOUN	n	Case=Ref|Rel=NCont	3	obj	_	_
 3	taʃereroβja	ereroβjar	NOUN	n	Mood=Per|Number=Sing|Person[psor]=1	1	xcomp	_	_
@@ -4656,7 +4656,7 @@
 # sent_id = 0044.96
 # text = Neʔĩ ! tasenu teje
 # text_eng = (Teatro, 36)
-# text_por = Eia! Hei de ouvir em vão...
+# text_por = 
 1	Neʔĩ	neʔĩ	INTJ	intj	_	3	discourse	_	_
 2	!	!	PUNCT	punct	_	1	punct	_	_
 3	tasenu	tasenu	VERB	n	Mood=Per|Number=Sing|Person[obj]=1|Person[subj]=1	0	root	_	_
@@ -4665,7 +4665,7 @@
 # sent_id = 0044.97
 # text = Tɨnɨse memẽ ɨgasaβa , niapori kawĩ rese , saβeɨpora swi βe ojoapisapisapa .
 # text_eng = (Teatro, 36)
-# text_por = Estão sempre cheias as igaçabas... Não abrem mão do cauim por embriaguez tambem
+# text_por = 
 1	Tɨnɨse	tɨnɨse	VERB	adv	Rel=NCont	0	root	_	_
 2	memẽ	memẽ	ADV	_	_	1	advmod	_	_
 3	ɨgasaβa	ɨgasaβ	NOUN	n	Case=Ref|Nomzr=Circ	1	nsubj	_	_
@@ -4683,7 +4683,7 @@
 # sent_id = 0044.98
 # text = Moruβisaβa tuiβaʔe ojeʔeŋ meme isupe , senojena , iakakapa .
 # text_eng = (Teatro, 36)
-# text_por = Os chefes e os velhos falam sempre a eles, repreendendo-os, censurando-os.
+# text_por = 
 1	Moruβisaβa	moruβisaβ	NOUN	n	Case=Ref	3	obl	_	_
 2	tuiβaʔe	tuiβaʔe	NOUN	n	Nomzr=Rel	1	conj	_	_
 3	ojeʔeŋ	jeʔeŋ	VERB	v	Person=3|Reflex=Yes	0	root	_	_
@@ -4698,7 +4698,7 @@
 # sent_id = 0044.99
 # text = Oporakakaβ ? Aβa ? Aʔete kawĩ pwajtara apɨaβa sowaβopa , Moruβisamosakara teʔi iseβo , oʔiaβo aŋa .
 # text_eng = (teatro, 36)
-# text_por = Censuram? Quem? Mas são eles os que mandam fazer cauim, convidando os homens todos, dizendo, sim: "Que estejam os chefes moçacaras junto a mim"
+# text_por = 
 1	Oporakakaβ	Oporakakaβ	VERB	vt	Person[obj]=3|Person[subj]=3	0	root	_	_
 2	?	?	PUNCT	punct	_	1	punct	_	_
 3	Aβa	aβa	NOUN	n	_	1	parataxis	_	_
@@ -4720,7 +4720,7 @@
 # sent_id = 0044.100
 # text = neʔi teʔe kunumĩwasu , moruβisaβa osowape , oikeβo meme kawape , aʔepe kujãmuku repejana , ipotasape .
 # text_eng = (Teatro, 36)
-# text_por = Por isso mesmo os moços, por os convidarem os chefes, entram sempre no lugar de beber cauim, as moças ali atacando, por deseja-las.
+# text_por = 
 1	neʔi	ʔi	VERB	v	Person=3|Polarity=Neg	8	discourse	_	_
 2	teʔe	teʔe	ADV	adv	_	8	advmod	_	_
 3	kunumĩwasu	kunumĩ	NOUN	n	Degree=Aug	8	nsubj	_	_
@@ -4744,7 +4744,7 @@
 # sent_id = 0044.101
 # text = Emonã seko swi Arakaja sapekow ; munepe iporerasow .
 # text_eng = (Teatro, 38)
-# text_por = Assim, por causa de seu procedimento os aracajas os freqüentam para as armadilhas eles levam gente.
+# text_por = 
 1	Emonã	emonã	ADV	adv	_	5	advmod	_	_
 2	seko	iko	NOUN	n	Rel=NCont	5	obl	_	_
 3	swi	swi	ADP	posp	_	2	case	_	_
@@ -4758,7 +4758,7 @@
 # sent_id = 0044.102
 # text = Arakajate omorɨ ; ojojá marã sekow .
 # text_eng = (Teatro, 38)
-# text_por = Mas os aracajas deleitam-se com eles; igualmente fazem o mal.
+# text_por = 
 1	Arakajate	Arakajate	PROPN	propn	_	2	nsubj	_	_
 2	omorɨ	morɨ	VERB	vt	Person[subj]=3|VerbForm=Ger|Voice=Cau	0	root	_	_
 3	;	;	PUNCT	punct	_	2	punct	_	_
@@ -4770,7 +4770,7 @@
 # sent_id = 0044.103
 # text = Ojepeĩome , nipo , iaŋajpaβ amõme e .
 # text_eng = (Teatro, 38)
-# text_por =  Um ou outro, pois, foi mau, algumas vezes.
+# text_por = 
 1	Ojepeĩome	ojepeĩome	PRON	pron	PronType=Ind	5	nsubj	_	_
 2	,	,	PUNCT	punct	_	5	punct	_	_
 3	nipo	nipo	ADV	adv	_	5	advmod	_	_
@@ -4783,7 +4783,7 @@
 # sent_id = 0044.104
 # text = Namoʔaŋi , Seta je ; ʃe ae aporomoiŋo moropotara rese .
 # text_eng = (Teatro, 38)
-# text_por = Não o penso, Eles são muitos; eu mesmo pus gente no desejo sensual.
+# text_por = 
 1	Namoʔaŋi	namoʔaŋ	VERB	v	Number=Sing|Person[subj]=1|Polarity=Neg|Voice=Cau	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	Seta	eta	NOUN	n	Rel=NCont	1	parataxis	_	_
@@ -4799,7 +4799,7 @@
 # sent_id = 0044.105
 # text = jame , toropɨtɨβõne
 # text_eng = (Teatro, 38)
-# text_por = Espera, hei de te ajudar
+# text_por = 
 1	jame	jame	VERB	v	Mood=Imp	3	discourse	_	_
 2	,	,	PUNCT	punct	_	3	punct	_	_
 3	toropɨtɨβõne	oropɨtɨβõ	VERB	v	Mood=Per|Number=Sing|Person[obj]=2|Person[subj]=1|Tense=Fut	0	root	_	_
@@ -4807,7 +4807,7 @@
 # sent_id = 0044.106
 # text = Oioaʔoaʔo wajβĩ , ojoamotareʔɨ̃ , marã ʔe nopɨkisone ; marã eʔjara omorɨβi .
 # text_eng = (Teatro, 38)
-# text_por = Insultam-se as velhas, não se querem bem, não cessarão de dizer maldades; as maledicentes se comprazem com isso
+# text_por = 
 1	Oioaʔoaʔo	ioaʔo	VERB	v	Aspect=Iter|Person=3|Recip=Yes|VerbForm=Ger	0	root	_	_
 2	wajβĩ	wajβĩ	NOUN	n	_	1	nsubj	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
@@ -4825,7 +4825,7 @@
 # sent_id = 0044.109
 # text = Iaŋajpa ko kenaʔĩ , eʔi moʔema mojaŋa , mosaŋa raʔãraʔaŋa , oawsuβa ojpotarĩ , ojemomorãmoraŋa .
 # text_eng = (Teatro, 38)
-# text_por = São mas essas folgadas, mostram-se a urdir mentiras; ficando a experimentar poções, querem que as amem, ficando a enfeitar-se.
+# text_por = 
 1	Iaŋajpa	aŋajpaβ	NOUN	n	Rel=NCont	0	root	_	_
 2	ko	ko	DET	dem	_	3	det	_	_
 3	kenaʔĩ	kenaʔĩ	NOUN	n	_	1	nsubj	_	_
@@ -4846,7 +4846,7 @@
 # sent_id = 0044.110
 # text = aʔepe kunumĩwasu kujã ojmomosemaʔe , miawsuβa pota jẽ karaiβokɨpekatu , ojewasema meme ?
 # text_eng = (Teatro, 38)
-# text_por = E os rapazes que perseguem mulheres, querendo escravas bem nas casas de cristãos, fugindo sempre? 
+# text_por = 
 1	aʔepe	aʔe	PART	pcl	_	4	dislocated	_	_
 2	kunumĩwasu	kunumĩ	NOUN	n	Degree=Aug	4	nsubj	_	_
 3	kujã	kujã	NOUN	n	_	4	obj	_	_
@@ -4866,7 +4866,7 @@
 # sent_id = 0044.112
 # text = To ! Ajpo nipapasaβi , kwarasɨmo ojke jepemo .
 # text_eng = (Teatro, 40) 
-# text_por = o! Isso não seria possivel contar, ainda que o sol se pusesse.
+# text_por = 
 1	To	to	INTJ	intj	_	4	discourse	_	_
 2	!	!	PUNCT	punct	_	1	punct	_	_
 3	Ajpo	ajpo	DET	dem	_	4	nsubj	_	_
@@ -4880,7 +4880,7 @@
 # sent_id = 0044.113
 # text = Opa taβa moaŋajpaβi !
 # text_eng = (Teatro, 40)
-# text_por = Toda a aldeia faz pecar
+# text_por = 
 1	Opa	opaβ	PRON	pron	PronType=Tot	2	nmod	_	_
 2	taβa	taβ	NOUN	n	Case=Ref	3	nsubj	_	_
 3	moaŋajpaβi	moaŋajpaβ	NOUN	n	NonFoc=Yes|Voice=Cau	0	root	_	_
@@ -4889,7 +4889,7 @@
 # sent_id = 0044.114
 # text = Ajẽ , nitekokwaβi , janemomuru meemo .
 # text_eng = (Teatro, 40)
-# text_por = Na verdade, não têm discernimento, ter-nos-iam amaldiçoado
+# text_por = 
 1	Ajẽ	ajẽ	PART	prcl	_	3	discourse	_	_
 2	,	,	PUNCT	punct	_	3	punct	_	_
 3	nitekokwaβi	ekokuaβ	NOUN	n	Polarity=Neg|Rel=NCont	0	root	_	_
@@ -4901,7 +4901,7 @@
 # sent_id = 0044.115
 # text = Ojkoβe jemomeʔu , mosaŋa mweiraβɨjara .
 # text_eng =
-# text_por = Existe a confissão, remedio portador de cura. (Teatro, 40)
+# text_por = 
 1	Ojkoβe	ikoβe	VERB	vi	Number=Sing|Person=3	0	root	_	_
 2	jemomeʔu	jemomeʔu	NOUN	n	Reflex=Yes|Voice=Cau	1	nsubj	_	_
 3	,	,	PUNCT	punct	_	4	punct	_	_
@@ -4912,7 +4912,7 @@
 # sent_id = 0044.116
 # text = Aβa ʔaŋa maraʔara ipupe opweirakatu , sakɨpweri tupãrara .
 # text_eng = (Teatro, 40)
-# text_por = As doenças da alma do homem saram bem com ela; em seguida a ela, a comunhão. 
+# text_por = 
 1	Aβa	aβa	NOUN	n	_	2	nmod	_	_
 2	ʔaŋa	ʔaŋ	NOUN	n	Case=Ref	3	nmod	_	_
 3	maraʔara	paraʔar	NOUN	n	Case=Ref|Hum=Yes	5	nsubj	_	_
@@ -4926,7 +4926,7 @@
 # sent_id = 0044.117
 # text = Oeko moasɨ rire , aβa sow jemomewaβo , ʃekatupe ka oʔjaβo .
 # text_eng = (Teatro, 40)
-# text_por = Apos arrependerem-se de seus atos, os indios vão confessar-se, dizendo: Hei de ser bom
+# text_por = 
 1	Oeko	eko	NOUN	n	_	2	nmod	_	_
 2	moasɨ	moasɨ	NOUN	n	_	6	obl	_	_
 3	rire	rire	ADP	posp	_	2	case	_	_
@@ -4943,7 +4943,7 @@
 # sent_id = 0044.118
 # text = Osoβasaβ aβare , Tupã mojɨrõŋatuaβo .
 # text_eng = (Teatro, 40)
-# text_por = Benze-os o padre, aplacando bem a Deus. 
+# text_por = 
 1	Osoβasaβ	Osoβasaβ	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
 2	aβare	aβare	NOUN	n	_	1	nsubj	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
@@ -4954,7 +4954,7 @@
 # sent_id = 0044.119
 # text = aŋajpaβeʔɨmame , ojemomeʔukatu !
 # text_eng = (Teatro, 40) 
-# text_por = Por serem sem pecados, confessam-se muito!
+# text_por = 
 1	aŋajpaβeʔɨmame	aŋajpaβeʔɨmame	NOUN	n	Mood=Sub|Priv=Yes	3	obl	_	_
 2	,	,	PUNCT	punct	_	3	punct	_	_
 3	ojemomeʔukatu	ojemomeʔuβ	VERB	v	Intens=Yes|Person[subj]=3|Reflex=Yes|Voice=Cau	0	root	_	_
@@ -4963,7 +4963,7 @@
 # sent_id = 0044.120
 # text = Awje kunumĩwasu oeko aiβete ojomim , ojkwaku .
 # text_eng = (Teatro, 40)
-# text_por = Enfim, os moços escondem seus atos muito maus, calam-nos.
+# text_por = 
 1	Awje	Awje	INTJ	intj	_	5	discourse	_	_
 2	kunumĩwasu	kunumĩ	NOUN	n	Degree=Aug	5	nsubj	_	_
 3	oeko	iko	NOUN	n	Corf=Yes|Intens=Yes	5	obj	_	_
@@ -4976,7 +4976,7 @@
 # sent_id = 0044.121
 # text = Sesemõ jepe , teʔõ reroβɨka e , ʃeaŋaipatuβisawera amosene eʔi jẽ .
 # text_eng = (Teatro, 40)
-# text_por = Embora eles sobejem, dizem: - aproximando-me da morte, meus grandes pecados farei sair.
+# text_por = 
 1	Sesemõ	Sesemõ	NOUN	n	Rel=NCont	11	advcl	_	_
 2	jepe	jepe	SCONJ	pron	_	1	mark	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
@@ -4995,7 +4995,7 @@
 # sent_id = 0044.122
 # text = Esenute , supi e , asekɨj ipoʃɨpwera .
 # text_eng = (Teatro, 40)
-# text_por = Mas ouve, na verdade, evoquei suas antigas maldades
+# text_por = 
 1	Esenute	Esenute	VERB	vt	Foc=Yes|Mood=Imp|Number=Sing|Person=2	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	supi	supi	ADV	adv	_	1	advmod	_	_
@@ -5008,7 +5008,7 @@
 # sent_id = 0044.123
 # text = Iamotareʔɨmeteβo , pereko aiai .
 # text_eng = (Teatro, 42)
-# text_por = Detestando-os muito, tratai-os muito mal.
+# text_por = 
 1	Iamotareʔɨmeteβo	iamotareʔɨmete	VERB	v	Intens=Yes|Priv=Yes|Rel=NCont|VerbForm=Ger	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	pereko	pereko	NOUN	propn	Number=Sing|Person=2|Rel=NCont	1	appos	_	_
@@ -5018,7 +5018,7 @@
 # sent_id = 0044.124
 # text = ise najejɨj iswi , Tupã supe wijerureβo , ipɨtɨβõmo jepi .
 # text_eng = (Teatro, 42)
-# text_por = Eu não me afasto deles, orando para Deus , ajudando-os sempre.
+# text_por = 
 1	ise	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
 2	najejɨj	_	VERB	v	Number=Sing|Person[subj]=1|Polarity=Neg|Reflex=Yes	0	root	_	_
 3	iswi	swi	ADP	posp	Rel=NCont	2	obl	_	_
@@ -5034,7 +5034,7 @@
 # sent_id = 0044.125
 # text = ʃerese ojeroβja ; ojmojaŋ ko tupãoka tekopwera rekoaβoka , oarõanamo ʃera , ʃeresekatu ojekoka .
 # text_eng = (Teatro, 42)
-# text_por = Em mim confiam; fizeram esta igreja, modificando a vida antiga, tomando-me como seu guardião, bem em mim apoiando-se.
+# text_por = 
 1	ʃerese	ese	ADP	posp	Number=Sing|Person=1|Rel=Cont	2	obl	_	_
 2	ojeroβja	jeroβjar	VERB	v	Person[subj]=3|Reflex=Yes	0	root	_	_
 3	;	;	PUNCT	punct	_	2	punct	_	_
@@ -5054,7 +5054,7 @@
 # sent_id = 0044.127
 # text = eʔi tejẽ nereroβja ; erejpɨsɨrõ jepene , nepo swi anosene .
 # text_eng = (Teatro, 42)
-# text_por = Em vão crêem em ti; ainda que os libertes, de tua mão retira-los-ei.
+# text_por = 
 1	eʔi	ʔi	VERB	propn	_	3	dep	_	_
 2	tejẽ	tejẽ	PART	prcl	_	1	discourse	_	_
 3	nereroβja	eroβjar	VERB	pcl	_	0	root	_	_
@@ -5070,7 +5070,7 @@
 # sent_id = 0044.128
 # text = Aβeβe ko ɨβɨtu ja ; anojan , aroβeβene .
 # text_eng = (Teatro, 42)
-# text_por = Vôo como este vento;fa-los-ei correr comigo, fa-los-ei voar comigo
+# text_por = 
 1	Aβeβe	Aβe	VERB	vi	Number=Sing|Person=1	0	root	_	_
 2	ko	ko	DET	dem	_	3	det	_	_
 3	ɨβɨtu	_	NOUN	n	_	1	obl	_	_
@@ -5084,7 +5084,7 @@
 # sent_id = 0044.130
 # text = Aimire , jaraso muru , tawje , janeroɨpɨra moesãja .
 # text_eng = (Teatro, 42)
-# text_por = Aimbirê, levemos os malditos, logo, para alegrar os que ficaram em nossa casa 
+# text_por = 
 1	Aimire	Aimire	PROPN	propn	_	3	vocative	_	_
 2	,	,	PUNCT	punct	_	3	punct	_	_
 3	jaraso	so	VERB	v	Clusivity=In|Number=Plur|Person=1|Rel=NCont|Voice=SCau	0	root	_	_
@@ -5099,7 +5099,7 @@
 # sent_id = 0044.131
 # text = Ko ʃeʔakusu , ʃerãja . Je , ko βe ʃepwape , ʃeruaj puku , ʃetɨãia
 # text_eng = (Teatro, 42)
-# text_por = Eis aqui meus chifrões, meus dentes sim, eis aqui tambem minhas garras, meu rabo comprido, meus ganchos
+# text_por = 
 1	Ko	ko	ADV	adv	_	2	advmod	_	_
 2	ʃeʔakusu	ʔak	NOUN	n	Degree=Aug|Number=Sing|Person=1	0	root	_	_
 3	,	,	PUNCT	punct	_	2	punct	_	_
@@ -5119,7 +5119,7 @@
 # sent_id = 0044.132
 # text = Aikoβe nise sarõana , São Seβastião irũ , São Lourenço pɨtɨβõana .
 # text_eng = (Teatro, 42)
-# text_por = Eu permaneço seu guardião, companheiro de São Sebastião, ajudante de São Lourenço.
+# text_por = 
 1	Aikoβe	iko	VERB	n	Number=Sing|Person[subj]=1	0	root	_	_
 2	nise	nise	ADP	posp	_	1	nsubj	_	_
 3	sarõana	arõan	NOUN	v	Case=Ref|Nomzr=Ag|Rel=NCont	1	obl	_	_
@@ -5136,7 +5136,7 @@
 # sent_id = 0044.133
 # text = Napeapɨsaj , janu , iko taβa apamonana .
 # text_eng = (Teatro, 40)
-# text_por = Não tendes ouvidos, como de costume, esta aldeia confundindo.
+# text_por = 
 1	Napeapɨsaj	apɨsa	NOUN	n	Number=Sing|Person=1|Polarity=Neg	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	janu	anu	ADV	adv	_	1	advmod	_	_
@@ -5149,7 +5149,7 @@
 # sent_id = 0044.134
 # text = Peporeawsu korine ; pemoɨrõ paʔi Jesu , ko taβa poβupoβu . perapɨ tataenɨne !
 # text_eng = (Teatro, 44)
-# text_por = Estareis aflitos hoje; irritastes o Senhor Jesus, ficando a revirar esta aldeia. Queimar-vos-ão as chamas!
+# text_por = 
 1	Peporeawsu	Peporeawsu	NOUN	n	Degree=Aug|Number=Sing|Person=2|Rel=Cont	0	root	_	_
 2	korine	kori	ADV	adv	Tense=Fut	1	advmod	_	_
 3	;	;	PUNCT	punct	_	1	punct	_	_
@@ -5168,7 +5168,7 @@
 # sent_id = 0044.136
 # text = Peʔĩ , pejpwa muru !
 # text_eng = (Teatro, 44) 
-# text_por = Eia, amarrai os malditos!
+# text_por = 
 1	Peʔĩ	Peʔĩ	INTJ	intj	_	3	discourse	_	_
 2	,	,	PUNCT	punct	_	3	punct	_	_
 3	pejpwa	pwa	VERB	v	Mood=Imp|Number=Plur|Person[obj]=3|Person[subj]=2	0	root	_	_
@@ -5178,7 +5178,7 @@
 # sent_id = 0044.137
 # text = Awje rõ !
 # text_eng = (Teatro, 44)
-# text_por = Basta, pois!
+# text_por = 
 1	Awje	awje	INTJ	intj	_	0	root	_	_
 2	rõ	rõ	PART	prcl	_	1	discourse	_	_
 3	!	!	PUNCT	punct	_	1	punct	_	_
@@ -5186,7 +5186,7 @@
 # sent_id = 0044.138
 # text = Aani ! Ajemoɨrõ .
 # text_eng = (Teatro, 44)
-# text_por = Não! Irritei-me.
+# text_por = 
 1	Aani	aani	ADV	adv	Polarity=Neg	3	discourse	_	_
 2	!	!	PUNCT	punct	_	1	punct	_	_
 3	Ajemoɨrõ	moɨrõ	VERB	v	Person[subj]=1|Reflex=Yes|Voice=Cau	0	root	_	_
@@ -5195,7 +5195,7 @@
 # sent_id = 0044.140
 # text = Ene ae erejekoa ʃeroka poβupota .
 # text_eng = (teatro, 44) 
-# text_por = Tu mesmo es causa de teu dano querendo revirar minha casa.
+# text_por = 
 1	Ene	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	3	nsubj	_	_
 2	ae	ae	PART	prcl	_	1	discourse	_	_
 3	erejekoa	erejekoa	VERB	v	Number=Sing|Person=2|Reflex=Yes	0	root	_	_
@@ -5206,7 +5206,7 @@
 # sent_id = 0044.142
 # text = nerase , ejeapirõ ! Oropɨsɨk !
 # text_eng = (Teatro, 44)
-# text_por = Grita tu, lamenta-te! Prendo-te!
+# text_por = 
 1	nerase	nerase	NOUN	prcl	Number=Sing|Person=2	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	ejeapirõ	apirõ	VERB	v	Mood=Imp|Person[subj]=2|Reflex=Yes	1	parataxis	_	_
@@ -5217,14 +5217,14 @@
 # sent_id = 0044.144
 # text = Akajwa !
 # text_eng = Oh!(Teatro, 44)
-# text_por = Ai!
+# text_por = 
 1	Akajwa	Akajwa	INTJ	intj	_	0	root	_	_
 2	!	!	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 0044.145
 # text = Maʔepe ke tuj opɨka ?
 # text_eng = (T<eatro, 44) 
-# text_por = Que aqui esta deitado, aquietando-se?
+# text_por = 
 1	Maʔepe	maʔe	PRON	pcl	Int=Yes	3	nsubj	_	_
 2	ke	ke	ADV	n	_	1	advmod	_	_
 3	tuj	juβ	NOUN	adv	Rel=NCont	0	root	_	_
@@ -5234,7 +5234,7 @@
 # sent_id = 0044.146
 # text = Anɨra rwãpe e , Panama kojpo gajkujka ?
 # text_eng = (Teatro, 44)
-# text_por = Sera que e um morcego, uma borboleta ou uma doninha?
+# text_por = 
 1	Anɨra	anɨra	NOUN	n	_	0	root	_	_
 2	rwãpe	ko	PART	dem	Int=Yes	1	discourse	_	_
 3	e	e	PRON	pron	_	1	nsubj	_	_
@@ -5247,7 +5247,7 @@
 # sent_id = 0044.147
 # text = Ene , rõ , kururuasɨka ! Erĩ , sarigweja e !
 # text_eng = (Teatro, 44)
-# text_por = Eia, pois, sapo maneta! Irra, gamba!
+# text_por = 
 1	Ene	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	5	dislocated	_	_
 2	,	,	PUNCT	punct	_	5	punct	_	_
 3	rõ	rõ	PART	prcl	_	5	discourse	_	_
@@ -5265,7 +5265,7 @@
 # sent_id = 0044.148
 # text = Ejori , maʔenem , maʔepoʃɨ , mora , miaratakaka , seβoʔi , tamarutaka !
 # text_eng = (Teatro, 46)
-# text_por = Vem, coisa fedorenta, coisa nojenta, bora, maritacaca, saŋuessuga, tamarutaca!
+# text_por = 
 1	Ejori	ur	VERB	vi	Mood=Imp|Number=Sing|Person=2	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3-4	maʔenem	_	_	_	_	_	_	_	_
@@ -5288,7 +5288,7 @@
 # sent_id = 0044.149
 # text = ʃepweraj , ʃeropesɨi . Awje ! Teume ʃemomaka !
 # text_eng = (Teatro, 46)
-# text_por = Eu estou cansado, eu estou com sono. Basta! Não me despertes!
+# text_por = 
 1	ʃepweraj	pwerai	NOUN	n	Number=Sing|Person=1	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	ʃeropesɨi	ropesɨi	NOUN	n	Number=Sing|Person=1|Rel=Cont	1	conj	_	_
@@ -5302,7 +5302,7 @@
 # sent_id = 0044.150
 # text = Aβape ne ?
 # text_eng = Who are you? (Teatro, 46)
-# text_por = Quem e você? 
+# text_por = 
 1	Aβape	aβa	NOUN	n	Int=Yes	0	root	_	_
 2	ne	ne	PRON	pron	Number=Sing|Person=2|PronType=Prs	1	nsubj	_	_
 3	?	?	PUNCT	punct	_	1	punct	_	_
@@ -5310,7 +5310,7 @@
 # sent_id = 0044.151
 # text = Sarawaja , ajurujuβupiarwera .
 # text_eng = Sarawaja, (Teatro, 46)
-# text_por = Sarauaia, inimigo dos franceses
+# text_por = 
 1	Sarawaja	Sarawaja	PROPN	propn	_	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3-5	ajurujuβupiarwera	_	_	_	_	_	_	_	_
@@ -5322,7 +5322,7 @@
 # sent_id = 0044.152
 # text = Ajpo jõpipo nerera ?
 # text_eng = Is your name only this? (Teatro, 46)
-# text_por = Este somente e o seu nome?
+# text_por = 
 1	Ajpo	ajpo	DET	dem	_	3	det	_	_
 2	jõpipo	jõpipo	ADV	adv	Int=Yes	3	advmod	_	_
 3	nerera	er	NOUN	n	Case=Ref|Number=Sing|Person[psor]=1	0	root	_	_
@@ -5331,7 +5331,7 @@
 # sent_id = 0044.153
 # text = ʃeaβe tajasuwaia , ʃemajana , manemwera .
 # text_eng = I too am a pig, a spy, an old coward (Teatro, 46)
-# text_por = Eu tambem sou um porco; eu sou um espião, um velho poltrão
+# text_por = 
 1	ʃeaβe	ʃe	NOUN	n	Number=Sing|Person=1	2	nsubj	_	_
 2-3	tajasuwaia	_	_	_	_	_	_	_	_
 2	tajasu	tajasu	NOUN	n	Case=Ref|Rel=Hum	0	root	_	_
@@ -5345,7 +5345,7 @@
 # sent_id = 0044.154
 # text = neʔi teʔe neruʔumusu aβa ʔaŋa momoʃɨaβo . Maʔeuʔuma , tajasu , oroapɨ kori , ianu !
 # text_eng = (Teatro, 46)
-# text_por = Por isso mesmo tua muita sujeira estraga as almas dos indios. Coisa enlameada, porco, queimo-te hoje, como de costume!
+# text_por = 
 1	neʔi	ʔi	VERB	v	Person=3|Polarity=Neg	6	discourse	_	_
 2	teʔe	teʔe	PART	prcl	_	1	discourse	_	_
 3	neruʔumusu	uʔum	NOUN	propn	Degree=Aug|Number=Sing|Person=2|Rel=NCont	6	nsubj	_	_
@@ -5368,7 +5368,7 @@
 # sent_id = 0044.155
 # text = Akai ! Teumẽ ʃerapɨaβo !
 # text_eng = (Teatro, 46)
-# text_por = Ai! Guarda-te de me queimar!
+# text_por = 
 1	Akai	Akai	INTJ	intj	_	4	discourse	_	_
 2	!	!	PUNCT	punct	_	1	punct	_	_
 3	Teumẽ	teumẽ	PART	prcl	Mood=Imp|Polarity=Neg	4	discourse	_	_
@@ -5378,7 +5378,7 @@
 # sent_id = 0044.156
 # text = tameʔẽne pira ruβa eneβo , wijepɨmeʔeŋa .
 # text_eng = (Teatro, 46)
-# text_por = Hei de dar ovas de peixe para ti, retribuindo
+# text_por = 
 1	tameʔẽne	meʔeŋ	VERB	v	Mood=Per|Number=Sing|Person[subj]=1|Tense=Fut|Voice=SCau	0	root	_	_
 2	pira	pira	NOUN	n	_	3	nmod	_	_
 3	ruβa	uβ	NOUN	n	Rel=Cont	1	nmod	_	_
@@ -5390,7 +5390,7 @@
 # sent_id = 0044.157
 # text = Ereiuseipe uʔipuβa ? Ereipotape itajuβa ?
 # text_eng = Do you want to eat manioc-flour? Do you want gold?(Teatro, 46)
-# text_por = Queres comer farinha puba? Queres ouro ?
+# text_por = 
 1	Ereiuseipe	usei	VERB	v	Int=Yes|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=3|Person[subj]=2	0	root	_	_
 2	uʔipuβa	uʔipuβ	NOUN	n	Case=Ref	1	xcomp	_	_
 3	?	?	PUNCT	punct	_	1	punct	_	_
@@ -5403,7 +5403,7 @@
 # sent_id = 0044.158
 # text = neremimimwera , ajẽ , umãmepe nemona ?
 # text_eng = (Teatro, 46)
-# text_por = O que tu escondeste, na verdade, onde tu roubaste?
+# text_por = 
 1	neremimimwera	mim	NOUN	n	Case=Ref|Nomzr=DevPass|Number=Sing|Person[psor]=2|Tense=Past	6	obj	_	_
 2	,	,	PUNCT	punct	_	6	punct	_	_
 3	ajẽ	ajẽ	ADV	adv	_	6	advmod	_	_
@@ -5415,7 +5415,7 @@
 # sent_id = 0044.159
 # text = nasenuβi nejeʔeŋa !
 # text_eng = I do not hear your words! (Teatro, 46)
-# text_por = Não ouço tuas palavras!
+# text_por = 
 1	nasenuβi	enuβ	VERB	v	Number[obj]=Sing|Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Polarity=Neg	0	root	_	_
 2	nejeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref|Number=Sing|Person[psor]=2	1	obj	_	_
 3	!	!	PUNCT	punct	_	1	punct	_	_
@@ -5423,7 +5423,7 @@
 # sent_id = 0044.160
 # text = Aβa rokɨpe erekwa , ta , jemimɨjanone ?
 # text_eng = (Teatro, 46)
-# text_por = Na casa de quem passaste, tomando-as, antes de te esconderes?
+# text_por = 
 1	Aβa	aβa	NOUN	n	_	2	nmod	_	_
 2	rokɨpe	ok	NOUN	posp	Int=Yes|Rel=Cont	3	obj	_	_
 3	erekwa	kwaβ	NOUN	n	_	0	root	_	_
@@ -5438,7 +5438,7 @@
 # sent_id = 0044.161
 # text = Ererureta serã ?
 # text_eng = (Teatro, 46)
-# text_por = Acaso trouxeste muitas coisas?
+# text_por = 
 1	Ererureta	Ererur	VERB	v	Intens=Yes|Number[subj]=Sing|Person[subj]=2|Voice=SCau	0	root	_	_
 2	serã	serã	ADV	adv	_	1	advmod	_	_
 3	?	?	PUNCT	punct	_	1	punct	_	_
@@ -5446,7 +5446,7 @@
 # sent_id = 0044.162
 # text = Aani , mosapɨ jõ .
 # text_eng = (Teatro, 48)
-# text_por = Não so três!
+# text_por = 
 1	Aani	aani	ADV	adv	Polarity=Neg	3	advmod	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	mosapɨ	mosapɨ	NUM	num	NumType=Card	0	root	_	_
@@ -5456,7 +5456,7 @@
 # sent_id = 0044.163
 # text = Karaiβokɨpe witekoβo , ʃepope jõte araso .
 # text_eng = (Teatro, 48)
-# text_por = Estando eu em casa de cristãos, nas minhas mãos, somente, levei-as .
+# text_por = 
 1-2	Karaiβokɨpe	_	_	_	_	_	_	_	_
 1	Karaiβ	karaiβ	NOUN	n	_	2	nmod	_	_
 2	okɨpe	ok	NOUN	n	Case=Loc	3	obl	_	_
@@ -5470,7 +5470,7 @@
 # sent_id = 0044.164
 # text = Wiporaβɨkɨaβo gwisoβo , nipori βeʔĩ ʃeajo .
 # text_eng = (Teatro, 48)
-# text_por = Indo eu para trabalhar, não contem mais nada minha bolsa.
+# text_por = 
 1	Wiporaβɨkɨaβo	poraβɨkɨ	VERB	v	Number=Sing|Person=1|VerbForm=Ger	4	advcl	_	_
 2	gwisoβo	so	NOUN	n	Number=Sing|Person=1|VerbForm=Ger	4	advcl	_	_
 3	,	,	PUNCT	punct	_	4	punct	_	_
@@ -5482,7 +5482,7 @@
 # sent_id = 0044.165
 # text = Irumwera , akwejme βe , kawĩ repɨrama ri , ajmeʔeŋ aβa supe .
 # text_eng = (Teatro, 48)
-# text_por = Seus antigos companheiros, outrora, em troca de cauim, dei para os indios
+# text_por = 
 1	Irumwera	irumwera	NOUN	_	Case=Ref|Tense=Past	10	obj	_	_
 2	,	,	PUNCT	punct	_	10	punct	_	_
 3	akwejme	akwej	ADV	adv	_	10	advmod	_	_
@@ -5500,7 +5500,7 @@
 # sent_id = 0044.166
 # text = Kawjaja useja e , opakatu amoapɨ .
 # text_eng = I consumed it all wanting to drink beer (Teatro, 48)
-# text_por = Querendo beber vinho,tudo esgotei.
+# text_por = 
 1	Kawjaja	kawjaja	NOUN	n	_	2	nmod	_	_
 2	useja	usej	VERB	v	VerbForm=Ger	6	advcl	_	_
 3	e	e	PART	pcl	_	2	discourse	_	_
@@ -5512,7 +5512,7 @@
 # sent_id = 0044.167
 # text = jori , tereja seko . Tasepɨ nemonagwera .
 # text_eng = (Teatro, 48)
-# text_por = Vem, para que recebas a lei deles. Que tenha reparação o teu roubo.
+# text_por = 
 1	jori	ur	VERB	vi	Mood=Imp|Number=Sing|Person=2	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	tereja	ereja	VERB	v	Mood=Per|Number[subj]=Sing|Person[subj]=2	1	parataxis	_	_
@@ -5525,7 +5525,7 @@
 # sent_id = 0044.168
 # text = jori , tereja seko . Tasepɨ nemonagwera .
 # text_eng = (Teatro, 48)
-# text_por = Vem, para que recebas a lei deles. Que tenha reparação o teu roubo.
+# text_por = 
 1	jori	ur	VERB	vi	Mood=Imp|Number=Sing|Person=2	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	tereja	jar	VERB	v	_	1	parataxis	_	_
@@ -5538,7 +5538,7 @@
 # sent_id = 0044.169
 # text = Aanumẽne ! Asaβeɨpo .
 # text_eng = (Teatro, 48)
-# text_por = Não! Estou bêbado
+# text_por = 
 1	Aanumẽne	aanumẽ	NOUN	n	Polarity=Neg	3	discourse	_	_
 2	!	!	PUNCT	punct	_	3	punct	_	_
 3	Asaβeɨpo	saβeɨpor	VERB	vi	Number[subj]=Sing|Person[subj]=1	0	root	_	_
@@ -5547,7 +5547,7 @@
 # sent_id = 0044.170
 # text = Okaʔu βe ʃerajʃo , wajβimarãserãserã .
 # text_eng = My mother-in-law also drinks beer, the very evil oldwoman (Teatro, 48)
-# text_por = Bebe cauim tambem minha sogra, velha muito maldosa
+# text_por = 
 1	Okaʔu	kaʔu	VERB	v	Number[subj]=Sing|Person[subj]=3	0	root	_	_
 2	βe	βe	ADV	adv	_	1	advmod	_	_
 3	ʃerajʃo	ajʃo	NOUN	n	Number[psor]=Sing|Person[psor]=1|Rel=Cont	1	nsubj	_	_
@@ -5561,7 +5561,7 @@
 # sent_id = 0044.171
 # text = ʃerɨβɨt , nejɨrõ ʃeβo ; ʃerasɨ , ʃemaraʔa .
 # text_eng = (Teatro, 48)
-# text_por = Meu irmão, perdoa tu a mim; eu tenho dor, eu estou doente.
+# text_por = 
 1	ʃerɨβɨt	ɨβɨt	NOUN	n	Number[psor]=Sing|Person[psor]=1|Rel=Cont	3	vocative	_	_
 2	,	,	PUNCT	punct	_	3	punct	_	_
 3	nejɨrõ	jɨrõ	NOUN	n	Number=Sing|Person=2	0	root	_	_
@@ -5575,7 +5575,7 @@
 # sent_id = 0044.172
 # text = Ko βe ʃeremiareta tameʔene amõ eneβo , iakaŋa terejoka .
 # text_eng = (Teatro, 48)
-# text_por = Eis que tambem minhas muitas presas hei de dar algumas para ti, para que quebres suas cabeças
+# text_por = 
 1	Ko	ko	DET	dem	_	4	discourse	_	_
 2	βe	βe	ADV	adv	_	4	advmod	_	_
 3	ʃeremiareta	ʃeremiar	NOUN	n	Intens=Yes|Nomzr=DevPass|Number[psor]=Sing|Person[psor]=1|Rel=Cont	4	obj	_	_
@@ -5590,7 +5590,7 @@
 # sent_id = 0044.173
 # text = Ejerok moʃɨ rese tanererapwãŋatu .
 # text_eng = (Teatro, 48)
-# text_por = Arranca-te o nome por causa dos malditos, para que sejas muito famoso
+# text_por = 
 1	Ejerok	ok	VERB	v	Number[subj]=Sing|Person[subj]=1|Reflex=Yes|Rel=Cont	0	root	_	_
 2	moʃɨ	poʃɨ	NOUN	n	Rel=Hum	1	obl	_	_
 3	rese	ese	ADP	posp	Rel=Cont	2	case	_	_
@@ -5600,7 +5600,7 @@
 # sent_id = 0044.174
 # text = Mɨpe ereβase isupe ?
 # text_eng = (Teatro, 48)
-# text_por = Achaste-os por perto?
+# text_por = 
 1	Mɨpe	m	NOUN	n	Case=All	2	obl	_	_
 2	ereβase	βasew	VERB	adv	Number[subj]=Sing|Person[subj]=2	0	root	_	_
 3	isupe	supe	ADP	posp	Rel=NCont	2	obl	_	_
@@ -5609,7 +5609,7 @@
 # sent_id = 0044.175
 # text = Ajke jãjmjara pupe ; aŋajpaβa ajpokosu .
 # text_eng = (Teatro, 48)
-# text_por = Entrei nos caminhos das fontes; surpreendi os pecadores
+# text_por = 
 1	Ajke	ajke	VERB	pcl	_	0	root	_	_
 2	jãjmjara	jãjmjara	NOUN	n	_	1	obl	_	_
 3	pupe	pupe	ADP	posp	Rel=Cont	2	case	_	_
@@ -5621,7 +5621,7 @@
 # sent_id = 0044.176
 # text = Aβa raʔɨrape wĩ ?
 # text_eng = (Teatro, 50)
-# text_por = Filhos de quem eram esses?
+# text_por = 
 1	Aβa	aβa	PRON	pron	_	2	nmod	_	_
 2	raʔɨrape	aʔɨra	ADP	posp	Int=Yes|Rel=Cont	0	root	_	_
 3	wĩ	wĩ	ADV	adv	_	2	advmod	_	_
@@ -5630,7 +5630,7 @@
 # sent_id = 0044.177
 # text = Se . Aβa raʔɨra , ipo . Ijɨsapuku sãma amõ iakaŋusuj . Oporakɨpwemono .
 # text_eng = (Teatro, 50)
-# text_por = Sei la! Filhos de indios, certamente. Eram compridas algumas cordas nas grandes cabeças deles. Seguiam as pessoas
+# text_por = 
 1	Se	Se	PART	prcl	_	4	discourse	_	_
 2	.	.	PUNCT	punct	_	4	punct	_	_
 3	Aβa	aβa	NOUN	n	_	4	nmod	_	_
@@ -5649,7 +5649,7 @@
 # sent_id = 0044.178
 # text = Kotɨpe muru amoiŋe , kujã ajukaʔĩ sekoape .
 # text_eng = (Teatro, 50)
-# text_por = Fiz entrar os malditos nas armadilhas, as mulheres matei por matar, nas moradas delas
+# text_por = 
 1	Kotɨpe	kotɨpe	NOUN	n	Case=Loc	3	obl	_	_
 2	muru	muru	NOUN	n	_	3	obj	_	_
 3	amoiŋe	ike	VERB	v	Number[subj]=Sing|Person[subj]=1|Voice=SCau	0	root	_	_
@@ -5662,7 +5662,7 @@
 # sent_id = 0044.179
 # text = ʃemajaneʔɨmete , nakeraŋaj sekasape ʃeremiaramo memẽ .
 # text_eng = (Teatro, 50)
-# text_por = Não tendo eu um verdadeiro espião, não dormi absolutamente, para procura-los, como minhas presas para sempre
+# text_por = 
 1	ʃemajaneʔɨmete	majan	NOUN	n	Intens=Yes|Number[psor]=Sing|Person[psor]=1|Priv=Yes	3	advcl	_	_
 2	,	,	PUNCT	punct	_	3	punct	_	_
 3-4	nakeraŋaj	_	_	_	_	_	_	_	_
@@ -5676,7 +5676,7 @@
 # sent_id = 0044.180
 # text = nepoʃɨpotaraʔuβ . tereso rõ neratape , awjerama terejuβ moreawsuβa mojaŋape . Irõ , oropokosuβ !
 # text_eng = (Teatro, 50)
-# text_por = Tu queres ser mau, sem resultado. Que vas, pois, para teu fogo, para que estejas para sempre prostrado no lugar em que se faz sofrer. Portanto, apanho-te!
+# text_por = 
 1-3	nepoʃɨpotaraʔuβ	_	_	_	_	_	_	_	_
 1	nepoʃɨ	poʃɨ	NOUN	n	Number[psor]=Sing|Person[psor]=2	2	nmod	_	_
 2	potara	potar	VERB	v	_	0	root	_	_
@@ -5699,14 +5699,14 @@
 # sent_id = 0044.181
 # text = Ajmire !
 # text_eng = Aimbere !(Teatro, 50)
-# text_por = Aimbere! 
+# text_por = 
 1	Ajmire	Ajmire	PROPN	propn	_	0	root	_	_
 2	!	!	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 0044.182
 # text = Oj !
 # text_eng = Hey! (Teatro, 50)
-# text_por = Hei!
+# text_por = 
 1	Oj	j	INTJ	intj	_	0	root	_	_
 2	!	!	PUNCT	punct	_	1	punct	_	_
 
@@ -5725,7 +5725,7 @@
 # sent_id = 0044.184
 # text = ʃeaβe ijɨβõmɨrwera βastião ʃemoawje . Nitɨβi ʃeaβaetepwera
 # text_eng = (Teatro, 50)
-# text_por = A mim, tambem, o flechado Bastião derrotou-me. Não existe mais minha antiga terribilidade
+# text_por = 
 1-2	ʃeaβe	_	_	_	_	_	_	_	_
 1	ʃe	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	5	obj	_	_
 2	aβe	aβe	ADV	adv	_	1	advcl	_	_
@@ -5739,14 +5739,14 @@
 # sent_id = 0044.185
 # text = Akajwa !
 # text_eng = Oh! (Teatro, 52)
-# text_por = Ai!
+# text_por = 
 1	Akajwa	Akajwa	INTJ	intj	_	0	root	_	_
 2	!	!	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 0044.186
 # text = Erekepe , Wajʃara ? Nerejuri ʃerepɨka ?
 # text_eng = (Teatro, 52)
-# text_por = Dormes, Guaixara? Não vens para me vingar?
+# text_por = 
 1	Erekepe	ker	VERB	v	Int=Yes|Number[subj]=Sing|Person[subj]=2	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	Wajʃara	wajʃara	PROPN	propn	_	1	vocative	_	_
@@ -5758,7 +5758,7 @@
 # sent_id = 0044.187
 # text = Tete marã ejaβo mã ? Rorekaʔẽ ʃepopwa , ʃerapɨaβo , ʃeapɨpɨka .
 # text_eng = (Teatro, 52)
-# text_por = Ah, que dizes? Lourenço tostado minhas mãos atou, queimando-me, oprimindo-me.
+# text_por = 
 1	Tete	T	NOUN	n	_	3	discourse	_	_
 2	marã	marã	ADV	adv	_	3	advmod	_	_
 3	ejaβo	ʔi	VERB	v	Number[subj]=Sing|Person[subj]=2|VerbForm=Ger	0	root	_	_
@@ -5779,7 +5779,7 @@
 # sent_id = 0044.188
 # text = Ija mosapɨrɨ βe pekaj ojepewasune .
 # text_eng = (Teatro, 52)
-# text_por = Ainda bem que os três, novamente, queimareis todos juntos.
+# text_por = 
 1	Ija	jar	ADV	adv	_	4	advmod	_	_
 2	mosapɨrɨ	mosapɨrɨ	NUM	n	NumType=Card	4	nsubj	_	_
 3	βe	βe	ADV	adv	_	4	advmod	_	_
@@ -5790,7 +5790,7 @@
 # sent_id = 0044.189
 # text = Iaŋaturã , koʔɨre , paʔi Tupã rawsupa jẽ , ʃeremiarõ janune .
 # text_eng = (Teatro, 52)
-# text_por = Serão bons, doravante, amando ao Senhor Deus, os que eu guardo de costume.
+# text_por = 
 1	Iaŋaturã	aŋaturãm	NOUN	n	Rel=NCont	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	koʔɨre	koʔɨre	ADV	adv	_	1	advmod	_	_
@@ -5807,7 +5807,7 @@
 # sent_id = 0044.190
 # text = Perorɨ , ʃeraʔɨreta , ʃeri . Ko ajko pepɨsɨrõmo .
 # text_eng = (Teatro, 52)
-# text_por = Alegrai-vos, meus filhos, por minha causa. Eis que aqui estou para vos libertar.
+# text_por = 
 1	Perorɨ	orɨ	NOUN	n	Number=Plur|Person=2|Rel=Cont	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	ʃeraʔɨreta	ʃeraʔɨr	NOUN	n	Intens=Yes|Number[psor]=Sing|Person[psor]=1|Rel=Cont	1	vocative	_	_
@@ -5822,7 +5822,7 @@
 # sent_id = 0044.191
 # text = Ajur ɨβaka swi perokɨβɨja rupi jepi je pepɨtɨβõmo .
 # text_eng = (Teatro, 52)
-# text_por = Vim do ceu pelo interior das vossas ocas para vos ajudar sempre.
+# text_por = 
 1	Ajur	ur	VERB	v	Number[subj]=Sing|Person[subj]=1	0	root	_	_
 2	ɨβaka	ɨβak	NOUN	n	Case=Ref	1	nmod	_	_
 3	swi	swi	ADP	posp	_	2	case	_	_
@@ -5836,7 +5836,7 @@
 # sent_id = 0044.192
 # text = Ko taβa renɨreme , pepɨri jẽ ʃerekow . narojaj mamõ ʃesow taβa raroanamo jẽ janejara ʃemoiŋow .
 # text_eng = (Teatro, 52)
-# text_por = Por esta aldeia luzir, junto de vos eu estou. Nem por isso vou para loŋe; como guardião da aldeia Nosso Senhor me constituiu.
+# text_por = 
 1	Ko	ko	DET	dem	_	2	det	_	_
 2	taβa	taβ	NOUN	n	Case=Ref	7	obl	_	_
 3	renɨreme	enɨ	NOUN	n	Rel=Cont	2	case	_	_
@@ -5858,7 +5858,7 @@
 # sent_id = 0044.193
 # text = Pejaβiʔõ paʔi Tupã karaiβeβe moiŋow .
 # text_eng = (Teatro, 52)
-# text_por = De cada um de vos o Senhor Deus um anjo encarregou.
+# text_por = 
 1	Pejaβiʔõ	jaβiʔõ	NOUN	NOUN	_	6	obl	_	_
 2	paʔi	paʔi	NOUN	n	_	6	nsubj	_	_
 3	Tupã	Tupã	PROPN	propn	_	2	compound	_	_
@@ -5871,7 +5871,7 @@
 # sent_id = 0044.194
 # text = aʔe pemopɨatã ; aʔe ko pesumarã peʔaŋa swi imonow .
 # text_eng = (Teatro, 52)
-# text_por = Ele vos encoraja; ele, esses vossos inimigos, de vossas almas enxota-os.
+# text_por = 
 1	aʔe	aʔe	DET	dem	_	2	nsubj	_	_
 2	pemopɨatã	pemopɨ	VERB	n	Number[subj]=Plur|Person[subj]=2|Voice=SCau	0	root	_	_
 3	;	;	PUNCT	punct	_	2	punct	_	_
@@ -5886,7 +5886,7 @@
 # sent_id = 0044.195
 # text = Ojojá , ko janejara βoja , São Lourençoaŋaturama , osarõ jẽ peretama , Ajaŋa reitɨka pa , peẽte , pemopuʔama .
 # text_eng = (Teatro, 54)
-# text_por = Igualmente, este sudito de Nosso Senhor, o bondoso São Lourenço, guarda vossa terra, o diabo lançando fora completamente, mas a vos, elevando-vos.
+# text_por = 
 1	Ojojá	ojojá	ADV	adv	_	11	advmod	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	ko	ko	DET	dem	_	5	det	_	_
@@ -5914,7 +5914,7 @@
 # sent_id = 0044.196
 # text = São Seβastião aβe , marana rerekoarwera , tamũja , kɨreʔɨmβawera , omopaβ erimaʔe ; nitɨβaŋai setãmβwera .
 # text_eng = (Teatro, )
-# text_por = São Sebastião tambem, o que cuidava das guerras, os tamoios, os valentes, destruiu; não existem mais absolutamente suas antigas terras
+# text_por = 
 1	São	são	NOUN	propn	_	12	nsubj	_	_
 2	Seβastião	Seβastião	PROPN	propn	_	1	compound	_	_
 3	aβe	aβe	ADV	adv	_	1	advmod	_	_
@@ -5938,7 +5938,7 @@
 # sent_id = 0044.197
 # text = Opa , Paranapuku , Jakutiŋa , Moroʔɨ , Sariweia , wirɨrɨ , Pinoβa , Parigtiasu , Kurusa , Miapeʔɨ , Jaβeβirasɨka tapera akweime niporetai .
 # text_eng = (Teatro, )
-# text_por = Todas - Paranapucu, Jacutinga, Moroi, Sarigüeia, Güiriri, Pindoba, Pariguaçu, Curuça, Miapei a tapera de Jabebiracica - ha tempo não contêm mais muita coisa
+# text_por = 
 1	Opa	opaβ	PRON	pron	PronType=Tot	24	dislocated	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	Paranapuku	Paranapuku	PROPN	propn	_	1	appos	_	_
@@ -5968,7 +5968,7 @@
 # sent_id = 0044.198
 # text = Iawje muʔamarwera ; ojoɨβɨri seʔõmβwera paranã ɨβɨri ikwaj .
 # text_eng = (Teatro, )
-# text_por = Renderam-se os oponentes; ao lado uns dos outros seus cadaveres ao loŋo do mar estavam
+# text_por = 
 1	Iawje	awje	NOUN	n	Rel=NCont	0	root	_	_
 2	muʔamarwera	muʔamar	NOUN	n	Case=Ref|Tense=Past	1	nsubj	_	_
 3	;	;	PUNCT	punct	_	1	punct	_	_
@@ -5982,7 +5982,7 @@
 # sent_id = 0044.199
 # text = sawsupara , ajurujuβa , mokaβa oweru tejẽ
 # text_eng = (Teatro, )
-# text_por = Seus amigos, os franceses, polvora trouxeram em vão
+# text_por = 
 1	sawsupara	sawsupar	NOUN	n	Case=Ref	6	nsubj	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	ajurujuβa	ajuruiuβ	NOUN	n	Case=Ref	1	appos	_	_
@@ -5994,7 +5994,7 @@
 # sent_id = 0044.200
 # text = iaβaete muru supe São Seβastião ruʔuβa , São Lourenço pɨri βe .
 # text_eng = (Teatro, 54)
-# text_por = foram terriveis contra os malditos as flechas de São Sebastião, junto de São Lourenço tambem
+# text_por = 
 1	iaβaete	aβaete	NOUN	n	Rel=NCont	0	root	_	_
 2	muru	muru	NOUN	n	_	1	obl	_	_
 3	supe	supe	ADP	posp	Rel=Cont	2	case	_	_
@@ -6011,7 +6011,7 @@
 # sent_id = 0044.201
 # text = Memẽte nipo , peʔaŋa amota , iporawsuβ oka , koʔarapukuj ipokoka , imoaɨsoβo , imomoraŋa , tekopwera rekoaβoka .
 # text_eng = (Teatro, 56)
-# text_por = Mas sempre, com certeza, a vossas almas querendo bem, arrancando suas aflições, sempre guiando-as, aformoseando-as, embelezando-as, modificando o velho modo de ser
+# text_por = 
 1	Memẽte	Memẽte	ADV	vt	Foc=Yes	5	advmod	_	_
 2	nipo	nipo	ADV	adv	_	5	advmod	_	_
 3	,	,	PUNCT	punct	_	5	punct	_	_
@@ -6035,7 +6035,7 @@
 # sent_id = 0044.203
 # text = Peatõja nojpotari . Peʔaŋa rawsukatuape , oβojaramo perari .
 # text_eng = (Teatro, 56)
-# text_por = Não querem que vos toquem. Por amar muito vossas almas,como seus discipulos vos tomaram.
+# text_por = 
 1	Peatõja	atõj	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2	2	obj	_	_
 2	nojpotari	noipotari	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=3|Polarity=Neg	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
@@ -6049,7 +6049,7 @@
 # sent_id = 0044.204
 # text = Peteumẽ pepoʃɨramo aŋire , tokajẽ perekopwera : kaʔu , awasanemwera , temoʔema , marã ʔe , joapisaβa , maranwera .
 # text_eng = (Teatro, 56)
-# text_por = Guardai-vos de serdes maus doravante, para que desapareçam vossas praticas antigas - bebedeira, a velha mancebia fetida, mentiras, dizer maldades, ferimentos mutuos, antigas guerras.
+# text_por = 
 1	Peteumẽ	Peteumẽ	NOUN	n	Number=Plur|Person=2|Polarity=Neg	2	discourse	_	_
 2	pepoʃɨramo	pepoʃɨr	NOUN	n	Case=Tra|Number=Plur|Person=2	0	root	_	_
 3	aŋire	aŋire	ADV	adv	_	2	advmod	_	_
@@ -6076,7 +6076,7 @@
 # sent_id = 0044.205
 # text = Pesawsu pemojaŋara , peimoete paʔi Jesu .
 # text_eng = (Teatro, 56)
-# text_por = Amai vosso criador, honrai o Senhor Jesus.
+# text_por = 
 1	Pesawsu	Pesawsu	VERB	v	Mood=Imp|Number[subj]=Plur|Person[obj]=3|Person[subj]=2	0	root	_	_
 2	pemojaŋara	pemojaŋar	NOUN	n	Case=Ref|Number=Plur|Person=2	1	obj	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
@@ -6088,7 +6088,7 @@
 # sent_id = 0044.206
 # text = Sekoaŋaturãŋatu peretama rerekoara , São Lourenço , ajẽ ojpuru .
 # text_eng = (Teatro, 56)
-# text_por = Sua lei muito santa o guardião de vossa terra, São Lourenço, verdadeiramente praticou-a.
+# text_por = 
 1-2	Sekoaŋaturãŋatu	_	_	_	_	_	_	_	_
 1	Seko	eko	NOUN	n	Rel=NCont	10	obj	_	_
 2	aŋaturãŋatu	aŋaturãŋatu	NOUN	n	Intens=Yes	1	nmod	_	_
@@ -6105,7 +6105,7 @@
 # sent_id = 0044.207
 # text = Ijasear apɨaβaiβa sekoβe aβe rapɨaβo .
 # text_eng = (Teatro, 56)
-# text_por = Uniram-se os homens maus para queima-lo vivo, tambem.
+# text_por = 
 1	Ijasear	jasear	NOUN	n	_	0	root	_	_
 2-3	apɨaβaiβa	_	_	_	_	_	_	_	_
 2	apɨaβ	apɨaβ	NOUN	n	Case=Ref	1	nsubj	_	_
@@ -6118,7 +6118,7 @@
 # sent_id = 0044.208
 # text = Sosaŋ , tata poraraβo , omanõ rire torɨβa rerekoβo , oputuwaβo .
 # text_eng = (Teatro, 56)
-# text_por = Sofreu, o fogo suportando, tendo alegria apos sua morte, descansando
+# text_por = 
 1	Sosaŋ	osaŋ	VERB	vi	Rel=NCont	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	tata	ata	NOUN	n	Rel=Abs	4	obj	_	_

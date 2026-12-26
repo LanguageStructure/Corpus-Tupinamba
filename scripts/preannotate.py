@@ -632,6 +632,8 @@ def build():
         if origin == 'treebank':
             s = cover[0][0]
             extra += [(k, s.get(k)) for k in ('text_por', 'text_eng') if s.get(k) and not u[k]]
+            if s.get('text_por_status') and not u['text_por']:
+                extra.append(('text_por_status', s.get('text_por_status')))
             meta += [('text', s.get('text')), *extra, ('text_status', status), ('annotation', 'treebank')]
             out.append(C.Sentence(meta, s.rows))
             continue
