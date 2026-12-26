@@ -2,6 +2,10 @@
 
 ## Não publicado
 
+- Catecismo inteiro em CoNLL-U (`treebank/catecismo.conllu`, 2.809 sentenças), pré-anotado por regras a
+  partir da gramática. É um rascunho: a origem de cada árvore e a confiança de cada palavra estão marcadas.
+- Correções mecânicas na treebank, registradas uma a uma em `treebank/mudancas.tsv`, e casos por decidir
+  em `treebank/sugestoes.tsv`.
 - Conversão automática de mais 2.494 unidades do catecismo para a ortografia do livro, sem revisão.
   O site marca as leituras alternativas e as palavras sem forma documentada, e a busca encontra
   todas as leituras.

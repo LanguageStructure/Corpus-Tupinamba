@@ -1,0 +1,130 @@
+feature	upos	values
+AdvType	ADV	Loc Mod Temp
+Animacy	NOUN	Anim Hum Inan Nhum
+Animacy	VERB	Anim Hum Inan Nhum
+Aspect	NOUN	Compl Iter Lus Suc
+Aspect	VERB	Compl Iter Lus Suc
+Case	ADP	All Dat Loc Per Ref Tra
+Case	ADV	All Loc
+Case	DET	All Loc
+Case	NOUN	All Dat Loc Per Ref Tra Voc
+Case	PART	Voc
+Case	PRON	All Dat Loc Per Ref Tra
+Case	PROPN	All Loc
+Case	VERB	All Loc
+Clusivity	ADP	Ex In
+Clusivity	AUX	Ex In
+Clusivity	NOUN	Ex In
+Clusivity	PRON	Ex In
+Clusivity	VERB	Ex In
+ConjType	CCONJ	Disj
+Corf	ADP	Yes
+Corf	AUX	Yes
+Corf	NOUN	Yes
+Corf	VERB	Yes
+Degree	NOUN	Aug Dim
+Degree	PROPN	Aug
+Delib	NOUN	Yes
+Delib	PART	Yes
+Dev	NOUN	Pass
+Emph	ADP	Yes
+Emph	ADV	Yes
+Emph	NOUN	Yes
+Emph	PART	Yes
+Evident	PART	Fh Nfh
+Foc	ADV	Yes
+Foc	PART	Yes
+Foc	PRON	Yes
+Foc	VERB	Yes
+Foreign	NOUN	Yes
+Hum	NOUN	Yes
+Hum	VERB	Yes
+Incorp	VERB	Yes
+Int	ADP	Yes
+Int	ADV	Yes
+Int	DET	Yes
+Int	NOUN	Yes
+Int	PART	Yes
+Int	PRON	Yes
+Int	SCONJ	Yes
+Int	VERB	Yes
+Intens	ADP	Yes
+Intens	ADV	Yes
+Intens	NOUN	Yes
+Intens	PRON	Yes
+Intens	VERB	Yes
+Mood	ADP	Cnd
+Mood	NOUN	Cnd Irr Per Sub
+Mood	PART	Cnd Imp Opt
+Mood	SCONJ	Cnd
+Mood	VERB	Cnd Imp Per Sub
+Nomzr	NOUN	Ag CCirc Circ DevPass Hab Pas Rel
+Nomzr	VERB	Ag CCirc Circ Pas Rel
+NonFoc	AUX	Yes
+NonFoc	NOUN	Yes
+NumType	NUM	Card
+Number	ADP	Plur Sing
+Number	AUX	Plur Sing
+Number	NOUN	Plur Sing
+Number	PART	Plur Sing
+Number	PRON	Plur Sing
+Number	VERB	Plur Sing
+Number[obj]	NOUN	Plur Sing
+Number[obj]	VERB	Plur Sing
+Number[psor]	ADP	Plur Sing
+Number[psor]	NOUN	Plur Sing
+Number[subj]	NOUN	Plur Sing
+Number[subj]	VERB	Plur Sing
+Person	ADP	1 12 13 2 23 3 33
+Person	AUX	1 12 13 2 23 3
+Person	NOUN	1 12 13 2 23 3 33
+Person	PART	1 12 13 2 23 3 33
+Person	PRON	1 12 13 2 23 3 33
+Person	VERB	1 12 13 2 23 3 33
+Person[obj]	NOUN	1 2 3
+Person[obj]	VERB	1 2 3
+Person[psor]	ADP	1 2 3
+Person[psor]	NOUN	1 2 3
+Person[psor]	VERB	1 2 3
+Person[subj]	AUX	1 2 3
+Person[subj]	NOUN	1 2 3
+Person[subj]	VERB	1 2 3
+Polarity	ADV	Neg Pos
+Polarity	AUX	Neg Pos
+Polarity	INTJ	Neg Pos
+Polarity	NOUN	Neg Pos
+Polarity	PART	Neg Pos
+Polarity	VERB	Neg Pos
+Poss	NOUN	Hum
+Poss	PRON	
+Priv	NOUN	Yes
+Priv	VERB	Yes
+PronType	NOUN	Rcp
+PronType	PART	Prs
+PronType	PRON	Dem Ind Int Prs Rcp Tot
+Recip	VERB	Yes
+Red	NOUN	Di Mo
+Red	VERB	Di Mo
+Reflex	ADP	Yes
+Reflex	NOUN	Yes
+Reflex	PRON	Yes
+Reflex	VERB	Yes
+Rel	ADP	Cont Corf NCont
+Rel	AUX	Cont NCont
+Rel	NOUN	Abs Cont Corf Hum NCont
+Rel	PRON	Cont NCont
+Rel	SCONJ	NCont
+Rel	VERB	Cont NCont
+Speech	INTJ	Man Woman
+Speech	PART	Man Woman
+Tense	ADP	Fut
+Tense	ADV	Fut
+Tense	NOUN	Fut Imp Past
+Tense	PRON	Fut Past
+Tense	SCONJ	Fut
+Tense	VERB	Fut Imp Past
+VerbForm	AUX	Ger
+VerbForm	NOUN	Ger
+VerbForm	VERB	Ger
+Voice	NOUN	Cau Mid Rcp SCau
+Voice	VERB	Cau Mid Rcp SCau

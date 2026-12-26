@@ -12,7 +12,7 @@
 <body>
 <main>
 <div class="head"><h1>Treebank</h1>
-<p>Análise sintática em Universal Dependencies, a partir da UD_Tupinamba-TuDeT. As setas vão do núcleo ao dependente.</p>
+<p>Análise sintática em Universal Dependencies, a partir da UD_Tupinamba-TuDeT. As setas vão do núcleo ao dependente. O <a href="?src=catecismo">catecismo inteiro</a> tem uma primeira análise feita por regras, ainda não revista; as palavras em tom claro são as de menor confiança.</p>
 </div>
 <div class="band tight">
 <div class="row"><label class="sr" for="q">Buscar</label><input id="q" type="search" placeholder="Forma, lema ou tradução"><label class="sr" for="src">Texto</label><select id="src"><option value="">Todos os textos</option></select><label class="sr" for="pos">Classe</label><select id="pos"><option value="">Todas as classes</option></select><label class="sr" for="rel">Relação</label><select id="rel"><option value="">Todas as relações</option></select></div>
@@ -23,12 +23,13 @@
 </main>
 <script src="site.js"></script>
 <script>
-let D, view = [], shown = 0, lemma = '', only = '';
-const SRC = {araujo: 'Araújo, Catecismo', teatro: 'Anchieta, Teatro', poemas: 'Anchieta, Poemas', camaroes: 'Cartas dos Camarões', 'anchieta-arte': 'Anchieta, Arte', figueira: 'Figueira, Arte'};
+let D, MAIN, FULL, view = [], shown = 0, lemma = '', only = '';
+const SRC = {araujo: 'Araújo, Catecismo', teatro: 'Anchieta, Teatro', poemas: 'Anchieta, Poemas', camaroes: 'Cartas dos Camarões', 'anchieta-arte': 'Anchieta, Arte', figueira: 'Figueira, Arte', catecismo: 'Catecismo inteiro (análise automática)'};
+const ORIGIN = {automatico: ['auto', 'análise automática'], treebank: ['ok', 'da treebank'], revisado: ['ok', 'análise revista']};
 const pen = document.createElement('canvas').getContext('2d');
 const width = (t, font) => { pen.font = font; return pen.measureText(t).width; };
 function graph(rows) {
-  const w = rows.filter(r => /^\d+$/.test(r[0])).map(r => ({id: +r[0], form: r[1], lemma: r[2] === '_' ? '' : r[2], pos: r[3], head: +r[6], rel: r[7]}));
+  const w = rows.filter(r => /^\d+$/.test(r[0])).map(r => ({id: +r[0], form: r[1], lemma: r[2] === '_' ? '' : r[2], pos: r[3], head: +r[6], rel: r[7], low: r[8] === 'baixa'}));
   let x = 10;
   for (const t of w) {
     t.w = Math.max(width(t.form, '700 18px "Gentium Book Plus", Georgia, serif'), width(t.lemma, 'italic 14px "Gentium Book Plus", serif'), width(t.pos, '13px "Alegreya Sans", sans-serif'), width(t.rel, '13px "Alegreya Sans", sans-serif') + 8);
@@ -49,13 +50,24 @@ function graph(rows) {
   }).join('');
   const H = base + (joins ? 93 : 60);
   return `<svg width="${x}" height="${H}" viewBox="0 0 ${x} ${H}" role="img" aria-label="Árvore de dependências"><defs><marker id="ar" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>${lines}${w.map(t =>
-    `<text class="form${t.head ? '' : ' root'}" lang="tpn" x="${t.x}" y="${base + 17}" text-anchor="middle">${esc(t.form)}</text><text class="sub lem" lang="tpn" x="${t.x}" y="${base + 35}" text-anchor="middle">${esc(t.lemma)}</text><text class="sub" x="${t.x}" y="${base + 51}" text-anchor="middle">${esc(t.pos)}</text>`).join('')}${joins}</svg>`;
+    `<text class="form${t.head ? '' : ' root'}${t.low ? ' low' : ''}" lang="tpn" x="${t.x}" y="${base + 17}" text-anchor="middle">${esc(t.form)}</text><text class="sub lem" lang="tpn" x="${t.x}" y="${base + 35}" text-anchor="middle">${esc(t.lemma)}</text><text class="sub" x="${t.x}" y="${base + 51}" text-anchor="middle">${esc(t.pos)}</text>`).join('')}${joins}</svg>`;
 }
-const card = s => `<article class="tree" id="${s.id}"><div class="f" lang="tpn">${esc(s.text)}</div>${s.orig ? `<p class="small muted">na TuDeT: <span lang="tpn">${esc(s.orig)}</span></p>` : ''}${s.p ? `<p>${esc(s.p)}</p>` : ''}${s.e ? `<p${s.p ? ' class="muted"' : ''}>${esc(s.e)}</p>` : ''}
+const card = s => `<article class="tree" id="${s.id}"><div class="f" lang="tpn">${esc(s.text)}</div>${s.orig ? `<p class="small muted">${s.an ? 'na transcrição' : 'na TuDeT'}: <span lang="tpn">${esc(s.orig)}</span></p>` : ''}${s.p ? `<p>${esc(s.p)}</p>` : ''}${s.e ? `<p${s.p ? ' class="muted"' : ''}>${esc(s.e)}</p>` : ''}
   <div class="graph" tabindex="0" role="group" aria-label="Árvore, role para o lado se for larga">${graph(s.rows)}</div>
-  <p class="small muted"><a href="?#${s.id}">${s.id}</a> · ${esc(SRC[s.src])}${s.ref ? ', ' + esc(s.ref) : ''}${s.units.length ? ` · <a href="textos.html#${s.units[0]}">no texto de 1618</a>` : ''}</p>
-  <details class="small"><summary>Tabela CoNLL-U</summary><div class="scroll"><table><tr><th>ID</th><th>FORM</th><th>LEMMA</th><th>UPOS</th><th>XPOS</th><th>FEATS</th><th>HEAD</th><th>DEPREL</th></tr>${s.rows.map(r => `<tr>${r.map((c, i) => `<td${i === 1 || i === 2 ? ' lang="tpn"' : ''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div></details></article>`;
+  <p class="small muted"><a href="?#${s.id}">${s.id}</a> ${s.an ? ` · <span class="badge ${ORIGIN[s.an][0]}">${ORIGIN[s.an][1]}</span>` : ` · ${esc(SRC[s.src])}`}${s.ref ? ', ' + esc(s.ref) : ''}${s.units.length ? ` · <a href="textos.html#${s.units[0]}">no texto de 1618</a>` : ''}</p>
+  <details class="small"><summary>Tabela CoNLL-U</summary><div class="scroll"><table><tr><th>ID</th><th>FORM</th><th>LEMMA</th><th>UPOS</th><th>XPOS</th><th>FEATS</th><th>HEAD</th><th>DEPREL</th>${s.an === 'automatico' ? '<th>Confiança</th>' : ''}</tr>${s.rows.map(r => `<tr>${(s.an === 'automatico' ? [...r.slice(0, 8), r[8] || (r[3] === 'PUNCT' || r[0].includes('-') ? '' : 'alta')] : r).map((c, i) => `<td${i === 1 || i === 2 ? ' lang="tpn"' : ''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div></details></article>`;
 function more() { $('#list').insertAdjacentHTML('beforeend', view.slice(shown, shown + 10).map(card).join('')); shown += 10; $('#more').hidden = shown >= view.length; }
+// O catecismo pré-anotado é grande: só é carregado quando alguém o pede.
+async function pick() {
+  const wanted = $('#src').value === 'catecismo' || only.includes('.');
+  if (wanted && !FULL) {
+    $('#status').textContent = 'Carregando o catecismo…';
+    FULL = (await load('trees-catecismo')).map(s => ({...s, src: 'catecismo', ref: '', units: [s.id]}));
+  }
+  D = wanted ? FULL : MAIN;
+  run();
+}
+const go = () => pick().catch(failed($('#status')));
 function run() {
   const raw = $('#q').value.trim().toLowerCase(), q = skeleton(raw), src = $('#src').value, pos = $('#pos').value, rel = $('#rel').value;
   view = only ? D.filter(s => s.id === only) : D.filter(s => (!src || s.src === src) &&
@@ -65,15 +77,16 @@ function run() {
   $('#list').innerHTML = ''; shown = 0; more();
 }
 Promise.all([load('trees'), ...['700 18px "Gentium Book Plus"', 'italic 14px "Gentium Book Plus"', '13px "Alegreya Sans"'].map(f => document.fonts.load(f, 'aʔɨŋ').catch(() => 0))]).then(([d]) => {
-  D = d;
+  D = MAIN = d;
   const opts = (id, i) => $(id).insertAdjacentHTML('beforeend', [...new Set(D.flatMap(s => s.rows.map(r => r[i])))].filter(x => x !== '_').sort().map(x => `<option>${esc(x)}</option>`).join(''));
   opts('#pos', 3); opts('#rel', 7);
   $('#src').insertAdjacentHTML('beforeend', Object.entries(SRC).map(([k, v]) => `<option value="${k}">${v}</option>`).join(''));
   const p = new URLSearchParams(location.search);
   lemma = p.get('lemma') || ''; if (p.get('pos')) $('#pos').value = p.get('pos');
-  const hash = () => { only = decodeURIComponent(location.hash.slice(1)); run(); };
+  if (p.get('src')) $('#src').value = p.get('src');
+  const hash = () => { only = decodeURIComponent(location.hash.slice(1)); go(); };
   addEventListener('hashchange', hash);
-  const change = () => { only = ''; run(); };
+  const change = () => { only = ''; go(); };
   $('#q').oninput = change; for (const id of ['#src', '#pos', '#rel']) $(id).onchange = change;
   $('#more').onclick = more;
   hash();

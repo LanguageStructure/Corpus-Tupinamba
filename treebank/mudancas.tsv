@@ -1,0 +1,504 @@
+sent_id	token	form	field	before	after	rule	decisao
+araujo-0002	1	Ã	xpos	pcl	prcl	xpos-variante	
+araujo-0002	5	kwe	deprel	nmod	det	demonstrativo com nome	
+araujo-0002	6	βɨa	xpos	_	prcl	xpos-ausente	
+araujo-0003	1	Opa	xpos	pro	pron	xpos-variante	
+araujo-0003	1	Opa	feats	_	PronType=Tot	PronType da classe fechada	
+araujo-0003	2	ko	deprel	nmod	det	demonstrativo com nome	
+araujo-0003	26	swi	xpos	pos	posp	xpos-variante	
+araujo-0004	7	ɨsɨkatãsɨapwana	xpos	_	n	xpos-ausente	
+araujo-0008	11	SantaMaria	xpos	_	propn	xpos-ausente	
+araujo-0010	2	ã	xpos	pcl	prcl	xpos-variante	
+araujo-0011	1	maʔepe	xpos	pro	pron	xpos-variante	
+araujo-0014	2	omanõmo	xpos	V	v	xpos-variante	
+araujo-0015	3	ase	xpos	pro	pron	xpos-variante	
+araujo-0016	6	jepe	xpos	_	pron	xpos-ausente	
+araujo-0016	18	EspiritoSanto	xpos	_	propn	xpos-ausente	
+araujo-0017	2	ase	xpos	pro	pron	xpos-variante	
+araujo-0019	2	ase	xpos	pro	pron	xpos-variante	
+araujo-0021	2	ase	xpos	pro	pron	xpos-variante	
+araujo-0022	6	ase	xpos	pro	pron	xpos-variante	
+araujo-0023	3	ase	xpos	pro	pron	xpos-variante	
+araujo-0024	6	EspiritoSanto	xpos	_	propn	xpos-ausente	
+araujo-0024	13	jẽ	xpos	pcl	prcl	xpos-variante	
+araujo-0025	2	ase	xpos	pro	pron	xpos-variante	
+araujo-0026	3	jaβiʔõ	xpos	_	dem	xpos-ausente	
+araujo-0026	7	omoʔaŋekoaime	lemma	_	moʔaŋekoaiβ	lema pelas regras	
+araujo-0029	2	ase	xpos	pro	pron	xpos-variante	
+araujo-0032	2	umẽ	xpos	pcl	prcl	xpos-variante	
+araujo-0033	2	ase	xpos	pro	pron	xpos-variante	
+araujo-0035	2	ase	xpos	pro	pron	xpos-variante	
+araujo-0037	2	ase	xpos	pro	pron	xpos-variante	
+araujo-0039	4	jẽpe	xpos	pcl	prcl	xpos-variante	
+araujo-0039	5	ase	xpos	pro	pron	xpos-variante	
+araujo-0040	5	e	xpos	pcl	prcl	xpos-variante	
+araujo-0044	2	imojarɨpɨ́ramo	lemma	_	mojar	lema pelas regras	
+araujo-0044	3	omanõmo	xpos	V	v	xpos-variante	
+araujo-0045	2	ase	xpos	pro	pron	xpos-variante	
+araujo-0047	5	ase	xpos	pro	pron	xpos-variante	
+araujo-0049	3	jẽpe	xpos	pcl	prcl	xpos-variante	
+araujo-0049	5	kojpo	xpos	cc	cconj	xpos-variante	
+araujo-0049	10	jẽpe	xpos	pcl	prcl	xpos-variante	
+araujo-0049	11	ase	xpos	pro	pron	xpos-variante	
+araujo-0050	4	e	xpos	pcl	prcl	xpos-variante	
+araujo-0055	2	ʃwepemo	xpos	pcl	prcl	xpos-variante	
+araujo-0056	2	ʃwemo	xpos	pcl	prcl	xpos-variante	
+araujo-0056	4	omanõmo	xpos	V	v	xpos-variante	
+araujo-0057	4	ajpo	deprel	nmod	det	demonstrativo com nome	
+araujo-0061	2	ase	xpos	pro	pron	xpos-variante	
+araujo-0063	5	jane	feats	Clusivity=In|Number=Sing|Person=1	Clusivity=In|Number=Sing|Person=1|PronType=Prs	PronType da classe fechada	
+araujo-0068	4	e	xpos	pcl	prcl	xpos-variante	
+araujo-0069	1	Ase	xpos	pro	pron	xpos-variante	
+araujo-0070	1	Ase	xpos	pro	pron	xpos-variante	
+araujo-0071	2	ase	xpos	pro	pron	xpos-variante	
+araujo-0072	1	Maʔerama	xpos	pro	pron	xpos-variante	
+araujo-0072	3	Tupã	xpos	PROPN	propn	xpos-variante	
+araujo-0072	5	aseβe	xpos	pro	pron	xpos-variante	
+araujo-0073	1	Ase	xpos	pro	pron	xpos-variante	
+araujo-0074	1	ase	xpos	pro	pron	xpos-variante	
+araujo-0075	1	Maʔemaʔe	xpos	pro	pron	xpos-variante	
+araujo-0075	3	ase	xpos	pro	pron	xpos-variante	
+araujo-0077	1	Marã	xpos	pro	pron	xpos-variante	
+araujo-0077	3	ase	xpos	pro	pron	xpos-variante	
+araujo-0079	1	Aβaaβape	xpos	pro	pron	xpos-variante	
+araujo-0079	1	Aβaaβape	feats	Int=Yes|Number=Plur	Int=Yes|Number=Plur|PronType=Int	PronType da classe fechada	
+araujo-0079	2	ase	xpos	pro	pron	xpos-variante	
+araujo-0079	2	ase	feats	_	PronType=Prs	PronType da classe fechada	
+araujo-0080	1	maʔepe	xpos	pcl	prcl	xpos-variante	
+araujo-0081	2	JesusCristo	xpos	pn	propn	xpos-variante	
+araujo-0082	5	JesusCristo	xpos	pn	propn	xpos-variante	
+araujo-0082	6	reko	xpos	N	n	xpos-variante	
+araujo-0083	3	pe	xpos	pcl	prcl	xpos-variante	
+araujo-0084	6	aseβe	xpos	pro	pron	xpos-variante	
+araujo-0085	2	epe	xpos	pcl	prcl	xpos-variante	
+araujo-0086	1	O	xpos	pro	pron	xpos-variante	
+araujo-0086	1	O	feats	Reflex=Yes	PronType=Prs|Reflex=Yes	PronType da classe fechada	
+araujo-0086	3	e	xpos	pcl	prcl	xpos-variante	
+araujo-0087	4	ase	xpos	pro	pron	xpos-variante	
+araujo-0087	4	ase	feats	Case=Ref	Case=Ref|PronType=Prs	PronType da classe fechada	
+araujo-0088	5	e	xpos	pcl	prcl	xpos-variante	
+araujo-0088	6	ase	xpos	pro	pron	xpos-variante	
+araujo-0091	2	o	xpos	pro	pron	xpos-variante	
+araujo-0091	2	o	feats	Reflex=Yes	PronType=Prs|Reflex=Yes	PronType da classe fechada	
+araujo-0091	4	e	xpos	pcl	prcl	xpos-variante	
+araujo-0091	5	ase	xpos	pro	pron	xpos-variante	
+araujo-0091	5	ase	feats	_	PronType=Prs	PronType da classe fechada	
+araujo-0091	8	o	xpos	pro	pron	xpos-variante	
+araujo-0091	8	o	feats	Reflex=Yes	PronType=Prs|Reflex=Yes	PronType da classe fechada	
+araujo-0092	2	rako	xpos	pcl	prcl	xpos-variante	
+araujo-0092	5	porarasara	lemma	_	porarar	lema pelas regras	
+araujo-0093	1	aʔe	xpos	pcl	prcl	xpos-variante	
+araujo-0093	8	ʃemomwerapane	xpos	_	n	xpos-ausente	
+araujo-0093	9	rea	xpos	pcl	prcl	xpos-variante	
+araujo-0094	3	ɨβɨa	xpos	pcl	prcl	xpos-variante	
+araujo-0094	5	jẽ	xpos	pcl	prcl	xpos-variante	
+araujo-0094	6	imoiŋoβo	xpos	_	v	xpos-ausente	
+araujo-0098	3	ɨβɨa	xpos	pcl	prcl	xpos-variante	
+araujo-0100	5	sɨrɨki	lemma	_	sɨrɨk	lema pelas regras	
+araujo-0102	2	ɨβɨa	xpos	pcl	prcl	xpos-variante	
+araujo-0102	4	rerekow	xpos	N	n	xpos-variante	
+araujo-0102	6	inupãnupã	xpos	_	n	xpos-ausente	
+araujo-0102	7	re	xpos	pcl	prcl	xpos-variante	
+araujo-0103	2	amõ	xpos	pro	pron	xpos-variante	
+araujo-0103	9	reʔɨjaŋa	xpos	V	v	xpos-variante	
+araujo-0105	3	amõ	xpos	pro	pron	xpos-variante	
+araujo-0105	4	aopiraŋa	xpos	_	n	xpos-ausente	
+araujo-0106	1	maʔepe	xpos	pro	pron	xpos-variante	
+araujo-0106	2	ojonoŋ	xpos	VT	vt	xpos-variante	
+araujo-0106	3	iakaŋa	xpos	N	n	xpos-variante	
+araujo-0107	4	iakaŋ	xpos	_	n	xpos-ausente	
+araujo-0107	7	sasapa	lemma	_	asaβ	lema pelas regras	
+araujo-0108	6	iatukupe	xpos	Rel=NCont	n	traço no lugar do XPOS	
+araujo-0114	4	aʔereme	xpos	_	adv	xpos-ausente	
+araujo-0115	1	Okarɨpe	xpos	N	n	xpos-variante	
+araujo-0115	8	jẽ	xpos	pcl	prcl	xpos-variante	
+araujo-0117	6	ojoese	lemma	_	joese	lema pelas regras	
+araujo-0119	2	aβa	xpos	pro	pron	xpos-variante	
+araujo-0119	10	amõ	xpos	pro	pron	xpos-variante	
+araujo-0119	11	ise	xpos	pro	pron	xpos-variante	
+araujo-0121	2	paβẽ	xpos	pcl	prcl	xpos-variante	
+araujo-0121	3	jẽ	xpos	pcl	prcl	xpos-variante	
+araujo-0121	12	jẽ	xpos	pcl	prcl	xpos-variante	
+araujo-0121	15	Cesar	xpos	pro	pron	xpos-variante	
+araujo-0123	6	jẽ	xpos	pcl	prcl	xpos-variante	
+araujo-0123	9	ʃeruβisaβa	lemma	_	uβisaβ	lema pelas regras	
+araujo-0127	1	Naʃeremimotara	xpos	N	n	xpos-variante	
+araujo-0127	1	Naʃeremimotara	lemma	_	emimotar	lema pelas regras	
+araujo-0127	3	ruã	xpos	pcl	prcl	xpos-variante	
+araujo-0127	8	ruã	xpos	pcl	prcl	xpos-variante	
+araujo-0129	6	e	xpos	pcl	prcl	xpos-variante	
+araujo-0138	2	amõ	xpos	pro	pron	xpos-variante	
+araujo-0140	1	Marã	xpos	pro	pron	xpos-variante	
+araujo-0141	1	Peteumẽ	xpos	pcl	prcl	xpos-variante	
+araujo-0141	5	aete	xpos	pcl	prcl	xpos-variante	
+araujo-0142	3	ajpo	deprel	nmod	det	demonstrativo com nome	
+araujo-0143	3	amõ	xpos	pro	pron	xpos-variante	
+araujo-0143	12	Jerusalem	xpos	_	propn	xpos-ausente	
+araujo-0143	17	jẽ	xpos	pcl	prcl	xpos-variante	
+araujo-0144	2	amõ	xpos	pro	pron	xpos-variante	
+araujo-0147	2	MonteCalvario	lemma	_	MonteCalvario	lema pelas regras	
+araujo-0147	3	jape	xpos	pcl	prcl	xpos-variante	
+araujo-0150	4	inupãsawera	xpos	_	n	xpos-ausente	
+araujo-0150	5	imoperepereβawera	xpos	_	n	xpos-ausente	
+araujo-0151	5	aʔereme	xpos	_	adv	xpos-ausente	
+araujo-0151	8	ipira	lemma	_	pir	lema pelas regras	
+araujo-0151	9	βe	deprel	advcl	advmod	advérbio sem dependentes não é oração	
+araujo-0153	1	ijukasarama	xpos	_	n	xpos-ausente	
+araujo-0154	2	jẽpe	xpos	pcl	prcl	xpos-variante	
+araujo-0155	2	jẽ	xpos	pcl	prcl	xpos-variante	
+araujo-0155	8	oakaŋaoβĩ	xpos	N	n	xpos-variante	
+araujo-0158	2	jepe	xpos	pcl	prcl	xpos-variante	
+araujo-0158	6	soarama	deprel	obj	obl	sintagma com a posposição rese	
+araujo-0159	2	jepe	xpos	pcl	prcl	xpos-variante	
+araujo-0161	1	Opa	xpos	pcl	prcl	xpos-variante	
+araujo-0164	1	Aʔejβepe	xpos	_	adv	xpos-ausente	
+araujo-0164	2	ɨβɨa	xpos	pcl	prcl	xpos-variante	
+araujo-0166	1	Aβaaβape	feats	Number=Plur	Number=Plur|PronType=Int	PronType da classe fechada	
+araujo-0166	3	iirũnamo	deprel	obj	obl	posposição com possuidor (com ele); o objeto é aβaaβa	
+araujo-0166	4	amõ	xpos	pro	pron	xpos-variante	
+araujo-0166	5	ae	xpos	pcl	prcl	xpos-variante	
+araujo-0167	5	amõ	xpos	pro	pron	xpos-variante	
+araujo-0167	7	ae	xpos	pcl	prcl	xpos-variante	
+araujo-0167	8	amõ	xpos	pro	pron	xpos-variante	
+araujo-0169	7	jẽ	xpos	pcl	prcl	xpos-variante	
+araujo-0169	9	ʃererekow	lemma	_	ereko	lema pelas regras	
+araujo-0170	2	ɨβɨɨa	xpos	pcl	prcl	xpos-variante	
+araujo-0171	3	judeuseta	xpos	Number=Plu	n	traço no lugar do XPOS	
+araujo-0171	5	roβaβo	xpos	_	posp	xpos-ausente	
+araujo-0172	1	Aβa	xpos	pro	pron	xpos-variante	
+araujo-0173	1	Ajpo	deprel	nmod	det	demonstrativo com nome	
+araujo-0174	2	amõ	xpos	pro	pron	xpos-variante	
+araujo-0174	5	ijaʔo	lemma	_	jaʔo	lema pelas regras	
+araujo-0179	1	Aβa	xpos	pro	pron	xpos-variante	
+araujo-0179	2	aβepe	deprel	advcl	advmod	advérbio sem dependentes não é oração	
+araujo-0182	1	Eβokwe	deprel	nmod	det	demonstrativo com nome	
+araujo-0182	5	we	xpos	pcl	prcl	xpos-variante	
+araujo-0183	1	aʔepe	xpos	pcl	prcl	xpos-variante	
+araujo-0186	2	βe	deprel	advcl	advmod	advérbio sem dependentes não é oração	
+araujo-0186	4	osapukaja	lemma	_	sapukaj	lema pelas regras	
+araujo-0186	8	pjã	xpos	pcl	prcl	xpos-variante	
+araujo-0188	7	ã	xpos	pcl	prcl	xpos-variante	
+araujo-0189	2	ɨβɨa	xpos	pcl	prcl	xpos-variante	
+araujo-0192	1	maʔepɨʔauwpjara	xpos	Case=Ref	n	traço no lugar do XPOS	
+araujo-0194	2	ã	xpos	pcl	prcl	xpos-variante	
+araujo-0197	1	Marãpe	deprel	advcl	advmod	advérbio sem dependentes não é oração	
+araujo-0201	3	jẽ	xpos	pcl	prcl	xpos-variante	
+araujo-0201	4	iko	deprel	nmod	det	demonstrativo com nome	
+araujo-0201	8	amõamõ	xpos	pro	pron	xpos-variante	
+araujo-0201	14	moasɨ́aβo	lemma	_	asɨ	lema pelas regras	
+araujo-0204	3	amõ	xpos	pro	pron	xpos-variante	
+araujo-0204	4	aβa	xpos	pro	pron	xpos-variante	
+araujo-0205	3	amõ	xpos	pro	pron	xpos-variante	
+araujo-0206	1	aʔepe	xpos	pcl	prcl	xpos-variante	
+araujo-0208	1	aʔepe	xpos	pcl	prcl	xpos-variante	
+araujo-0209	1	Amõ	xpos	pro	pron	xpos-variante	
+araujo-0214	3	ipɨ́ri	xpos	POSP	posp	xpos-variante	
+araujo-0216	2	sekow	lemma	_	eko	lema pelas regras	
+araujo-0218	3	serã	xpos	pcl	prcl	xpos-variante	
+araujo-0221	12	nerorɨβamo	xpos	_	v	xpos-ausente	
+teatro-0001	5	ajpo	deprel	nmod	det	demonstrativo com nome	
+teatro-0002	2	serã	xpos	pcl	prcl	xpos-variante	
+teatro-0003	3	ko	deprel	nmod	det	demonstrativo com nome	
+teatro-0006	7	serɨβaʔe	xpos	_	n	xpos-ausente	
+teatro-0010	3	opaβĩ	xpos	pro	pron	xpos-variante	
+teatro-0012	6	jamomeʔu	xpos	_	v	xpos-ausente	
+teatro-0013	2	ko	deprel	nmod	det	demonstrativo com nome	
+teatro-0016	14	ʔiaβa	xpos	pro	pron	xpos-variante	
+teatro-0019	6	amɨrĩ	xpos	noun	n	xpos-variante	
+teatro-0027	3	,	xpos	_	punct	xpos-ausente	
+teatro-0027	9	oporaseja	lemma	_	porasej	lema pelas regras	
+teatro-0031	4	neratãŋatu	lemma	_	atã	lema pelas regras	
+teatro-0038	3	opa	xpos	pro	pron	xpos-variante	
+teatro-0038	3	opa	feats	_	PronType=Tot	PronType da classe fechada	
+teatro-0046	9	opakatu	feats	Intens=Yes	Intens=Yes|PronType=Tot	PronType da classe fechada	
+teatro-0048	2	Mosupɨroka	xpos	_	propn	xpos-ausente	
+teatro-0050	6	ko	deprel	nmod	det	demonstrativo com nome	
+teatro-0051	1	Ko	deprel	nmod	det	demonstrativo com nome	
+teatro-0052	10	tomonarõ	lemma	_	monarõ	lema pelas regras	
+teatro-0056	7	ojkoβaʔe	xpos	_	n	xpos-ausente	
+teatro-0056	8	.	xpos	_	punct	xpos-ausente	
+teatro-0063	2	teʔe	xpos	pcl	prcl	xpos-variante	
+teatro-0067	11	imonɨja	xpos	_	v	xpos-ausente	
+teatro-0069	2	ipo	xpos	_	prcl	xpos-ausente	
+teatro-0070	4	Temiminõ	xpos	_	propn	xpos-ausente	
+teatro-0070	9	nosawsuβi	xpos	_	v	xpos-ausente	
+teatro-0070	11	nomotɨβi	xpos	_	v	xpos-ausente	
+teatro-0073	2	saʔaŋa	xpos	_	v	xpos-ausente	
+teatro-0079	6	Sarawai	xpos	_	pron	xpos-ausente	
+teatro-0094	1	Erejupe	xpos	v1	v	xpos-variante	
+teatro-0095	2	,	xpos	_	punct	xpos-ausente	
+teatro-0096	7	seta	xpos	noun	n	xpos-variante	
+teatro-0106	5	ko	deprel	nmod	det	demonstrativo com nome	
+teatro-0107	1	ʃerejtɨk	lemma	_	ejtɨk	lema pelas regras	
+teatro-0112	3	jane	feats	Clusivity=In|Number=Plur|Person=1	Clusivity=In|Number=Plur|Person=1|PronType=Prs	PronType da classe fechada	
+teatro-0113	3	opa	xpos	pro	pron	xpos-variante	
+teatro-0113	5	iesɨi	xpos	_	n	xpos-ausente	
+teatro-0134	3	iko	deprel	nmod	det	demonstrativo com nome	
+teatro-0134	4	konipo	xpos	cc	cconj	xpos-variante	
+teatro-0136	3	e	xpos	pcl	prcl	xpos-variante	
+teatro-0140	9	e	xpos	pcl	prcl	xpos-variante	
+teatro-0141	9	e	xpos	pcl	prcl	xpos-variante	
+teatro-0149	7	ko	deprel	nmod	det	demonstrativo com nome	
+teatro-0151	15	paβe	deprel	obj	advmod	quantificador solto (todos); o objeto é tapijara e a enumeração	
+teatro-0154	2	memẽ	xpos	_	adv	xpos-ausente	
+teatro-0156	11	Moruβisamosakara	xpos	Case=Ref	n	traço no lugar do XPOS	
+teatro-0160	7	e	xpos	pcl	prcl	xpos-variante	
+teatro-0164	13	ojpotarĩ	xpos	N	n	xpos-variante	
+teatro-0165	1	aʔepe	xpos	pcl	prcl	xpos-variante	
+teatro-0176	4	e	xpos	pcl	prcl	xpos-variante	
+teatro-0176	6	asekɨj	lemma	_	ekɨj	lema pelas regras	
+teatro-0176	7	ipoʃɨpwera	xpos	_	n	xpos-ausente	
+teatro-0176	7	ipoʃɨpwera	lemma	_	poʃɨ	lema pelas regras	
+teatro-0179	10	oarõanamo	lemma	_	arõan	lema pelas regras	
+teatro-0180	3	nereroβja	xpos	pcl	prcl	xpos-variante	
+teatro-0186	8	ko	deprel	nmod	det	demonstrativo com nome	
+teatro-0193	1	Maʔepe	xpos	pcl	prcl	xpos-variante	
+teatro-0194	6	kojpo	xpos	cc	cconj	xpos-variante	
+teatro-0196	3	maʔe	xpos	_	propn	xpos-ausente	
+teatro-0196	4	nem	xpos	_	propn	xpos-ausente	
+teatro-0201	7	manemwera	lemma	_	manem	lema pelas regras	
+teatro-0202	11	tajasu	deprel	obj	vocative	a tradução é um chamado: porco, queimo-te	
+teatro-0202	14	kori	deprel	advcl	advmod	advérbio sem dependentes não é oração	
+teatro-0213	1	Irumwera	xpos	_	n	xpos-ausente	
+teatro-0214	3	e	xpos	pcl	prcl	xpos-variante	
+teatro-0220	5	amõ	xpos	pro	pron	xpos-variante	
+teatro-0223	1	Ajke	xpos	pcl	prcl	xpos-variante	
+teatro-0224	1	Aβa	feats	_	PronType=Int	PronType da classe fechada	
+teatro-0225	10	amõ	xpos	pro	pron	xpos-variante	
+teatro-0232	2	aβe	deprel	advcl	advmod	advérbio sem dependentes não é oração	
+teatro-0241	1	Pejaβiʔõ	xpos	NOUN	n	xpos-variante	
+teatro-0244	11	,	xpos	punc_t	punct	xpos-variante	
+teatro-0245	21	Jaβeβirasɨka	xpos	_	propn	xpos-ausente	
+poemas-0001	6	oromanõmo	xpos	V	v	xpos-variante	
+poemas-0002	9	orerarõmo	xpos	V	v	xpos-variante	
+poemas-0004	8	nerese	xpos	_	posp	xpos-ausente	
+poemas-0004	19	oreɨβɨjme	lemma	_	ɨβɨj	lema pelas regras	
+poemas-0005	4	paβẽ	xpos	pcl	prcl	xpos-variante	
+poemas-0006	8	nerese	xpos	_	posp	xpos-ausente	
+poemas-0007	4	paβẽ	xpos	pcl	prcl	xpos-variante	
+poemas-0010	7	amõ	xpos	pro	pron	xpos-variante	
+camaroes-0001	2	βejẽ	xpos	ADV	adv	xpos-variante	
+camaroes-0003	1	Opaβejẽ	feats	_	PronType=Tot	PronType da classe fechada	
+camaroes-0005	1	Ko	xpos	_	dem	xpos-ausente	
+camaroes-0005	1	Ko	lemma	_	ko	lema pelas regras	
+camaroes-0005	2	ʃejeʔeŋa	lemma	_	jeʔeŋ	lema pelas regras	
+camaroes-0005	4	βejẽ	deprel	advcl	advmod	advérbio sem dependentes não é oração	
+camaroes-0006	3	tapeikuwa	lemma	_	kʷaβ	lema pelas regras	
+camaroes-0006	6	peẽβe	feats	_	PronType=Prs	PronType da classe fechada	
+camaroes-0007	5	opaβejẽ	feats	_	PronType=Tot	PronType da classe fechada	
+camaroes-0008	3	iseβe	feats	Case=Dat|Number=Sing|Person=1	Case=Dat|Number=Sing|Person=1|PronType=Prs	PronType da classe fechada	
+camaroes-0009	3	ko	deprel	nmod	det	demonstrativo com nome	
+camaroes-0011	1	Maʔẽtepe	xpos	ADV	adv	xpos-variante	
+camaroes-0012	10	paβi	xpos	PRON	pron	xpos-variante	
+camaroes-0013	1	Apɨaβaíβa	lemma	_	apɨaβaiβ	lema pelas regras	
+camaroes-0013	2	pɨtɨβõsara	lemma	_	pɨtɨβõ	lema pelas regras	
+camaroes-0013	3	opakatu	lemma	_	opaβ	lema pelas regras	
+camaroes-0013	3	opakatu	feats	_	PronType=Tot	PronType da classe fechada	
+camaroes-0013	5	kwese	deprel	advcl	advmod	advérbio sem dependentes não é oração	
+camaroes-0013	6	akɨ̃	xpos	_	intj	xpos-ausente	
+camaroes-0013	8	.	xpos	_	punct	xpos-ausente	
+camaroes-0014	1	Apɨaβaíβa	lemma	_	apɨaβaiβ	lema pelas regras	
+camaroes-0014	6	,	xpos	_	punct	xpos-ausente	
+camaroes-0014	6	,	lemma	_	,	lema da pontuação	
+camaroes-0014	7	opakatu	lemma	_	opaβ	lema pelas regras	
+camaroes-0014	7	opakatu	feats	_	PronType=Tot	PronType da classe fechada	
+camaroes-0014	8	ikajemi	lemma	_	kajem	lema pelas regras	
+camaroes-0014	10	.	xpos	_	punct	xpos-ausente	
+camaroes-0014	10	.	lemma	_	.	lema da pontuação	
+camaroes-0015	4	supe	xpos	_	posp	xpos-ausente	
+camaroes-0015	6	.	xpos	_	punct	xpos-ausente	
+camaroes-0016	1	Marãnamo	lemma	_	marãnamo	lema pelas regras	
+camaroes-0016	1	Marãnamo	deprel	advcl	advmod	advérbio sem dependentes não é oração	
+camaroes-0016	2	,	xpos	_	punct	xpos-ausente	
+camaroes-0016	3	ko	xpos	_	dem	xpos-ausente	
+camaroes-0016	5	poreteramo	lemma	_	por	lema pelas regras	
+camaroes-0016	6	ãwa	xpos	_	dem	xpos-ausente	
+camaroes-0016	7	rekoreme	lemma	_	eko	lema pelas regras	
+camaroes-0016	8	?	xpos	_	punct	xpos-ausente	
+camaroes-0017	4	maʔeaiβa	lemma	_	maʔeaiβ	lema pelas regras	
+camaroes-0017	5	peremimojaŋa	lemma	_	mojaŋ	lema pelas regras	
+camaroes-0017	7	,	xpos	_	punct	xpos-ausente	
+camaroes-0017	7	,	lemma	_	,	lema da pontuação	
+camaroes-0017	8	opaβẽ	lemma	_	opaβ	lema pelas regras	
+camaroes-0017	8	opaβẽ	feats	_	PronType=Tot	PronType da classe fechada	
+camaroes-0017	10	sejtɨkite	lemma	_	ejtɨk	lema pelas regras	
+camaroes-0017	11	aʔereme	lemma	_	aʔereme	lema pelas regras	
+camaroes-0017	12	,	xpos	_	punct	xpos-ausente	
+camaroes-0017	12	,	lemma	_	,	lema da pontuação	
+camaroes-0017	14	swi	lemma	_	swi	lema pelas regras	
+camaroes-0018	2	ise	lemma	_	ise	lema pelas regras	
+camaroes-0018	2	ise	feats	_	PronType=Prs	PronType da classe fechada	
+camaroes-0018	3	perekorama	lemma	_	eko	lema pelas regras	
+camaroes-0018	4	,	xpos	_	punct	xpos-ausente	
+camaroes-0018	4	,	lemma	_	,	lema da pontuação	
+camaroes-0018	6	,	xpos	_	punct	xpos-ausente	
+camaroes-0018	6	,	lemma	_	,	lema da pontuação	
+camaroes-0018	8	aimono	lemma	_	so	lema pelas regras	
+camaroes-0018	10	peẽβe	lemma	_	peẽ	lema pelas regras	
+camaroes-0018	10	peẽβe	feats	_	PronType=Prs	PronType da classe fechada	
+camaroes-0018	12	ɨmẽ	lemma	_	umẽ	lema pelas regras	
+camaroes-0018	13	apɨaβaíβa	lemma	_	apɨaβaiβ	lema pelas regras	
+camaroes-0018	15	,	xpos	_	punct	xpos-ausente	
+camaroes-0018	15	,	lemma	_	,	lema da pontuação	
+camaroes-0018	18	.	xpos	_	punct	xpos-ausente	
+camaroes-0018	18	.	lemma	_	.	lema da pontuação	
+camaroes-0019	1	Iswi	lemma	_	swi	lema pelas regras	
+camaroes-0019	3	maʔe	lemma	_	maʔe	lema pelas regras	
+camaroes-0019	4	apɨaβaíβa	lemma	_	apɨaβaiβ	lema pelas regras	
+camaroes-0019	5	rɨrɨja	lemma	_	rɨrɨj	lema pelas regras	
+camaroes-0019	7	pejeaŋune	xpos	_	v	xpos-ausente	
+camaroes-0019	7	pejeaŋune	lemma	_	jeaŋu	lema pelas regras	
+camaroes-0020	1	Okajemeta	xpos	_	v	xpos-ausente	
+camaroes-0020	4	apɨaβaiβa	lemma	_	apɨaβaiβ	lema pelas regras	
+camaroes-0021	3	βejẽ	deprel	advcl	advmod	advérbio sem dependentes não é oração	
+camaroes-0022	1	Quatro	xpos	_	num	xpos-ausente	
+camaroes-0022	1	Quatro	lemma	_	quatro	lema pelas regras	
+camaroes-0022	2	cento	xpos	_	num	xpos-ausente	
+camaroes-0022	3	iβoja	xpos	_	n	xpos-ausente	
+camaroes-0022	4	ojopɨtera	xpos	_	n	xpos-ausente	
+camaroes-0022	5	rupi	xpos	_	posp	xpos-ausente	
+camaroes-0022	7	.	xpos	_	punct	xpos-ausente	
+camaroes-0023	2	okajem	xpos	_	v	xpos-ausente	
+camaroes-0023	3	oreswi	xpos	_	posp	xpos-ausente	
+camaroes-0023	4	irũramo	xpos	_	posp	xpos-ausente	
+camaroes-0023	5	.	xpos	_	punct	xpos-ausente	
+camaroes-0024	1	Okajẽ	xpos	_	v	xpos-ausente	
+camaroes-0024	2	capitão	xpos	_	n	xpos-ausente	
+camaroes-0024	3	Andre	xpos	_	propn	xpos-ausente	
+camaroes-0024	3	Andre	lemma	_	Andre	lema pelas regras	
+camaroes-0024	5	Souza	xpos	_	propn	xpos-ausente	
+camaroes-0024	5	Souza	lemma	_	Souza	lema pelas regras	
+camaroes-0024	6	βioβɨ	xpos	_	propn	xpos-ausente	
+camaroes-0024	7	,	xpos	_	punct	xpos-ausente	
+camaroes-0024	8	capitão	xpos	_	n	xpos-ausente	
+camaroes-0024	9	Matheus	xpos	_	propn	xpos-ausente	
+camaroes-0024	9	Matheus	lemma	_	Matheus	lema pelas regras	
+camaroes-0024	10	Monteiro	xpos	_	propn	xpos-ausente	
+camaroes-0024	11	,	xpos	_	punct	xpos-ausente	
+camaroes-0024	12	capitão	xpos	_	n	xpos-ausente	
+camaroes-0024	13	Gaspar	xpos	_	propn	xpos-ausente	
+camaroes-0024	13	Gaspar	lemma	_	Gaspar	lema pelas regras	
+camaroes-0024	14	Ijiβakwagiriβa	xpos	_	propn	xpos-ausente	
+camaroes-0024	14	Ijiβakwagiriβa	lemma	_	Ijiβakʷagiriβa	lema pelas regras	
+camaroes-0024	16	iβojaete	xpos	_	n	xpos-ausente	
+camaroes-0024	18	.	xpos	_	punct	xpos-ausente	
+camaroes-0025	1	Peimoʔaŋ	xpos	_	v	xpos-ausente	
+camaroes-0025	2	ɨmẽ	xpos	_	prcl	xpos-ausente	
+camaroes-0025	3	,	xpos	_	punct	xpos-ausente	
+camaroes-0025	4	tuisamojaŋape	xpos	_	n	xpos-ausente	
+camaroes-0025	5	orewasemaβa	xpos	_	n	xpos-ausente	
+camaroes-0025	6	supe	xpos	_	posp	xpos-ausente	
+camaroes-0025	7	,	xpos	_	punct	xpos-ausente	
+camaroes-0025	8	quartel	xpos	_	n	xpos-ausente	
+camaroes-0025	9	jemeʔeŋa	xpos	_	n	xpos-ausente	
+camaroes-0025	10	.	xpos	_	punct	xpos-ausente	
+camaroes-0026	1	Pejmoʔaŋ	xpos	_	v	xpos-ausente	
+camaroes-0026	2	ɨmẽ	xpos	_	prcl	xpos-ausente	
+camaroes-0026	2	ɨmẽ	lemma	_	umẽ	lema pelas regras	
+camaroes-0026	3	apɨaβ	xpos	_	n	xpos-ausente	
+camaroes-0026	4	aíβa	xpos	_	n	xpos-ausente	
+camaroes-0026	4	aíβa	lemma	_	aiβ	lema pelas regras	
+camaroes-0026	5	oreswi	xpos	_	posp	xpos-ausente	
+camaroes-0026	5	oreswi	lemma	_	swi	lema pelas regras	
+camaroes-0026	6	pepɨsɨrõ	xpos	_	n	xpos-ausente	
+camaroes-0026	6	pepɨsɨrõ	lemma	_	pɨsɨrõ	lema pelas regras	
+camaroes-0026	7	.	xpos	_	punct	xpos-ausente	
+camaroes-0026	7	.	lemma	_	.	lema da pontuação	
+camaroes-0027	1	Isupe	xpos	_	posp	xpos-ausente	
+camaroes-0027	2	jõ	xpos	_	adv	xpos-ausente	
+camaroes-0027	3	ã	xpos	_	prcl	xpos-ausente	
+camaroes-0027	4	quartel	xpos	_	n	xpos-ausente	
+camaroes-0027	5	jemeʔeŋi	xpos	_	n	xpos-ausente	
+camaroes-0027	6	.	xpos	_	punct	xpos-ausente	
+camaroes-0028	1	Marãnamo	xpos	_	adv	xpos-ausente	
+camaroes-0028	1	Marãnamo	lemma	_	marãnamo	lema pelas regras	
+camaroes-0028	2	,	xpos	_	punct	xpos-ausente	
+camaroes-0028	3	soβajɨwaramo	xpos	_	n	xpos-ausente	
+camaroes-0028	5	?	xpos	_	punct	xpos-ausente	
+camaroes-0029	1	Emonãnamo	xpos	_	adv	xpos-ausente	
+camaroes-0029	2	,	xpos	_	punct	xpos-ausente	
+camaroes-0029	3	petejẽumẽ	xpos	_	v	xpos-ausente	
+camaroes-0029	4	βejẽ	xpos	_	adv	xpos-ausente	
+camaroes-0029	4	βejẽ	deprel	advcl	advmod	advérbio sem dependentes não é oração	
+camaroes-0029	5	aβa	xpos	_	n	xpos-ausente	
+camaroes-0029	6	ojemomotaβejẽmo	xpos	_	v	xpos-ausente	
+camaroes-0029	7	,	xpos	_	punct	xpos-ausente	
+camaroes-0029	8	apɨaβ	xpos	_	n	xpos-ausente	
+camaroes-0029	9	aiβa	xpos	_	n	xpos-ausente	
+camaroes-0029	10	maran	xpos	_	n	xpos-ausente	
+camaroes-0029	11	irũramo	xpos	_	n	xpos-ausente	
+camaroes-0029	12	owekorama	xpos	_	n	xpos-ausente	
+camaroes-0029	13	rese	xpos	_	posp	xpos-ausente	
+camaroes-0029	14	.	xpos	_	punct	xpos-ausente	
+camaroes-0030	1	Naipotar	xpos	_	v	xpos-ausente	
+camaroes-0030	2	aŋaj	xpos	_	adv	xpos-ausente	
+camaroes-0030	3	βejẽj	xpos	_	adv	xpos-ausente	
+camaroes-0030	4	pekajema	xpos	_	n	xpos-ausente	
+camaroes-0031	1	Emonãnamo	xpos	_	adv	xpos-ausente	
+camaroes-0031	1	Emonãnamo	lemma	_	emonãnamo	lema pelas regras	
+camaroes-0031	2	,	lemma	_	,	lema da pontuação	
+camaroes-0031	3	opamejẽ	xpos	_	pron	xpos-ausente	
+camaroes-0031	4	pejor	xpos	_	v	xpos-ausente	
+camaroes-0031	5	ʃeropejana	xpos	_	n	xpos-ausente	
+camaroes-0031	7	iseβe	xpos	_	pron	xpos-ausente	
+camaroes-0031	7	iseβe	feats	Case=Dat|Number=Sing|Person=1	Case=Dat|Number=Sing|Person=1|PronType=Prs	PronType da classe fechada	
+camaroes-0031	8	pejkɨaβo	xpos	_	v	xpos-ausente	
+camaroes-0032	1	ʃejɨrõ	xpos	_	n	xpos-ausente	
+camaroes-0032	2	ŋatu	xpos	_	n	xpos-ausente	
+camaroes-0032	3	ipóne	xpos	_	adv	xpos-ausente	
+camaroes-0032	4	peẽβene	xpos	_	pron	xpos-ausente	
+camaroes-0032	5	opaβejẽ	xpos	_	pron	xpos-ausente	
+camaroes-0032	5	opaβejẽ	feats	_	PronType=Tot	PronType da classe fechada	
+camaroes-0032	6	maʔe	xpos	_	n	xpos-ausente	
+camaroes-0032	6	maʔe	lemma	_	maʔe	lema pelas regras	
+camaroes-0032	7	aiβa	xpos	_	n	xpos-ausente	
+camaroes-0032	10	.	lemma	_	.	lema da pontuação	
+camaroes-0033	1	Ko	xpos	_	dem	xpos-ausente	
+camaroes-0033	2	jõ	xpos	_	adv	xpos-ausente	
+camaroes-0033	3	peposaŋa	xpos	_	n	xpos-ausente	
+camaroes-0033	3	peposaŋa	lemma	_	posaŋ	lema pelas regras	
+camaroes-0034	1	Emonãnamo	xpos	_	adv	xpos-ausente	
+camaroes-0034	3	pepuʔã	xpos	_	v	xpos-ausente	
+camaroes-0034	3	pepuʔã	lemma	_	puʔam	lema pelas regras	
+camaroes-0034	4	sese	xpos	_	posp	xpos-ausente	
+camaroes-0034	6	isui	xpos	_	posp	xpos-ausente	
+camaroes-0034	6	isui	lemma	_	swi	lema pelas regras	
+camaroes-0034	7	pesema	xpos	_	v	xpos-ausente	
+camaroes-0035	1	Emonã	xpos	_	adv	xpos-ausente	
+camaroes-0035	1	Emonã	lemma	_	emonã	lema pelas regras	
+camaroes-0035	2	perekoreme	xpos	_	n	xpos-ausente	
+camaroes-0035	2	perekoreme	lemma	_	eko	lema pelas regras	
+camaroes-0035	3	,	lemma	_	,	lema da pontuação	
+camaroes-0035	4	ʃerorɨβetene	xpos	_	n	xpos-ausente	
+camaroes-0036	7	.	xpos	_	punct	xpos-ausente	
+camaroes-0037	1	iko	xpos	_	dem	xpos-ausente	
+camaroes-0037	2	ʃepapera	lemma	_	paper	lema pelas regras	
+camaroes-0037	6	,	xpos	_	punct	xpos-ausente	
+camaroes-0037	10	maraneʔɨma	lemma	_	maran	lema pelas regras	
+camaroes-0037	13	,	xpos	_	punct	xpos-ausente	
+camaroes-0038	19	.	xpos	_	punct	xpos-ausente	
+camaroes-0039	1	Ajmono	xpos	VERB	v	xpos-variante	
+camaroes-0039	2	Capitão	xpos	NOUN	n	xpos-variante	
+camaroes-0039	7	ipɨsɨk	xpos	VERB	v	xpos-variante	
+camaroes-0039	8	aβa	xpos	NOUN	n	xpos-variante	
+camaroes-0039	9	amõ	xpos	porn	pron	xpos-variante	
+camaroes-0039	10	kojpo	xpos	conj	cconj	xpos-variante	
+camaroes-0039	11	kujã	xpos	NOUN	n	xpos-variante	
+camaroes-0039	13	tajmoŋeta	xpos	VERB	v	xpos-variante	
+camaroes-0039	22	rajẽ	deprel	advcl	advmod	advérbio sem dependentes não é oração	
+camaroes-0039	27	tapejmono	lemma	_	so	lema pelas regras	
+camaroes-0039	30	wiʔjaβo	xpos	VERB	v	xpos-variante	
+camaroes-0050	1	Marãnamo	xpos	_	adv	xpos-ausente	
+camaroes-0051	7	sñor	xpos	pro	pron	xpos-variante	
+camaroes-0051	8	capitãoMor	xpos	pro	pron	xpos-variante	
+camaroes-0055	1	Ore	deprel	obj	nsubj	o verbo tem o índice de 1ª exclusiva; o objeto é maʔe	
+camaroes-0055	5	amõ	xpos	porn	pron	xpos-variante	
+camaroes-0058	5	amõ	xpos	pro	pron	xpos-variante	
+camaroes-0060	7	memẽ	xpos	_	adv	xpos-ausente	
+camaroes-0061	4	ajmono	xpos	VERB	v	xpos-variante	
+camaroes-0064	4	irũnamo	lemma	_	irũnamo	lema pelas regras	
+anchieta-arte-0011	2	βe	xpos	_	adv	xpos-ausente	
+anchieta-arte-0018	3	ʃepo	lemma	_	po	lema pelas regras	
+anchieta-arte-0020	1	Arojeβɨr	xpos	_	v	xpos-ausente	
+anchieta-arte-0020	2	aoβa	xpos	_	n	xpos-ausente	
+anchieta-arte-0022	3	Pedro	xpos	_	propn	xpos-ausente	

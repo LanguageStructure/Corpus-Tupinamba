@@ -40,7 +40,8 @@ function unit(u) {
   const text = solo ? treebankLine(u.ud[0], true)
     : `<div class="pair"><div class="${u.b ? 't' : 'src'}" lang="tpn">${u.b ? tupi(u.b) : esc(u.t)}</div>${u.b && u.b !== u.t ? `<div class="src" lang="tpn">${esc(u.t)}</div>` : ''}</div>`;
   const tr = [u.p, u.e].filter(Boolean).map(x => `<p>${esc(x)}</p>`).join('');
-  const bits = [u.r, !solo && u.st !== 'automatico' ? badge(u.st) : ''].filter(Boolean);
+  const bits = [u.r, !solo && u.st !== 'automatico' ? badge(u.st) : '',
+    u.tree ? `<a href="arvores.html#${esc(u.id)}">${u.tree === 'revisado' ? 'árvore' : 'árvore automática'}</a>` : ''].filter(Boolean);
   const n = solo ? '' : `<a class="no" href="#${esc(u.id)}" title="Endereço desta unidade: ${esc(u.id)}">${esc(u.id.split('.').at(-1))}</a>`;
   return `<div class="u" id="${esc(u.id)}"><div class="sp">${esc(SP[u.sp] || (u.sp ? u.sp + '.' : ''))}</div><div>${text}${tr}
     ${solo ? '' : (u.ud || []).map(x => treebankLine(x, false, u.by === 'treebank')).join('')}

@@ -9,6 +9,7 @@ CATECHISM = ROOT / 'corpus' / 'catecismo-araujo'
 UNITS = CATECHISM / 'units.tsv'
 SECTIONS = CATECHISM / 'sections.tsv'
 TREEBANK = ROOT / 'treebank' / 'tupinamba.conllu'
+CATECHISM_TREES = ROOT / 'treebank' / 'catecismo.conllu'      # o catecismo inteiro, pré-anotado
 
 UNIT_FIELDS = ['id', 'section', 'n', 'speaker', 'text_source', 'text_book', 'status',
                'text_por', 'text_eng', 'ref', 'dup_of', 'note', 'source_id', 'source_line']
@@ -16,6 +17,8 @@ SECTION_FIELDS = ['section', 'title', 'book', 'chapter', 'spelling', 'note', 'so
 
 # Estados da conversão para a ortografia do livro (coluna `status` e comentário `# status`).
 STATUSES = ('fonte', 'automatico', 'revisado')
+# Origem da árvore em catecismo.conllu: regras, cópia da treebank ou conferida por uma pessoa.
+ANNOTATIONS = ('automatico', 'treebank', 'revisado')
 
 TREEBANK_SOURCES = {
     'araujo': ('Araújo, Catecismo na língua brasílica (1618)', 'catecismo'),
