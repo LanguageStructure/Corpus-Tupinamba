@@ -1,0 +1,41 @@
+{
+  "title": "Corpus Tupinambá",
+  "upload_type": "dataset",
+  "version": "0.1",
+  "description": "<p>O Corpus Tupinambá reúne em formato digital textos em tupinambá (tupi antigo; ISO 639-3 tpn), língua da família tupí-guaraní, dos séculos XVI e XVII, com uma treebank em Universal Dependencies e um site de consulta (https://languagestructure.github.io/Corpus-Tupinamba/).</p><p><b>Versão preliminar.</b> A conversão do catecismo para a ortografia de Ferraz Gerardi (2023), que marca a oclusiva glotal, e quase toda a sua anotação foram feitas por programa e contêm erros. Nenhuma unidade do catecismo foi revisada até esta versão. O estado de cada unidade, a origem de cada árvore e a confiança de cada palavra estão marcados nos dados, e o texto da transcrição é sempre conservado.</p><p>Conteúdo:</p><ul><li><i>Catecismo na língua brasílica</i>, de Antônio de Araújo (1618): 2.809 unidades em 151 seções, das quais 2.741 convertidas automaticamente e 68 ainda na grafia da fonte.</li><li>O catecismo em CoNLL-U: 2.809 sentenças, 2.636 pré-anotadas por regras e 173 com a árvore copiada da treebank.</li><li>A treebank: 581 sentenças e 4.508 palavras do catecismo, do teatro e dos poemas de José de Anchieta, das cartas dos Camarões (1645) e das artes de gramática de Anchieta e de Luís Figueira. Parte da UD_Tupinamba-TuDeT, anotada por Fabrício Ferraz Gerardi, com correções por regra registradas em treebank/mudancas.tsv. As formas estão na grafia da TuDeT; a versão na ortografia do livro, em docs/downloads/tupinamba.conllu, é automática e não foi revisada.</li></ul><p>Limitações: a correspondência entre a treebank e o catecismo é automática; há lacunas na transcrição, descritas em corpus/README.md; faltam traduções, e as existentes têm erros por corrigir. Os problemas conhecidos estão em validation/issues.tsv.</p><p>Licença: CC BY-SA 4.0, a mesma da UD_Tupinamba-TuDeT. As fontes tipográficas em docs/fonts/ seguem a SIL Open Font License 1.1.</p>",
+  "creators": [
+    {
+      "name": "Ferraz Gerardi, Fabrício",
+      "orcid": "0000-0002-1438-7336"
+    }
+  ],
+  "license": "cc-by-sa-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Tupinambá",
+    "Tupi antigo",
+    "tpn",
+    "Universal Dependencies",
+    "CoNLL-U",
+    "treebank",
+    "corpus"
+  ],
+  "language": "tpn",
+  "related_identifiers": [
+    {
+      "identifier": "https://languagestructure.github.io/Corpus-Tupinamba/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/UniversalDependencies/UD_Tupinamba-TuDeT",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.15496/publikation-83610",
+      "relation": "references",
+      "resource_type": "publication-book"
+    }
+  ]
+}

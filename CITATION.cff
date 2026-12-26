@@ -6,7 +6,11 @@ authors:
   given-names: "Fabrício"
   orcid: "https://orcid.org/0000-0002-1438-7336"
 title: "Corpus Tupinambá"
-version: 0.1.0
+abstract: >-
+  Textos em tupinambá dos séculos XVI e XVII, com uma treebank em Universal Dependencies. Versão
+  preliminar: a conversão ortográfica do catecismo e quase toda a sua anotação são automáticas e não
+  foram revisadas.
+version: "0.1"
 date-released: 2026-12-26
 url: "https://languagestructure.github.io/Corpus-Tupinamba/"
 repository-code: "https://github.com/LanguageStructure/Corpus-Tupinamba"
