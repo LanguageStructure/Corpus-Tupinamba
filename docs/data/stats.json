@@ -13,8 +13,8 @@
   },
   "status": {
    "fonte": 68,
-   "automatico": 2741,
-   "revisado": 0
+   "automatico": 2734,
+   "revisado": 7
   },
   "spelling": {
    "fonologica": 17,
@@ -80,9 +80,9 @@
  },
  "treebank": {
   "sentences": 579,
-  "words": 4481,
-  "no_punct": 3433,
-  "lemmas": 1263,
+  "words": 4485,
+  "no_punct": 3437,
+  "lemmas": 1261,
   "linked": 205,
   "por": 360,
   "por_unreviewed": 260,
@@ -123,7 +123,7 @@
   "upos": {
    "NOUN": 1429,
    "PUNCT": 1048,
-   "VERB": 685,
+   "VERB": 689,
    "ADV": 334,
    "ADP": 284,
    "PRON": 198,
@@ -144,30 +144,30 @@
  },
  "catechism_trees": {
   "sentences": 2809,
-  "words": 30642,
+  "words": 30644,
   "annotation": {
-   "automatico": 2636,
+   "automatico": 2623,
    "treebank": 173,
-   "revisado": 0
+   "revisado": 13
   },
   "confidence": {
-   "alta": 17627,
-   "media": 3517,
-   "baixa": 2693
+   "alta": 17648,
+   "media": 3423,
+   "baixa": 2668
   }
  },
  "poem_trees": {
   "sentences": 444,
-  "words": 3573,
+  "words": 3593,
   "annotation": {
    "automatico": 432,
    "treebank": 12,
    "revisado": 0
   },
   "confidence": {
-   "alta": 1582,
-   "media": 766,
-   "baixa": 0
+   "alta": 1605,
+   "media": 762,
+   "baixa": 1
   }
  },
  "issues": {

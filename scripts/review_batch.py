@@ -4,13 +4,14 @@
     python scripts/review_batch.py treebank/revisao/lote-01.conllu ARQUIVO [--dry-run]
 
 O primeiro arquivo é o lote como foi entregue, que não deve ser editado; o segundo, o que voltou. As frases com
-`# revisao = sim` são aplicadas inteiras, com as propostas do lote e as mudanças do autor:
+`# revisao = sim` (ou `feita`) são aplicadas inteiras, com as propostas do lote e as mudanças do autor:
 
 - catecismo e poemas: a árvore passa a `# annotation = revisado` e não é mais regravada. Se a forma de uma palavra
   do catecismo mudou, muda também `text_book` em `units.tsv`. A dos versos se muda à mão em `verses.tsv`;
 - treebank principal: só as colunas que mudaram, com registro em `mudancas.tsv`. As marcas `Auto=` da frase saem.
 
-As outras ficam em aberto. Se alguma delas tiver mudanças, o programa as lista e não aplica nada.
+As frases já revisadas são puladas, para que o mesmo arquivo possa voltar com mais frases feitas. As outras ficam em
+aberto. Se alguma delas tiver mudanças, o programa as lista e não aplica nada.
 """
 import re
 import sys
@@ -19,6 +20,7 @@ from collections import Counter
 import book_text
 import common as C
 import improve_treebank as I
+import potar
 import validate as V
 
 COLUMNS = {'form': 1, 'lemma': 2, 'upos': 3, 'xpos': 4, 'feats': 5, 'head': 6, 'deprel': 7}
@@ -44,7 +46,7 @@ def read(path):
 
 
 def approved(s):
-    return s.get('revisao').strip(' .').lower() in ('sim', 's', 'ok')
+    return bool(re.match(r'(sim|s|ok|feit[ao])\b', s.get('revisao').strip().lower()))
 
 
 def misc(cell, *drop):
@@ -85,7 +87,7 @@ def into_draft(new, target, unit):
     if changed:
         values['text_status'] = 'revisado'
     target.meta = [(k, values.get(k, v)) for k, v in target.meta if not (changed and k == 'text_marked')]
-    target.rows = new.rows
+    target.rows = potar.split(new.rows)[0]
     return ''
 
 
@@ -121,6 +123,9 @@ def main(original, path, dry):
             continue
         if any(len(r) != 10 for r in new.rows):
             notes.append(f'{sid}: linha sem as 10 colunas')
+            continue
+        if where[sid][1].get('annotation') == 'revisado':
+            count['já aplicadas antes'] += 1
             continue
         diff = differences(old, new)
         if not approved(new):

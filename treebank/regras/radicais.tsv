@@ -8,7 +8,6 @@ aiβi	n	0			1
 ajarõ	vs	0			1
 ajaŋ	n	-			
 ajaŋusumisɨr	n	0			
-aje	n	r			1
 aju	n	r			1
 ajuka	vt	0			1
 ajur	n	0			1
@@ -1126,7 +1125,6 @@ sɨkɨije	n	0
 sɨkɨje	n	0			1
 sɨkɨje	vi	0			
 sɨm	n	0			1
-sɨr	n	0			1
 sɨrɨk	n	0			1
 sɨrɨk	vi	0			1
 sɨwarajɨ	n	0			
@@ -1324,3 +1322,5 @@ wɨra	n	-
 βɨk	vi	0			1
 βɨʔar	vi	0			1
 mara	n	0	maran		
+epʲakukar	vt	s		Voice=Cau	
+jepʲakukar	vi	0	epʲakukar	Reflex=Yes|Voice=Cau	
