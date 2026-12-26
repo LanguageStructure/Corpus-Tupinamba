@@ -69,7 +69,7 @@
 # verses = 15-21
 # source_ref = p. 84
 # text_verses = Neporãŋatu rawsupa, tekoaʔiβa oromomo. Nerese memẽ orojko, neroβa repʲakaʔupa, nerapekoβo, nesunesupa, oreɨβɨ̃jme nererupa.
-# treebank_id = poemas-0006 poemas-0004
+# treebank_id = poemas-0006
 # text_status = automatico
 # annotation = treebank
 1	Neporãŋatu	poraŋ	NOUN	n	Intens=Yes|Number=Sing|Person=2	2	obj	_	_
@@ -100,7 +100,7 @@
 # verses = 22-23
 # source_ref = p. 84
 # text_verses = Morawsuβerekosara, oroʔe paβẽ eneβo.
-# treebank_id = poemas-0007 poemas-0005
+# treebank_id = poemas-0007
 # text_status = automatico
 # annotation = treebank
 1	Morawsuβerekosara	Morawsuβerekosar	NOUN	n	Case=Ref	3	vocative	_	_

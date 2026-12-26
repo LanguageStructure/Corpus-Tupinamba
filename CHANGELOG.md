@@ -9,6 +9,7 @@
   Navarro (1997).
 - Decisões do autor em 30 casos em aberto da treebank. Os outros 109 receberam a proposta das regras, ainda
   não conferida, com `Auto=` na coluna MISC da palavra.
+- Retiradas `poemas-0004` e `poemas-0005`, repetições de `poemas-0006` e `poemas-0007`, por decisão do autor.
 
 ## 0.1 (26/12/2026)
 

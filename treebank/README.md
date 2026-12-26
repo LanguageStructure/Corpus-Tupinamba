@@ -19,6 +19,10 @@ As 244 traduções do teatro para o português que a TuDeT traz foram retiradas,
 edição de Navarro (2006). As das 14 frases dos poemas também saíram: são as da edição de Navarro (1997). As que não têm tradução para o
 inglês ficaram sem nenhuma.
 
+Duas frases dos poemas, `poemas-0004` e `poemas-0005`, foram retiradas por decisão do autor: a TuDeT traz a mesma passagem
+duas vezes, e ficaram a `poemas-0006` e a `poemas-0007`. Os números das outras não mudaram, e `mudancas.tsv` conserva as
+linhas das retiradas.
+
 As sentenças que só tinham tradução para o inglês receberam uma em português, feita por programa a partir do
 inglês e do tupinambá: são 260, com `text_por_status = automatico`. Onde o inglês não combina com o tupinambá,
 `text_por_note` explica a escolha. Ao conferir uma tradução, corrija `text_por` e apague esses dois
