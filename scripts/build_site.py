@@ -24,6 +24,28 @@ def display(text):
     return re.sub(r'\s+([,.;:?!])', r'\1', ' '.join(text.split()))
 
 
+CONFIDENCE = re.compile(r'Conf=(\w+)')
+
+
+def catechism_trees():
+    """O catecismo pré-anotado, em arquivo à parte: só a página das árvores o carrega, e quando pedido."""
+    sents = C.read_conllu(C.CATECHISM_TREES)
+    out, conf = [], Counter()
+    for s in sents:
+        rows = []
+        for r in s.rows:
+            m = CONFIDENCE.search(r[9])
+            rows.append(r[:8] + ([m[1]] if m else []))
+            if s.get('annotation') == 'automatico' and r[0].isdigit() and r[3] != 'PUNCT':
+                conf[m[1] if m else 'alta'] += 1
+        out.append({'id': s.get('sent_id'), 'text': display(s.get('text')), 'orig': s.get('text_orig'),
+                    'p': s.get('text_por'), 'e': s.get('text_eng'), 'an': s.get('annotation'), 'rows': rows})
+    stats = {'sentences': len(sents), 'words': sum(len(s.words) for s in sents),
+             'annotation': {k: sum(s.get('annotation') == k for s in sents) for k in C.ANNOTATIONS},
+             'confidence': {k: conf[k] for k in ('alta', 'media', 'baixa')}}
+    return out, stats
+
+
 def build():
     units, sections = C.read_tsv(C.UNITS), C.read_tsv(C.SECTIONS)
     links = [r for r in C.read_tsv(C.CATECHISM / 'treebank-links.tsv') if r['status'] != 'rejeitado']
@@ -44,13 +66,17 @@ def build():
         cover = covering[u['id']]
         book[u['id']] = book_text.unit(u, spelling[u['section']], [s for s, _ in cover], [n for _, n in cover])
 
+    auto_trees, auto_stats = catechism_trees()
+    annotation = {t['id']: t['an'] for t in auto_trees}
+
     by_section = defaultdict(list)
     for u in units:
         item = {'id': u['id'], 't': C.strip_speaker(u['text_source']), 'st': book[u['id']][1]}
         for key, val in (('sp', u['speaker']), ('b', display(C.strip_speaker(book[u['id']][0]))),
                          ('by', book[u['id']][2]), ('p', u['text_por']),
                          ('e', u['text_eng']), ('r', u['ref']), ('dup', u['dup_of']), ('note', u['note']),
-                         ('ud', last_of.get(u['id']))):
+                         ('ud', last_of.get(u['id'])),
+                         ('tree', '' if covering[u['id']] else annotation.get(u['id']))):
             if val:
                 item[key] = val
         by_section[u['section']].append(item)
@@ -112,14 +138,17 @@ def build():
             'by_source': [{'id': k, 'title': v[0], 'sentences': sum(s.get('source') == k for s in sents)}
                           for k, v in C.TREEBANK_SOURCES.items()],
             'upos': dict(Counter(r[3] for r in tb_words).most_common())},
+        'catechism_trees': auto_stats,
         'issues': json.loads((C.ROOT / 'validation/summary.json').read_text(encoding='utf-8')),
     }
     unit_rows = [{**u, 'text_book': book[u['id']][0], 'status': book[u['id']][1]} for u in units]
     return {
         DOCS / 'data/texts.json': dump(texts), DOCS / 'data/trees.json': dump(trees),
+        DOCS / 'data/trees-catecismo.json': dump(auto_trees),
         DOCS / 'data/lexicon.json': dump(lexicon), DOCS / 'data/stats.json': dump(stats, 1),
         DOCS / 'downloads/tupinamba.conllu': '\n'.join(map(str, sents)) + '\n',
         DOCS / 'downloads/tupinamba-grafia-tudet.conllu': C.TREEBANK.read_text(encoding='utf-8'),
+        DOCS / 'downloads/catecismo-araujo.conllu': C.CATECHISM_TREES.read_text(encoding='utf-8'),
         DOCS / 'downloads/catecismo-araujo-unidades.tsv': C.tsv_text(C.UNIT_FIELDS, unit_rows),
         DOCS / 'downloads/catecismo-araujo-secoes.tsv': C.SECTIONS.read_text(encoding='utf-8'),
         DOCS / 'downloads/catecismo-araujo-treebank.tsv':

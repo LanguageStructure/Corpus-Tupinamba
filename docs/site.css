@@ -75,6 +75,7 @@ input[type=checkbox],input[type=radio]{width:19px;height:19px;margin:0;accent-co
 #more{margin-top:var(--e5)}
 .note{background:var(--mare);border-radius:var(--raio);padding:var(--e4) var(--e5);max-width:80ch}
 .badge{display:inline-block;font:var(--t-1)/1.6 var(--interface);padding:0 9px;border:1px solid currentColor;border-radius:var(--raio);color:var(--tinta-2);white-space:nowrap}
+.low{opacity:.55}
 .badge.auto{color:var(--mangue)}.badge.ok{background:var(--mangue);border-color:var(--mangue);color:var(--papel)}
 .old,.src,.alt{color:var(--mangue)}
 .alts{border-bottom:1px dotted currentColor}.alts i{color:var(--tinta-2);font-style:normal;padding:0 2px}.raw{color:var(--elo);border-bottom:1px dotted currentColor}

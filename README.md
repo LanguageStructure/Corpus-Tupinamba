@@ -10,7 +10,7 @@ Site: https://languagestructure.github.io/Corpus-Tupinamba/
 | Pasta | Conteúdo |
 |---|---|
 | [`corpus/`](corpus/README.md) | Os textos, uma unidade por linha. **Arquivos canônicos: editar aqui.** |
-| [`treebank/`](treebank/README.md) | A treebank em CoNLL-U. **Arquivo canônico: editar aqui.** |
+| [`treebank/`](treebank/README.md) | A treebank em CoNLL-U e o catecismo inteiro pré-anotado. **Arquivos canônicos: editar aqui.** |
 | [`orthography/`](orthography/README.md) | A ortografia do corpus e as regras de conversão. |
 | [`sources/`](sources/README.md) | As fontes como foram recebidas. Não editar. |
 | `validation/` | Problemas encontrados pela validação e registro da importação. |
@@ -33,12 +33,13 @@ Os scripts só precisam do Python 3.10 ou mais recente, sem outras bibliotecas.
 ```sh
 python scripts/validate.py          # confere os dados e atualiza validation/
 python scripts/align_treebank.py    # refaz a correspondência entre treebank e catecismo
+python scripts/preannotate.py       # refaz a pré-anotação do catecismo, menos o que já foi revisado
 python scripts/build_site.py        # regenera docs/data e docs/downloads
 python -m http.server -d docs       # mostra o site em http://localhost:8000
 ```
 
-Depois de editar um arquivo canônico, rode `validate.py` e `build_site.py` e inclua no commit o que
-eles mudarem. O GitHub Actions repete as duas conferências: falha se o site estiver desatualizado ou
+Depois de editar um arquivo canônico, rode `preannotate.py`, `validate.py` e `build_site.py` e inclua no commit o que
+eles mudarem. O GitHub Actions repete as conferências: falha se o site ou a pré-anotação estiverem desatualizados ou
 se alguma categoria de problema tiver crescido em relação a `validation/baseline.json`. Ao corrigir
 problemas, baixe a linha de base com `python scripts/validate.py --update-baseline`.
 

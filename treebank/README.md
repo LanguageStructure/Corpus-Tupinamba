@@ -1,8 +1,22 @@
 # Treebank
 
-`tupinamba.conllu` parte da [UD_Tupinamba-TuDeT](https://github.com/UniversalDependencies/UD_Tupinamba-TuDeT)
+| Arquivo | Conteúdo |
+|---|---|
+| `tupinamba.conllu` | A treebank anotada à mão |
+| `catecismo.conllu` | O catecismo inteiro, pré-anotado por regras. Veja [`regras/README.md`](regras/README.md) |
+| `mudancas.tsv` | Cada valor mudado na `tupinamba.conllu` depois da importação, com o anterior |
+| `sugestoes.tsv` | Casos que dependem de análise, com a proposta das regras. Nada neles foi mudado |
+
+## `tupinamba.conllu`
+
+O arquivo parte da [UD_Tupinamba-TuDeT](https://github.com/UniversalDependencies/UD_Tupinamba-TuDeT)
 (581 sentenças, 4.508 palavras) e é o arquivo em que a anotação continua. A importação não mudou
 formas, lemas, traços nem dependências; só reorganizou os comentários.
+
+Depois, `scripts/improve_treebank.py` corrigiu o que se decide por regra: XPOS que faltava ou tinha dois
+nomes, lemas e `PronType` de palavras conhecidas, demonstrativos como `det` e cinco predicados com dois
+objetos. Para recusar uma dessas mudanças, volte o valor na treebank e escreva `recusada` na coluna
+`decisao` de `mudancas.tsv`; ela não será refeita.
 
 | Comentário | Conteúdo |
 |---|---|
@@ -23,6 +37,6 @@ convertidos por regra. As outras intervenções da importação, como traduçõe
 [`validation/issues.tsv`](../validation/issues.tsv) traz uma linha por caso. Os principais grupos:
 
 - palavras sem lema ou sem XPOS;
-- XPOS com dois nomes para a mesma classe (`pro` e `pron`, `pcl` e `prcl`) ou incoerente com o UPOS;
-- pronomes e determinantes sem `PronType`;
+- XPOS incoerente com o UPOS;
+- determinantes sem `PronType`, que ainda não está registrado para DET no tupinambá do UD;
 - traduções que faltam em uma das línguas.

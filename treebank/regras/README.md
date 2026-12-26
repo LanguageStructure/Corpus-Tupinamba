@@ -1,0 +1,84 @@
+# Regras da pré-anotação
+
+`catecismo.conllu` é um **rascunho feito por regras**, para ser corrigido. As regras vêm de Ferraz
+Gerardi, *A Role and Reference Grammar Description of Tupinambá* (2023), e as convenções de anotação
+seguem as da `tupinamba.conllu`. Os números entre parênteses, aqui e no código, são seções do livro.
+
+## Como revisar uma sentença
+
+1. Corrija as linhas da sentença em `treebank/catecismo.conllu`.
+2. Troque `# annotation = automatico` por `# annotation = revisado`.
+3. Rode `python scripts/validate.py` e `python scripts/build_site.py`.
+
+Uma sentença `revisado` nunca é regravada. As outras são refeitas sempre que o texto ou as regras mudam,
+e por isso uma correção sem o passo 2 se perde na próxima rodada. Se o texto da unidade mudar depois da
+revisão, `validate.py` avisa com `texto-mudou-depois-da-revisao`.
+
+Um erro que se repete se corrige melhor na regra: uma linha em `fechadas.tsv` ou `radicais.tsv` e
+`python scripts/preannotate.py` acertam todas as ocorrências de uma vez.
+
+## Arquivos
+
+| Arquivo | Conteúdo |
+|---|---|
+| `fechadas.tsv` | Palavras gramaticais, uma forma por linha, com a seção do livro que trata da classe |
+| `radicais.tsv` | Radicais usados nos textos: classe (`n`, `vt`, `vi`, `vs` nominal predicativo, `x` incerta), relacional (`r`, `s`, `t` ou `0`), lema se diferente do radical, e `rare` para homônimos menos prováveis |
+| `tracos_ud.tsv` | Traços e valores registrados para o tupinambá no UD. O que não está aqui não é escrito |
+
+A morfologia está em `scripts/morph.py` e a sintaxe, em `scripts/preannotate.py`.
+
+## O que está em cada sentença
+
+| Comentário | Conteúdo |
+|---|---|
+| `sent_id` | O identificador da unidade em `corpus/` |
+| `text` | O texto analisado, com uma só leitura |
+| `text_marked` | O texto com as marcas da conversão, `{a\|b}` e `⟨x⟩`, quando há |
+| `text_orig` | A transcrição |
+| `treebank_id` | A sentença da `tupinamba.conllu` ligada à unidade |
+| `text_status` | Estado do texto: `fonte`, `automatico` ou `revisado` |
+| `annotation` | `automatico` (regras), `treebank` (árvore copiada da `tupinamba.conllu`) ou `revisado` |
+
+Na coluna MISC:
+
+- `Conf=media` e `Conf=baixa` marcam as palavras duvidosas. Sem marca, a confiança é alta.
+- `Alt=` traz as leituras `{a|b}` que não foram escolhidas.
+- `Orth=1618` marca uma palavra que continua na grafia do impresso.
+- `Join=` traz a palavra inteira quando a conversão a deixou partida. O resto dela é `goeswith`.
+
+## Convenções
+
+- Predicados inativos e possessivos são NOUN (5.5), assim como as formas não focais em *-i* e *-w*, com
+  `NonFoc=Yes` (9.6), e as formas em *-reme*, com `Mood=Sub` (6.5.1.3).
+- O gerúndio é VERB com `VerbForm=Ger` e depende por `advcl` (10.2.3).
+- `Rel=Cont` é o relacional *r-*, `Rel=NCont`, *s-* ou *i-*, e `Rel=Hum`, *t-*. O reflexivo *o-* recebe
+  `Reflex=Yes` (4.3).
+- `Case=Ref` só aparece onde o *-a* se vê, isto é, depois de consoante.
+- A fala citada é `ccomp` do verbo *ʔi* (10.2.2). As orações seguintes ligam-se por `parataxis`.
+- `nsubj` e `obj` de sintagmas soltos seguem a ordem SOV e a animacidade (5.6). É a parte menos segura.
+
+## Acerto
+
+`python scripts/preannotate.py --eval` compara as regras com a `tupinamba.conllu`, sobre as mesmas
+palavras e sem contar a pontuação:
+
+| | Sentenças de Araújo | Todas |
+|---|---|---|
+| Palavras | 1.298 | 3.451 |
+| Classe (UPOS) | 88,0% | 83,1% |
+| Lema | 80,5% | 71,4% |
+| Traços (F1) | 67,5% | 61,9% |
+| Núcleo certo (UAS) | 64,0% | 61,8% |
+| Núcleo e relação certos (LAS) | 47,1% | 44,7% |
+
+Os números são um pouco otimistas para o resto do catecismo: parte dos radicais foi tirada dessas mesmas
+sentenças, e o texto delas já está limpo. Também contam como erro as diferenças entre anotações da própria
+treebank.
+
+## Pendências
+
+- 68 unidades continuam na grafia de 1618, e a análise delas quase não tem valor.
+- O validador do UD só reclama de `Typo=Yes`, que o UD exige nas palavras partidas e que ainda não está
+  registrado em tupinambá para nomes e verbos. As palavras partidas somem à medida que o texto é corrigido.
+- `PronType` em DET, `Deixis` e `Voice=Antip` também não estão registrados. As regras os conhecem, e basta
+  acrescentá-los a `tracos_ud.tsv`, depois do registro no UD, para que apareçam.

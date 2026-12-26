@@ -138,6 +138,57 @@ def check_treebank(add):
     return set(ids)
 
 
+def spoken(text):
+    """Expressão que aceita o texto da unidade com qualquer uma das leituras marcadas."""
+    text = re.sub(r'\s+', '', C.strip_speaker(text))
+    out = ''
+    for part in re.split(r'(\{[^}]*\}|⟨[^⟩]*⟩)', text):
+        if part[:1] == '{':
+            out += '(?:' + '|'.join(re.escape(x) for x in part[1:-1].split('|')) + ')'
+        else:
+            out += re.escape(part.strip('⟨⟩'))
+    return re.compile(out, re.I)
+
+
+def check_catechism_trees(add):
+    """Estrutura do catecismo pré-anotado. Lemas e classes incertos já estão marcados com `Conf`."""
+    units = {u['id']: u for u in C.read_tsv(C.UNITS)}
+    seen = Counter()
+    for s in C.read_conllu(C.CATECHISM_TREES):
+        sid = s.get('sent_id')
+        seen[sid] += 1
+
+        def bad(kind, detail='', row=None):
+            add('catecismo', sid, row[0] if row else '', kind, detail)
+        if sid not in units or units[sid]['dup_of']:
+            bad('unidade-inexistente')
+            continue
+        if s.get('annotation') not in C.ANNOTATIONS:
+            bad('anotacao-invalida', s.get('annotation'))
+        if any(len(r) != 10 for r in s.rows):
+            bad('colunas')
+            continue
+        words = s.words
+        if [r[0] for r in words] != [str(i) for i in range(1, len(words) + 1)]:
+            bad('numeracao')
+            continue
+        check_tree(words, bad)
+        if ''.join(r[1] for r in s.surface()) != ''.join(s.get('text').split()):
+            bad('texto-diverge-das-formas')
+        for r in words:
+            if r[3] not in UPOS:
+                bad('upos-invalido', r[3], r)
+            if r[7].split(':')[0] not in DEPREL:
+                bad('deprel-invalido', r[7], r)
+        # árvore conferida cujo texto mudou depois em units.tsv
+        text = units[sid]['text_book']
+        if s.get('annotation') == 'revisado' and text and not spoken(text).fullmatch(''.join(s.get('text').split())):
+            bad('texto-mudou-depois-da-revisao', text)
+    for x in units.values():
+        if not x['dup_of'] and seen[x['id']] != 1:
+            add('catecismo', x['id'], '', 'unidade-sem-arvore' if not seen[x['id']] else 'id-repetido', '')
+
+
 def main():
     issues = []
 
@@ -147,6 +198,7 @@ def main():
     unit_ids = check_corpus(add)
     sent_ids = check_treebank(add)
     check_links(add, unit_ids, sent_ids)
+    check_catechism_trees(add)
     summary = dict(sorted(Counter(f'{i["layer"]}/{i["kind"]}' for i in issues).items()))
     C.write_tsv(OUT / 'issues.tsv', ['layer', 'item', 'token', 'kind', 'detail'], issues)
     text = json.dumps(summary, ensure_ascii=False, indent=1) + '\n'
