@@ -86,7 +86,7 @@ function more() {
 function run() {
   const q = $('#q').value.trim(), tr = $('[name=field]:checked').value === 'tr';
   const url = new URL(location); q ? url.searchParams.set('q', q) : url.searchParams.delete('q'); history.replaceState(null, '', url);
-  Palavra.fecha(); $('#hits').innerHTML = ''; shown = 0; $('#more').hidden = true;
+  Palavra.troca(); $('#hits').innerHTML = ''; shown = 0; $('#more').hidden = true;
   if (!q) { $('#status').textContent = ''; return; }
   found = ROWS.map(r => {
     const look = field => matches(field, q, tr || $('#exact').checked, $('#whole').checked);

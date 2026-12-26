@@ -86,7 +86,7 @@ function run() {
     (!raw || (q && s.rows.some(r => skeleton(r[1]).includes(q) || skeleton(r[2]).includes(q))) || s.p.toLowerCase().includes(raw)) &&
     ((!pos && !rel && !lemma) || s.rows.some(r => (!pos || r[3] === pos) && (!rel || r[7] === rel) && (!lemma || r[2].toLowerCase() === lemma.toLowerCase()))));
   $('#status').innerHTML = `${num(view.length)} frase${view.length === 1 ? '' : 's'}${lemma ? ` com o lema <i lang="tpn">${esc(lemma)}</i>` : ''}${only || lemma ? ' · <a href="arvores.html">ver todas</a>' : ''}`;
-  Palavra.fecha(); $('#list').innerHTML = ''; shown = 0; more();
+  Palavra.troca(); $('#list').innerHTML = ''; shown = 0; more();
 }
 Promise.all([load('trees'), ...['700 18px "Gentium Book Plus"', 'italic 14px "Gentium Book Plus"', '13px "Alegreya Sans"'].map(f => document.fonts.load(f, 'aʔɨŋ').catch(() => 0))]).then(([d]) => {
   D = MAIN = d;

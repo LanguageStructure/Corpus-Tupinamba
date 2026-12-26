@@ -18,7 +18,7 @@
   /* espaço (base 4) e forma */
   --e1:4px;--e2:8px;--e3:12px;--e4:16px;--e5:24px;--e6:32px;--e7:48px;--e8:clamp(48px,6vw,80px);
   --margem:max(clamp(16px,5vw,64px),calc((100vw - 1240px)/2));
-  --raio:6px;--toque:44px;--topo:72px;
+  --raio:6px;--toque:44px;--topo:72px;--ficha:clamp(300px,29vw,370px);
 }
 @media(prefers-color-scheme:dark){:root{
   --papel:#10142a;--superficie:#181d38;--linha:#303759;
@@ -94,7 +94,9 @@ summary::-webkit-details-marker{display:none}summary::before{content:"";width:8p
 .w:hover,.w.on{background:var(--mare-forte)}.w:focus-visible{outline-offset:1px}
 svg [data-ficha]:hover,svg .on{fill:var(--elo);text-decoration:underline}
 .verbete{display:block;font:700 1em/1.4 var(--texto);color:var(--elo);background:none;border:0;padding:0;text-align:left}.verbete:hover,.verbete.on{text-decoration:underline}
-.ficha{position:absolute;z-index:15;width:370px;max-height:min(560px,calc(100vh - var(--topo) - 40px));overflow:auto;overscroll-behavior:contain;background:var(--superficie);border:1px solid var(--linha);border-radius:var(--raio);box-shadow:0 10px 32px rgb(9 12 27/.22);padding:0 var(--e4) var(--e4);font-size:1rem;line-height:1.45}
+.ficha{position:fixed;z-index:15;top:calc(var(--topo) + 1px);right:0;bottom:0;width:var(--ficha);overflow:auto;overscroll-behavior:contain;background:var(--superficie);border-left:1px solid var(--linha);padding:0 var(--e5) var(--e5);font-size:1rem;line-height:1.45}
+/* O texto cede o lugar da ficha, descontada a margem que a página já tem. */
+.com-ficha main{padding-right:max(0px,var(--ficha) + var(--e5) - var(--margem))}.com-ficha :is(main.band,footer){padding-right:max(var(--margem),var(--ficha) + var(--e5))}
 .ficha[hidden]{display:none}.ficha:focus{outline:0}.ficha p{margin:0 0 var(--e2)}
 .ficha .topo{position:sticky;top:0;background:var(--superficie);display:flex;justify-content:space-between;align-items:center;gap:var(--e3);padding-top:var(--e2)}
 .ficha h3{font-size:var(--t2);overflow-wrap:anywhere}.ficha .fechar{font:1.75rem/1 var(--interface);width:var(--toque);height:var(--toque);margin-right:-12px;flex:none;border:0;background:none;color:var(--tinta-2);cursor:pointer}
@@ -143,7 +145,7 @@ body.no-tb .u .tb{display:none}
 .v .no{text-decoration:none;text-align:right;font-variant-numeric:tabular-nums}.v .no:hover{color:var(--elo);text-decoration:underline}
 .v .ed{grid-column:2/4}.poem .part{margin:var(--e6) 0 0}
 .pager{display:flex;justify-content:space-between;gap:var(--e5);margin-top:var(--e6);font:var(--t1)/1.3 var(--texto)}.pager a:last-child{text-align:right}
-@media(min-width:1180px){.pair:has(.src){grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.pair .src{padding-top:3px}}
+@media(min-width:1180px){body:not(.com-ficha) .pair:has(.src){grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.pair .src{padding-top:3px}}
 
 /* ---------- Busca, árvores, andamento ---------- */
 .hits{list-style:none;margin:var(--e4) 0 0;padding:0;border-top:1px solid var(--linha)}.hits:empty{border:0}
@@ -194,7 +196,8 @@ section+section.sub{margin-top:var(--e8)}
   .head{padding:var(--e6) var(--margem);min-height:0;display:block}.head::after{width:104px;right:12px;bottom:auto;top:14px}.head h1{max-width:calc(100% - 108px);min-height:76px;display:grid;align-items:center}.head p{max-width:none;margin-top:var(--e5)}
   footer{grid-template-columns:minmax(0,1fr)}
   .row select,.row input[type=search]{flex:1 1 100%}
-  .ficha{position:fixed;inset:auto 0 0;width:auto;max-height:62vh;border-radius:12px 12px 0 0;border-width:1px 0 0;z-index:25;padding-bottom:max(var(--e4),env(safe-area-inset-bottom))}
+  .com-ficha main{padding-right:0}.com-ficha :is(main.band,footer){padding-right:var(--margem)}
+  .ficha{inset:auto 0 0;width:auto;max-height:62vh;border:solid var(--linha);border-width:1px 0 0;border-radius:12px 12px 0 0;box-shadow:0 -8px 28px rgb(9 12 27/.18);z-index:25;padding-bottom:max(var(--e4),env(safe-area-inset-bottom))}
   .scale div{grid-template-columns:minmax(0,1fr);gap:0}
   .compare :is(th,td):nth-child(6){display:none}
   table:has(.meter) :is(th,td):is(:nth-child(4),:nth-child(6)){display:none}td,th{padding-right:12px}
@@ -204,4 +207,4 @@ section+section.sub{margin-top:var(--e8)}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:auto}.btn,.nav a{transition:color .15s,background-color .15s,box-shadow .15s}}
 
 /* ---------- Impressão ---------- */
-@media print{.ficha,.top,footer,.toc,.pick,.pager,.head::after,.row,.search{display:none!important}.reader{display:block}.u{break-inside:avoid}body{font-size:11pt}}
+@media print{.ficha,.top,footer,.toc,.pick,.pager,.head::after,.row,.search{display:none!important}.reader{display:block}.u{break-inside:avoid}body{font-size:11pt}.com-ficha main{padding-right:0!important}}

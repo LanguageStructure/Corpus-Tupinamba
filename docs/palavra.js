@@ -149,36 +149,43 @@ const Palavra = (() => {
       ${tok.rows.map(r => { const v = r[2] === '_' ? {dic: '', uso: ''} : verbete(P, r[2], r[3]); return `<div class="parte">${tok.rows.length > 1 ? `<p class="small muted" lang="tpn">${esc(r[1])}</p>` : ''}${cabeca(r[2], r[3])}${v.dic}${analise(s, r)}${v.uso}</div>`; }).join('')}
       ${document.getElementById(s.id)?.matches('.tree') ? '' : `<p><a href="arvores.html#${esc(s.id)}">Ver a árvore da frase</a></p>`}`;
   }
-  function lugar() {
-    if (!aberta || matchMedia('(max-width:760px)').matches) {
-      ficha.style.left = ficha.style.top = '';
-      // Na tela estreita a ficha ocupa a parte de baixo: a palavra sobe se ficar coberta.
-      const falta = aberta ? aberta.alvo.getBoundingClientRect().bottom + 24 - (innerHeight - ficha.offsetHeight) : 0;
+  const estreita = matchMedia('(max-width:760px)');
+  /* Na tela larga a ficha fica presa à direita e o texto se estreita; na estreita, ocupa a parte de baixo. */
+  function lugar(antes) {
+    const {alvo} = aberta;
+    if (estreita.matches) {
+      const falta = alvo.getBoundingClientRect().bottom + 24 - (innerHeight - ficha.offsetHeight);
       if (falta > 0) scrollBy(0, falta);
       return;
     }
-    const r = aberta.alvo.getBoundingClientRect(), h = ficha.offsetHeight, w = ficha.offsetWidth, topo = $('.top').offsetHeight + 8;
-    const baixo = innerHeight - r.bottom - 16, y = h <= baixo ? r.bottom + 8 : r.top - topo >= h + 8 ? r.top - h - 8 : null;
-    // Sem espaço acima nem abaixo, a ficha fica ao lado da palavra.
-    const x = y !== null ? r.left - 12 : r.right + 12 + w <= innerWidth - 12 ? r.right + 12 : r.left - w - 12;
-    ficha.style.left = `${scrollX + Math.max(12, Math.min(x, document.documentElement.clientWidth - w - 12))}px`;
-    ficha.style.top = `${scrollY + (y ?? Math.max(topo, Math.min(r.top - h / 2, innerHeight - h - 12)))}px`;
+    // O texto muda de largura quando a ficha abre: a palavra clicada continua na mesma altura da tela.
+    scrollBy(0, alvo.getBoundingClientRect().top - antes);
+    alvo.scrollIntoView({block: 'nearest', inline: 'nearest'});
+  }
+  function solta() {
+    for (const s of aberta?.spans || []) s.classList.remove('on');
+    aberta = null;
   }
   function fecha(volta) {
-    if (!aberta) return;
-    for (const s of aberta.spans) s.classList.remove('on');
-    const alvo = aberta.alvo;
-    aberta = null; pedido++; ficha.hidden = true;
-    if (volta && alvo.isConnected) alvo.focus({preventScroll: true});
+    if (!ficha || ficha.hidden) return;
+    const alvo = aberta?.alvo, vivo = alvo?.isConnected, antes = vivo && alvo.getBoundingClientRect().top;
+    solta(); pedido++; ficha.hidden = true;
+    document.body.classList.remove('com-ficha');
+    if (!vivo) return;
+    if (!estreita.matches) scrollBy(0, alvo.getBoundingClientRect().top - antes);
+    if (volta) alvo.focus({preventScroll: true});
   }
+  /* A página vai trocar o texto: a ficha presa à direita continua aberta, sem palavra marcada. */
+  const troca = () => estreita.matches ? fecha() : solta();
   /* `conteudo` devolve (ou promete) o HTML da ficha. */
   async function abre(alvo, spans, forma, conteudo) {
     if (!ficha) {
       ficha = document.createElement('div');
-      ficha.className = 'ficha'; ficha.tabIndex = -1; ficha.setAttribute('role', 'dialog');
+      ficha.className = 'ficha'; ficha.hidden = true; ficha.tabIndex = -1; ficha.setAttribute('role', 'dialog');
       document.body.append(ficha);
     }
-    fecha();
+    solta();
+    const antes = alvo.getBoundingClientRect().top;
     aberta = {alvo, spans};
     const meu = ++pedido;
     for (const s of spans) s.classList.add('on');
@@ -186,7 +193,8 @@ const Palavra = (() => {
       if (meu !== pedido) return;
       ficha.innerHTML = `<div class="topo"><h3 lang="tpn">${esc(forma)}</h3><button type="button" class="fechar" aria-label="Fechar">×</button></div>${html}`;
       $('.fechar', ficha).onclick = () => fecha(true);
-      ficha.hidden = false; ficha.scrollTop = 0; lugar();
+      ficha.scrollTop = 0;
+      if (aberta && (ficha.hidden || estreita.matches)) { ficha.hidden = false; document.body.classList.add('com-ficha'); lugar(antes); }
     };
     ficha.setAttribute('aria-label', `Ficha da palavra ${forma}`);
     mostra('<p class="muted">Carregando…</p>');
@@ -217,7 +225,7 @@ const Palavra = (() => {
     if (e.target.closest?.('.ficha')) return;
     const w = e.target.closest?.('.w');
     if (w && grupos.has(w)) { if (getSelection().isCollapsed) aciona(w); return; }
-    if (!e.target.closest?.('[data-ficha]')) fecha();
+    if (estreita.matches && !e.target.closest?.('[data-ficha]')) fecha();
   });
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') { fecha(true); return; }
@@ -229,7 +237,5 @@ const Palavra = (() => {
     e.preventDefault();
     x.p.span.tabIndex = -1; outra.span.tabIndex = 0; outra.span.focus();
   });
-  addEventListener('resize', () => { if (aberta) lugar(); });
-  addEventListener('hashchange', () => fecha());
-  return {ligar, token, lema, fecha};
+  return {ligar, token, lema, troca};
 })();

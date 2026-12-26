@@ -12,7 +12,7 @@
 - Decisões do autor em 30 casos em aberto da treebank. Os outros 109 receberam a proposta das regras, ainda
   não conferida, com `Auto=` na coluna MISC da palavra.
 - Retiradas `poemas-0004` e `poemas-0005`, repetições de `poemas-0006` e `poemas-0007`, por decisão do autor.
-- As palavras do site abrem uma ficha ao clicar: glosa, página no livro e no dicionário, análise na frase e frases com o mesmo
+- As palavras do site abrem ao clicar uma ficha, fixa no lado direito da tela: glosa, página no livro e no dicionário, análise na frase e frases com o mesmo
   lema. As glosas de cerca de 600 lemas estão em `treebank/glossario.tsv`; são propostas e não foram revisadas.
 
 ## 0.1 (26/12/2026)
