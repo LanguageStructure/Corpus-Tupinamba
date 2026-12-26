@@ -1,0 +1,152 @@
+section	title	book	chapter	spelling	note	source_prefix
+cal.01	Calendário · janeiro			fonologica		CTS_Janeiro
+cal.02	Calendário · fevereiro			fonologica		CTS_Fevereiro
+cal.03	Calendário · março			fonologica		CTS_Marso
+cal.pascoa	Calendário · Páscoa			fonologica		CTS_Pascoa
+cal.ressurreicao	Calendário · Ressurreição			fonologica		CTS_Ressurreisão
+cal.alegrias	Calendário · Alegrias da Virgem			fonologica		CTS_Alegrias_da_Virgem
+cal.pentecostes	Calendário · Pentecostes			fonologica		CTS_Pentecostes
+cal.trindade	Calendário · Santíssima Trindade			fonologica		CTS_Santíssima_Trindade
+cal.corpus-christi	Calendário · Corpus Christi			fonologica		CTS_Corpus_Christi
+cal.05	Calendário · maio			fonologica		CTS_Maio
+cal.06	Calendário · junho			fonologica		CTS_Juɲo
+cal.07	Calendário · julho			fonologica		CTS_Julho
+cal.08	Calendário · agosto			fonologica		CTS_Agosto
+cal.09	Calendário · setembro			fonologica		CTS_Setembro
+cal.10	Calendário · outubro			fonologica		CTS_Outuβro
+cal.11	Calendário · novembro			fonologica		CTS_Novembro
+cal.12	Calendário · dezembro			fonologica		CTS_Dezembro
+jejum	Do jejum			mista		CTS_do_Jejum
+domingo	Da instituição do domingo			mista		CTS_da_instituicao_domingo
+l1c01.santa-cruz	Santa Cruz	1	1	mista		CTS_livro_1_cap_1_da_sancta_cruz
+l1c01.padre-nosso	Padre-nosso	1	1	mista		CTS_livro_1_cap_1_padre_nosso
+l1c01.ave-maria	Ave-maria	1	1	mista		CTS_livro_1_cap_1_ave_maria
+l1c01.salve-rainha	Salve-rainha	1	1	mista		CTS_livro_1_cap_1_salve_raiɲa
+l1c01.credo	Credo	1	1	mista		CTS_livro_1_cap_1_credo
+l1c01.artigos	Artigos da fé	1	1	mista		CTS_livro_1_cap_1_artigos_de_fe
+l1c01.artigos-humanidade	Artigos da fé · os outros sete	1	1	mista		CTS_livro_1_cap_1_sete
+l1c01.mandamentos	Mandamentos da lei de Deus	1	1	mista		CTS_livro_1_cap_1_mandamentos
+l1c01.mandamentos-igreja	Mandamentos da Igreja	1	1	mista		CTS_livro_1_cap_1_mandamentos_igreja
+l1c01.sacramentos	Sacramentos	1	1	mista		CTS_livro_1_cap_1_sacramentos
+l1c01.pecados	Pecados mortais	1	1	mista		CTS_livro_1_cap_1_peccados_mortaes
+l1c01.virtudes	Virtudes contra os pecados mortais	1	1	mista		CTS_livro_1_cap_1_virtudes
+l1c01.misericordia-1	Obras de misericórdia (1)	1	1	mista		CTS_livro_1_cap_1_obra_de_misericordia
+l1c01.misericordia-2	Obras de misericórdia (2)	1	1	mista		CTS_livro_1_cap_1_sete_aba_aŋa
+l1c01.bem-aventurancas	Bem-aventuranças	1	1	mista		CTS_livro_1_cap_1_bem_aventuransas
+l1c01.dons	Dons do Espírito Santo	1	1	mista		CTS_livro_1_cap_1_dões_do_espirito
+l1c01.virtudes-teologais	Virtudes teologais	1	1	mista		CTS_livro_1_cap_1_virtudes_theologaes
+l1c01.virtudes-cardeais	Virtudes cardeais	1	1	mista		CTS_livro_1_cap_1_cardeaes
+l1c01.potencias	Potências da alma	1	1	mista		CTS_livro_1_cap_1_potencias_dalma
+l1c01.sentidos	Cinco sentidos	1	1	mista		CTS_livro_1_cap_1_cinco_sentidos
+l1c01.novissimos	Quatro novíssimos	1	1	mista		CTS_livro_1_cap_1_quatro_aba_reko
+l1c01.confissao	Confissão geral	1	1	mista		CTS_livro_1_cap_1_confissaon_geral
+l1c02.d1.0	Diálogo 1 · Do sinal da santa cruz (abertura)	1	2	mista	O texto parece continuar a confissão geral; conferir na edição.	CTS_livro_1_cap_2_dialogo_1_do_final_da_sancta_cruz
+l1c02.d1.1	Diálogo 1 · Do sinal da santa cruz	1	2	impressa		CTS_livro_1_cap_2_dialogo_1_do_final
+l1c03.d2	Diálogo 2 · Do nome	1	3	impressa		CTS_livro_1_cap_3_dialogo_2_do_nome
+l1c04.d3	Diálogo 3	1	4	impressa		CTS_livro_1_cap_4_dialogo_3_do_nome
+l1c05.d4.0	Diálogo 4 · Do padre-nosso	1	5	impressa		CTS_livro_1_cap_5_dialogo_4_padre_nosso
+l1c05.d4.estais	Diálogo 4 · Que estais no céu	1	5	impressa		CTS_livro_1_cap_5_dialogo_4_que_estais
+l1c05.d4.1	Diálogo 4 · Primeira das sete petições	1	5	impressa		CTS_livro_1_cap_5_dialogo_4_primeira_das_sete
+l1c05.d4.2	Diálogo 4 · Segunda petição	1	5	impressa		CTS_livro_1_cap_5_dialogo_4_segunda_das_sete
+l1c05.d4.3	Diálogo 4 · Terceira petição	1	5	impressa		CTS_livro_1_cap_5_dialogo_4_terceira_das_sete
+l1c05.d4.4	Diálogo 4 · Quarta petição	1	5	impressa		CTS_livro_1_cap_5_dialogo_4_quarta_das_sete
+l1c05.d4.5	Diálogo 4 · Quinta petição	1	5	impressa		CTS_livro_1_cap_5_dialogo_4_quinta_das_sete
+l1c05.d4.6	Diálogo 4 · Sexta petição	1	5	impressa		CTS_livro_1_cap_5_dialogo_4_sexta_das_sete
+l1c05.d4.7	Diálogo 4 · Sétima petição	1	5	impressa		CTS_livro_1_cap_5_dialogo_4_setima_das_sete
+l1c06.d5.0	Diálogo 5 · Da ave-maria	1	6	impressa		CTS_livro_1_cap_6_dialogo_5_da_ave_maria
+l1c06.d5.1	Diálogo 5 · Cheia de graça	1	6	impressa		CTS_livro_1_cap_6_dialogo_5_cheia_de_graca
+l1c06.d5.2	Diálogo 5 · O Senhor é contigo	1	6	impressa		CTS_livro_1_cap_6_dialogo_5_o_senhor_eh_contigo
+l1c06.d5.3	Diálogo 5 · Benta és tu	1	6	impressa		CTS_livro_1_cap_6_dialogo_5_benta_es_tu
+l1c06.d5.4	Diálogo 5 · Bento é o fruto	1	6	impressa		CTS_livro_1_cap_6_dialogo_5_bento_fruto
+l1c06.d5.5	Diálogo 5 · Santa Maria	1	6	impressa		CTS_livro_1_cap_6_dialogo_5_sancta_maria
+l2c01.d1	Diálogo 1 · Da Santíssima Trindade	2	1	impressa		CTS_livro_2_cap_1_dialogo_1_santissima_trindade
+l2c02.d2	Diálogo 2 · Do mundo e dos anjos	2	2	impressa		CTS_livro_2_cap_2_dialogo_2_mundo_anjos
+l2c03.d3	Diálogo 3 · Do primeiro homem	2	3	impressa		CTS_livro_2_cap_3_dialogo_3_primeiro_homem
+l2c04.d4.1	Diálogo 4 · Do pecado	2	4	impressa		CTS_livro_2_cap_4_dialogo_4_do_pecado
+l2c04.d4.2	Diálogo 4 · Adão	2	4	impressa		CTS_livro_2_cap_4_dialogo_4_adam
+l2c05.d5	Diálogo 5 · Do altíssimo mistério	2	5	impressa		CTS_livro_2_cap_5_dialogo_5_altissimo_misterio
+l2c06.d6	Diálogo 6 · Da paixão	2	6	impressa		CTS_livro_2_cap_6_dialogo_6_paixao
+l2c07.d7	Diálogo 7 · Da ressurreição	2	7	impressa		CTS_livro_2_cap_7_dialogo_7_ressureicao
+l2c08.d8	Diálogo 8 · Do juízo	2	8	impressa		CTS_livro_2_cap_8_dialogo_8_juizo
+l2c09.d9.1	Diálogo 9 · Do limbo	2	9	impressa		CTS_livro_2_cap_9_dialogo_9_limbo
+l2c09.d9.2	Diálogo 9 · Para meninos	2	9	impressa		CTS_livro_2_cap_9_dialogo_9_para_meninos
+l2c10.d10	Diálogo 10 · Da Igreja Católica	2	10	impressa		CTS_livro_2_cap_10_dialogo_10_igreja_catolica
+l3c01.d1	Diálogo 1 · Introdução à paixão	3	1	impressa		CTS_livro_3_cap_1_dialogo_1_introducao_paixao
+l3c02.d2	Diálogo 2 · Do horto	3	2	impressa		CTS_livro_3_cap_2_dialogo_2_horto
+l3c03.d3	Diálogo 3 · Do passo da prisão	3	3	impressa		CTS_livro_3_cap_3_dialogo_3_passo_da_prisao
+l3c04.d4	Diálogo 4 · Do passo de Anás	3	4	impressa		CTS_livro_3_cap_4_dialogo_4_passo_da_annas
+l3c05.d5	Diálogo 5 · Do passo de Caifás	3	5	impressa		CTS_livro_3_cap_5_dialogo_5_passo_de_caiphas
+l3c06.d6	Diálogo 6 · Do passo de Pilatos	3	6	impressa		CTS_livro_3_cap_6_dialogo_6_passo_de_pilatos
+l3c07.d7	Diálogo 7 · Do passo dos açoites	3	7	impressa		CTS_livro_3_cap_7_dialogo_7_passo_dos_acoutes
+l3c08.d8	Diálogo 8 · Do passo da coroação	3	8	impressa		CTS_livro_3_cap_8_dialogo_8_passo_da_coroacao
+l3c09.d9	Diálogo 9 · Do crucificado	3	9	impressa		CTS_livro_3_cap_9_dialogo_9_crucificado
+l3c10.d10.1	Diálogo 10 · Do que se passou na cruz	3	10	impressa		CTS_livro_3_cap_10_dialogo_10_passou_cruz
+l3c10.d10.2	Diálogo 10 · Do que se passou depois	3	10	impressa		CTS_livro_3_cap_10_dialogo_10_passou_depois
+l4c01.d1	Diálogo 1 · Introdução aos mandamentos	4	1	impressa		CTS_livro_4_cap_1_dialogo_1_introducao_mandamentos
+l4c02.d2	Diálogo 2 · Primeiro mandamento	4	2	impressa		CTS_livro_4_cap_2_dialogo_2_primeiro_mandamento
+l4c03.d3	Diálogo 3 · Segundo mandamento	4	3	impressa		CTS_livro_4_cap_3_dialogo_3_segundo_mandamento
+l4c04.d4	Diálogo 4 · Terceiro mandamento	4	4	impressa		CTS_livro_4_cap_4_dialogo_4_terceiro_mandamento
+l4c05.d5	Diálogo 5 · Quarto mandamento	4	5	impressa		CTS_livro_4_cap_5_dialogo_5_quarto_mandamento
+l4c07.d7	Diálogo 7 · Sexto mandamento	4	7	impressa		CTS_livro_4_cap_7_dialogo_7_sexto_mandamento
+l4c08.d8	Diálogo 8 · Sétimo mandamento	4	8	impressa		CTS_livro_4_cap_8_dialogo_8_setimo_mandamento
+l4c09.d9	Diálogo 9 · Oitavo mandamento	4	9	impressa		CTS_livro_4_cap_9_dialogo_9_oitavo_mandamento
+l4c10.d10	Diálogo 10 · Dos dois mandamentos	4	10	impressa		CTS_livro_4_cap_10_dialogo_10_dois_mandamentos
+l4c11.d11.1	Diálogo 11 · Mandamentos da Igreja: primeiro	4	11	impressa		CTS_livro_4_cap_11_dialogo_11_cinco_mandamentos_um
+l4c11.d11.2	Diálogo 11 · Mandamentos da Igreja: segundo	4	11	impressa		CTS_livro_4_cap_11_dialogo_11_cinco_mandamentos_dois
+l4c11.d11.3	Diálogo 11 · Mandamentos da Igreja: terceiro	4	11	impressa		CTS_livro_4_cap_11_dialogo_11_cinco_mandamentos_três
+l4c11.d11.4	Diálogo 11 · Mandamentos da Igreja: quarto	4	11	impressa		CTS_livro_4_cap_11_dialogo_11_cinco_mandamentos_quatro
+l4c11.d11.5	Diálogo 11 · Mandamentos da Igreja: quinto	4	11	impressa		CTS_livro_4_cap_11_dialogo_11_cinco_mandamentos_cinco
+l4c11.d11.6	Diálogo 11 · Mandamentos da Igreja: conclusão	4	11	impressa		CTS_livro_4_cap_11_dialogo_11_cinco_mandamentos_conclusao
+l5c01.d1	Diálogo 1 · Introdução aos sacramentos	5	1	impressa		CTS_livro_5_cap_1_dialogo_1_cinco_introducao_sacramentos
+l5c02.d2	Diálogo 2 · Do batismo	5	2	impressa		CTS_livro_5_cap_2_dialogo_2_batismo
+l5c03.d3	Diálogo 3 · Da confirmação	5	3	impressa		CTS_livro_5_cap_3_dialogo_3_confirmacao
+l5c04	Exortação	5	4	impressa		CTS_livro_5_cap_4_exortacao
+l5c05	Da eucaristia	5	5	impressa		CTS_livro_5_cap_5_eucaristia
+l5c06	Exortação para a comunhão	5	6	impressa		CTS_livro_5_cap_6_exortacao_comunhao
+l5c07.d5	Diálogo 5 · Da penitência	5	7	impressa		CTS_livro_5_cap_7_dialogo_5_penitencia
+l5c08.d6	Diálogo 6 · Da extrema-unção	5	8	impressa		CTS_livro_5_cap_8_dialogo_6_extremauncao
+l5c09.d7	Diálogo 7 · Da ordem sacerdotal	5	9	impressa		CTS_livro_5_cap_9_dialogo_7_ordem_sacerdotal
+l5c10.d9	Diálogo 9 · Do matrimônio	5	10	impressa		CTS_livro_5_cap_10_dialogo_9_matrimonio
+l6c01.1	Admoestação	6	1	impressa		CTS_livro_6_cap_1_amoestacao
+l6c01.2	Perguntas da confissão	6	1	impressa		CTS_livro_6_cap_1_perguntas_confissao
+l6c02.1	Perguntas · primeiro mandamento	6	2	impressa		CTS_livro_6_cap_2_perguntas_primeiro_mandamento
+l6c02.2	Perguntas · segundo mandamento (repetição)	6	2	impressa	Repete a seção l6c03.	CTS_livro_6_cap_2_perguntas_segundo_mandamento
+l6c03	Perguntas · segundo mandamento	6	3	impressa		CTS_livro_6_cap_3_perguntas_segundo_mandamento
+l6c04	Perguntas · terceiro mandamento	6	4	impressa		CTS_livro_6_cap_4_perguntas_terceiro_mandamento
+l6c05	Perguntas · quarto mandamento	6	5	impressa	A transcrição repete aqui o terceiro mandamento (l6c04); falta transcrever o quarto.	CTS_livro_6_cap_5_perguntas_quarto_mandamento
+l6c06	Perguntas · quinto mandamento	6	6	impressa		CTS_livro_6_cap_6_perguntas_quinto_mandamento
+l6c07.1	Perguntas · sexto mandamento	6	7	impressa		CTS_livro_6_cap_7_perguntas_sexto_mandamento
+l6c07.2	Perguntas · sexto mandamento: para travessos	6	7	impressa		CTS_livro_6_cap_7_para_traveços
+l6c07.3	Perguntas · sexto mandamento: para índias devassas	6	7	impressa		CTS_livro_6_cap_7_indias_devecas
+l6c07.4	Perguntas · sexto mandamento: para o varão	6	7	impressa		CTS_livro_6_cap_7_indias_varao
+l6c07.5	Perguntas · sexto mandamento: para a fêmea	6	7	impressa		CTS_livro_6_cap_7_femea
+l6c07.6	Sexto mandamento · admoestação	6	7	impressa		CTS_livro_6_cap_7_amoestacao
+l6c08	Perguntas · sétimo mandamento	6	8	impressa		CTS_livro_6_cap_8_perguntas_setimo_mandamento
+l6c09	Perguntas · oitavo mandamento	6	9	impressa		CTS_livro_6_cap_9_perguntas_oitavo_mandamento
+l6c10	Perguntas · nono mandamento	6	10	impressa		CTS_livro_6_cap_10_perguntas_nono_mandamento
+l6c11	Perguntas · décimo mandamento	6	11	impressa		CTS_livro_6_cap_11_perguntas_decimo_mandamento
+l6c12	Perguntas · últimos mandamentos	6	12	impressa		CTS_livro_6_cap_12_perguntas_ultimos_mandamento
+l6c13.1	Perguntas · cinco mandamentos da Igreja	6	13	impressa		CTS_livro_6_cap_13_perguntas_cinco_mandamentos
+l6c13.2	Exortação	6	13	impressa		CTS_livro_6_cap_13_exortacao
+l7c01	Instrução dos catecúmenos	7	1	impressa		CTS_livro_7_cap_1_instrução_catecumenos
+l7c02.1	Perguntas do batizado	7	2	impressa		CTS_livro_7_cap_2_perguntas_batizado
+l7c02.2	Batizado de adulto	7	2	impressa	A transcrição traz duas vezes as mesmas vinte unidades.	CTS_livro_7_cap_2_batizado_adulto
+l7c03.1	Exortação aos adultos	7	3	impressa		CTS_livro_7_cap_3_exortacao_adultos
+l7c03.2	Exortação aos padrinhos	7	3	impressa		CTS_livro_7_cap_3_exortacao_padrinhos
+l7c04.1	Para administrar o matrimônio	7	4	impressa		CTS_livro_7_cap_4_administrar_matrimonio
+l7c04.2	Advertência (repetição)	7	4	impressa	Repete a primeira unidade dos impedimentos (l7c04.3).	CTS_livro_7_cap_4_advertencia
+l7c04.3	Impedimentos	7	4	impressa		CTS_livro_7_cap_4_impedimentos
+l7c05.1	Exortação e bênçãos	7	5	impressa		CTS_livro_7_cap_5_exortacao_bencaos
+l7c05.2	Perguntas aos noivos	7	5	impressa		CTS_livro_7_cap_5_perguntas_noivos
+l7c05.3	Palavras do recebimento	7	5	impressa		CTS_livro_7_cap_5_palavras_recebimento
+l7c07.1	Ordem da unção	7	7	impressa		CTS_livro_7_cap_7_ordem_uncao
+l7c07.2	Consolo aos enfermos	7	7	impressa		CTS_livro_7_cap_7_consolo_enfermos
+l7c07.3	Admoestação	7	7	impressa		CTS_livro_7_cap_7_amoeste
+l7c07.4	Aos que se recolherão	7	7	impressa		CTS_livro_7_cap_7_aos_que_recolherao
+l8c00	Memorare	8		impressa		CTS_livro_8_memorare
+l8c01.1	Primeiro novíssimo	8	1	impressa		CTS_livro_8_cap_1_primeiro_novissimo
+l8c01.2	Segundo novíssimo	8	1	impressa		CTS_livro_8_cap_1_segundo_novissimo
+l8c03	Terceiro novíssimo	8	3	impressa		CTS_livro_8_cap_3_terceiro_novissimo
+l8c04.1	Quarto novíssimo	8	4	impressa		CTS_livro_8_cap_4_quarto_novissimo
+l8c04.2	Água benta	8	4	impressa		CTS_livro_8_cap_4_agua_benta
+l8c04.3	Para absolver	8	4	impressa		CTS_livro_8_cap_4_absolva

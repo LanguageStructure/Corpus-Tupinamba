@@ -1,0 +1,54 @@
+# Corpus Tupinambá
+
+Corpus digital de textos em tupinambá (ISO 639-3: `tpn`) dos séculos XVI e XVII, com uma treebank em
+Universal Dependencies. O modelo é o [CorBo, Corpus da Língua Bororo](https://github.com/LanguageStructure/Bororo-Corpus).
+
+Site: https://languagestructure.github.io/Corpus-Tupinamb-/
+
+## Organização
+
+| Pasta | Conteúdo |
+|---|---|
+| [`corpus/`](corpus/README.md) | Os textos, uma unidade por linha. **Arquivos canônicos: editar aqui.** |
+| [`treebank/`](treebank/README.md) | A treebank em CoNLL-U. **Arquivo canônico: editar aqui.** |
+| [`orthography/`](orthography/README.md) | A ortografia do corpus e as regras de conversão. |
+| [`sources/`](sources/README.md) | As fontes como foram recebidas. Não editar. |
+| `validation/` | Problemas encontrados pela validação e registro da importação. |
+| `scripts/` | Importação, alinhamento, validação e geração do site. |
+| `docs/` | O site. `docs/data/` e `docs/downloads/` são gerados. |
+
+## Princípios
+
+1. **A fonte é preservada.** O texto recebido nunca é substituído. A versão na ortografia do livro, as
+   traduções e a análise sintática são camadas separadas.
+2. **O estado é explícito.** Cada unidade é `fonte` (não convertida), `automatico` ou `revisado`.
+   Só passa a `revisado` o que uma pessoa conferiu.
+3. **O que pode ser calculado não é gravado.** A conversão por regra acontece quando o site é gerado,
+   de modo que uma mudança de regra chega a todos os textos.
+
+## Uso
+
+Os scripts só precisam do Python 3.10 ou mais recente, sem outras bibliotecas.
+
+```sh
+python scripts/validate.py          # confere os dados e atualiza validation/
+python scripts/align_treebank.py    # refaz a correspondência entre treebank e catecismo
+python scripts/build_site.py        # regenera docs/data e docs/downloads
+python -m http.server -d docs       # mostra o site em http://localhost:8000
+```
+
+Depois de editar um arquivo canônico, rode `validate.py` e `build_site.py` e inclua no commit o que
+eles mudarem. O GitHub Actions repete as duas conferências: falha se o site estiver desatualizado ou
+se alguma categoria de problema tiver crescido em relação a `validation/baseline.json`. Ao corrigir
+problemas, baixe a linha de base com `python scripts/validate.py --update-baseline`.
+
+`scripts/import_sources.py` fez a importação inicial e se recusa a rodar de novo, porque apagaria a
+revisão já feita.
+
+## Publicação do site
+
+Em *Settings → Pages*, escolha *Deploy from a branch*, branch `main`, pasta `/docs`.
+
+## Licença
+
+[CC BY-SA 4.0](LICENSE), a mesma da UD_Tupinamba-TuDeT. Para citar, veja [`CITATION.cff`](CITATION.cff).

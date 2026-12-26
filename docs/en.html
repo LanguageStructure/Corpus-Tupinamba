@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tupinambá Corpus</title>
+<meta name="description" content="Digital corpus of 16th- and 17th-century Tupinambá texts with a Universal Dependencies treebank.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+<section>
+<h1>Tupinambá Corpus</h1>
+<p class="lead">Sixteenth- and seventeenth-century texts in Tupinambá (Tupí-Guaraní, Brazil), with a Universal Dependencies treebank. The core is Antônio de Araújo’s <i>Catecismo na língua brasílica</i> (1618), together with Anchieta’s plays and poems and the Camarão letters. The site’s other pages are in Portuguese.</p>
+<form class="search" action="busca.html" role="search"><label class="sr" for="q">Search the corpus</label><input id="q" name="q" type="search" placeholder="Tupinambá word, in any spelling"><button class="btn main">Search</button></form>
+<ul class="facts" id="facts"></ul>
+<figure class="twin" id="twin">
+<p class="tag">1618 print</p>
+<p class="old" lang="tpn">Marampe Iudeos yande jàra rerecou Oyoupe Pilatos ymeeng-irè?</p>
+<p class="tag">Book orthography</p>
+<p class="new" lang="tpn">Marãpe judeus janejara rerekow ojoupe Pilatos imeʔeŋire?</p>
+<p class="tr">‘How did the Jews treat our lord after Pilate delivered him to them?’</p>
+<p class="small"><a href="textos.html#araujo.l3c09.d9.001">Read in context</a> · <a href="arvores.html#araujo-0130">See the tree</a></p>
+</figure>
+</section>
+<section>
+<h2>Two spellings</h2>
+<p class="note">The corpus follows the orthography of Gerardi (2023), which marks the glottal stop. The treebank sentences and part of the catechism are already shown in it, through an automatic conversion that has not been reviewed yet. The rest of the catechism is still in the 1618 spelling, which leaves the glottal stop unmarked, so no rule can recover it and each word has to be looked up. The source text always remains available. See the <a href="cobertura.html">progress page</a>.</p>
+</section>
+</main>
+<script src="site.js"></script>
+<script>
+const FACTS = (c, t) => [[c.units, "catechism units"], [c.words, "words"], [t.sentences, "annotated sentences"], [t.lemmas, "lemmas"]];
+load('stats').then(s => {
+  const c = s.catechism, t = s.treebank;
+  $('#facts').innerHTML = FACTS(c, t).map(([n, l]) => `<li><b>${num(n)}</b> ${l}</li>`).join('');
+}).catch(() => { $('#facts').textContent = ''; });
+</script>
+</body>
+</html>

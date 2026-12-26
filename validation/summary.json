@@ -1,0 +1,15 @@
+{
+ "corpus/caractere-suspeito": 10,
+ "treebank/acento-na-forma": 11,
+ "treebank/case-sem-adp": 5,
+ "treebank/fonte-suposta": 19,
+ "treebank/lema-ausente": 175,
+ "treebank/nota-do-anotador": 7,
+ "treebank/prontype-ausente": 143,
+ "treebank/sem-traducao-eng": 308,
+ "treebank/sem-traducao-por": 227,
+ "treebank/xpos-ausente": 172,
+ "treebank/xpos-invalido": 4,
+ "treebank/xpos-upos-incoerentes": 73,
+ "treebank/xpos-variante": 183
+}

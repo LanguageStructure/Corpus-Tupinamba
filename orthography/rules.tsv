@@ -1,0 +1,15 @@
+order	source	source_form	context	book_form	example_source	example_book	book_page	status
+30	treebank	pj + vowel	everywhere	pʲ	remiepjakamo	remiepʲakamo	166	certain
+31	treebank	kw, pw	before a vowel	kʷ, pʷ	kwarasɨ	kʷarasɨ	102, 114	certain
+40	typed catechism, calendar	’ ‘	after a consonant: nothing; elsewhere: ʔ	ʔ or nothing	a’ereme	aʔereme	313	certain
+41	typed catechism, calendar	ɲ	everywhere	j	ekomoɲaŋaβo	ekomojaŋaβo	52	certain
+42	typed catechism, calendar	ʃ after i ɨ	except poʃɨ	s	iʃupe, moruβiʃaβa	isupe, moruβisaβa	49, 163	certain
+43	typed catechism, calendar	mb, nd	everywhere	m, n	jandé, omembɨra	jane, omemɨra	49-51, 370	certain
+44	typed catechism, calendar	kua, pua	before a vowel	kʷa	kuarasɨ	kʷarasɨ	114	certain
+50	Araújo 1618	any vowel sequence	mbae, ei, ara	not convertible by rule	mbaê, ey	maʔe, eʔi	47	look up: glottal not written
+51	Araújo 1618	ç, c before e i	word-initial, medial	s	çupê, cecou	supe, sekow	110	certain
+52	Araújo 1618	c, qu	before a o u / e i	k	catu, oquer	katu, oker	-	certain
+53	Araújo 1618	i î y ig igb	-	i, j or ɨ	igbi, yara, ipir	ɨβɨ, jara	114	look up
+54	Araújo 1618	go gu u + vowel	-	w	ogoeraçò, retámarua	oweraso	-	look up
+55	Araújo 1618	nh, y before a nasal	-	j	nheenga	jeʔeŋa	52	certain
+56	Araújo 1618	x, y xupe	-	s, ʃ (xe)	y xupè	isupe	157	certain

@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""Gera `docs/data/*.json` e `docs/downloads/*` a partir dos arquivos canônicos.
+
+Os arquivos gerados não devem ser editados. `--check` só verifica se estão em dia.
+"""
+import json
+import re
+import sys
+from collections import Counter, defaultdict
+
+import book_text
+import common as C
+
+DOCS = C.ROOT / 'docs'
+WORD = re.compile(r"[^\W\d_]+(?:[’'‘\-][^\W\d_]+)*")
+
+
+def words(text):
+    return WORD.findall(text)
+
+
+def display(text):
+    """Texto da treebank sem os espaços antes da pontuação."""
+    return re.sub(r'\s+([,.;:?!])', r'\1', ' '.join(text.split()))
+
+
+def build():
+    units, sections = C.read_tsv(C.UNITS), C.read_tsv(C.SECTIONS)
+    links = [r for r in C.read_tsv(C.CATECHISM / 'treebank-links.tsv') if r['status'] != 'rejeitado']
+    original = {s.get('sent_id'): s for s in C.read_conllu(C.TREEBANK)}
+    sents = [book_text.sentence(s) for s in original.values()]
+    book_sent = {s.get('sent_id'): s for s in sents}
+    linked = {r['sent_id']: r for r in links}
+    covering = defaultdict(list)
+    last_of = defaultdict(list)  # a sentença aparece depois da última unidade que ela cobre
+    for r in links:
+        ids = r['unit_ids'].split()
+        last_of[ids[-1]].append([r['sent_id'], len(ids)])
+        for x in ids:
+            covering[x].append((book_sent[r['sent_id']], len(ids)))
+    spelling = {s['section']: s['spelling'] for s in sections}
+    book = {}
+    for u in units:
+        cover = covering[u['id']]
+        book[u['id']] = book_text.unit(u, spelling[u['section']], [s for s, _ in cover], [n for _, n in cover])
+
+    by_section = defaultdict(list)
+    for u in units:
+        item = {'id': u['id'], 't': C.strip_speaker(u['text_source']), 'st': book[u['id']][1]}
+        for key, val in (('sp', u['speaker']), ('b', display(C.strip_speaker(book[u['id']][0]))),
+                         ('by', book[u['id']][2]), ('p', u['text_por']),
+                         ('e', u['text_eng']), ('r', u['ref']), ('dup', u['dup_of']), ('note', u['note']),
+                         ('ud', last_of.get(u['id']))):
+            if val:
+                item[key] = val
+        by_section[u['section']].append(item)
+    texts = [{'id': 'araujo', 'title': 'Araújo, Catecismo na língua brasílica (1618)', 'sections': [
+        {'id': f'araujo.{s["section"]}', 'title': s['title'], 'book': s['book'], 'chapter': s['chapter'],
+         'spelling': s['spelling'], 'note': s['note'], 'units': by_section[s['section']]} for s in sections]}]
+
+    trees, extra = [], defaultdict(list)
+    for s in sents:
+        sid = s.get('sent_id')
+        source_text = display(original[sid].get('text'))
+        trees.append({'id': sid, 'orig': source_text if source_text != display(s.get('text')) else '', 'text': display(s.get('text')), 'p': s.get('text_por'), 'e': s.get('text_eng'),
+                      'src': s.get('source'), 'ref': s.get('source_ref'), 'units': linked[sid]['unit_ids'].split()
+                      if sid in linked else [], 'rows': [[r[i] for i in (0, 1, 2, 3, 4, 5, 6, 7)] for r in s.rows]})
+        if sid not in linked:
+            extra[s.get('source')].append({'id': f'tb.{sid}', 't': '', 'st': s.get('status'), 'r': s.get('source_ref'),
+                                           'ud': [[sid, 1]]})
+    for src, (title, _) in C.TREEBANK_SOURCES.items():
+        if not extra[src]:
+            continue
+        name = title if src != 'araujo' else 'Araújo · sentenças da treebank sem par na transcrição'
+        texts.append({'id': f'tb-{src}', 'title': name, 'sections': [
+            {'id': f'tb-{src}', 'title': name, 'book': '', 'chapter': '', 'spelling': 'treebank', 'note': '',
+             'units': extra[src]}]})
+
+    lemmas = defaultdict(lambda: {'n': 0, 'forms': Counter(), 'sents': []})
+    for s in sents:
+        for r in s.words:
+            if r[3] in ('PUNCT', 'X') or r[2] == '_':
+                continue
+            entry = lemmas[(r[2].lower() if r[3] != 'PROPN' else r[2], r[3])]
+            entry['n'] += 1
+            entry['forms'][r[1].lower() if r[3] != 'PROPN' else r[1]] += 1
+            if s.get('sent_id') not in entry['sents']:
+                entry['sents'].append(s.get('sent_id'))
+    lexicon = [{'l': k[0], 'u': k[1], 'n': v['n'], 'f': sorted(v['forms'].items(), key=lambda x: (-x[1], x[0])),
+                's': v['sents']} for k, v in sorted(lemmas.items())]
+
+    main_units = [u for u in units if not u['dup_of']]
+    tokens = [w for u in main_units for w in words(C.strip_speaker(u['text_source']))]
+    covered = {x for r in links for x in r['unit_ids'].split()}
+    tb_words = [r for s in sents for r in s.words]
+    stats = {
+        'catechism': {
+            'units': len(main_units), 'repeated': len(units) - len(main_units), 'sections': len(sections),
+            'words': len(tokens), 'types': len({w.lower() for w in tokens}), 'in_treebank': len(covered),
+            'origin': dict(Counter(book[u['id']][2] for u in main_units if book[u['id']][2]).most_common()),
+            'status': {k: sum(book[u['id']][1] == k for u in main_units) for k in C.STATUSES},
+            'spelling': dict(Counter(s['spelling'] for s in sections)),
+            'by_book': [{'book': b, 'units': len(x := [u for u in main_units if book_of(u, sections) == b]),
+                         'converted': sum(book[u['id']][1] != 'fonte' for u in x),
+                         'in_treebank': sum(u['id'] in covered for u in x)}
+                        for b in ['', *'12345678']]},
+        'treebank': {
+            'sentences': len(sents), 'words': len(tb_words), 'no_punct': sum(r[3] != 'PUNCT' for r in tb_words),
+            'lemmas': len(lexicon), 'linked': len(links), 'por': sum(bool(s.get('text_por')) for s in sents),
+            'eng': sum(bool(s.get('text_eng')) for s in sents),
+            'any_translation': sum(bool(s.get('text_por') or s.get('text_eng')) for s in sents),
+            'by_source': [{'id': k, 'title': v[0], 'sentences': sum(s.get('source') == k for s in sents)}
+                          for k, v in C.TREEBANK_SOURCES.items()],
+            'upos': dict(Counter(r[3] for r in tb_words).most_common())},
+        'issues': json.loads((C.ROOT / 'validation/summary.json').read_text(encoding='utf-8')),
+    }
+    unit_rows = [{**u, 'text_book': book[u['id']][0], 'status': book[u['id']][1]} for u in units]
+    return {
+        DOCS / 'data/texts.json': dump(texts), DOCS / 'data/trees.json': dump(trees),
+        DOCS / 'data/lexicon.json': dump(lexicon), DOCS / 'data/stats.json': dump(stats, 1),
+        DOCS / 'downloads/tupinamba.conllu': '\n'.join(map(str, sents)) + '\n',
+        DOCS / 'downloads/tupinamba-grafia-tudet.conllu': C.TREEBANK.read_text(encoding='utf-8'),
+        DOCS / 'downloads/catecismo-araujo-unidades.tsv': C.tsv_text(C.UNIT_FIELDS, unit_rows),
+        DOCS / 'downloads/catecismo-araujo-secoes.tsv': C.SECTIONS.read_text(encoding='utf-8'),
+        DOCS / 'downloads/catecismo-araujo-treebank.tsv':
+            (C.CATECHISM / 'treebank-links.tsv').read_text(encoding='utf-8'),
+    }
+
+
+def book_of(unit, sections, cache={}):
+    if not cache:
+        cache.update({s['section']: s['book'] for s in sections})
+    return cache[unit['section']]
+
+
+def dump(data, indent=None):
+    return json.dumps(data, ensure_ascii=False, indent=indent, separators=None if indent else (',', ':')) + '\n'
+
+
+def main():
+    files = build()
+    stale = [p for p, t in files.items() if not p.exists() or p.read_text(encoding='utf-8') != t]
+    if '--check' in sys.argv:
+        if stale:
+            sys.exit('Desatualizados (rode scripts/build_site.py): ' + ', '.join(p.name for p in stale))
+        print('docs/ em dia.')
+        return
+    for p in stale:
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(files[p], encoding='utf-8')
+    print(f'{len(stale)} de {len(files)} arquivos regravados')
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Andamento · Corpus Tupinambá</title>
+<meta name="description" content="Corpus digital de textos em tupinambá dos séculos XVI e XVII, com treebank em Universal Dependencies.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+<h1>Andamento</h1>
+<p class="lead muted">O que já foi convertido, relacionado e revisto, e o que falta. Os números são recalculados a partir dos arquivos do repositório.</p>
+<section><h2>Catecismo de Araújo</h2><p id="cat"></p><div class="scroll"><table><thead><tr><th>Parte</th><th class="n">Unidades</th><th class="n">Na ortografia do livro</th><th></th><th class="n">Na treebank</th><th></th></tr></thead><tbody id="books"></tbody></table></div></section>
+<section><h2>Treebank</h2><p id="tb"></p><div class="scroll"><table><thead><tr><th>Texto</th><th class="n">Frases</th></tr></thead><tbody id="srcs"></tbody></table></div></section>
+<section><h2>A corrigir</h2><p class="muted">Problemas encontrados pela validação automática. A lista completa, com o identificador de cada caso, está em <a href="https://github.com/LanguageStructure/Corpus-Tupinamb-/blob/main/validation/issues.tsv"><code>validation/issues.tsv</code></a>.</p><div class="scroll"><table><thead><tr><th>Problema</th><th class="n">Casos</th></tr></thead><tbody id="issues"></tbody></table></div></section>
+</main>
+<script src="site.js"></script>
+<script>
+const KIND = {'corpus/caractere-suspeito': 'Catecismo: caractere suspeito na transcrição', 'treebank/acento-na-forma': 'Acento gráfico na forma', 'treebank/case-sem-adp': 'Relação case em palavra que não é ADP',
+  'treebank/fonte-suposta': 'Fonte da frase não indicada (suposta)', 'treebank/lema-ausente': 'Palavra sem lema', 'treebank/nota-do-anotador': 'Nota do anotador por resolver', 'treebank/prontype-ausente': 'PRON ou DET sem PronType',
+  'treebank/sem-traducao-eng': 'Frase sem tradução em inglês', 'treebank/sem-traducao-por': 'Frase sem tradução em português', 'treebank/xpos-ausente': 'Palavra sem XPOS', 'treebank/xpos-invalido': 'XPOS inválido',
+  'treebank/xpos-upos-incoerentes': 'XPOS e UPOS incoerentes', 'treebank/xpos-variante': 'XPOS com nome variante (pro/pron, pcl/prcl…)'};
+const bar = (a, b) => `<td><div class="meter"><i style="width:${b ? 100 * a / b : 0}%"></i></div></td>`;
+load('stats').then(({catechism: c, treebank: t, issues}) => {
+  const done = c.units - c.status.fonte;
+  $('#cat').innerHTML = `${num(c.units)} unidades em ${num(c.sections)} seções. ${num(done)} estão na ortografia do livro (${num(c.status.automatico)} por conversão automática, ${num(c.status.revisado)} revisadas) e ${num(c.in_treebank)} têm análise na treebank. Outras ${num(c.repeated)} unidades repetidas na transcrição não entram na conta.`;
+  $('#books').innerHTML = c.by_book.map(b => `<tr><td>${b.book ? 'Livro ' + b.book : 'Calendário e tempos litúrgicos'}</td><td class="n">${num(b.units)}</td><td class="n">${num(b.converted)}</td>${bar(b.converted, b.units)}<td class="n">${num(b.in_treebank)}</td>${bar(b.in_treebank, b.units)}</tr>`).join('');
+  $('#tb').textContent = `${num(t.sentences)} frases e ${num(t.words)} palavras, contada a pontuação. ${num(t.por)} têm tradução em português e ${num(t.eng)}, em inglês; ${num(t.any_translation)} têm ao menos uma das duas.`;
+  $('#srcs').innerHTML = t.by_source.map(s => `<tr><td>${esc(s.title)}</td><td class="n">${num(s.sentences)}</td></tr>`).join('');
+  $('#issues').innerHTML = Object.entries(issues).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<tr><td>${esc(KIND[k] || k)}</td><td class="n">${num(n)}</td></tr>`).join('');
+}).catch(failed($('#cat')));
+</script>
+</body>
+</html>

@@ -1,0 +1,1338 @@
+layer	item	token	kind	detail
+corpus	araujo.cal.ressurreicao.002		caractere-suspeito	judeus ojuka ré, ojkoβejeβɨaβo oβeraβ-aɨsó maraneʔɨma*+ wenopu’am, osɨ, oβojaeta moapɨsɨka.
+corpus	araujo.cal.alegrias.003		caractere-suspeito	ʃepó, ʃepɨ, amõ aβa pó, ipɨ $% ʔara janejara jesu Cristo rekóu kó ʔara pupé wekoβé-jeβɨr’iré,
+corpus	araujo.cal.corpus-christi.002		caractere-suspeito	Ojrã oe’õ janone, owemimbo’e pɨri okaruape, miapé opópe wemijara imojeβɨu'+ wetéramo, kaui owwɨramo.
+corpus	araujo.l1c05.d4.7.011		caractere-suspeito	M. Mbaê çpebepe acè mbaê aſba yeû?
+corpus	araujo.l2c01.d1.022		caractere-suspeito	D. Aani, abâramo oicoƀbo T. tuƀba oicoê, T. caira oicoê, T. Espiriro Sancto oicoë.
+corpus	araujo.l5c02.d2.029		caractere-suspeito	M. Abape oporomõgaraibi ya nde jara IESV Christo recobiáramoꝛ
+corpus	araujo.l6c06.035		caractere-suspeito	apîaba γoamotareima recenho cecou: yanga reîtica potâ eimoaci emonã nderecoagoera, nde youpê Tûpâ monhirômo.
+corpus	araujo.l6c13.1.022		caractere-suspeito	4. p. Ereû ucape çoô abà çupé ꝑoô goabeima pupé.
+corpus	araujo.l6c13.2.016		caractere-suspeito	Tupa nheengabireme Anhaga çupe ereye meeng. ete, cemiauçûbamo enhemoingòbo, çauçupanhe, ymoétébonhe Tûpa nde monhãgara, nde pίciroána reroirômo, ymoété éima:
+corpus	araujo.l8c04.1.035		caractere-suspeito	Aûbanhote y cô ára uƀba: ndeiteê çauçubcimane, ndiâeteê gauçupeabone xeraringoè, igbácupe tecôte mbaéetè.
+treebank	araujo-0001		sem-traducao-por	
+treebank	araujo-0002		sem-traducao-por	
+treebank	araujo-0002	1	xpos-variante	pcl → prcl
+treebank	araujo-0002	5	prontype-ausente	kwe DET
+treebank	araujo-0002	6	xpos-ausente	βɨa PART
+treebank	araujo-0003		sem-traducao-por	
+treebank	araujo-0003	1	xpos-variante	pro → pron
+treebank	araujo-0003	1	prontype-ausente	Opa PRON
+treebank	araujo-0003	2	prontype-ausente	ko DET
+treebank	araujo-0003	26	xpos-variante	pos → posp
+treebank	araujo-0004		sem-traducao-por	
+treebank	araujo-0004	7	xpos-ausente	ɨsɨkatãsɨapwana NOUN
+treebank	araujo-0004	7	lema-ausente	ɨsɨkatãsɨapwana
+treebank	araujo-0005		sem-traducao-por	
+treebank	araujo-0006		sem-traducao-por	
+treebank	araujo-0007		sem-traducao-por	
+treebank	araujo-0007		sem-traducao-eng	
+treebank	araujo-0008		sem-traducao-por	
+treebank	araujo-0008	11	xpos-ausente	SantaMaria PROPN
+treebank	araujo-0009		sem-traducao-por	
+treebank	araujo-0010		sem-traducao-por	
+treebank	araujo-0010	2	xpos-variante	pcl → prcl
+treebank	araujo-0011		sem-traducao-por	
+treebank	araujo-0011	1	xpos-variante	pro → pron
+treebank	araujo-0011	1	prontype-ausente	maʔepe PRON
+treebank	araujo-0012		sem-traducao-por	
+treebank	araujo-0013		sem-traducao-por	
+treebank	araujo-0014		sem-traducao-por	
+treebank	araujo-0014	2	xpos-variante	V → v
+treebank	araujo-0015		sem-traducao-por	
+treebank	araujo-0015	3	xpos-variante	pro → pron
+treebank	araujo-0016		sem-traducao-por	
+treebank	araujo-0016	6	xpos-ausente	jepe PRON
+treebank	araujo-0016	6	prontype-ausente	jepe PRON
+treebank	araujo-0016	11	lema-ausente	oreamotareʔɨmara
+treebank	araujo-0016	18	xpos-ausente	EspiritoSanto PROPN
+treebank	araujo-0017		sem-traducao-por	
+treebank	araujo-0017	2	xpos-variante	pro → pron
+treebank	araujo-0018		sem-traducao-por	
+treebank	araujo-0018		fonte-suposta	araujo
+treebank	araujo-0019		sem-traducao-por	
+treebank	araujo-0019	2	xpos-variante	pro → pron
+treebank	araujo-0020		sem-traducao-por	
+treebank	araujo-0021		sem-traducao-por	
+treebank	araujo-0021	2	xpos-variante	pro → pron
+treebank	araujo-0022		sem-traducao-por	
+treebank	araujo-0022	6	xpos-variante	pro → pron
+treebank	araujo-0023		sem-traducao-por	
+treebank	araujo-0023	3	xpos-variante	pro → pron
+treebank	araujo-0024		sem-traducao-por	
+treebank	araujo-0024	6	xpos-ausente	EspiritoSanto PROPN
+treebank	araujo-0024	13	xpos-variante	pcl → prcl
+treebank	araujo-0025		sem-traducao-por	
+treebank	araujo-0025	2	xpos-variante	pro → pron
+treebank	araujo-0026		sem-traducao-por	
+treebank	araujo-0026		fonte-suposta	araujo
+treebank	araujo-0026	3	xpos-ausente	jaβiʔõ DET
+treebank	araujo-0026	3	prontype-ausente	jaβiʔõ DET
+treebank	araujo-0026	7	lema-ausente	omoʔaŋekoaime
+treebank	araujo-0027		sem-traducao-por	
+treebank	araujo-0027		fonte-suposta	araujo
+treebank	araujo-0028		sem-traducao-por	
+treebank	araujo-0029		sem-traducao-por	
+treebank	araujo-0029		fonte-suposta	araujo
+treebank	araujo-0029	2	xpos-variante	pro → pron
+treebank	araujo-0030		sem-traducao-por	
+treebank	araujo-0030		fonte-suposta	araujo
+treebank	araujo-0031		sem-traducao-por	
+treebank	araujo-0032		sem-traducao-por	
+treebank	araujo-0032	2	xpos-variante	pcl → prcl
+treebank	araujo-0033		sem-traducao-por	
+treebank	araujo-0033	2	xpos-variante	pro → pron
+treebank	araujo-0034		sem-traducao-por	
+treebank	araujo-0035		sem-traducao-por	
+treebank	araujo-0035	2	xpos-variante	pro → pron
+treebank	araujo-0036		sem-traducao-por	
+treebank	araujo-0037		sem-traducao-por	
+treebank	araujo-0037	1	lema-ausente	Ojerokɨpe
+treebank	araujo-0037	2	xpos-variante	pro → pron
+treebank	araujo-0038		sem-traducao-por	
+treebank	araujo-0038		fonte-suposta	araujo
+treebank	araujo-0039		sem-traducao-por	
+treebank	araujo-0039	1	xpos-upos-incoerentes	Marã ADV/pron
+treebank	araujo-0039	4	xpos-variante	pcl → prcl
+treebank	araujo-0039	5	xpos-variante	pro → pron
+treebank	araujo-0040		sem-traducao-por	
+treebank	araujo-0040	5	xpos-variante	pcl → prcl
+treebank	araujo-0041		sem-traducao-por	
+treebank	araujo-0042		sem-traducao-por	
+treebank	araujo-0043		sem-traducao-por	
+treebank	araujo-0044		sem-traducao-por	
+treebank	araujo-0044	2	lema-ausente	imojarɨpɨ́ramo
+treebank	araujo-0044	2	acento-na-forma	imojarɨpɨ́ramo
+treebank	araujo-0044	3	xpos-variante	V → v
+treebank	araujo-0045		sem-traducao-por	
+treebank	araujo-0045	2	xpos-variante	pro → pron
+treebank	araujo-0046		sem-traducao-por	
+treebank	araujo-0047		sem-traducao-por	
+treebank	araujo-0047	5	xpos-variante	pro → pron
+treebank	araujo-0048		sem-traducao-por	
+treebank	araujo-0048		nota-do-anotador	(fix sentence 37 based on 38)
+treebank	araujo-0049		sem-traducao-por	
+treebank	araujo-0049		nota-do-anotador	(why marã at the beginning?)
+treebank	araujo-0049	3	xpos-variante	pcl → prcl
+treebank	araujo-0049	5	xpos-variante	cc → cconj
+treebank	araujo-0049	10	xpos-variante	pcl → prcl
+treebank	araujo-0049	11	xpos-variante	pro → pron
+treebank	araujo-0050		sem-traducao-por	
+treebank	araujo-0050	4	xpos-variante	pcl → prcl
+treebank	araujo-0051		sem-traducao-por	
+treebank	araujo-0052		sem-traducao-por	
+treebank	araujo-0053		sem-traducao-por	
+treebank	araujo-0054		sem-traducao-por	
+treebank	araujo-0054		fonte-suposta	araujo
+treebank	araujo-0055		sem-traducao-por	
+treebank	araujo-0055	2	xpos-variante	pcl → prcl
+treebank	araujo-0056		sem-traducao-por	
+treebank	araujo-0056	2	xpos-variante	pcl → prcl
+treebank	araujo-0056	4	xpos-variante	V → v
+treebank	araujo-0057		sem-traducao-por	
+treebank	araujo-0057	4	prontype-ausente	ajpo DET
+treebank	araujo-0058		sem-traducao-por	
+treebank	araujo-0059		sem-traducao-por	
+treebank	araujo-0060		sem-traducao-por	
+treebank	araujo-0061		sem-traducao-por	
+treebank	araujo-0061	2	xpos-variante	pro → pron
+treebank	araujo-0062		sem-traducao-por	
+treebank	araujo-0063		sem-traducao-por	
+treebank	araujo-0063	3	acento-na-forma	apɨ́aβeteramo
+treebank	araujo-0063	5	prontype-ausente	jane PRON
+treebank	araujo-0064		sem-traducao-por	
+treebank	araujo-0064	6	acento-na-forma	memɨ́ramo
+treebank	araujo-0065		sem-traducao-por	
+treebank	araujo-0066		sem-traducao-por	
+treebank	araujo-0066	5	lema-ausente	nijɨpɨj
+treebank	araujo-0067		sem-traducao-por	
+treebank	araujo-0068		sem-traducao-por	
+treebank	araujo-0068		fonte-suposta	araujo
+treebank	araujo-0068	4	xpos-variante	pcl → prcl
+treebank	araujo-0068	6	lema-ausente	iatõjmɨreʔɨma
+treebank	araujo-0069		sem-traducao-eng	
+treebank	araujo-0069	1	xpos-variante	pro → pron
+treebank	araujo-0070	1	xpos-variante	pro → pron
+treebank	araujo-0071		nota-do-anotador	add PronType=Tot
+treebank	araujo-0071	1	prontype-ausente	Ojaβiʔõpe PRON
+treebank	araujo-0071	2	xpos-variante	pro → pron
+treebank	araujo-0072		sem-traducao-por	
+treebank	araujo-0072	1	xpos-variante	pro → pron
+treebank	araujo-0072	3	xpos-variante	PROPN → propn
+treebank	araujo-0072	5	xpos-variante	pro → pron
+treebank	araujo-0073		sem-traducao-por	
+treebank	araujo-0073	1	xpos-variante	pro → pron
+treebank	araujo-0074		sem-traducao-por	
+treebank	araujo-0074	1	xpos-variante	pro → pron
+treebank	araujo-0075		sem-traducao-por	
+treebank	araujo-0075	1	xpos-variante	pro → pron
+treebank	araujo-0075	3	xpos-variante	pro → pron
+treebank	araujo-0076		sem-traducao-por	
+treebank	araujo-0077		sem-traducao-por	
+treebank	araujo-0077	1	xpos-variante	pro → pron
+treebank	araujo-0077	1	prontype-ausente	Marã PRON
+treebank	araujo-0077	3	xpos-variante	pro → pron
+treebank	araujo-0078		sem-traducao-por	
+treebank	araujo-0079		sem-traducao-por	
+treebank	araujo-0079	1	xpos-variante	pro → pron
+treebank	araujo-0079	1	prontype-ausente	Aβaaβape PRON
+treebank	araujo-0079	2	xpos-variante	pro → pron
+treebank	araujo-0079	2	prontype-ausente	ase PRON
+treebank	araujo-0080		sem-traducao-por	
+treebank	araujo-0080	1	xpos-variante	pcl → prcl
+treebank	araujo-0080	1	prontype-ausente	maʔepe PRON
+treebank	araujo-0081		sem-traducao-por	
+treebank	araujo-0081	2	xpos-variante	pn → propn
+treebank	araujo-0082		sem-traducao-por	
+treebank	araujo-0082	5	xpos-variante	pn → propn
+treebank	araujo-0082	6	xpos-variante	N → n
+treebank	araujo-0083		sem-traducao-por	
+treebank	araujo-0083	3	xpos-variante	pcl → prcl
+treebank	araujo-0084		sem-traducao-por	
+treebank	araujo-0084	6	xpos-variante	pro → pron
+treebank	araujo-0085		sem-traducao-por	
+treebank	araujo-0085	2	xpos-variante	pcl → prcl
+treebank	araujo-0086		sem-traducao-por	
+treebank	araujo-0086	1	xpos-variante	pro → pron
+treebank	araujo-0086	1	prontype-ausente	O PRON
+treebank	araujo-0086	3	xpos-variante	pcl → prcl
+treebank	araujo-0087		sem-traducao-por	
+treebank	araujo-0087	4	xpos-variante	pro → pron
+treebank	araujo-0087	4	prontype-ausente	ase PRON
+treebank	araujo-0088		sem-traducao-por	
+treebank	araujo-0088	5	xpos-variante	pcl → prcl
+treebank	araujo-0088	6	xpos-variante	pro → pron
+treebank	araujo-0089		sem-traducao-por	
+treebank	araujo-0090		sem-traducao-por	
+treebank	araujo-0091		sem-traducao-por	
+treebank	araujo-0091	2	xpos-variante	pro → pron
+treebank	araujo-0091	2	prontype-ausente	o PRON
+treebank	araujo-0091	4	xpos-variante	pcl → prcl
+treebank	araujo-0091	5	xpos-variante	pro → pron
+treebank	araujo-0091	5	prontype-ausente	ase PRON
+treebank	araujo-0091	8	xpos-variante	pro → pron
+treebank	araujo-0091	8	prontype-ausente	o PRON
+treebank	araujo-0092		sem-traducao-por	
+treebank	araujo-0092	2	xpos-variante	pcl → prcl
+treebank	araujo-0092	5	lema-ausente	porarasara
+treebank	araujo-0093		sem-traducao-por	
+treebank	araujo-0093		fonte-suposta	araujo
+treebank	araujo-0093	1	xpos-variante	pcl → prcl
+treebank	araujo-0093	4	acento-na-forma	repɨ́ramo
+treebank	araujo-0093	5	lema-ausente	ojmoariβeukar
+treebank	araujo-0093	8	xpos-ausente	ʃemomwerapane NOUN
+treebank	araujo-0093	8	lema-ausente	ʃemomwerapane
+treebank	araujo-0093	9	xpos-variante	pcl → prcl
+treebank	araujo-0093	9	lema-ausente	rea
+treebank	araujo-0094		sem-traducao-por	
+treebank	araujo-0094	3	xpos-variante	pcl → prcl
+treebank	araujo-0094	5	xpos-variante	pcl → prcl
+treebank	araujo-0094	6	xpos-ausente	imoiŋoβo VERB
+treebank	araujo-0095		sem-traducao-por	
+treebank	araujo-0095	6	lema-ausente	ipopwa
+treebank	araujo-0096		sem-traducao-por	
+treebank	araujo-0097		sem-traducao-por	
+treebank	araujo-0097	4	lema-ausente	ojoporuporwaβo
+treebank	araujo-0098		sem-traducao-por	
+treebank	araujo-0098	3	xpos-variante	pcl → prcl
+treebank	araujo-0099		sem-traducao-por	
+treebank	araujo-0100		sem-traducao-por	
+treebank	araujo-0100	5	lema-ausente	sɨrɨki
+treebank	araujo-0101		sem-traducao-por	
+treebank	araujo-0102		sem-traducao-por	
+treebank	araujo-0102	2	xpos-variante	pcl → prcl
+treebank	araujo-0102	4	xpos-variante	N → n
+treebank	araujo-0102	6	xpos-ausente	inupãnupã NOUN
+treebank	araujo-0102	7	xpos-variante	pcl → prcl
+treebank	araujo-0102	7	case-sem-adp	re PART
+treebank	araujo-0103		sem-traducao-por	
+treebank	araujo-0103	2	xpos-variante	pro → pron
+treebank	araujo-0103	7	prontype-ausente	aʔepe DET
+treebank	araujo-0103	9	xpos-variante	V → v
+treebank	araujo-0104		sem-traducao-por	
+treebank	araujo-0105		sem-traducao-por	
+treebank	araujo-0105	3	xpos-variante	pro → pron
+treebank	araujo-0105	4	xpos-ausente	aopiraŋa NOUN
+treebank	araujo-0106		sem-traducao-por	
+treebank	araujo-0106	1	xpos-variante	pro → pron
+treebank	araujo-0106	1	prontype-ausente	maʔepe PRON
+treebank	araujo-0106	2	xpos-variante	VT → vt
+treebank	araujo-0106	3	xpos-variante	N → n
+treebank	araujo-0107		sem-traducao-por	
+treebank	araujo-0107		fonte-suposta	araujo
+treebank	araujo-0107	4	xpos-ausente	iakaŋ NOUN
+treebank	araujo-0107	7	lema-ausente	sasapa
+treebank	araujo-0108		sem-traducao-por	
+treebank	araujo-0108	6	xpos-invalido	iatukupe Rel=NCont
+treebank	araujo-0109		sem-traducao-por	
+treebank	araujo-0110		sem-traducao-por	
+treebank	araujo-0110	1	prontype-ausente	maʔepe PRON
+treebank	araujo-0111		sem-traducao-por	
+treebank	araujo-0111		fonte-suposta	araujo
+treebank	araujo-0111	1	lema-ausente	Takwara
+treebank	araujo-0111	5	lema-ausente	omemwãnamo
+treebank	araujo-0112		sem-traducao-por	
+treebank	araujo-0112	3	prontype-ausente	aʔe DET
+treebank	araujo-0113		sem-traducao-por	
+treebank	araujo-0113	1	lema-ausente	Ojenomũnomũ
+treebank	araujo-0113	9	prontype-ausente	aʔe DET
+treebank	araujo-0114		sem-traducao-por	
+treebank	araujo-0114		fonte-suposta	araujo
+treebank	araujo-0114	4	xpos-ausente	aʔereme ADV
+treebank	araujo-0115		sem-traducao-por	
+treebank	araujo-0115	1	xpos-variante	N → n
+treebank	araujo-0115	8	xpos-variante	pcl → prcl
+treebank	araujo-0116		sem-traducao-por	
+treebank	araujo-0117		sem-traducao-por	
+treebank	araujo-0117	6	lema-ausente	ojoese
+treebank	araujo-0118		sem-traducao-por	
+treebank	araujo-0119		sem-traducao-por	
+treebank	araujo-0119	1	prontype-ausente	iko DET
+treebank	araujo-0119	2	xpos-variante	pro → pron
+treebank	araujo-0119	10	xpos-variante	pro → pron
+treebank	araujo-0119	11	xpos-variante	pro → pron
+treebank	araujo-0119	16	case-sem-adp	janone ADV
+treebank	araujo-0120		sem-traducao-por	
+treebank	araujo-0121		sem-traducao-por	
+treebank	araujo-0121	2	xpos-variante	pcl → prcl
+treebank	araujo-0121	3	xpos-variante	pcl → prcl
+treebank	araujo-0121	12	xpos-variante	pcl → prcl
+treebank	araujo-0121	15	xpos-variante	pro → pron
+treebank	araujo-0122		sem-traducao-por	
+treebank	araujo-0123		sem-traducao-por	
+treebank	araujo-0123	6	xpos-variante	pcl → prcl
+treebank	araujo-0123	9	lema-ausente	ʃeruβisaβa
+treebank	araujo-0124		sem-traducao-por	
+treebank	araujo-0125		sem-traducao-por	
+treebank	araujo-0126		sem-traducao-por	
+treebank	araujo-0126		fonte-suposta	araujo
+treebank	araujo-0127		sem-traducao-por	
+treebank	araujo-0127		fonte-suposta	araujo
+treebank	araujo-0127	1	xpos-variante	N → n
+treebank	araujo-0127	1	lema-ausente	Naʃeremimotara
+treebank	araujo-0127	3	xpos-variante	pcl → prcl
+treebank	araujo-0127	8	xpos-variante	pcl → prcl
+treebank	araujo-0127	10	lema-ausente	ʔarine
+treebank	araujo-0128		sem-traducao-por	
+treebank	araujo-0128		fonte-suposta	araujo
+treebank	araujo-0128	4	prontype-ausente	aʔe DET
+treebank	araujo-0129		sem-traducao-por	
+treebank	araujo-0129	6	xpos-variante	pcl → prcl
+treebank	araujo-0130		sem-traducao-por	
+treebank	araujo-0131		sem-traducao-por	
+treebank	araujo-0132		sem-traducao-por	
+treebank	araujo-0132	2	prontype-ausente	aʔe DET
+treebank	araujo-0133		sem-traducao-por	
+treebank	araujo-0133	3	xpos-upos-incoerentes	nʔeʔiteʔe ADV/v
+treebank	araujo-0134		sem-traducao-por	
+treebank	araujo-0134	3	prontype-ausente	aʔe DET
+treebank	araujo-0135		sem-traducao-por	
+treebank	araujo-0135	3	xpos-upos-incoerentes	Cirineu PRON/propn
+treebank	araujo-0135	3	prontype-ausente	Cirineu PRON
+treebank	araujo-0136		sem-traducao-por	
+treebank	araujo-0137		sem-traducao-por	
+treebank	araujo-0138		sem-traducao-por	
+treebank	araujo-0138	2	xpos-variante	pro → pron
+treebank	araujo-0139		sem-traducao-por	
+treebank	araujo-0139		fonte-suposta	araujo
+treebank	araujo-0140		sem-traducao-por	
+treebank	araujo-0140	1	xpos-variante	pro → pron
+treebank	araujo-0141		sem-traducao-por	
+treebank	araujo-0141	1	xpos-variante	pcl → prcl
+treebank	araujo-0141	5	xpos-variante	pcl → prcl
+treebank	araujo-0142		sem-traducao-por	
+treebank	araujo-0142	3	prontype-ausente	ajpo DET
+treebank	araujo-0143		sem-traducao-por	
+treebank	araujo-0143	3	xpos-variante	pro → pron
+treebank	araujo-0143	10	prontype-ausente	akwe DET
+treebank	araujo-0143	12	xpos-ausente	Jerusalem PROPN
+treebank	araujo-0143	17	xpos-variante	pcl → prcl
+treebank	araujo-0143	18	prontype-ausente	ajpo DET
+treebank	araujo-0144		sem-traducao-por	
+treebank	araujo-0144	2	xpos-variante	pro → pron
+treebank	araujo-0145		sem-traducao-por	
+treebank	araujo-0145	5	prontype-ausente	aʔe DET
+treebank	araujo-0146		sem-traducao-por	
+treebank	araujo-0147		sem-traducao-por	
+treebank	araujo-0147		nota-do-anotador	words to be checked
+treebank	araujo-0147	2	lema-ausente	MonteCalvario
+treebank	araujo-0147	3	xpos-variante	pcl → prcl
+treebank	araujo-0147	3	lema-ausente	jape
+treebank	araujo-0147	5	prontype-ausente	aʔepe DET
+treebank	araujo-0148		sem-traducao-por	
+treebank	araujo-0149		sem-traducao-por	
+treebank	araujo-0150		sem-traducao-por	
+treebank	araujo-0150	4	xpos-ausente	inupãsawera NOUN
+treebank	araujo-0150	4	lema-ausente	inupãsawera
+treebank	araujo-0150	5	xpos-ausente	imoperepereβawera NOUN
+treebank	araujo-0150	5	lema-ausente	imoperepereβawera
+treebank	araujo-0151		sem-traducao-por	
+treebank	araujo-0151	5	xpos-ausente	aʔereme ADV
+treebank	araujo-0151	8	lema-ausente	ipira
+treebank	araujo-0152		sem-traducao-por	
+treebank	araujo-0153		sem-traducao-por	
+treebank	araujo-0153	1	xpos-ausente	ijukasarama NOUN
+treebank	araujo-0153	1	lema-ausente	ijukasarama
+treebank	araujo-0154		sem-traducao-por	
+treebank	araujo-0154	2	xpos-variante	pcl → prcl
+treebank	araujo-0155		sem-traducao-por	
+treebank	araujo-0155	2	xpos-variante	pcl → prcl
+treebank	araujo-0155	5	prontype-ausente	aʔe DET
+treebank	araujo-0155	6	prontype-ausente	ipo DET
+treebank	araujo-0155	7	lema-ausente	opja
+treebank	araujo-0155	8	xpos-variante	N → n
+treebank	araujo-0156		sem-traducao-por	
+treebank	araujo-0156	4	prontype-ausente	aʔe DET
+treebank	araujo-0157		sem-traducao-por	
+treebank	araujo-0157	3	case-sem-adp	ʔarɨβo NOUN
+treebank	araujo-0157	7	prontype-ausente	ipo DET
+treebank	araujo-0158		sem-traducao-por	
+treebank	araujo-0158	2	xpos-variante	pcl → prcl
+treebank	araujo-0159		sem-traducao-por	
+treebank	araujo-0159	2	xpos-variante	pcl → prcl
+treebank	araujo-0160		sem-traducao-por	
+treebank	araujo-0161		sem-traducao-por	
+treebank	araujo-0161	1	xpos-variante	pcl → prcl
+treebank	araujo-0162		sem-traducao-por	
+treebank	araujo-0162		nota-do-anotador	ADD GLOSS -no (moja-no)
+treebank	araujo-0162	1	prontype-ausente	aʔe DET
+treebank	araujo-0163		sem-traducao-por	
+treebank	araujo-0163	1	prontype-ausente	aʔe DET
+treebank	araujo-0164		sem-traducao-por	
+treebank	araujo-0164		nota-do-anotador	ADD -pe (Q)
+treebank	araujo-0164	1	xpos-ausente	Aʔejβepe ADV
+treebank	araujo-0164	2	xpos-variante	pcl → prcl
+treebank	araujo-0165		sem-traducao-por	
+treebank	araujo-0165		fonte-suposta	araujo
+treebank	araujo-0166		sem-traducao-por	
+treebank	araujo-0166	1	prontype-ausente	Aβaaβape PRON
+treebank	araujo-0166	4	xpos-variante	pro → pron
+treebank	araujo-0166	5	xpos-variante	pcl → prcl
+treebank	araujo-0167		sem-traducao-por	
+treebank	araujo-0167		nota-do-anotador	Check dependencies
+treebank	araujo-0167	5	xpos-variante	pro → pron
+treebank	araujo-0167	7	xpos-variante	pcl → prcl
+treebank	araujo-0167	8	xpos-variante	pro → pron
+treebank	araujo-0168		sem-traducao-por	
+treebank	araujo-0168	6	lema-ausente	oguβa
+treebank	araujo-0169		sem-traducao-por	
+treebank	araujo-0169	7	xpos-variante	pcl → prcl
+treebank	araujo-0169	9	lema-ausente	ʃererekow
+treebank	araujo-0170		sem-traducao-por	
+treebank	araujo-0170	1	acento-na-forma	Ojtɨ́kɨpe
+treebank	araujo-0170	2	xpos-variante	pcl → prcl
+treebank	araujo-0171		sem-traducao-por	
+treebank	araujo-0171	3	xpos-invalido	judeuseta Number=Plu
+treebank	araujo-0171	5	xpos-ausente	roβaβo ADP
+treebank	araujo-0171	5	lema-ausente	roβaβo
+treebank	araujo-0172		sem-traducao-por	
+treebank	araujo-0172	1	xpos-variante	pro → pron
+treebank	araujo-0173		sem-traducao-por	
+treebank	araujo-0173	1	prontype-ausente	Ajpo DET
+treebank	araujo-0173	2	acento-na-forma	ipɨ́ri
+treebank	araujo-0174		sem-traducao-por	
+treebank	araujo-0174	2	xpos-variante	pro → pron
+treebank	araujo-0174	5	lema-ausente	ijaʔo
+treebank	araujo-0175		sem-traducao-por	
+treebank	araujo-0176		sem-traducao-por	
+treebank	araujo-0176	1	prontype-ausente	aʔepe DET
+treebank	araujo-0177		sem-traducao-por	
+treebank	araujo-0178		sem-traducao-por	
+treebank	araujo-0178	4	acento-na-forma	ʃepɨ́rine
+treebank	araujo-0179		sem-traducao-por	
+treebank	araujo-0179	1	xpos-variante	pro → pron
+treebank	araujo-0180		sem-traducao-por	
+treebank	araujo-0181		sem-traducao-por	
+treebank	araujo-0182		sem-traducao-por	
+treebank	araujo-0182	1	prontype-ausente	Eβokwe DET
+treebank	araujo-0182	5	xpos-variante	pcl → prcl
+treebank	araujo-0182	10	acento-na-forma	imemɨ́ramo
+treebank	araujo-0183		sem-traducao-por	
+treebank	araujo-0183	1	xpos-variante	pcl → prcl
+treebank	araujo-0183	4	xpos-upos-incoerentes	marã ADV/pron
+treebank	araujo-0184		sem-traducao-por	
+treebank	araujo-0184	5	acento-na-forma	isɨ́ramo
+treebank	araujo-0185		sem-traducao-por	
+treebank	araujo-0186		sem-traducao-por	
+treebank	araujo-0186	4	lema-ausente	osapukaja
+treebank	araujo-0186	8	xpos-variante	pcl → prcl
+treebank	araujo-0186	10	prontype-ausente	jepe PRON
+treebank	araujo-0187		sem-traducao-por	
+treebank	araujo-0187	1	xpos-upos-incoerentes	Marã ADV/pron
+treebank	araujo-0187	3	prontype-ausente	aʔe DET
+treebank	araujo-0188		sem-traducao-por	
+treebank	araujo-0188	7	xpos-variante	pcl → prcl
+treebank	araujo-0189		sem-traducao-por	
+treebank	araujo-0189	2	xpos-variante	pcl → prcl
+treebank	araujo-0190		sem-traducao-por	
+treebank	araujo-0191		sem-traducao-por	
+treebank	araujo-0192		sem-traducao-por	
+treebank	araujo-0192	1	xpos-invalido	maʔepɨʔauwpjara Case=Ref
+treebank	araujo-0193		sem-traducao-por	
+treebank	araujo-0194		sem-traducao-por	
+treebank	araujo-0194	2	xpos-variante	pcl → prcl
+treebank	araujo-0195		sem-traducao-por	
+treebank	araujo-0196		sem-traducao-por	
+treebank	araujo-0197		sem-traducao-por	
+treebank	araujo-0197	3	prontype-ausente	aʔe DET
+treebank	araujo-0198		sem-traducao-por	
+treebank	araujo-0199		sem-traducao-por	
+treebank	araujo-0200		sem-traducao-por	
+treebank	araujo-0201		sem-traducao-por	
+treebank	araujo-0201	3	xpos-variante	pcl → prcl
+treebank	araujo-0201	4	prontype-ausente	iko DET
+treebank	araujo-0201	8	xpos-variante	pro → pron
+treebank	araujo-0201	14	lema-ausente	moasɨ́aβo
+treebank	araujo-0201	14	acento-na-forma	moasɨ́aβo
+treebank	araujo-0202		sem-traducao-por	
+treebank	araujo-0202	3	prontype-ausente	aʔepe DET
+treebank	araujo-0203		sem-traducao-por	
+treebank	araujo-0204		sem-traducao-por	
+treebank	araujo-0204	3	xpos-variante	pro → pron
+treebank	araujo-0204	4	xpos-variante	pro → pron
+treebank	araujo-0204	5	prontype-ausente	aʔepeno DET
+treebank	araujo-0205		sem-traducao-por	
+treebank	araujo-0205	3	xpos-variante	pro → pron
+treebank	araujo-0205	7	prontype-ausente	aʔe DET
+treebank	araujo-0205	11	lema-ausente	mopena
+treebank	araujo-0206		sem-traducao-por	
+treebank	araujo-0206	1	xpos-variante	pcl → prcl
+treebank	araujo-0207		sem-traducao-por	
+treebank	araujo-0208		sem-traducao-por	
+treebank	araujo-0208	1	xpos-variante	pcl → prcl
+treebank	araujo-0208	2	prontype-ausente	aʔe DET
+treebank	araujo-0209		sem-traducao-por	
+treebank	araujo-0209	1	xpos-variante	pro → pron
+treebank	araujo-0209	12	prontype-ausente	aʔepe DET
+treebank	araujo-0210		sem-traducao-por	
+treebank	araujo-0211		sem-traducao-por	
+treebank	araujo-0212		sem-traducao-por	
+treebank	araujo-0213		sem-traducao-por	
+treebank	araujo-0213	7	lema-ausente	tɨmawereʔɨma
+treebank	araujo-0214		sem-traducao-por	
+treebank	araujo-0214	3	xpos-variante	POSP → posp
+treebank	araujo-0214	3	acento-na-forma	ipɨ́ri
+treebank	araujo-0215		sem-traducao-por	
+treebank	araujo-0216		sem-traducao-por	
+treebank	araujo-0216	2	lema-ausente	sekow
+treebank	araujo-0217		sem-traducao-por	
+treebank	araujo-0217	2	prontype-ausente	aʔe DET
+treebank	araujo-0218		sem-traducao-por	
+treebank	araujo-0218		fonte-suposta	araujo
+treebank	araujo-0218	3	xpos-variante	pcl → prcl
+treebank	araujo-0219		sem-traducao-por	
+treebank	araujo-0220	14	lema-ausente	katupaβẽ
+treebank	araujo-0220	15	lema-ausente	nesawsuβa
+treebank	araujo-0221	12	xpos-ausente	nerorɨβamo VERB
+treebank	teatro-0001		sem-traducao-por	
+treebank	teatro-0001	5	prontype-ausente	ajpo DET
+treebank	teatro-0002		sem-traducao-por	
+treebank	teatro-0002	2	xpos-variante	pcl → prcl
+treebank	teatro-0003		sem-traducao-por	
+treebank	teatro-0003	2	xpos-upos-incoerentes	ajõ ADV/posp
+treebank	teatro-0003	3	prontype-ausente	ko DET
+treebank	teatro-0004		sem-traducao-por	
+treebank	teatro-0006	7	xpos-ausente	serɨβaʔe NOUN
+treebank	teatro-0006	10	lema-ausente	imoerapwanɨmɨra
+treebank	teatro-0010		sem-traducao-por	
+treebank	teatro-0010	3	xpos-variante	pro → pron
+treebank	teatro-0011		sem-traducao-por	
+treebank	teatro-0012		sem-traducao-por	
+treebank	teatro-0012	1	prontype-ausente	Ajpo DET
+treebank	teatro-0012	4	prontype-ausente	ajpo DET
+treebank	teatro-0012	6	xpos-ausente	jamomeʔu VERB
+treebank	teatro-0012	7	prontype-ausente	ajpo DET
+treebank	teatro-0013	2	prontype-ausente	ko DET
+treebank	teatro-0013	5	lema-ausente	ikawĩwasuβaʔe
+treebank	teatro-0014		sem-traducao-eng	
+treebank	teatro-0015		sem-traducao-eng	
+treebank	teatro-0015		fonte-suposta	teatro
+treebank	teatro-0016		sem-traducao-eng	
+treebank	teatro-0016	14	xpos-variante	pro → pron
+treebank	teatro-0016	14	prontype-ausente	ʔiaβa DET
+treebank	teatro-0016	18	xpos-upos-incoerentes	Tupã PROPN/pron
+treebank	teatro-0017		sem-traducao-eng	
+treebank	teatro-0017	7	lema-ausente	ʃeirunamo
+treebank	teatro-0018	4	prontype-ausente	iko DET
+treebank	teatro-0019		sem-traducao-eng	
+treebank	teatro-0019	6	xpos-variante	noun → n
+treebank	teatro-0020		sem-traducao-eng	
+treebank	teatro-0021		sem-traducao-eng	
+treebank	teatro-0021	7	lema-ausente	ʃereminuʔune
+treebank	teatro-0022		sem-traducao-eng	
+treebank	teatro-0027	3	xpos-ausente	, PUNCT
+treebank	teatro-0027	9	lema-ausente	oporaseja
+treebank	teatro-0028		sem-traducao-eng	
+treebank	teatro-0029		sem-traducao-eng	
+treebank	teatro-0030		sem-traducao-eng	
+treebank	teatro-0031		sem-traducao-eng	
+treebank	teatro-0031	4	lema-ausente	neratãŋatu
+treebank	teatro-0032		sem-traducao-eng	
+treebank	teatro-0033		sem-traducao-eng	
+treebank	teatro-0034		sem-traducao-eng	
+treebank	teatro-0035		sem-traducao-eng	
+treebank	teatro-0036		sem-traducao-eng	
+treebank	teatro-0036	10	xpos-upos-incoerentes	ike ADV/posp
+treebank	teatro-0038		sem-traducao-eng	
+treebank	teatro-0038	1	lema-ausente	Amoramwe
+treebank	teatro-0038	3	xpos-variante	pro → pron
+treebank	teatro-0038	3	prontype-ausente	opa PRON
+treebank	teatro-0042		sem-traducao-eng	
+treebank	teatro-0042	10	lema-ausente	moʔemoʔebo
+treebank	teatro-0042	15	lema-ausente	ʃejõ
+treebank	teatro-0043		sem-traducao-eng	
+treebank	teatro-0044		sem-traducao-eng	
+treebank	teatro-0044	6	prontype-ausente	jepe PRON
+treebank	teatro-0045		sem-traducao-eng	
+treebank	teatro-0046		sem-traducao-eng	
+treebank	teatro-0046	9	xpos-upos-incoerentes	opakatu PRON/propn
+treebank	teatro-0046	9	prontype-ausente	opakatu PRON
+treebank	teatro-0047		sem-traducao-eng	
+treebank	teatro-0048		sem-traducao-eng	
+treebank	teatro-0048	2	xpos-ausente	Mosupɨroka PROPN
+treebank	teatro-0049		sem-traducao-eng	
+treebank	teatro-0050		sem-traducao-eng	
+treebank	teatro-0050	1	prontype-ausente	Mokojõ PRON
+treebank	teatro-0050	6	prontype-ausente	ko DET
+treebank	teatro-0051		sem-traducao-eng	
+treebank	teatro-0051	1	prontype-ausente	Ko DET
+treebank	teatro-0052		sem-traducao-eng	
+treebank	teatro-0052	10	lema-ausente	tomonarõ
+treebank	teatro-0052	20	prontype-ausente	ko DET
+treebank	teatro-0053		sem-traducao-eng	
+treebank	teatro-0054		sem-traducao-eng	
+treebank	teatro-0054	2	prontype-ausente	ʃeβo PRON
+treebank	teatro-0055		sem-traducao-eng	
+treebank	teatro-0055	2	prontype-ausente	aʔe PRON
+treebank	teatro-0056		sem-traducao-eng	
+treebank	teatro-0056	7	xpos-ausente	ojkoβaʔe NOUN
+treebank	teatro-0056	8	xpos-ausente	. PUNCT
+treebank	teatro-0058	1	prontype-ausente	Ako DET
+treebank	teatro-0060		sem-traducao-eng	
+treebank	teatro-0061		sem-traducao-eng	
+treebank	teatro-0062		sem-traducao-eng	
+treebank	teatro-0063		sem-traducao-eng	
+treebank	teatro-0063	2	xpos-variante	pcl → prcl
+treebank	teatro-0064		sem-traducao-eng	
+treebank	teatro-0064	6	lema-ausente	uʔuβorwera
+treebank	teatro-0065		sem-traducao-eng	
+treebank	teatro-0065	1	prontype-ausente	Ako DET
+treebank	teatro-0066		sem-traducao-eng	
+treebank	teatro-0067		sem-traducao-eng	
+treebank	teatro-0067	5	xpos-upos-incoerentes	Sebastião PROPN/pron
+treebank	teatro-0067	11	xpos-ausente	imonɨja VERB
+treebank	teatro-0068		sem-traducao-por	
+treebank	teatro-0068		sem-traducao-eng	
+treebank	teatro-0069		sem-traducao-por	
+treebank	teatro-0069		sem-traducao-eng	
+treebank	teatro-0069	2	xpos-ausente	ipo PART
+treebank	teatro-0070		sem-traducao-eng	
+treebank	teatro-0070	3	prontype-ausente	ko DET
+treebank	teatro-0070	4	xpos-ausente	Temiminõ PROPN
+treebank	teatro-0070	9	xpos-ausente	nosawsuβi VERB
+treebank	teatro-0070	11	xpos-ausente	nomotɨβi VERB
+treebank	teatro-0071		sem-traducao-eng	
+treebank	teatro-0072		sem-traducao-eng	
+treebank	teatro-0073		sem-traducao-eng	
+treebank	teatro-0073	2	xpos-ausente	saʔaŋa VERB
+treebank	teatro-0073	7	xpos-ausente	tipo X
+treebank	teatro-0074		sem-traducao-eng	
+treebank	teatro-0075		sem-traducao-eng	
+treebank	teatro-0076		sem-traducao-eng	
+treebank	teatro-0076	1	lema-ausente	Ejemorɨrɨj
+treebank	teatro-0077		sem-traducao-eng	
+treebank	teatro-0079		sem-traducao-eng	
+treebank	teatro-0079	3	xpos-ausente	pipo X
+treebank	teatro-0079	6	xpos-ausente	Sarawai PRON
+treebank	teatro-0079	6	prontype-ausente	Sarawai PRON
+treebank	teatro-0080		sem-traducao-eng	
+treebank	teatro-0081		sem-traducao-eng	
+treebank	teatro-0082	1	prontype-ausente	Marã PRON
+treebank	teatro-0082	2	xpos-ausente	pipo X
+treebank	teatro-0083		sem-traducao-eng	
+treebank	teatro-0084		sem-traducao-eng	
+treebank	teatro-0085		sem-traducao-eng	
+treebank	teatro-0085	11	xpos-upos-incoerentes	teko NOUN/dem
+treebank	teatro-0086		sem-traducao-eng	
+treebank	teatro-0087		sem-traducao-eng	
+treebank	teatro-0087	2	prontype-ausente	ko DET
+treebank	teatro-0088		sem-traducao-eng	
+treebank	teatro-0089		sem-traducao-eng	
+treebank	teatro-0091		sem-traducao-eng	
+treebank	teatro-0092		sem-traducao-eng	
+treebank	teatro-0093		sem-traducao-eng	
+treebank	teatro-0094		sem-traducao-eng	
+treebank	teatro-0094	1	xpos-variante	v1 → v
+treebank	teatro-0095		sem-traducao-eng	
+treebank	teatro-0095	2	xpos-ausente	, PUNCT
+treebank	teatro-0096		sem-traducao-eng	
+treebank	teatro-0096	7	xpos-variante	noun → n
+treebank	teatro-0097		sem-traducao-eng	
+treebank	teatro-0098		sem-traducao-por	
+treebank	teatro-0098		sem-traducao-eng	
+treebank	teatro-0099		sem-traducao-eng	
+treebank	teatro-0099	7	prontype-ausente	ko DET
+treebank	teatro-0099	17	lema-ausente	imoreʔɨmara
+treebank	teatro-0100		sem-traducao-eng	
+treebank	teatro-0101		sem-traducao-eng	
+treebank	teatro-0102		sem-traducao-eng	
+treebank	teatro-0103		sem-traducao-eng	
+treebank	teatro-0104		sem-traducao-eng	
+treebank	teatro-0105		sem-traducao-eng	
+treebank	teatro-0106		sem-traducao-eng	
+treebank	teatro-0106	5	prontype-ausente	ko DET
+treebank	teatro-0107		sem-traducao-eng	
+treebank	teatro-0107	1	lema-ausente	ʃerejtɨk
+treebank	teatro-0108		sem-traducao-eng	
+treebank	teatro-0109		sem-traducao-eng	
+treebank	teatro-0110		sem-traducao-eng	
+treebank	teatro-0111		sem-traducao-eng	
+treebank	teatro-0112		sem-traducao-eng	
+treebank	teatro-0112	3	prontype-ausente	jane PRON
+treebank	teatro-0113		sem-traducao-eng	
+treebank	teatro-0113	3	xpos-variante	pro → pron
+treebank	teatro-0113	5	xpos-ausente	iesɨi NOUN
+treebank	teatro-0113	7	lema-ausente	oiemoatãmo
+treebank	teatro-0115		sem-traducao-eng	
+treebank	teatro-0116	1	prontype-ausente	aʔepe PRON
+treebank	teatro-0117		sem-traducao-eng	
+treebank	teatro-0117	12	lema-ausente	tamanwa
+treebank	teatro-0117	13	lema-ausente	atɨraβeβo
+treebank	teatro-0118	3	prontype-ausente	ko DET
+treebank	teatro-0119		sem-traducao-eng	
+treebank	teatro-0120		sem-traducao-eng	
+treebank	teatro-0121	1	lema-ausente	Abatepe
+treebank	teatro-0122		sem-traducao-eng	
+treebank	teatro-0123		sem-traducao-eng	
+treebank	teatro-0124	4	xpos-upos-incoerentes	seko NOUN/dem
+treebank	teatro-0127		sem-traducao-eng	
+treebank	teatro-0127	5	prontype-ausente	aʔe DET
+treebank	teatro-0128		sem-traducao-eng	
+treebank	teatro-0129		sem-traducao-eng	
+treebank	teatro-0130		sem-traducao-eng	
+treebank	teatro-0130	2	prontype-ausente	ako DET
+treebank	teatro-0131		sem-traducao-eng	
+treebank	teatro-0132		sem-traducao-eng	
+treebank	teatro-0132	1	lema-ausente	Ajẽ
+treebank	teatro-0133		sem-traducao-eng	
+treebank	teatro-0133	7	lema-ausente	ojemoŋetaŋetaβo
+treebank	teatro-0133	10	lema-ausente	momurukatuaβo
+treebank	teatro-0134		sem-traducao-eng	
+treebank	teatro-0134	2	xpos-upos-incoerentes	ruãpe PART/dem
+treebank	teatro-0134	3	prontype-ausente	iko DET
+treebank	teatro-0134	4	xpos-variante	cc → cconj
+treebank	teatro-0135		sem-traducao-eng	
+treebank	teatro-0135	1	xpos-upos-incoerentes	Pɨsare ADV/propn
+treebank	teatro-0135	8	lema-ausente	monɨaβo
+treebank	teatro-0136		sem-traducao-eng	
+treebank	teatro-0136	3	xpos-variante	pcl → prcl
+treebank	teatro-0137		sem-traducao-eng	
+treebank	teatro-0138		sem-traducao-eng	
+treebank	teatro-0138	3	prontype-ausente	jepe PRON
+treebank	teatro-0139		sem-traducao-eng	
+treebank	teatro-0139	2	prontype-ausente	jepe PRON
+treebank	teatro-0140		sem-traducao-eng	
+treebank	teatro-0140	9	xpos-variante	pcl → prcl
+treebank	teatro-0141		sem-traducao-eng	
+treebank	teatro-0141	9	xpos-variante	pcl → prcl
+treebank	teatro-0142		sem-traducao-eng	
+treebank	teatro-0143		sem-traducao-eng	
+treebank	teatro-0143	6	xpos-upos-incoerentes	ke ADV/n
+treebank	teatro-0143	8	xpos-upos-incoerentes	raa PART/v
+treebank	teatro-0144		sem-traducao-eng	
+treebank	teatro-0145		sem-traducao-eng	
+treebank	teatro-0145	2	prontype-ausente	ko DET
+treebank	teatro-0146		sem-traducao-eng	
+treebank	teatro-0146	1	prontype-ausente	Ajpo DET
+treebank	teatro-0147		sem-traducao-eng	
+treebank	teatro-0148		sem-traducao-eng	
+treebank	teatro-0148	8	prontype-ausente	ko DET
+treebank	teatro-0149		sem-traducao-eng	
+treebank	teatro-0149	4	xpos-upos-incoerentes	esapɨʔa ADV/n
+treebank	teatro-0149	6	xpos-upos-incoerentes	ʃemoaje NOUN/prcl
+treebank	teatro-0149	7	prontype-ausente	ko DET
+treebank	teatro-0151		sem-traducao-eng	
+treebank	teatro-0152		sem-traducao-eng	
+treebank	teatro-0152	4	prontype-ausente	jepe PRON
+treebank	teatro-0153		sem-traducao-eng	
+treebank	teatro-0154		sem-traducao-eng	
+treebank	teatro-0154	1	xpos-upos-incoerentes	Tɨnɨse VERB/adv
+treebank	teatro-0154	2	xpos-ausente	memẽ ADV
+treebank	teatro-0155		sem-traducao-eng	
+treebank	teatro-0156		sem-traducao-eng	
+treebank	teatro-0156	5	prontype-ausente	Aʔete PRON
+treebank	teatro-0156	11	xpos-invalido	Moruβisamosakara Case=Ref
+treebank	teatro-0156	12	xpos-upos-incoerentes	teʔi INTJ/adv
+treebank	teatro-0157		sem-traducao-eng	
+treebank	teatro-0157	12	prontype-ausente	aʔepe DET
+treebank	teatro-0157	17	lema-ausente	ipotasape
+treebank	teatro-0158		sem-traducao-eng	
+treebank	teatro-0159		sem-traducao-eng	
+treebank	teatro-0159	5	xpos-upos-incoerentes	marã NOUN/adv
+treebank	teatro-0160		sem-traducao-eng	
+treebank	teatro-0160	7	xpos-variante	pcl → prcl
+treebank	teatro-0161		sem-traducao-eng	
+treebank	teatro-0161	7	xpos-upos-incoerentes	ae PART/pron
+treebank	teatro-0161	8	xpos-upos-incoerentes	aporomoiŋo VERB/dem
+treebank	teatro-0162		sem-traducao-eng	
+treebank	teatro-0163		sem-traducao-eng	
+treebank	teatro-0163	6	xpos-upos-incoerentes	marã NOUN/adv
+treebank	teatro-0164		sem-traducao-eng	
+treebank	teatro-0164	2	prontype-ausente	ko DET
+treebank	teatro-0164	5	xpos-upos-incoerentes	eʔi VERB/propn
+treebank	teatro-0164	13	xpos-variante	N → n
+treebank	teatro-0165		sem-traducao-eng	
+treebank	teatro-0165	1	xpos-variante	pcl → prcl
+treebank	teatro-0166		sem-traducao-eng	
+treebank	teatro-0166	3	prontype-ausente	Ajpo DET
+treebank	teatro-0166	8	xpos-upos-incoerentes	jepemo SCONJ/prcl
+treebank	teatro-0167		sem-traducao-eng	
+treebank	teatro-0168		sem-traducao-eng	
+treebank	teatro-0169		sem-traducao-eng	
+treebank	teatro-0170		sem-traducao-eng	
+treebank	teatro-0171		sem-traducao-eng	
+treebank	teatro-0172		sem-traducao-eng	
+treebank	teatro-0172	5	lema-ausente	mojɨrõŋatuaβo
+treebank	teatro-0173		sem-traducao-eng	
+treebank	teatro-0174		sem-traducao-eng	
+treebank	teatro-0175		sem-traducao-eng	
+treebank	teatro-0175	2	xpos-upos-incoerentes	jepe SCONJ/pron
+treebank	teatro-0175	4	xpos-upos-incoerentes	teʔõ NOUN/adv
+treebank	teatro-0175	11	xpos-upos-incoerentes	eʔi VERB/propn
+treebank	teatro-0176		sem-traducao-eng	
+treebank	teatro-0176	4	xpos-variante	pcl → prcl
+treebank	teatro-0176	6	lema-ausente	asekɨj
+treebank	teatro-0176	7	xpos-ausente	ipoʃɨpwera NOUN
+treebank	teatro-0176	7	lema-ausente	ipoʃɨpwera
+treebank	teatro-0177		sem-traducao-eng	
+treebank	teatro-0177	3	xpos-upos-incoerentes	pereko NOUN/propn
+treebank	teatro-0177	4	xpos-upos-incoerentes	aiai NOUN/propn
+treebank	teatro-0178		sem-traducao-eng	
+treebank	teatro-0178	2	lema-ausente	najejɨj
+treebank	teatro-0179		sem-traducao-eng	
+treebank	teatro-0179	5	prontype-ausente	ko DET
+treebank	teatro-0179	6	xpos-upos-incoerentes	tupãoka NOUN/propn
+treebank	teatro-0179	10	xpos-upos-incoerentes	oarõanamo NOUN/posp
+treebank	teatro-0179	10	lema-ausente	oarõanamo
+treebank	teatro-0180		sem-traducao-eng	
+treebank	teatro-0180	1	xpos-upos-incoerentes	eʔi VERB/propn
+treebank	teatro-0180	3	xpos-variante	pcl → prcl
+treebank	teatro-0180	8	xpos-upos-incoerentes	nepo NOUN/adv
+treebank	teatro-0181		sem-traducao-eng	
+treebank	teatro-0181	2	prontype-ausente	ko DET
+treebank	teatro-0181	3	lema-ausente	ɨβɨtu
+treebank	teatro-0182		sem-traducao-eng	
+treebank	teatro-0183		sem-traducao-eng	
+treebank	teatro-0184		sem-traducao-eng	
+treebank	teatro-0185		sem-traducao-eng	
+treebank	teatro-0185	5	prontype-ausente	iko DET
+treebank	teatro-0186		sem-traducao-eng	
+treebank	teatro-0186	8	prontype-ausente	ko DET
+treebank	teatro-0187		sem-traducao-eng	
+treebank	teatro-0188		sem-traducao-eng	
+treebank	teatro-0189		sem-traducao-eng	
+treebank	teatro-0190		sem-traducao-eng	
+treebank	teatro-0191		sem-traducao-eng	
+treebank	teatro-0191	1	xpos-upos-incoerentes	nerase NOUN/prcl
+treebank	teatro-0193		sem-traducao-eng	
+treebank	teatro-0193	1	xpos-variante	pcl → prcl
+treebank	teatro-0193	1	prontype-ausente	Maʔepe PRON
+treebank	teatro-0193	2	xpos-upos-incoerentes	ke ADV/n
+treebank	teatro-0193	3	xpos-upos-incoerentes	tuj NOUN/adv
+treebank	teatro-0194		sem-traducao-eng	
+treebank	teatro-0194	2	xpos-upos-incoerentes	rwãpe PART/dem
+treebank	teatro-0194	3	prontype-ausente	e PRON
+treebank	teatro-0194	6	xpos-variante	cc → cconj
+treebank	teatro-0195		sem-traducao-eng	
+treebank	teatro-0195	8	xpos-upos-incoerentes	Erĩ INTJ/punct
+treebank	teatro-0196		sem-traducao-eng	
+treebank	teatro-0196	3	xpos-ausente	maʔe PROPN
+treebank	teatro-0196	4	xpos-ausente	nem PROPN
+treebank	teatro-0197		sem-traducao-eng	
+treebank	teatro-0199	5	lema-ausente	upiarwera
+treebank	teatro-0200	1	prontype-ausente	Ajpo DET
+treebank	teatro-0201	7	lema-ausente	manemwera
+treebank	teatro-0202		sem-traducao-eng	
+treebank	teatro-0202	3	xpos-upos-incoerentes	neruʔumusu NOUN/propn
+treebank	teatro-0202	16	xpos-upos-incoerentes	ianu ADV/n
+treebank	teatro-0203		sem-traducao-eng	
+treebank	teatro-0204		sem-traducao-eng	
+treebank	teatro-0206		sem-traducao-eng	
+treebank	teatro-0208		sem-traducao-eng	
+treebank	teatro-0208	2	xpos-upos-incoerentes	rokɨpe NOUN/posp
+treebank	teatro-0209		sem-traducao-eng	
+treebank	teatro-0210		sem-traducao-eng	
+treebank	teatro-0211		sem-traducao-eng	
+treebank	teatro-0212		sem-traducao-eng	
+treebank	teatro-0212	5	xpos-upos-incoerentes	βeʔĩ ADV/prcl
+treebank	teatro-0213		sem-traducao-eng	
+treebank	teatro-0213	1	xpos-ausente	Irumwera NOUN
+treebank	teatro-0213	6	xpos-upos-incoerentes	kawĩ NOUN/adv
+treebank	teatro-0213	8	case-sem-adp	ri PART
+treebank	teatro-0214	3	xpos-variante	pcl → prcl
+treebank	teatro-0214	5	xpos-upos-incoerentes	opakatu PRON/propn
+treebank	teatro-0215		sem-traducao-eng	
+treebank	teatro-0216		sem-traducao-eng	
+treebank	teatro-0217		sem-traducao-eng	
+treebank	teatro-0219		sem-traducao-eng	
+treebank	teatro-0220		sem-traducao-eng	
+treebank	teatro-0220	1	prontype-ausente	Ko DET
+treebank	teatro-0220	5	xpos-variante	pro → pron
+treebank	teatro-0221		sem-traducao-eng	
+treebank	teatro-0222		sem-traducao-eng	
+treebank	teatro-0222	2	xpos-upos-incoerentes	ereβase VERB/adv
+treebank	teatro-0223		sem-traducao-eng	
+treebank	teatro-0223	1	xpos-variante	pcl → prcl
+treebank	teatro-0224		sem-traducao-eng	
+treebank	teatro-0224	1	prontype-ausente	Aβa PRON
+treebank	teatro-0225		sem-traducao-eng	
+treebank	teatro-0225	10	xpos-variante	pro → pron
+treebank	teatro-0226		sem-traducao-eng	
+treebank	teatro-0227		sem-traducao-eng	
+treebank	teatro-0228		sem-traducao-eng	
+treebank	teatro-0231		sem-traducao-por	
+treebank	teatro-0231		sem-traducao-eng	
+treebank	teatro-0231	2	prontype-ausente	jepe PRON
+treebank	teatro-0231	5	prontype-ausente	ko DET
+treebank	teatro-0232		sem-traducao-eng	
+treebank	teatro-0234		sem-traducao-eng	
+treebank	teatro-0235		sem-traducao-eng	
+treebank	teatro-0236		sem-traducao-eng	
+treebank	teatro-0236	2	xpos-upos-incoerentes	mosapɨrɨ NUM/n
+treebank	teatro-0237		sem-traducao-eng	
+treebank	teatro-0238		sem-traducao-eng	
+treebank	teatro-0239		sem-traducao-eng	
+treebank	teatro-0240		sem-traducao-eng	
+treebank	teatro-0240	1	prontype-ausente	Ko DET
+treebank	teatro-0240	3	case-sem-adp	renɨreme NOUN
+treebank	teatro-0240	9	xpos-upos-incoerentes	narojaj CCONJ/n
+treebank	teatro-0241		sem-traducao-eng	
+treebank	teatro-0241	1	xpos-variante	NOUN → n
+treebank	teatro-0242		sem-traducao-eng	
+treebank	teatro-0242	1	prontype-ausente	aʔe DET
+treebank	teatro-0242	4	prontype-ausente	aʔe DET
+treebank	teatro-0242	5	prontype-ausente	ko DET
+treebank	teatro-0243		sem-traducao-eng	
+treebank	teatro-0243	3	prontype-ausente	ko DET
+treebank	teatro-0243	5	xpos-upos-incoerentes	βoja NOUN/prcl
+treebank	teatro-0243	12	xpos-upos-incoerentes	jẽ PART/n
+treebank	teatro-0244		sem-traducao-eng	
+treebank	teatro-0244	1	xpos-upos-incoerentes	São NOUN/propn
+treebank	teatro-0244	10	lema-ausente	kɨreʔɨmβawera
+treebank	teatro-0244	11	xpos-variante	punc_t → punct
+treebank	teatro-0244	13	xpos-upos-incoerentes	erimaʔe ADV/n
+treebank	teatro-0245		sem-traducao-eng	
+treebank	teatro-0245	5	xpos-upos-incoerentes	Jakutiŋa PROPN/n
+treebank	teatro-0245	7	xpos-upos-incoerentes	Moroʔɨ PROPN/n
+treebank	teatro-0245	9	xpos-upos-incoerentes	Sariweia PROPN/n
+treebank	teatro-0245	11	xpos-upos-incoerentes	wirɨrɨ PROPN/n
+treebank	teatro-0245	13	xpos-upos-incoerentes	Pinoβa PROPN/n
+treebank	teatro-0245	15	xpos-upos-incoerentes	Parigtiasu PROPN/n
+treebank	teatro-0245	19	xpos-upos-incoerentes	Miapeʔɨ PROPN/n
+treebank	teatro-0245	21	xpos-ausente	Jaβeβirasɨka PROPN
+treebank	teatro-0245	21	lema-ausente	Jaβeβirasɨka
+treebank	teatro-0246		sem-traducao-eng	
+treebank	teatro-0247		sem-traducao-eng	
+treebank	teatro-0248		sem-traducao-eng	
+treebank	teatro-0248	4	xpos-upos-incoerentes	São NOUN/propn
+treebank	teatro-0248	8	xpos-upos-incoerentes	São NOUN/punct
+treebank	teatro-0249		sem-traducao-eng	
+treebank	teatro-0249	1	xpos-upos-incoerentes	Memẽte ADV/vt
+treebank	teatro-0250		sem-traducao-eng	
+treebank	teatro-0251		sem-traducao-eng	
+treebank	teatro-0252		sem-traducao-eng	
+treebank	teatro-0252	6	xpos-upos-incoerentes	Jesu PROPN/n
+treebank	teatro-0253		sem-traducao-eng	
+treebank	teatro-0253	6	xpos-upos-incoerentes	São NOUN/propn
+treebank	teatro-0254		sem-traducao-eng	
+treebank	teatro-0255		sem-traducao-eng	
+treebank	poemas-0001		sem-traducao-eng	
+treebank	poemas-0001	6	xpos-variante	V → v
+treebank	poemas-0002		sem-traducao-eng	
+treebank	poemas-0002	2	prontype-ausente	iepe PRON
+treebank	poemas-0002	9	xpos-variante	V → v
+treebank	poemas-0003		sem-traducao-eng	
+treebank	poemas-0003	6	lema-ausente	toroʔekatu
+treebank	poemas-0004		sem-traducao-eng	
+treebank	poemas-0004	8	xpos-ausente	nerese ADP
+treebank	poemas-0004	17	lema-ausente	nesunesupa
+treebank	poemas-0004	19	lema-ausente	oreɨβɨjme
+treebank	poemas-0004	20	lema-ausente	nererupa
+treebank	poemas-0005		sem-traducao-eng	
+treebank	poemas-0005	4	xpos-variante	pcl → prcl
+treebank	poemas-0006		sem-traducao-eng	
+treebank	poemas-0006	8	xpos-ausente	nerese ADP
+treebank	poemas-0006	20	lema-ausente	nererupa
+treebank	poemas-0007		sem-traducao-eng	
+treebank	poemas-0007	4	xpos-variante	pcl → prcl
+treebank	poemas-0008		sem-traducao-eng	
+treebank	poemas-0008	5	prontype-ausente	oreβo PRON
+treebank	poemas-0009		sem-traducao-eng	
+treebank	poemas-0009	2	prontype-ausente	oreβo PRON
+treebank	poemas-0010		sem-traducao-eng	
+treebank	poemas-0010	2	xpos-upos-incoerentes	ire ADP/propn
+treebank	poemas-0010	7	xpos-variante	pro → pron
+treebank	poemas-0011		sem-traducao-eng	
+treebank	poemas-0012		sem-traducao-eng	
+treebank	poemas-0013		sem-traducao-eng	
+treebank	poemas-0014		sem-traducao-eng	
+treebank	camaroes-0001		sem-traducao-eng	
+treebank	camaroes-0001	2	xpos-variante	ADV → adv
+treebank	camaroes-0003		sem-traducao-eng	
+treebank	camaroes-0003	1	prontype-ausente	Opaβejẽ PRON
+treebank	camaroes-0004		sem-traducao-eng	
+treebank	camaroes-0004	3	prontype-ausente	ko DET
+treebank	camaroes-0004	11	xpos-upos-incoerentes	etekatwaβo ADV/v
+treebank	camaroes-0005		sem-traducao-eng	
+treebank	camaroes-0005	1	xpos-ausente	Ko DET
+treebank	camaroes-0005	1	lema-ausente	Ko
+treebank	camaroes-0005	1	prontype-ausente	Ko DET
+treebank	camaroes-0005	2	lema-ausente	ʃejeʔeŋa
+treebank	camaroes-0006		sem-traducao-eng	
+treebank	camaroes-0006	3	lema-ausente	tapeikuwa
+treebank	camaroes-0006	6	prontype-ausente	peẽβe PRON
+treebank	camaroes-0007		sem-traducao-eng	
+treebank	camaroes-0007	5	prontype-ausente	opaβejẽ PRON
+treebank	camaroes-0008		sem-traducao-eng	
+treebank	camaroes-0008	3	prontype-ausente	iseβe PRON
+treebank	camaroes-0008	8	prontype-ausente	ko DET
+treebank	camaroes-0009		sem-traducao-eng	
+treebank	camaroes-0009	3	prontype-ausente	ko DET
+treebank	camaroes-0010		sem-traducao-eng	
+treebank	camaroes-0010	1	lema-ausente	Nasawsuβarɨpɨramo
+treebank	camaroes-0011		sem-traducao-eng	
+treebank	camaroes-0011	1	xpos-variante	ADV → adv
+treebank	camaroes-0012		sem-traducao-eng	
+treebank	camaroes-0012	2	lema-ausente	omara
+treebank	camaroes-0012	10	xpos-variante	PRON → pron
+treebank	camaroes-0013		sem-traducao-eng	
+treebank	camaroes-0013	1	lema-ausente	Apɨaβaíβa
+treebank	camaroes-0013	2	lema-ausente	pɨtɨβõsara
+treebank	camaroes-0013	3	lema-ausente	opakatu
+treebank	camaroes-0013	3	prontype-ausente	opakatu PRON
+treebank	camaroes-0013	6	xpos-ausente	akɨ̃ INTJ
+treebank	camaroes-0013	7	lema-ausente	maramojaŋape
+treebank	camaroes-0013	8	xpos-ausente	. PUNCT
+treebank	camaroes-0014		sem-traducao-eng	
+treebank	camaroes-0014	1	lema-ausente	Apɨaβaíβa
+treebank	camaroes-0014	2	lema-ausente	irũramo
+treebank	camaroes-0014	3	lema-ausente	oaʔo
+treebank	camaroes-0014	5	lema-ausente	omaramojãβaʔepwera
+treebank	camaroes-0014	6	xpos-ausente	, PUNCT
+treebank	camaroes-0014	6	lema-ausente	,
+treebank	camaroes-0014	7	lema-ausente	opakatu
+treebank	camaroes-0014	7	prontype-ausente	opakatu PRON
+treebank	camaroes-0014	8	lema-ausente	ikajemi
+treebank	camaroes-0014	10	xpos-ausente	. PUNCT
+treebank	camaroes-0014	10	lema-ausente	.
+treebank	camaroes-0015		sem-traducao-eng	
+treebank	camaroes-0015	3	prontype-ausente	ãwa PRON
+treebank	camaroes-0015	4	xpos-ausente	supe ADP
+treebank	camaroes-0015	6	xpos-ausente	. PUNCT
+treebank	camaroes-0016		sem-traducao-eng	
+treebank	camaroes-0016	1	lema-ausente	Marãnamo
+treebank	camaroes-0016	2	xpos-ausente	, PUNCT
+treebank	camaroes-0016	3	xpos-ausente	ko DET
+treebank	camaroes-0016	3	prontype-ausente	ko DET
+treebank	camaroes-0016	5	lema-ausente	poreteramo
+treebank	camaroes-0016	6	xpos-ausente	ãwa DET
+treebank	camaroes-0016	6	prontype-ausente	ãwa DET
+treebank	camaroes-0016	7	lema-ausente	rekoreme
+treebank	camaroes-0016	8	xpos-ausente	? PUNCT
+treebank	camaroes-0017		sem-traducao-eng	
+treebank	camaroes-0017	4	lema-ausente	maʔeaiβa
+treebank	camaroes-0017	5	lema-ausente	peremimojaŋa
+treebank	camaroes-0017	7	xpos-ausente	, PUNCT
+treebank	camaroes-0017	7	lema-ausente	,
+treebank	camaroes-0017	8	lema-ausente	opaβẽ
+treebank	camaroes-0017	8	prontype-ausente	opaβẽ PRON
+treebank	camaroes-0017	9	lema-ausente	culpa
+treebank	camaroes-0017	10	lema-ausente	sejtɨkite
+treebank	camaroes-0017	11	lema-ausente	aʔereme
+treebank	camaroes-0017	12	xpos-ausente	, PUNCT
+treebank	camaroes-0017	12	lema-ausente	,
+treebank	camaroes-0017	13	lema-ausente	koβaʔe
+treebank	camaroes-0017	13	prontype-ausente	koβaʔe PRON
+treebank	camaroes-0017	14	lema-ausente	swi
+treebank	camaroes-0017	15	lema-ausente	pepɨsɨrõawama
+treebank	camaroes-0018		sem-traducao-eng	
+treebank	camaroes-0018	2	lema-ausente	ise
+treebank	camaroes-0018	2	prontype-ausente	ise PRON
+treebank	camaroes-0018	3	lema-ausente	perekorama
+treebank	camaroes-0018	4	xpos-ausente	, PUNCT
+treebank	camaroes-0018	4	lema-ausente	,
+treebank	camaroes-0018	5	lema-ausente	peremimojaŋwama
+treebank	camaroes-0018	6	xpos-ausente	, PUNCT
+treebank	camaroes-0018	6	lema-ausente	,
+treebank	camaroes-0018	7	lema-ausente	perekomojaŋaβa
+treebank	camaroes-0018	8	lema-ausente	aimono
+treebank	camaroes-0018	10	lema-ausente	peẽβe
+treebank	camaroes-0018	10	prontype-ausente	peẽβe PRON
+treebank	camaroes-0018	11	lema-ausente	tapeimoaβaíβ
+treebank	camaroes-0018	12	lema-ausente	ɨmẽ
+treebank	camaroes-0018	13	lema-ausente	apɨaβaíβa
+treebank	camaroes-0018	14	lema-ausente	ojopaʔũme
+treebank	camaroes-0018	14	prontype-ausente	ojopaʔũme PRON
+treebank	camaroes-0018	15	xpos-ausente	, PUNCT
+treebank	camaroes-0018	15	lema-ausente	,
+treebank	camaroes-0018	16	lema-ausente	ojoirũramo
+treebank	camaroes-0018	16	prontype-ausente	ojoirũramo PRON
+treebank	camaroes-0018	17	lema-ausente	pererekoaíme
+treebank	camaroes-0018	18	xpos-ausente	. PUNCT
+treebank	camaroes-0018	18	lema-ausente	.
+treebank	camaroes-0019		sem-traducao-eng	
+treebank	camaroes-0019	1	lema-ausente	Iswi
+treebank	camaroes-0019	2	lema-ausente	pesemawama
+treebank	camaroes-0019	3	lema-ausente	maʔe
+treebank	camaroes-0019	4	lema-ausente	apɨaβaíβa
+treebank	camaroes-0019	5	lema-ausente	rɨrɨja
+treebank	camaroes-0019	7	xpos-ausente	pejeaŋune VERB
+treebank	camaroes-0019	7	lema-ausente	pejeaŋune
+treebank	camaroes-0020		sem-traducao-eng	
+treebank	camaroes-0020	1	xpos-ausente	Okajemeta VERB
+treebank	camaroes-0020	4	lema-ausente	apɨaβaiβa
+treebank	camaroes-0021		sem-traducao-eng	
+treebank	camaroes-0022		sem-traducao-eng	
+treebank	camaroes-0022	1	xpos-ausente	Quatro NUM
+treebank	camaroes-0022	1	lema-ausente	Quatro
+treebank	camaroes-0022	2	xpos-ausente	cento NUM
+treebank	camaroes-0022	2	lema-ausente	cento
+treebank	camaroes-0022	3	xpos-ausente	iβoja NOUN
+treebank	camaroes-0022	4	xpos-ausente	ojopɨtera NOUN
+treebank	camaroes-0022	5	xpos-ausente	rupi ADP
+treebank	camaroes-0022	7	xpos-ausente	. PUNCT
+treebank	camaroes-0023		sem-traducao-eng	
+treebank	camaroes-0023	2	xpos-ausente	okajem VERB
+treebank	camaroes-0023	3	xpos-ausente	oreswi ADP
+treebank	camaroes-0023	4	xpos-ausente	irũramo ADP
+treebank	camaroes-0023	5	xpos-ausente	. PUNCT
+treebank	camaroes-0024		sem-traducao-eng	
+treebank	camaroes-0024	1	xpos-ausente	Okajẽ VERB
+treebank	camaroes-0024	2	xpos-ausente	capitão NOUN
+treebank	camaroes-0024	3	xpos-ausente	Andre PROPN
+treebank	camaroes-0024	3	lema-ausente	Andre
+treebank	camaroes-0024	4	xpos-ausente	de X
+treebank	camaroes-0024	4	lema-ausente	de
+treebank	camaroes-0024	5	xpos-ausente	Souza PROPN
+treebank	camaroes-0024	5	lema-ausente	Souza
+treebank	camaroes-0024	6	xpos-ausente	βioβɨ PROPN
+treebank	camaroes-0024	6	lema-ausente	βioβɨ
+treebank	camaroes-0024	7	xpos-ausente	, PUNCT
+treebank	camaroes-0024	8	xpos-ausente	capitão NOUN
+treebank	camaroes-0024	9	xpos-ausente	Matheus PROPN
+treebank	camaroes-0024	9	lema-ausente	Matheus
+treebank	camaroes-0024	10	xpos-ausente	Monteiro PROPN
+treebank	camaroes-0024	10	lema-ausente	Monteiro
+treebank	camaroes-0024	11	xpos-ausente	, PUNCT
+treebank	camaroes-0024	12	xpos-ausente	capitão NOUN
+treebank	camaroes-0024	13	xpos-ausente	Gaspar PROPN
+treebank	camaroes-0024	13	lema-ausente	Gaspar
+treebank	camaroes-0024	14	xpos-ausente	Ijiβakwagiriβa PROPN
+treebank	camaroes-0024	14	lema-ausente	Ijiβakwagiriβa
+treebank	camaroes-0024	16	xpos-ausente	iβojaete NOUN
+treebank	camaroes-0024	18	xpos-ausente	. PUNCT
+treebank	camaroes-0025		sem-traducao-eng	
+treebank	camaroes-0025	1	xpos-ausente	Peimoʔaŋ VERB
+treebank	camaroes-0025	2	xpos-ausente	ɨmẽ PART
+treebank	camaroes-0025	3	xpos-ausente	, PUNCT
+treebank	camaroes-0025	4	xpos-ausente	tuisamojaŋape NOUN
+treebank	camaroes-0025	4	lema-ausente	tuisamojaŋape
+treebank	camaroes-0025	5	xpos-ausente	orewasemaβa NOUN
+treebank	camaroes-0025	5	lema-ausente	orewasemaβa
+treebank	camaroes-0025	6	xpos-ausente	supe ADP
+treebank	camaroes-0025	7	xpos-ausente	, PUNCT
+treebank	camaroes-0025	8	xpos-ausente	quartel NOUN
+treebank	camaroes-0025	9	xpos-ausente	jemeʔeŋa NOUN
+treebank	camaroes-0025	9	lema-ausente	jemeʔeŋa
+treebank	camaroes-0025	10	xpos-ausente	. PUNCT
+treebank	camaroes-0026		sem-traducao-eng	
+treebank	camaroes-0026	1	xpos-ausente	Pejmoʔaŋ VERB
+treebank	camaroes-0026	2	xpos-ausente	ɨmẽ PART
+treebank	camaroes-0026	2	lema-ausente	ɨmẽ
+treebank	camaroes-0026	3	xpos-ausente	apɨaβ NOUN
+treebank	camaroes-0026	3	lema-ausente	apɨaβ
+treebank	camaroes-0026	4	xpos-ausente	aíβa NOUN
+treebank	camaroes-0026	4	lema-ausente	aíβa
+treebank	camaroes-0026	5	xpos-ausente	oreswi ADP
+treebank	camaroes-0026	5	lema-ausente	oreswi
+treebank	camaroes-0026	6	xpos-ausente	pepɨsɨrõ NOUN
+treebank	camaroes-0026	6	lema-ausente	pepɨsɨrõ
+treebank	camaroes-0026	7	xpos-ausente	. PUNCT
+treebank	camaroes-0026	7	lema-ausente	.
+treebank	camaroes-0027		sem-traducao-eng	
+treebank	camaroes-0027	1	xpos-ausente	Isupe ADP
+treebank	camaroes-0027	2	xpos-ausente	jõ ADV
+treebank	camaroes-0027	3	xpos-ausente	ã PART
+treebank	camaroes-0027	4	xpos-ausente	quartel NOUN
+treebank	camaroes-0027	5	xpos-ausente	jemeʔeŋi NOUN
+treebank	camaroes-0027	6	xpos-ausente	. PUNCT
+treebank	camaroes-0028		sem-traducao-eng	
+treebank	camaroes-0028	1	xpos-ausente	Marãnamo ADV
+treebank	camaroes-0028	1	lema-ausente	Marãnamo
+treebank	camaroes-0028	2	xpos-ausente	, PUNCT
+treebank	camaroes-0028	3	xpos-ausente	soβajɨwaramo NOUN
+treebank	camaroes-0028	3	lema-ausente	soβajɨwaramo
+treebank	camaroes-0028	5	xpos-ausente	? PUNCT
+treebank	camaroes-0029		sem-traducao-eng	
+treebank	camaroes-0029	1	xpos-ausente	Emonãnamo ADV
+treebank	camaroes-0029	2	xpos-ausente	, PUNCT
+treebank	camaroes-0029	3	xpos-ausente	petejẽumẽ VERB
+treebank	camaroes-0029	3	lema-ausente	petejẽumẽ
+treebank	camaroes-0029	4	xpos-ausente	βejẽ ADV
+treebank	camaroes-0029	5	xpos-ausente	aβa NOUN
+treebank	camaroes-0029	6	xpos-ausente	ojemomotaβejẽmo VERB
+treebank	camaroes-0029	6	lema-ausente	ojemomotaβejẽmo
+treebank	camaroes-0029	7	xpos-ausente	, PUNCT
+treebank	camaroes-0029	8	xpos-ausente	apɨaβ NOUN
+treebank	camaroes-0029	9	xpos-ausente	aiβa NOUN
+treebank	camaroes-0029	10	xpos-ausente	maran NOUN
+treebank	camaroes-0029	11	xpos-ausente	irũramo NOUN
+treebank	camaroes-0029	12	xpos-ausente	owekorama NOUN
+treebank	camaroes-0029	13	xpos-ausente	rese ADP
+treebank	camaroes-0029	14	xpos-ausente	. PUNCT
+treebank	camaroes-0030		sem-traducao-eng	
+treebank	camaroes-0030	1	xpos-ausente	Naipotar VERB
+treebank	camaroes-0030	2	xpos-ausente	aŋaj ADV
+treebank	camaroes-0030	3	xpos-ausente	βejẽj ADV
+treebank	camaroes-0030	4	xpos-ausente	pekajema NOUN
+treebank	camaroes-0031		sem-traducao-eng	
+treebank	camaroes-0031	1	xpos-ausente	Emonãnamo ADV
+treebank	camaroes-0031	1	lema-ausente	Emonãnamo
+treebank	camaroes-0031	2	lema-ausente	,
+treebank	camaroes-0031	3	xpos-ausente	opamejẽ PRON
+treebank	camaroes-0031	4	xpos-ausente	pejor VERB
+treebank	camaroes-0031	5	xpos-ausente	ʃeropejana NOUN
+treebank	camaroes-0031	7	xpos-ausente	iseβe PRON
+treebank	camaroes-0031	7	prontype-ausente	iseβe PRON
+treebank	camaroes-0031	8	xpos-ausente	pejkɨaβo VERB
+treebank	camaroes-0032		sem-traducao-eng	
+treebank	camaroes-0032	1	xpos-ausente	ʃejɨrõ NOUN
+treebank	camaroes-0032	2	xpos-ausente	ŋatu NOUN
+treebank	camaroes-0032	3	xpos-ausente	ipóne ADV
+treebank	camaroes-0032	4	xpos-ausente	peẽβene PRON
+treebank	camaroes-0032	4	prontype-ausente	peẽβene PRON
+treebank	camaroes-0032	5	xpos-ausente	opaβejẽ PRON
+treebank	camaroes-0032	5	prontype-ausente	opaβejẽ PRON
+treebank	camaroes-0032	6	xpos-ausente	maʔe NOUN
+treebank	camaroes-0032	6	lema-ausente	maʔe
+treebank	camaroes-0032	7	xpos-ausente	aiβa NOUN
+treebank	camaroes-0032	10	lema-ausente	.
+treebank	camaroes-0033		sem-traducao-eng	
+treebank	camaroes-0033	1	xpos-ausente	Ko DET
+treebank	camaroes-0033	1	prontype-ausente	Ko DET
+treebank	camaroes-0033	2	xpos-ausente	jõ ADV
+treebank	camaroes-0033	3	xpos-ausente	peposaŋa NOUN
+treebank	camaroes-0033	3	lema-ausente	peposaŋa
+treebank	camaroes-0034		sem-traducao-eng	
+treebank	camaroes-0034	1	xpos-ausente	Emonãnamo ADV
+treebank	camaroes-0034	3	xpos-ausente	pepuʔã VERB
+treebank	camaroes-0034	3	lema-ausente	pepuʔã
+treebank	camaroes-0034	4	xpos-ausente	sese ADP
+treebank	camaroes-0034	6	xpos-ausente	isui ADP
+treebank	camaroes-0034	6	lema-ausente	isui
+treebank	camaroes-0034	7	xpos-ausente	pesema VERB
+treebank	camaroes-0035		sem-traducao-eng	
+treebank	camaroes-0035	1	xpos-ausente	Emonã ADV
+treebank	camaroes-0035	1	lema-ausente	Emonã
+treebank	camaroes-0035	2	xpos-ausente	perekoreme NOUN
+treebank	camaroes-0035	2	lema-ausente	perekoreme
+treebank	camaroes-0035	3	lema-ausente	,
+treebank	camaroes-0035	4	xpos-ausente	ʃerorɨβetene NOUN
+treebank	camaroes-0035	4	lema-ausente	ʃerorɨβetene
+treebank	camaroes-0036		sem-traducao-eng	
+treebank	camaroes-0036	7	xpos-ausente	. PUNCT
+treebank	camaroes-0037		sem-traducao-eng	
+treebank	camaroes-0037	1	xpos-ausente	iko DET
+treebank	camaroes-0037	1	prontype-ausente	iko DET
+treebank	camaroes-0037	2	lema-ausente	ʃepapera
+treebank	camaroes-0037	6	xpos-ausente	, PUNCT
+treebank	camaroes-0037	7	lema-ausente	ʃerorɨkatu
+treebank	camaroes-0037	10	lema-ausente	maraneʔɨma
+treebank	camaroes-0037	13	xpos-ausente	, PUNCT
+treebank	camaroes-0038		sem-traducao-eng	
+treebank	camaroes-0038	2	lema-ausente	mojaŋawama
+treebank	camaroes-0038	19	xpos-ausente	. PUNCT
+treebank	camaroes-0039		sem-traducao-eng	
+treebank	camaroes-0039	1	xpos-variante	VERB → v
+treebank	camaroes-0039	2	xpos-variante	NOUN → n
+treebank	camaroes-0039	4	xpos-upos-incoerentes	da PRON/propn
+treebank	camaroes-0039	4	prontype-ausente	da PRON
+treebank	camaroes-0039	7	xpos-variante	VERB → v
+treebank	camaroes-0039	8	xpos-variante	NOUN → n
+treebank	camaroes-0039	9	xpos-variante	porn → pron
+treebank	camaroes-0039	10	xpos-variante	conj → cconj
+treebank	camaroes-0039	11	xpos-variante	NOUN → n
+treebank	camaroes-0039	13	xpos-variante	VERB → v
+treebank	camaroes-0039	15	lema-ausente	Perenosema
+treebank	camaroes-0039	27	lema-ausente	tapejmono
+treebank	camaroes-0039	30	xpos-variante	VERB → v
+treebank	camaroes-0040		sem-traducao-eng	
+treebank	camaroes-0040	6	prontype-ausente	iko DET
+treebank	camaroes-0041		sem-traducao-eng	
+treebank	camaroes-0042		sem-traducao-eng	
+treebank	camaroes-0043		sem-traducao-eng	
+treebank	camaroes-0044		sem-traducao-eng	
+treebank	camaroes-0046		sem-traducao-eng	
+treebank	camaroes-0047		sem-traducao-eng	
+treebank	camaroes-0049		sem-traducao-eng	
+treebank	camaroes-0050		sem-traducao-eng	
+treebank	camaroes-0050	1	xpos-ausente	Marãnamo ADV
+treebank	camaroes-0051		sem-traducao-eng	
+treebank	camaroes-0051	1	prontype-ausente	iko DET
+treebank	camaroes-0051	7	xpos-variante	pro → pron
+treebank	camaroes-0051	8	xpos-variante	pro → pron
+treebank	camaroes-0051	10	xpos-upos-incoerentes	Felipe PROPN/n
+treebank	camaroes-0051	11	xpos-upos-incoerentes	Camarão PROPN/n
+treebank	camaroes-0052		sem-traducao-eng	
+treebank	camaroes-0052	6	xpos-upos-incoerentes	oreswi ADP/n
+treebank	camaroes-0053		sem-traducao-eng	
+treebank	camaroes-0053	2	xpos-upos-incoerentes	ore PRON/v
+treebank	camaroes-0054		sem-traducao-eng	
+treebank	camaroes-0054	4	prontype-ausente	jepe PRON
+treebank	camaroes-0055		sem-traducao-eng	
+treebank	camaroes-0055	5	xpos-variante	porn → pron
+treebank	camaroes-0056		sem-traducao-eng	
+treebank	camaroes-0057		sem-traducao-eng	
+treebank	camaroes-0058		sem-traducao-eng	
+treebank	camaroes-0058	5	xpos-variante	pro → pron
+treebank	camaroes-0059		sem-traducao-eng	
+treebank	camaroes-0060		sem-traducao-eng	
+treebank	camaroes-0060	7	xpos-ausente	memẽ ADV
+treebank	camaroes-0061		sem-traducao-eng	
+treebank	camaroes-0061	4	xpos-variante	VERB → v
+treebank	camaroes-0061	11	xpos-upos-incoerentes	ke PART/n
+treebank	camaroes-0062		sem-traducao-eng	
+treebank	camaroes-0062	1	prontype-ausente	Ajpo DET
+treebank	camaroes-0063		sem-traducao-eng	
+treebank	camaroes-0064		sem-traducao-eng	
+treebank	camaroes-0064	4	lema-ausente	irũnamo
+treebank	anchieta-arte-0002		sem-traducao-eng	
+treebank	anchieta-arte-0003		sem-traducao-eng	
+treebank	anchieta-arte-0004		sem-traducao-eng	
+treebank	anchieta-arte-0005		sem-traducao-eng	
+treebank	anchieta-arte-0006		sem-traducao-eng	
+treebank	anchieta-arte-0007		sem-traducao-eng	
+treebank	anchieta-arte-0008		sem-traducao-eng	
+treebank	anchieta-arte-0009		sem-traducao-eng	
+treebank	anchieta-arte-0010		sem-traducao-eng	
+treebank	anchieta-arte-0011		sem-traducao-eng	
+treebank	anchieta-arte-0011	2	xpos-ausente	βe ADV
+treebank	anchieta-arte-0012		sem-traducao-eng	
+treebank	anchieta-arte-0013		sem-traducao-eng	
+treebank	anchieta-arte-0014		sem-traducao-eng	
+treebank	anchieta-arte-0015		sem-traducao-eng	
+treebank	anchieta-arte-0016		sem-traducao-eng	
+treebank	anchieta-arte-0017		sem-traducao-eng	
+treebank	anchieta-arte-0018		sem-traducao-eng	
+treebank	anchieta-arte-0018	1	lema-ausente	Ejotĩ
+treebank	anchieta-arte-0018	3	lema-ausente	ʃepo
+treebank	anchieta-arte-0019		sem-traducao-eng	
+treebank	anchieta-arte-0020		sem-traducao-eng	
+treebank	anchieta-arte-0020	1	xpos-ausente	Arojeβɨr VERB
+treebank	anchieta-arte-0020	2	xpos-ausente	aoβa NOUN
+treebank	anchieta-arte-0021		sem-traducao-eng	
+treebank	anchieta-arte-0022		sem-traducao-eng	
+treebank	anchieta-arte-0022	3	xpos-ausente	Pedro PROPN
+treebank	anchieta-arte-0023		sem-traducao-eng	
+treebank	anchieta-arte-0024		sem-traducao-eng	
+treebank	anchieta-arte-0025		sem-traducao-eng	
+treebank	anchieta-arte-0026		sem-traducao-eng	

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Busca · Corpus Tupinambá</title>
+<meta name="description" content="Corpus digital de textos em tupinambá dos séculos XVI e XVII, com treebank em Universal Dependencies.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+<h1>Busca</h1>
+<p class="lead muted">A busca aproxima as grafias: <i lang="tpn">jekʷapaβa</i>, <i>yecuapaba</i> e <i>jekwapaba</i> encontram as mesmas palavras. Para procurar uma sequência exata de letras, marque a opção abaixo.</p>
+<form id="form" role="search"><div class="search"><label class="sr" for="q">Buscar</label><input id="q" type="search" placeholder="Palavra ou sequência de palavras" autocomplete="off"><button class="btn main">Buscar</button></div>
+<div class="row"><label><input type="radio" name="field" value="tpn" checked> em tupinambá</label><label><input type="radio" name="field" value="tr"> nas traduções</label><label><input type="checkbox" id="exact"> grafia exata</label><label><input type="checkbox" id="whole"> palavra inteira</label></div></form>
+<p id="status" class="muted" role="status"></p>
+<ul class="hits" id="hits"></ul>
+<button class="btn" id="more" hidden>Mostrar mais</button>
+</main>
+<script src="site.js"></script>
+<script>
+const WORD = /[\p{L}\p{M}]+(?:[’'‘-][\p{L}\p{M}]+)*/gu;
+let ROWS, found = [], shown = 0, rx = null;
+function rows(texts, trees) {
+  const out = [], shown = new Set(), BY = Object.fromEntries(trees.map(s => [s.id, s]));
+  // A frase da treebank que já serve de texto da unidade não aparece uma segunda vez.
+  for (const t of texts) for (const s of t.sections) for (const u of s.units) if (u.by === 'treebank') shown.add(u.ud[0][0]);
+  for (const t of texts) if (t.id === 'araujo') for (const s of t.sections) for (const u of s.units) if (!u.dup)
+    out.push({text: u.b || u.t, alt: u.b && u.b !== u.t ? u.t : '', tr: [u.p, u.e, ...(u.ud || []).flatMap(([id]) => [BY[id].p, BY[id].e])].filter(Boolean).join(' / '), where: `Araújo · ${s.title}`, href: `textos.html#${u.id}`, kind: u.b ? '' : 'grafia da fonte'});
+  const NAME = Object.fromEntries(texts.map(t => [t.id.replace('tb-', ''), t.title.split(' · ')[0].split(' (')[0]]));
+  for (const s of trees) if (!shown.has(s.id)) out.push({text: s.text, alt: '', tr: [s.p, s.e].filter(Boolean).join(' / '), where: `${NAME[s.src] || s.src}${s.ref ? ', ' + s.ref : ''}`, href: `arvores.html#${s.id}`, kind: 'treebank'});
+  return out;
+}
+const split = text => [...text.matchAll(WORD)].map(m => ({i: m.index, w: m[0]}));
+/* Posições [início, fim] das ocorrências da sequência buscada. */
+function matches(text, query, exact, whole) {
+  const norm = exact ? w => w.toLowerCase().normalize('NFC') : skeleton;
+  const words = split(text), q = split(query).map(x => norm(x.w)).filter(Boolean);
+  if (!q.length) return [];
+  const same = (a, b, k) => whole ? a === b : q.length === 1 ? a.includes(b) : k === 0 ? a.endsWith(b) : k === q.length - 1 ? a.startsWith(b) : a === b;
+  const keys = words.map(x => norm(x.w)), out = [];
+  for (let i = 0; i + q.length <= keys.length; i++)
+    if (q.every((b, k) => same(keys[i + k], b, k))) out.push([words[i].i, words[i + q.length - 1].i + words[i + q.length - 1].w.length]);
+  return out;
+}
+function mark(text, spans) {
+  let out = '', at = 0;
+  for (const [a, b] of spans) { if (a < at) continue; out += esc(text.slice(at, a)) + `<mark>${esc(text.slice(a, b))}</mark>`; at = b; }
+  return out + esc(text.slice(at));
+}
+function more() {
+  $('#hits').insertAdjacentHTML('beforeend', found.slice(shown, shown + 50).map(({r, spans, alt, tr}) =>
+    `<li><div class="f" lang="tpn">${tr ? esc(r.text) : mark(r.text, spans)}</div>${r.alt ? `<div class="alt" lang="tpn">${mark(r.alt, alt)}</div>` : ''}${r.tr ? `<div>${tr ? mark(r.tr, spans) : esc(r.tr)}</div>` : ''}<div class="small muted"><a href="${r.href}">${esc(r.where)}</a>${r.kind ? ' · ' + r.kind : ''}</div></li>`).join(''));
+  shown += 50;
+  $('#more').hidden = shown >= found.length;
+}
+function run() {
+  const q = $('#q').value.trim(), tr = $('[name=field]:checked').value === 'tr';
+  const url = new URL(location); q ? url.searchParams.set('q', q) : url.searchParams.delete('q'); history.replaceState(null, '', url);
+  $('#hits').innerHTML = ''; shown = 0; $('#more').hidden = true;
+  if (!q) { $('#status').textContent = ''; return; }
+  found = ROWS.map(r => {
+    const look = field => matches(field, q, tr || $('#exact').checked, $('#whole').checked);
+    const spans = look(tr ? r.tr : r.text), alt = tr || !r.alt ? [] : look(r.alt);
+    return {r, spans, alt, tr, n: Math.max(spans.length, alt.length)};
+  }).filter(x => x.n);
+  const total = found.reduce((a, x) => a + x.n, 0);
+  $('#status').textContent = total ? `${num(total)} ocorrência${total > 1 ? 's' : ''} em ${num(found.length)} trecho${found.length > 1 ? 's' : ''}.` : 'Nenhuma ocorrência. Tente uma parte menor da palavra ou desmarque “grafia exata”.';
+  more();
+}
+$('#q').value = new URLSearchParams(location.search).get('q') || '';
+$('#status').textContent = 'Carregando os textos…';
+Promise.all([load('texts'), load('trees')]).then(([a, b]) => {
+  ROWS = rows(a, b);
+  $('#form').onsubmit = e => { e.preventDefault(); run(); };
+  $('#form').onchange = e => { if (e.target.id !== 'q') run(); };
+  $('#more').onclick = more;
+  run();
+}).catch(failed($('#status')));
+</script>
+</body>
+</html>

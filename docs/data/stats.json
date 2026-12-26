@@ -1,0 +1,154 @@
+{
+ "catechism": {
+  "units": 2809,
+  "repeated": 35,
+  "sections": 151,
+  "words": 24621,
+  "types": 10705,
+  "in_treebank": 225,
+  "origin": {
+   "treebank": 173,
+   "regras": 87,
+   "unidade": 22
+  },
+  "status": {
+   "fonte": 2527,
+   "automatico": 282,
+   "revisado": 0
+  },
+  "spelling": {
+   "fonologica": 17,
+   "mista": 25,
+   "impressa": 109
+  },
+  "by_book": [
+   {
+    "book": "",
+    "units": 122,
+    "converted": 91,
+    "in_treebank": 15
+   },
+   {
+    "book": "1",
+    "units": 446,
+    "converted": 50,
+    "in_treebank": 72
+   },
+   {
+    "book": "2",
+    "units": 521,
+    "converted": 3,
+    "in_treebank": 0
+   },
+   {
+    "book": "3",
+    "units": 331,
+    "converted": 131,
+    "in_treebank": 134
+   },
+   {
+    "book": "4",
+    "units": 311,
+    "converted": 1,
+    "in_treebank": 0
+   },
+   {
+    "book": "5",
+    "units": 434,
+    "converted": 1,
+    "in_treebank": 0
+   },
+   {
+    "book": "6",
+    "units": 286,
+    "converted": 5,
+    "in_treebank": 4
+   },
+   {
+    "book": "7",
+    "units": 155,
+    "converted": 0,
+    "in_treebank": 0
+   },
+   {
+    "book": "8",
+    "units": 203,
+    "converted": 0,
+    "in_treebank": 0
+   }
+  ]
+ },
+ "treebank": {
+  "sentences": 581,
+  "words": 4508,
+  "no_punct": 3451,
+  "lemmas": 1219,
+  "linked": 205,
+  "por": 354,
+  "eng": 273,
+  "any_translation": 576,
+  "by_source": [
+   {
+    "id": "araujo",
+    "title": "Araújo, Catecismo na língua brasílica (1618)",
+    "sentences": 221
+   },
+   {
+    "id": "teatro",
+    "title": "Anchieta, Teatro",
+    "sentences": 255
+   },
+   {
+    "id": "poemas",
+    "title": "Anchieta, Poemas",
+    "sentences": 14
+   },
+   {
+    "id": "camaroes",
+    "title": "Cartas dos Camarões (1645)",
+    "sentences": 64
+   },
+   {
+    "id": "anchieta-arte",
+    "title": "Anchieta, Arte de gramática",
+    "sentences": 26
+   },
+   {
+    "id": "figueira",
+    "title": "Figueira, Arte da língua brasílica",
+    "sentences": 1
+   }
+  ],
+  "upos": {
+   "NOUN": 1436,
+   "PUNCT": 1057,
+   "VERB": 692,
+   "ADV": 335,
+   "ADP": 285,
+   "PRON": 202,
+   "PART": 184,
+   "PROPN": 161,
+   "DET": 85,
+   "INTJ": 37,
+   "NUM": 17,
+   "SCONJ": 7,
+   "CCONJ": 6,
+   "X": 4
+  }
+ },
+ "issues": {
+  "corpus/caractere-suspeito": 10,
+  "treebank/acento-na-forma": 11,
+  "treebank/case-sem-adp": 5,
+  "treebank/fonte-suposta": 19,
+  "treebank/lema-ausente": 175,
+  "treebank/nota-do-anotador": 7,
+  "treebank/prontype-ausente": 143,
+  "treebank/sem-traducao-eng": 308,
+  "treebank/sem-traducao-por": 227,
+  "treebank/xpos-ausente": 172,
+  "treebank/xpos-invalido": 4,
+  "treebank/xpos-upos-incoerentes": 73,
+  "treebank/xpos-variante": 183
+ }
+}

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Árvores · Corpus Tupinambá</title>
+<meta name="description" content="Corpus digital de textos em tupinambá dos séculos XVI e XVII, com treebank em Universal Dependencies.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+<h1>Treebank</h1>
+<p class="lead muted">Análise sintática em Universal Dependencies, a partir da UD_Tupinamba-TuDeT. As setas vão do núcleo ao dependente.</p>
+<div class="row"><label class="sr" for="q">Buscar</label><input id="q" type="search" placeholder="Forma, lema ou tradução"><label class="sr" for="src">Texto</label><select id="src"><option value="">Todos os textos</option></select><label class="sr" for="pos">Classe</label><select id="pos"><option value="">Todas as classes</option></select><label class="sr" for="rel">Relação</label><select id="rel"><option value="">Todas as relações</option></select></div>
+<p id="status" class="muted" role="status">Carregando…</p>
+<div id="list"></div>
+<button class="btn" id="more" hidden>Mostrar mais</button>
+</main>
+<script src="site.js"></script>
+<script>
+let D, view = [], shown = 0, lemma = '', only = '';
+const SRC = {araujo: 'Araújo, Catecismo', teatro: 'Anchieta, Teatro', poemas: 'Anchieta, Poemas', camaroes: 'Cartas dos Camarões', 'anchieta-arte': 'Anchieta, Arte', figueira: 'Figueira, Arte'};
+const pen = document.createElement('canvas').getContext('2d');
+const width = (t, font) => { pen.font = font; return pen.measureText(t).width; };
+function graph(rows) {
+  const w = rows.filter(r => /^\d+$/.test(r[0])).map(r => ({id: +r[0], form: r[1], lemma: r[2] === '_' ? '' : r[2], pos: r[3], head: +r[6], rel: r[7]}));
+  let x = 10;
+  for (const t of w) {
+    t.w = Math.max(width(t.form, '17px "Gentium Book Plus", Georgia, serif'), width(t.lemma, '12px sans-serif'), width(t.pos, '12px sans-serif'), width(t.rel, '11.5px sans-serif') + 8);
+    t.x = x + t.w / 2; x += t.w + 20;
+  }
+  // Altura de cada arco: um nível acima dos arcos que ele contém ou cruza.
+  const arcs = w.filter(t => t.head).map(t => ({t, a: Math.min(t.id, t.head), b: Math.max(t.id, t.head)})).sort((p, q) => p.b - p.a - (q.b - q.a));
+  arcs.forEach((p, i) => { p.y = 1 + Math.max(0, ...arcs.slice(0, i).filter(q => q.a < p.b && p.a < q.b).map(q => q.y)); });
+  const top = 24 + 24 * Math.max(1, ...arcs.map(p => p.y)), base = top + 6;
+  const lines = arcs.map(({t, y}) => {
+    const h = w[t.head - 1], dir = Math.sign(t.x - h.x), x1 = h.x + dir * 7, x2 = t.x - dir * 3, yy = top - y * 24;
+    const bend = Math.min(10, Math.abs(x2 - x1) / 2);
+    return `<path class="arc" marker-end="url(#ar)" d="M${x1} ${top}V${yy + bend}Q${x1} ${yy} ${x1 + dir * bend} ${yy}H${x2 - dir * bend}Q${x2} ${yy} ${x2} ${yy + bend}V${top - 2}"/><text class="rel" x="${(x1 + x2) / 2}" y="${yy - 4}" text-anchor="middle">${esc(t.rel)}</text>`;
+  }).join('');
+  const joins = rows.filter(r => r[0].includes('-')).map(r => {
+    const [a, b] = r[0].split('-').map(n => w[n - 1]), y = base + 56;
+    return `<path class="arc" d="M${a.x - a.w / 2} ${y}v5H${b.x + b.w / 2}v-5"/><text class="form" x="${(a.x + b.x) / 2}" y="${y + 23}" text-anchor="middle">${esc(r[1])}</text>`;
+  }).join('');
+  const H = base + (joins ? 90 : 58);
+  return `<svg width="${x}" height="${H}" viewBox="0 0 ${x} ${H}" role="img" aria-label="Árvore de dependências"><defs><marker id="ar" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#7f93bf"/></marker></defs>${lines}${w.map(t =>
+    `<text class="form" lang="tpn" x="${t.x}" y="${base + 17}" text-anchor="middle"${t.head ? '' : ' font-weight="700"'}>${esc(t.form)}</text><text class="sub" x="${t.x}" y="${base + 33}" text-anchor="middle">${esc(t.lemma)}</text><text class="sub" x="${t.x}" y="${base + 48}" text-anchor="middle">${esc(t.pos)}</text>`).join('')}${joins}</svg>`;
+}
+const card = s => `<article class="tree" id="${s.id}"><div class="f" lang="tpn">${esc(s.text)}</div>${s.orig ? `<p class="small muted">na TuDeT: <span lang="tpn">${esc(s.orig)}</span></p>` : ''}${s.p ? `<p>${esc(s.p)}</p>` : ''}${s.e ? `<p${s.p ? ' class="muted"' : ''}>${esc(s.e)}</p>` : ''}
+  <div class="graph" tabindex="0" role="group" aria-label="Árvore, role para o lado se for larga">${graph(s.rows)}</div>
+  <p class="small muted"><a href="?#${s.id}">${s.id}</a> · ${esc(SRC[s.src])}${s.ref ? ', ' + esc(s.ref) : ''}${s.units.length ? ` · <a href="textos.html#${s.units[0]}">no texto de 1618</a>` : ''}</p>
+  <details class="small"><summary>Tabela CoNLL-U</summary><div class="scroll"><table><tr><th>ID</th><th>FORM</th><th>LEMMA</th><th>UPOS</th><th>XPOS</th><th>FEATS</th><th>HEAD</th><th>DEPREL</th></tr>${s.rows.map(r => `<tr>${r.map((c, i) => `<td${i === 1 || i === 2 ? ' lang="tpn"' : ''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div></details></article>`;
+function more() { $('#list').insertAdjacentHTML('beforeend', view.slice(shown, shown + 10).map(card).join('')); shown += 10; $('#more').hidden = shown >= view.length; }
+function run() {
+  const raw = $('#q').value.trim().toLowerCase(), q = skeleton(raw), src = $('#src').value, pos = $('#pos').value, rel = $('#rel').value;
+  view = only ? D.filter(s => s.id === only) : D.filter(s => (!src || s.src === src) &&
+    (!raw || (q && s.rows.some(r => skeleton(r[1]).includes(q) || skeleton(r[2]).includes(q))) || `${s.p} ${s.e}`.toLowerCase().includes(raw)) &&
+    ((!pos && !rel && !lemma) || s.rows.some(r => (!pos || r[3] === pos) && (!rel || r[7] === rel) && (!lemma || r[2].toLowerCase() === lemma.toLowerCase()))));
+  $('#status').innerHTML = `${num(view.length)} frase${view.length === 1 ? '' : 's'}${lemma ? ` com o lema <i lang="tpn">${esc(lemma)}</i>` : ''}${only || lemma ? ' · <a href="arvores.html">ver todas</a>' : ''}`;
+  $('#list').innerHTML = ''; shown = 0; more();
+}
+Promise.all([load('trees'), document.fonts.load('17px "Gentium Book Plus"').catch(() => 0)]).then(([d]) => {
+  D = d;
+  const opts = (id, i) => $(id).insertAdjacentHTML('beforeend', [...new Set(D.flatMap(s => s.rows.map(r => r[i])))].filter(x => x !== '_').sort().map(x => `<option>${esc(x)}</option>`).join(''));
+  opts('#pos', 3); opts('#rel', 7);
+  $('#src').insertAdjacentHTML('beforeend', Object.entries(SRC).map(([k, v]) => `<option value="${k}">${v}</option>`).join(''));
+  const p = new URLSearchParams(location.search);
+  lemma = p.get('lemma') || ''; if (p.get('pos')) $('#pos').value = p.get('pos');
+  const hash = () => { only = decodeURIComponent(location.hash.slice(1)); run(); };
+  addEventListener('hashchange', hash);
+  const change = () => { only = ''; run(); };
+  $('#q').oninput = change; for (const id of ['#src', '#pos', '#rel']) $(id).onchange = change;
+  $('#more').onclick = more;
+  hash();
+}).catch(failed($('#status')));
+</script>
+</body>
+</html>

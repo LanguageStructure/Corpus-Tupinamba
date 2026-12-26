@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Textos · Corpus Tupinambá</title>
+<meta name="description" content="Corpus digital de textos em tupinambá dos séculos XVI e XVII, com treebank em Universal Dependencies.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+<div class="reader">
+<nav class="toc" id="toc" aria-label="Seções"></nav>
+<div>
+<label class="sr" for="pick">Seção</label><select class="pick" id="pick"></select>
+<div id="doc" aria-live="polite"><p class="muted">Carregando os textos…</p></div>
+</div>
+</div>
+</main>
+<script src="site.js"></script>
+<script>
+let TEXTS, TREES, FLAT = [];
+const BOOK = b => b ? `Livro ${b}` : 'Calendário e tempos litúrgicos';
+const SPELL = {fonologica: 'Grafia da transcrição: fonológica, com glotais em parte dos casos.', mista: 'Grafia da transcrição: mistura da grafia do impresso com símbolos fonológicos.',
+  impressa: 'Grafia da transcrição: a do impresso de 1618, sem glotais.', treebank: ''};
+const SP = {PN: 'P.', SAC: 'Sac.'};
+
+function treebankLine([sid, span], solo, same) {
+  const s = TREES.get(sid);
+  const cover = span > 1 ? `<span class="meta">corresponde às últimas ${span} unidades · </span>` : '';
+  const tr = [s.p, s.e].filter(Boolean).map(x => `<p>${esc(x)}</p>`).join('');
+  const link = `${cover}<a href="arvores.html#${sid}">árvore</a>`;
+  return solo ? `<div class="t" lang="tpn">${esc(s.text)}</div>${tr}<div class="meta">${link}</div>`
+    : `<div class="tb">${same ? '' : `<div class="f" lang="tpn">${esc(s.text)}</div>`}${tr}<div class="meta">${link}</div></div>`;
+}
+function unit(u) {
+  const solo = !u.t;
+  const text = solo ? treebankLine(u.ud[0], true)
+    : `<div class="t" lang="tpn">${esc(u.b || u.t)}</div>${u.b && u.b !== u.t ? `<div class="src" lang="tpn">${esc(u.t)}</div>` : ''}`;
+  const tr = [u.p, u.e].filter(Boolean).map(x => `<p>${esc(x)}</p>`).join('');
+  const bits = [u.r, u.st === 'revisado' ? badge(u.st) : ''].filter(Boolean);
+  const n = solo ? '' : `<a class="no" href="#${esc(u.id)}" title="Endereço desta unidade: ${esc(u.id)}">${esc(u.id.split('.').at(-1))}</a>`;
+  return `<div class="u" id="${esc(u.id)}"><div class="sp">${esc(SP[u.sp] || (u.sp ? u.sp + '.' : ''))}</div><div>${text}${tr}
+    ${solo ? '' : (u.ud || []).map(x => treebankLine(x, false, u.by === 'treebank')).join('')}
+    ${u.dup ? `<div class="ed">Repetição de <a href="#${esc(u.dup)}">${esc(u.dup)}</a>; não entra nas contagens.</div>` : ''}${u.note ? `<div class="ed">${esc(u.note)}</div>` : ''}
+    ${bits.length ? `<div class="meta">${bits.join(' · ')}</div>` : ''}</div>${n}</div>`;
+}
+function show() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  let i = FLAT.findIndex(s => s.id === h);
+  const byUnit = i < 0 ? FLAT.findIndex(s => s.units.some(u => u.id === h)) : -1;
+  if (i < 0) i = Math.max(0, byUnit);
+  const s = FLAT[i];
+  const pending = s.units.filter(u => u.st === 'fonte').length, all = pending === s.units.length;
+  const state = !pending ? 'Todas na ortografia do livro, por conversão automática.' : all ? badge('fonte') : `${num(s.units.length - pending)} na ortografia do livro, por conversão automática; as outras ainda na grafia da fonte.`;
+  $('#doc').innerHTML = `<p class="muted small">${esc(s.book || s.text)}${s.chapter ? `, capítulo ${s.chapter}` : ''}</p><h1>${esc(s.title)}</h1>
+    <p class="small muted">${num(s.units.length)} unidades. ${SPELL[s.spelling]} ${state}</p>${s.note ? `<p class="note">${esc(s.note)}</p>` : ''}
+    ${s.units.some(u => u.t && u.ud) ? '<p class="row"><label><input type="checkbox" id="tb" checked> mostrar treebank e tradução</label></p>' : ''}
+    ${s.units.map(unit).join('')}
+    <div class="pager">${i ? `<a href="#${FLAT[i - 1].id}">← ${esc(FLAT[i - 1].title)}</a>` : '<span></span>'}${i < FLAT.length - 1 ? `<a href="#${FLAT[i + 1].id}">${esc(FLAT[i + 1].title)} →</a>` : ''}</div>`;
+  document.body.classList.remove('no-tb');
+  const tb = $('#tb');
+  if (tb) tb.onchange = () => document.body.classList.toggle('no-tb', !tb.checked);
+  $('#pick').value = s.id;
+  for (const a of document.querySelectorAll('#toc a')) {
+    const on = a.hash === '#' + s.id;
+    a.toggleAttribute('aria-current', on);
+    if (on) { a.closest('details')?.setAttribute('open', ''); a.scrollIntoView({block: 'nearest'}); }
+  }
+  document.title = `${s.title} · Corpus Tupinambá`;
+  if (byUnit >= 0) { const el = document.getElementById(h); el.classList.add('hit'); el.scrollIntoView({block: 'center'}); } else scrollTo(0, 0);
+}
+Promise.all([load('texts'), load('trees')]).then(([texts, trees]) => {
+  TREES = new Map(trees.map(s => [s.id, s]));
+  const groups = [];
+  for (const t of texts) for (const s of t.sections) {
+    const g = t.id === 'araujo' ? `Araújo · ${BOOK(s.book)}` : 'Treebank · outros textos';
+    if (groups.at(-1)?.name !== g) groups.push({name: g, items: []});
+    const flat = {...s, text: t.title, book: t.id === 'araujo' ? BOOK(s.book) : ''};
+    groups.at(-1).items.push(flat);
+    FLAT.push(flat);
+  }
+  $('#toc').innerHTML = groups.map(g => `<details><summary>${esc(g.name)}</summary>${g.items.map(s => `<a href="#${s.id}">${esc(s.title)}</a>`).join('')}</details>`).join('');
+  $('#pick').innerHTML = groups.map(g => `<optgroup label="${esc(g.name)}">${g.items.map(s => `<option value="${s.id}">${esc(s.title)}</option>`).join('')}</optgroup>`).join('');
+  $('#pick').onchange = e => { location.hash = e.target.value; };
+  addEventListener('hashchange', show);
+  show();
+}).catch(failed($('#doc')));
+</script>
+</body>
+</html>

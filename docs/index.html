@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Corpus Tupinambá</title>
+<meta name="description" content="Corpus digital de textos em tupinambá dos séculos XVI e XVII, com treebank em Universal Dependencies.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+<section>
+<h1>Corpus Tupinambá</h1>
+<p class="lead">Textos em tupinambá dos séculos XVI e XVII, com uma treebank em Universal Dependencies. A base é o <i>Catecismo na língua brasílica</i> de Antônio de Araújo (1618), ao lado do teatro e da poesia de Anchieta e das cartas dos Camarões.</p>
+<form class="search" action="busca.html" role="search"><label class="sr" for="q">Buscar no corpus</label><input id="q" name="q" type="search" placeholder="Palavra em tupinambá, em qualquer grafia"><button class="btn main">Buscar</button></form>
+<ul class="facts" id="facts"></ul>
+<figure class="twin" id="twin">
+<p class="tag">Impresso de 1618</p>
+<p class="old" lang="tpn">Marampe Iudeos yande jàra rerecou Oyoupe Pilatos ymeeng-irè?</p>
+<p class="tag">Ortografia do livro</p>
+<p class="new" lang="tpn">Marãpe judeus janejara rerekow ojoupe Pilatos imeʔeŋire?</p>
+<p class="tr">‘Como os judeus trataram nosso senhor depois que Pilatos o entregou a eles?’</p>
+<p class="small"><a href="textos.html#araujo.l3c09.d9.001">Ler no texto</a> · <a href="arvores.html#araujo-0130">Ver a árvore</a></p>
+</figure>
+</section>
+<section>
+<h2>O que há no corpus</h2>
+<div class="cards two">
+<a class="card" href="textos.html#araujo.l1c02.d1.1"><h3>Catecismo de Araújo</h3><p>Calendário, orações, diálogos, perguntas da confissão e exortações, nos oito livros da edição de 1618.</p></a>
+<a class="card" href="textos.html#tb-teatro"><h3>Teatro e poemas de Anchieta</h3><p>Frases anotadas, com tradução em português.</p></a>
+<a class="card" href="textos.html#tb-camaroes"><h3>Cartas dos Camarões</h3><p>Cartas escritas em tupi em 1645, durante a guerra contra os holandeses.</p></a>
+<a class="card" href="textos.html#tb-anchieta-arte"><h3>Exemplos das gramáticas</h3><p>Frases citadas nas artes de Anchieta e de Figueira.</p></a>
+</div>
+</section>
+<section>
+<h2>Duas grafias</h2>
+<p class="note">A ortografia do corpus é a de Gerardi (2023), que marca a oclusiva glotal. As frases da treebank e parte do catecismo já aparecem nela, por conversão automática ainda não revista. O resto do catecismo está na grafia de 1618, que não marca a glotal: não há regra que a recupere, e a conversão depende de consulta caso a caso. O texto da fonte continua sempre disponível. Veja o <a href="cobertura.html">andamento</a>.</p>
+</section>
+</main>
+<script src="site.js"></script>
+<script>
+const FACTS = (c, t) => [[c.units, "unidades do catecismo"], [c.words, "palavras"], [t.sentences, "frases anotadas"], [t.lemmas, "lemas"]];
+load('stats').then(s => {
+  const c = s.catechism, t = s.treebank;
+  $('#facts').innerHTML = FACTS(c, t).map(([n, l]) => `<li><b>${num(n)}</b> ${l}</li>`).join('');
+}).catch(() => { $('#facts').textContent = ''; });
+</script>
+</body>
+</html>
