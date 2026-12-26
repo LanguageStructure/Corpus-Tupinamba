@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Se utilizar este corpus, cite-o conforme indicado abaixo."
+message: "Se utilizar este corpus, cite-o conforme indicado abaixo. O DOI resolve sempre para a versão mais recente; cada versão tem também DOI próprio no Zenodo."
 type: dataset
 authors:
 - family-names: "Ferraz Gerardi"
@@ -11,6 +11,11 @@ abstract: >-
   preliminar: a conversão ortográfica do catecismo e quase toda a sua anotação são automáticas e não
   foram revisadas.
 version: "0.1"
+doi: 10.5281/zenodo.25659843
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25659844
+    description: Versão 0.1
 date-released: 2026-12-26
 url: "https://languagestructure.github.io/Corpus-Tupinamba/"
 repository-code: "https://github.com/LanguageStructure/Corpus-Tupinamba"

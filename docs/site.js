@@ -48,7 +48,7 @@ function skeleton(text) {
   const btn = $('.menu', header);
   btn.onclick = () => btn.setAttribute('aria-expanded', header.classList.toggle('open'));
   const footer = document.createElement('footer');
-  footer.innerHTML = `<div>${brand}<p>${EN ? 'Cite as' : 'Como citar'}: GERARDI, Fabrício Ferraz. <i>Corpus Tupinambá</i>. ${EN ? 'Version' : 'Versão'} 0.1. 2026.</p></div>
+  footer.innerHTML = `<div>${brand}<p>${EN ? 'Cite as' : 'Como citar'}: FERRAZ GERARDI, Fabrício. <i>Corpus Tupinambá</i>. ${EN ? 'Version' : 'Versão'} 0.1. Zenodo, 2026. <a href="https://doi.org/10.5281/zenodo.25659844">doi.org/10.5281/zenodo.25659844</a></p></div>
     <ul>${MENU.slice(0, 4).map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}</ul>
     <ul>${MENU.slice(4).map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}<li><a href="design.html">${EN ? 'Design system' : 'Sistema visual'}</a></li>
       <li><a href="${REPO}">GitHub</a></li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/${EN ? '' : 'deed.pt-br'}" rel="license">${EN ? 'Data' : 'Dados'}: CC BY-SA 4.0</a></li></ul>`;
