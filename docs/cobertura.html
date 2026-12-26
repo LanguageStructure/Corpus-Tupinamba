@@ -25,7 +25,7 @@
 <script>
 const KIND = {'corpus/caractere-suspeito': 'Catecismo: caractere suspeito na transcrição', 'treebank/acento-na-forma': 'Acento gráfico na forma', 'treebank/case-sem-adp': 'Relação case em palavra que não é ADP',
   'treebank/fonte-suposta': 'Fonte da frase não indicada (suposta)', 'treebank/lema-ausente': 'Palavra sem lema', 'treebank/nota-do-anotador': 'Nota do anotador por resolver', 'treebank/prontype-ausente': 'PRON ou DET sem PronType',
-  'treebank/traducao-por-nao-revisada': 'Tradução automática para o português, por rever', 'treebank/sem-traducao-eng': 'Frase sem tradução em inglês', 'treebank/sem-traducao-por': 'Frase sem tradução em português', 'treebank/xpos-ausente': 'Palavra sem XPOS', 'treebank/xpos-invalido': 'XPOS inválido',
+  'treebank/valor-automatico': 'Valor proposto por programa, por conferir', 'treebank/traducao-por-nao-revisada': 'Tradução automática para o português, por rever', 'treebank/sem-traducao-eng': 'Frase sem tradução em inglês', 'treebank/sem-traducao-por': 'Frase sem tradução em português', 'treebank/xpos-ausente': 'Palavra sem XPOS', 'treebank/xpos-invalido': 'XPOS inválido',
   'treebank/xpos-upos-incoerentes': 'XPOS e UPOS incoerentes', 'treebank/xpos-variante': 'XPOS com nome variante (pro/pron, pcl/prcl…)'};
 const bar = (a, b) => `<td><div class="meter"><i style="width:${b ? 100 * a / b : 0}%"></i></div></td>`;
 load('stats').then(({catechism: c, treebank: t, catechism_trees: a, issues}) => {

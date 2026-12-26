@@ -1,5 +1,10 @@
 # Registro de mudanças
 
+## Não publicado
+
+- Decisões do autor em 30 casos em aberto da treebank. Os outros 109 receberam a proposta das regras, ainda
+  não conferida, com `Auto=` na coluna MISC da palavra.
+
 ## 0.1 (26/12/2026)
 
 Versão preliminar. A conversão ortográfica do catecismo e quase toda a sua anotação são automáticas e não

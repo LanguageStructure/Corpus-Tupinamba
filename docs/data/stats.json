@@ -82,7 +82,7 @@
   "sentences": 581,
   "words": 4508,
   "no_punct": 3451,
-  "lemmas": 1243,
+  "lemmas": 1265,
   "linked": 205,
   "por": 374,
   "por_unreviewed": 260,
@@ -126,9 +126,9 @@
    "VERB": 692,
    "ADV": 335,
    "ADP": 285,
-   "PRON": 202,
+   "PRON": 200,
    "PART": 184,
-   "PROPN": 161,
+   "PROPN": 163,
    "DET": 85,
    "INTJ": 37,
    "NUM": 17,
@@ -146,8 +146,8 @@
    "revisado": 0
   },
   "confidence": {
-   "alta": 17611,
-   "media": 3533,
+   "alta": 17627,
+   "media": 3517,
    "baixa": 2693
   }
  },
@@ -156,13 +156,13 @@
   "treebank/acento-na-forma": 11,
   "treebank/case-sem-adp": 5,
   "treebank/fonte-suposta": 19,
-  "treebank/lema-ausente": 86,
+  "treebank/lema-ausente": 40,
   "treebank/nota-do-anotador": 7,
-  "treebank/prontype-ausente": 118,
+  "treebank/prontype-ausente": 116,
   "treebank/sem-traducao-eng": 312,
   "treebank/sem-traducao-por": 207,
   "treebank/traducao-por-nao-revisada": 260,
-  "treebank/xpos-ausente": 4,
-  "treebank/xpos-upos-incoerentes": 84
+  "treebank/valor-automatico": 109,
+  "treebank/xpos-ausente": 4
  }
 }

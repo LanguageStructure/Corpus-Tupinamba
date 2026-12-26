@@ -110,6 +110,8 @@ def check_treebank(add):
         if s.get('note'):
             bad('nota-do-anotador', ' | '.join(v for k, v in s.meta if k == 'note'))
         for r in words:
+            if 'Auto=' in r[9]:
+                bad('valor-automatico', f'{r[1]} {r[9]}', r)
             upos, xpos, rel = r[3], r[4], r[7].split(':')[0]
             if upos not in UPOS:
                 bad('upos-invalido', upos, r)
