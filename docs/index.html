@@ -5,36 +5,48 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Corpus Tupinambá</title>
 <meta name="description" content="Corpus digital de textos em tupinambá dos séculos XVI e XVII, com treebank em Universal Dependencies.">
+<link rel="icon" href="img/marca.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gentium-book-plus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
 <main>
-<section>
+<div class="hero"><img src="img/guaras.svg" alt="Guarás de penas vermelhas voando sobre um manguezal" fetchpriority="high"><div>
 <h1>Corpus Tupinambá</h1>
-<p class="lead">Textos em tupinambá dos séculos XVI e XVII, com uma treebank em Universal Dependencies. A base é o <i>Catecismo na língua brasílica</i> de Antônio de Araújo (1618), ao lado do teatro e da poesia de Anchieta e das cartas dos Camarões.</p>
-<form class="search" action="busca.html" role="search"><label class="sr" for="q">Buscar no corpus</label><input id="q" name="q" type="search" placeholder="Palavra em tupinambá, em qualquer grafia"><button class="btn main">Buscar</button></form>
-<ul class="facts" id="facts"></ul>
+<p class="lead">Textos em tupinambá dos séculos XVI e XVII, reunidos na ortografia de Gerardi (2023) e acompanhados de uma treebank em Universal Dependencies.</p>
+<form class="search" action="busca.html" role="search"><label class="sr" for="q">Buscar no corpus</label><input id="q" name="q" type="search" placeholder="Palavra, em qualquer grafia"><button class="btn main">Buscar</button></form>
+</div></div>
+<ul class="facts guara" id="facts"></ul>
+<section class="band">
+<h2>Na ortografia do livro, com a grafia de 1618 abaixo</h2>
 <figure class="twin" id="twin">
-<p class="tag">Impresso de 1618</p>
-<p class="old" lang="tpn">Marampe Iudeos yande jàra rerecou Oyoupe Pilatos ymeeng-irè?</p>
-<p class="tag">Ortografia do livro</p>
-<p class="new" lang="tpn">Marãpe judeus janejara rerekow ojoupe Pilatos imeʔeŋire?</p>
+<p class="key"><span>Ortografia do livro</span><span class="old">Impresso de 1618</span></p>
+<div class="pairs" lang="tpn">
+<span><span class="new">Marãpe</span><span class="old">Marampe</span></span>
+<span><span class="new">judeus</span><span class="old">Iudeos</span></span>
+<span><span class="new">janejara</span><span class="old">yande jàra</span></span>
+<span><span class="new">rerekow</span><span class="old">rerecou</span></span>
+<span><span class="new">ojoupe</span><span class="old">Oyoupe</span></span>
+<span><span class="new">Pilatos</span><span class="old">Pilatos</span></span>
+<span><span class="new">ime<b>ʔ</b>e<b>ŋ</b>ire?</span><span class="old">ymeeng-irè?</span></span>
+</div>
 <p class="tr">‘Como os judeus trataram nosso senhor depois que Pilatos o entregou a eles?’</p>
-<p class="small"><a href="textos.html#araujo.l3c09.d9.001">Ler no texto</a> · <a href="arvores.html#araujo-0130">Ver a árvore</a></p>
+<p class="key"><a href="textos.html#araujo.l3c09.d9.001">Ler no texto</a><a href="arvores.html#araujo-0130">Ver a árvore</a></p>
 </figure>
 </section>
-<section>
+<section class="band mare">
 <h2>O que há no corpus</h2>
-<div class="cards two">
-<a class="card" href="textos.html#araujo.l1c02.d1.1"><h3>Catecismo de Araújo</h3><p>Calendário, orações, diálogos, perguntas da confissão e exortações, nos oito livros da edição de 1618.</p></a>
-<a class="card" href="textos.html#tb-teatro"><h3>Teatro e poemas de Anchieta</h3><p>Frases anotadas, com tradução em português.</p></a>
-<a class="card" href="textos.html#tb-camaroes"><h3>Cartas dos Camarões</h3><p>Cartas escritas em tupi em 1645, durante a guerra contra os holandeses.</p></a>
-<a class="card" href="textos.html#tb-anchieta-arte"><h3>Exemplos das gramáticas</h3><p>Frases citadas nas artes de Anchieta e de Figueira.</p></a>
+<div class="works" id="works">
+<a href="textos.html#araujo.l1c02.d1.1"><h3>Catecismo de Araújo</h3><p><i>Catecismo na língua brasílica</i>, 1618. Calendário, orações, diálogos, perguntas da confissão e exortações, em oito livros.</p><span class="n" data-src="araujo"></span></a>
+<a href="textos.html#tb-teatro"><h3>Teatro e poemas de Anchieta</h3><p>Frases anotadas, com tradução em português.</p><span class="n" data-src="teatro poemas"></span></a>
+<a href="textos.html#tb-camaroes"><h3>Cartas dos Camarões</h3><p>Escritas em tupi em 1645, durante a guerra contra os holandeses.</p><span class="n" data-src="camaroes"></span></a>
+<a href="textos.html#tb-anchieta-arte"><h3>Exemplos das gramáticas</h3><p>Frases citadas nas artes de Anchieta e de Figueira.</p><span class="n" data-src="anchieta-arte figueira"></span></a>
 </div>
 </section>
-<section>
-<h2>Duas grafias</h2>
-<p class="note">A ortografia do corpus é a de Gerardi (2023), que marca a oclusiva glotal. O impresso de 1618 não a marca, e quase todo o catecismo foi passado a ela por conversão automática, <b>ainda não revista e com erros</b>: numa amostra de 173 frases, 71% das palavras saíram idênticas às da treebank. O texto da fonte aparece sempre junto. Veja o <a href="cobertura.html">andamento</a>.</p>
+<section class="band split">
+<p class="big">71%</p>
+<div><h2>das palavras convertidas saem iguais às da treebank</h2>
+<p class="lead">O impresso de 1618 não marca a oclusiva glotal. Quase todo o catecismo passou à ortografia do livro por conversão automática, <b>ainda não revista e com erros</b>. O número vem de uma amostra de 173 frases. O texto da fonte aparece sempre junto. Veja o <a href="cobertura.html">andamento</a>.</p></div>
 </section>
 </main>
 <script src="site.js"></script>
@@ -42,6 +54,11 @@
 const FACTS = (c, t) => [[c.units, "unidades do catecismo"], [c.words, "palavras"], [t.sentences, "frases anotadas"], [t.lemmas, "lemas"]];
 load('stats').then(s => {
   const c = s.catechism, t = s.treebank;
+  const SRC = Object.fromEntries(t.by_source.map(x => [x.id, x.sentences]));
+  for (const el of document.querySelectorAll('#works .n')) {
+    const catechism = el.dataset.src === 'araujo', n = catechism ? c.units : el.dataset.src.split(' ').reduce((a, k) => a + SRC[k], 0);
+    el.innerHTML = `<b>${num(n)}</b> ${catechism ? 'unidades' : 'frases'}`;
+  }
   $('#facts').innerHTML = FACTS(c, t).map(([n, l]) => `<li><b>${num(n)}</b> ${l}</li>`).join('');
 }).catch(() => { $('#facts').textContent = ''; });
 </script>

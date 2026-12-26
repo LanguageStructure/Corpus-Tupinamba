@@ -15,7 +15,7 @@ Site: https://languagestructure.github.io/Corpus-Tupinamba/
 | [`sources/`](sources/README.md) | As fontes como foram recebidas. Não editar. |
 | `validation/` | Problemas encontrados pela validação e registro da importação. |
 | `scripts/` | Importação, alinhamento, validação e geração do site. |
-| `docs/` | O site. `docs/data/` e `docs/downloads/` são gerados. |
+| `docs/` | O site. `docs/data/` e `docs/downloads/` são gerados. As cores, letras e componentes ficam em `docs/site.css` e estão descritos em `docs/design.html`. |
 
 ## Princípios
 
@@ -51,4 +51,4 @@ Em *Settings → Pages*, escolha *Deploy from a branch*, branch `main`, pasta `/
 
 ## Licença
 
-[CC BY-SA 4.0](LICENSE), a mesma da UD_Tupinamba-TuDeT. Para citar, veja [`CITATION.cff`](CITATION.cff).
+[CC BY-SA 4.0](LICENSE), a mesma da UD_Tupinamba-TuDeT. As fontes tipográficas em `docs/fonts/` têm licença SIL Open Font License 1.1. Para citar, veja [`CITATION.cff`](CITATION.cff).

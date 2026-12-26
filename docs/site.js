@@ -11,7 +11,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '
 const num = n => Number(n || 0).toLocaleString(EN ? 'en' : 'pt-BR');
 const load = name => fetch(`data/${name}.json`).then(r => { if (!r.ok) throw Error(`HTTP ${r.status}`); return r.json(); });
 const failed = el => () => { el.textContent = 'Não foi possível carregar os dados. Recarregue a página.'; };
-const STATUS = {fonte: ['', 'não convertido'], automatico: ['auto', 'conversão automática'], revisado: ['ok', 'revisado']};
+const STATUS = {fonte: ['', 'ainda na grafia da fonte'], automatico: ['auto', 'conversão automática'], revisado: ['ok', 'revisado']};
 const badge = st => `<span class="badge ${STATUS[st][0]}">${STATUS[st][1]}</span>`;
 
 /* Marcas da conversão automática: {a|b} são leituras possíveis; ⟨x⟩, palavra sem forma documentada,
@@ -36,14 +36,19 @@ function skeleton(text) {
   const page = location.pathname.split('/').pop() || 'index.html';
   const header = document.createElement('header');
   header.className = 'top';
-  header.innerHTML = `<div class="bar"><a class="brand" href="${EN ? 'en.html' : './'}"><b>Corpus Tupinambá</b><small>${EN ? 'Texts and treebank' : 'Textos e treebank'}</small></a>
-    <button class="menu" type="button" aria-expanded="false">Menu</button><nav class="nav" aria-label="${EN ? 'Main' : 'Principal'}">${MENU.map(([h, t]) =>
+  const brand = `<a class="brand" href="${EN ? 'en.html' : './'}"><img src="img/marca.svg" alt="" width="38" height="38">${EN ? 'Tupinambá Corpus' : 'Corpus Tupinambá'}</a>`;
+  const main = $('main');
+  main.id = 'conteudo';
+  header.innerHTML = `<a class="skip" href="#conteudo">${EN ? 'Skip to content' : 'Ir para o conteúdo'}</a><div class="bar">${brand}
+    <button class="menu btn" type="button" aria-expanded="false">Menu</button><nav class="nav" aria-label="${EN ? 'Main' : 'Principal'}">${MENU.map(([h, t]) =>
       `<a href="${h}"${h === page ? ' aria-current="page"' : ''}>${t}</a>`).join('')}<a class="lang" href="${EN ? './' : 'en.html'}" hreflang="${EN ? 'pt-BR' : 'en'}">${EN ? 'Português' : 'English'}</a></nav></div>`;
   document.body.prepend(header);
   const btn = $('.menu', header);
   btn.onclick = () => btn.setAttribute('aria-expanded', header.classList.toggle('open'));
   const footer = document.createElement('footer');
-  footer.innerHTML = `<p>${EN ? 'Cite as' : 'Como citar'}: GERARDI, Fabrício Ferraz. <i>Corpus Tupinambá</i>. ${EN ? 'Version' : 'Versão'} 0.1.0. 2026.</p>
-    <p>${EN ? 'Data' : 'Dados'}: <a href="https://creativecommons.org/licenses/by-sa/4.0/${EN ? '' : 'deed.pt-br'}" rel="license">CC BY-SA 4.0</a> · <a href="${REPO}">GitHub</a></p>`;
+  footer.innerHTML = `<div>${brand}<p>${EN ? 'Cite as' : 'Como citar'}: GERARDI, Fabrício Ferraz. <i>Corpus Tupinambá</i>. ${EN ? 'Version' : 'Versão'} 0.1.0. 2026.</p></div>
+    <ul>${MENU.slice(0, 4).map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}</ul>
+    <ul>${MENU.slice(4).map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}<li><a href="design.html">${EN ? 'Design system' : 'Sistema visual'}</a></li>
+      <li><a href="${REPO}">GitHub</a></li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/${EN ? '' : 'deed.pt-br'}" rel="license">${EN ? 'Data' : 'Dados'}: CC BY-SA 4.0</a></li></ul>`;
   document.body.append(footer);
 })();
