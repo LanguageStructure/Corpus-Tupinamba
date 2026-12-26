@@ -2,9 +2,9 @@
 const EN = document.documentElement.lang === 'en';
 const MENU = EN
   ? [['textos.html', 'Texts'], ['busca.html', 'Search'], ['lexico.html', 'Lexicon'], ['arvores.html', 'Treebank'],
-     ['cobertura.html', 'Progress'], ['downloads.html', 'Downloads'], ['sobre.html', 'About']]
+     ['estatisticas.html', 'Statistics'], ['cobertura.html', 'Progress'], ['downloads.html', 'Downloads'], ['sobre.html', 'About']]
   : [['textos.html', 'Textos'], ['busca.html', 'Busca'], ['lexico.html', 'Léxico'], ['arvores.html', 'Árvores'],
-     ['cobertura.html', 'Andamento'], ['downloads.html', 'Downloads'], ['sobre.html', 'Sobre']];
+     ['estatisticas.html', 'Estatísticas'], ['cobertura.html', 'Andamento'], ['downloads.html', 'Downloads'], ['sobre.html', 'Sobre']];
 const REPO = 'https://github.com/LanguageStructure/Corpus-Tupinamba';
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));

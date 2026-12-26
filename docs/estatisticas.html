@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estatísticas · Corpus Tupinambá</title>
+<meta name="description" content="Corpus digital de textos em tupinambá dos séculos XVI e XVII, com treebank em Universal Dependencies.">
+<link rel="icon" href="img/marca.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gentium-book-plus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+<div class="head"><h1>Estatísticas</h1>
+<p>Palavras, formas, sequências e classes gramaticais do corpus. Os números são recalculados a partir dos arquivos CoNLL-U a cada mudança.</p>
+</div>
+<ul class="facts guara" id="facts"></ul>
+<div class="band tight">
+<p class="note" id="warn">Quase tudo aqui vem de conversão ortográfica e análise automáticas, <b>ainda não revistas e com erros</b>. Por isso a análise feita à mão aparece separada da automática. O que já foi revisto está no <a href="cobertura.html">andamento</a>.</p>
+<section class="sub"><h2>Palavras por texto</h2><p class="prose muted">Contam-se as palavras gráficas, sem pontuação nem algarismos. As frases da treebank que também estão no catecismo ou nos poemas inteiros contam uma só vez.</p><div class="scroll"><table><thead><tr><th>Texto</th><th class="n">Frases</th><th class="n">Palavras</th><th></th></tr></thead><tbody id="collections"></tbody></table></div></section>
+<section class="sub"><h2>Formas, sequências e diversidade lexical</h2>
+<div class="row"><label for="scope">Recorte</label><select id="scope"></select><span id="scopeInfo" class="muted" role="status"></span></div>
+<div class="row" id="views"><button class="btn" data-view="forms">Formas</button><button class="btn" data-view="bigrams">Duas palavras</button><button class="btn" data-view="trigrams">Três palavras</button><button class="btn" data-view="diversity">Diversidade lexical</button></div>
+<div id="view"></div></section>
+<section class="sub"><h2>Classes gramaticais</h2><p class="prose muted" id="annInfo"></p><ul class="legend keys"><li class="ok">À mão</li><li class="auto">Automática</li></ul><div class="scroll"><table class="compare"><thead id="uposHead"></thead><tbody id="upos"></tbody></table></div>
+<details><summary>Relações de dependência</summary><div class="scroll"><table class="compare"><thead id="deprelHead"></thead><tbody id="deprel"></tbody></table></div></details>
+<details><summary>Traços morfológicos</summary><div class="scroll"><table class="compare"><thead id="featsHead"></thead><tbody id="feats"></tbody></table></div></details></section>
+<section class="sub"><h2>Cobertura da anotação</h2><p class="prose muted">Palavras com cada coluna do CoNLL-U preenchida. Estar preenchida não quer dizer que foi conferida.</p><div class="scroll"><table class="compare"><thead id="filledHead"></thead><tbody id="filled"></tbody></table></div></section>
+<section class="sub"><h2>Estado de cada texto</h2><p class="prose muted">Número de frases em cada estado.</p><div class="scroll"><table><thead><tr><th rowspan="2">Texto</th><th colspan="3" scope="colgroup">Ortografia</th><th colspan="3" scope="colgroup">Análise</th></tr><tr><th class="n">Grafia da fonte</th><th class="n">Automática</th><th class="n">Revista</th><th class="n">Automática</th><th class="n">Da treebank</th><th class="n">Revista</th></tr></thead><tbody id="states"></tbody></table></div></section>
+</div>
+</main>
+<script src="site.js"></script>
+<script>
+const UPOS = {NOUN: 'substantivo', VERB: 'verbo', ADV: 'advérbio', ADP: 'posposição', PRON: 'pronome', PROPN: 'nome próprio', DET: 'determinante', X: 'sem classe', PART: 'partícula',
+  INTJ: 'interjeição', CCONJ: 'conjunção coordenativa', SCONJ: 'conjunção subordinativa', NUM: 'numeral'};
+const FILLED = {lemma: 'Lema', upos: 'Classe (UPOS)', feats: 'Traços', head: 'Núcleo (HEAD)', deprel: 'Relação (DEPREL)'};
+const dec = (x, d) => x.toLocaleString('pt-BR', {minimumFractionDigits: d, maximumFractionDigits: d});
+const pct = (a, b) => dec(b ? 100 * a / b : 0, 1) + '%';
+const VIEWS = ['forms', 'bigrams', 'trigrams', 'diversity'];
+const plain = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+let D, view = 'forms', scope = 'todos', wanted = '';
+
+function ranked(rows) {
+  if (!rows.length) return '<p>Nenhuma ocorrência.</p>';
+  return `<ol class="ranked">${rows.map(([f, n]) => `<li><a href="busca.html?q=${encodeURIComponent(f)}" lang="tpn">${esc(f)}</a> <span>${num(n)}</span></li>`).join('')}</ol>`;
+}
+const measures = x => `<td class="n">${num(x.n)}</td><td class="n">${num(x.v)}</td><td class="n">${num(x.hapax)}</td><td class="n">${pct(x.v, x.n)}</td><td class="n">${dec(x.h, 2)}</td><td class="n">${dec(x.hn, 3)}</td>`;
+const HEAD = '<th class="n">Palavras</th><th class="n">Formas</th><th class="n">Uma só vez</th><th class="n">Formas/palavras</th><th class="n">Entropia (bits)</th><th class="n">Entropia norm.</th>';
+function textRows() {
+  const q = plain(wanted).trim();
+  const here = D.texts.filter(t => scope === 'todos' || t.collection === scope).filter(t => plain(`${t.title} ${t.where}`).includes(q));
+  $('#found').textContent = `${num(here.length)} ${here.length === 1 ? 'texto' : 'textos'}`;
+  $('#texts').innerHTML = here.map(t => `<tr><td><a href="textos.html#${esc(t.id)}">${esc(t.title)}</a><div class="small muted">${esc(t.where)}</div></td>${measures(t)}</tr>`).join('');
+}
+function diversity() {
+  // A treebank é um recorte que atravessa os textos: não tem uma lista própria deles.
+  const names = scope === 'todos' ? [...D.collections.map(c => [c.id, c.title]), ['todos', 'Todo o corpus']] : [[scope, $('#scope').selectedOptions[0].textContent]];
+  $('#view').innerHTML = `<p class="prose muted">A razão entre formas e palavras cai quando o texto cresce, e por isso não serve para comparar textos de tamanhos muito diferentes. A entropia é a de Shannon, sobre as formas gráficas; a normalizada vai de 0 a 1 e mede quão uniforme é a distribuição.</p>
+    <div class="scroll"><table><thead><tr><th>Texto</th>${HEAD}</tr></thead><tbody>${names.map(([k, t]) => `<tr><td>${esc(t)}</td>${measures(D.scopes[k])}</tr>`).join('')}</tbody></table></div>
+    ${scope === 'treebank' ? '' : `<h3 class="gap">Por seção ou poema</h3><div class="row"><label class="sr" for="filter">Filtrar textos</label><input id="filter" type="search" placeholder="Filtrar por título"><span id="found" class="muted" role="status"></span></div><div class="scroll tall"><table><thead><tr><th>Texto</th>${HEAD}</tr></thead><tbody id="texts"></tbody></table></div>`}`;
+  if (scope === 'treebank') return;
+  $('#filter').value = wanted;
+  $('#filter').oninput = e => { wanted = e.target.value; textRows(); };
+  textRows();
+}
+function show() {
+  const s = D.scopes[scope];
+  $('#scopeInfo').textContent = `${num(s.sentences)} frases, ${num(s.n)} palavras, ${num(s.v)} formas distintas`;
+  for (const b of document.querySelectorAll('#views button')) b.setAttribute('aria-pressed', b.dataset.view === view);
+  if (view === 'diversity') diversity();
+  else $('#view').innerHTML = `<p class="prose muted">${view === 'forms' ? `As ${num(s.forms.length)} formas mais frequentes, sem agrupar por lema.` : `As ${num(s[view].length)} sequências mais frequentes dentro de uma frase, sem contar a pontuação.`} Cada uma leva à busca, que aproxima as grafias e pode achar mais ocorrências.</p>${ranked(s[view])}`;
+  const url = new URL(location);
+  scope === 'todos' ? url.searchParams.delete('recorte') : url.searchParams.set('recorte', scope);
+  url.hash = view === 'forms' ? '' : view;
+  history.replaceState(null, '', url);
+}
+/* Duas distribuições lado a lado, em porcentagem do total de cada uma, porque os totais são muito diferentes. */
+function compare(id, title, hand, auto, name) {
+  const {manual: m, automatic: a} = D.annotation, H = new Map(hand), A = new Map(auto);
+  const rows = [...new Set([...H.keys(), ...A.keys()])].map(k => [k, H.get(k) || 0, A.get(k) || 0]);
+  const top = Math.max(...rows.map(([, h, x]) => Math.max(h / m.words, x / a.words)));
+  $(`#${id}Head`).innerHTML = `<tr><th>${title}</th><th class="n">À mão</th><th class="n">%</th><th class="n">Automática</th><th class="n">%</th><th></th></tr>`;
+  $(`#${id}`).innerHTML = rows.map(([k, h, x]) => `<tr><td>${name(k)}</td><td class="n">${num(h)}</td><td class="n">${pct(h, m.words)}</td><td class="n">${num(x)}</td><td class="n">${pct(x, a.words)}</td><td><div class="duo" aria-hidden="true"><i class="ok" style="width:${100 * h / m.words / top}%"></i><i class="auto" style="width:${100 * x / a.words / top}%"></i></div></td></tr>`).join('');
+}
+load('statistics').then(d => {
+  D = d;
+  const all = d.scopes.todos, {manual: m, automatic: a} = d.annotation;
+  const title = Object.fromEntries(d.collections.map(c => [c.id, c.title]));
+  for (const t of d.texts) t.where = title[t.collection];
+  $('#facts').innerHTML = [[all.sentences, 'frases'], [all.n, 'palavras'], [all.v, 'formas distintas'], [m.sentences, 'frases analisadas ou revistas à mão']].map(([n, l]) => `<li><b>${num(n)}</b> ${l}</li>`).join('');
+  $('#collections').innerHTML = d.collections.map(c => { const s = d.scopes[c.id]; return `<tr><td>${esc(c.title)}</td><td class="n">${num(s.sentences)}</td><td class="n">${num(s.n)}</td><td><div class="meter" aria-hidden="true"><i style="width:${100 * s.n / all.n}%"></i></div></td></tr>`; }).join('');
+  $('#scope').innerHTML = [['todos', 'Todo o corpus'], ...d.collections.map(c => [c.id, c.title]), ['treebank', 'Só as frases da treebank']].map(([k, t]) => `<option value="${k}">${esc(t)}</option>`).join('');
+  $('#annInfo').textContent = `À mão: ${num(m.words)} palavras, da treebank e de ${num(d.reviewed)} frases do catecismo já revistas. Automática: ${num(a.words)} palavras do catecismo e dos poemas. As porcentagens são de cada conjunto, sem a pontuação. Aqui os clíticos separados na análise contam como palavras.`;
+  compare('upos', 'Classe', m.upos, a.upos, k => `${esc(UPOS[k] || k)} <span class="muted small">${esc(k)}</span>`);
+  compare('deprel', 'Relação', m.deprel, a.deprel, k => `<code>${esc(k)}</code>`);
+  compare('feats', 'Traço', m.feats, a.feats, k => `<code>${esc(k)}</code>`);
+  compare('filled', 'Coluna', Object.entries(m.filled), Object.entries(a.filled), k => FILLED[k]);
+  $('#states').innerHTML = d.collections.map(({title, status: s, annotation: n}) => `<tr><td>${esc(title)}</td>${[s.fonte, s.automatico, s.revisado, n.automatico, n.treebank, n.revisado].map(x => `<td class="n">${num(x)}</td>`).join('')}</tr>`).join('');
+  const asked = new URLSearchParams(location.search).get('recorte'), hash = location.hash.slice(1);
+  if (Object.hasOwn(d.scopes, asked)) scope = asked;
+  if (VIEWS.includes(hash)) view = hash;
+  $('#scope').value = scope;
+  $('#scope').onchange = e => { scope = e.target.value; show(); };
+  $('#views').onclick = e => { const b = e.target.closest('button'); if (b) { view = b.dataset.view; show(); } };
+  show();
+}).catch(failed($('#view')));
+</script>
+</body>
+</html>

@@ -17,7 +17,7 @@ Site: https://languagestructure.github.io/Corpus-Tupinamba/
 | [`sources/`](sources/README.md) | As fontes como foram recebidas. Não editar. |
 | `validation/` | Problemas encontrados pela validação e registro da importação. |
 | `scripts/` | Importação, alinhamento, validação e geração do site. |
-| `docs/` | O site. `docs/data/` e `docs/downloads/` são gerados. As cores, letras e componentes ficam em `docs/site.css` e estão descritos em `docs/design.html`. |
+| `docs/` | O site. As contagens da página de estatísticas vêm de `scripts/corpus_stats.py`. `docs/data/` e `docs/downloads/` são gerados. As cores, letras e componentes ficam em `docs/site.css` e estão descritos em `docs/design.html`. |
 
 ## Princípios
 
