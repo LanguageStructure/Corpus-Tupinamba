@@ -6,8 +6,9 @@
  "treebank/lema-ausente": 86,
  "treebank/nota-do-anotador": 7,
  "treebank/prontype-ausente": 118,
- "treebank/sem-traducao-eng": 308,
- "treebank/sem-traducao-por": 471,
+ "treebank/sem-traducao-eng": 312,
+ "treebank/sem-traducao-por": 207,
+ "treebank/traducao-por-nao-revisada": 260,
  "treebank/xpos-ausente": 4,
  "treebank/xpos-upos-incoerentes": 84
 }

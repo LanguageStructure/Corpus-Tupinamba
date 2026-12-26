@@ -39,7 +39,7 @@ def catechism_trees():
             if s.get('annotation') == 'automatico' and r[0].isdigit() and r[3] != 'PUNCT':
                 conf[m[1] if m else 'alta'] += 1
         out.append({'id': s.get('sent_id'), 'text': display(s.get('text')), 'orig': s.get('text_orig'),
-                    'p': s.get('text_por'), 'e': s.get('text_eng'), 'an': s.get('annotation'), 'rows': rows})
+                    'p': s.get('text_por'), 'pa': int(s.get('text_por_status') == 'automatico'), 'an': s.get('annotation'), 'rows': rows})
     stats = {'sentences': len(sents), 'words': sum(len(s.words) for s in sents),
              'annotation': {k: sum(s.get('annotation') == k for s in sents) for k in C.ANNOTATIONS},
              'confidence': {k: conf[k] for k in ('alta', 'media', 'baixa')}}
@@ -74,7 +74,7 @@ def build():
         item = {'id': u['id'], 't': C.strip_speaker(u['text_source']), 'st': book[u['id']][1]}
         for key, val in (('sp', u['speaker']), ('b', display(C.strip_speaker(book[u['id']][0]))),
                          ('by', book[u['id']][2]), ('p', u['text_por']),
-                         ('e', u['text_eng']), ('r', u['ref']), ('dup', u['dup_of']), ('note', u['note']),
+                         ('r', u['ref']), ('dup', u['dup_of']), ('note', u['note']),
                          ('ud', last_of.get(u['id'])),
                          ('tree', '' if covering[u['id']] else annotation.get(u['id']))):
             if val:
@@ -88,7 +88,8 @@ def build():
     for s in sents:
         sid = s.get('sent_id')
         source_text = display(original[sid].get('text'))
-        trees.append({'id': sid, 'orig': source_text if source_text != display(s.get('text')) else '', 'text': display(s.get('text')), 'p': s.get('text_por'), 'e': s.get('text_eng'),
+        trees.append({'id': sid, 'orig': source_text if source_text != display(s.get('text')) else '', 'text': display(s.get('text')), 'p': s.get('text_por'),
+                      'pa': int(s.get('text_por_status') == 'automatico'),
                       'src': s.get('source'), 'ref': s.get('source_ref'), 'units': linked[sid]['unit_ids'].split()
                       if sid in linked else [], 'rows': [[r[i] for i in (0, 1, 2, 3, 4, 5, 6, 7)] for r in s.rows]})
         if sid not in linked:
@@ -133,6 +134,7 @@ def build():
         'treebank': {
             'sentences': len(sents), 'words': len(tb_words), 'no_punct': sum(r[3] != 'PUNCT' for r in tb_words),
             'lemmas': len(lexicon), 'linked': len(links), 'por': sum(bool(s.get('text_por')) for s in sents),
+            'por_unreviewed': sum(s.get('text_por_status') == 'automatico' for s in sents),
             'eng': sum(bool(s.get('text_eng')) for s in sents),
             'any_translation': sum(bool(s.get('text_por') or s.get('text_eng')) for s in sents),
             'by_source': [{'id': k, 'title': v[0], 'sentences': sum(s.get('source') == k for s in sents)}

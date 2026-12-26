@@ -23,3 +23,6 @@ foram revisadas.
   sempre o texto principal, e a grafia da fonte vem depois, em segundo plano.
 - Retiradas as 244 traduções do teatro de Anchieta para o português, vindas da TuDeT: muitas parecem ser da
   edição de Navarro (2006). As traduções para o inglês continuam.
+- 260 frases da treebank que só tinham tradução para o inglês receberam uma em português, feita por programa
+  e não revisada, com `text_por_status = automatico`. Outras 4 tinham o português no campo do inglês. O site
+  mostra só o português.

@@ -30,7 +30,7 @@ const SP = {PN: 'P.', SAC: 'Sac.'};
 function treebankLine([sid, span], solo, same) {
   const s = TREES.get(sid);
   const cover = span > 1 ? `<span class="meta">corresponde às últimas ${span} unidades · </span>` : '';
-  const tr = [s.p, s.e].filter(Boolean).map(x => `<p>${esc(x)}</p>`).join('');
+  const tr = translation(s.p, s.pa);
   const link = `${cover}<a href="arvores.html#${sid}">árvore</a>`;
   return solo ? `<div class="t" lang="tpn">${esc(s.text)}</div>${tr}<div class="meta">${link}</div>`
     : `<div class="tb">${same ? '' : `<div class="f" lang="tpn">${esc(s.text)}</div>`}${tr}<div class="meta">${link}</div></div>`;
@@ -39,7 +39,7 @@ function unit(u) {
   const solo = !u.t;
   const text = solo ? treebankLine(u.ud[0], true)
     : `<div class="pair"><div class="${u.b ? 't' : 'src'}" lang="tpn">${u.b ? tupi(u.b) : esc(u.t)}</div>${u.b && u.b !== u.t ? `<div class="src" lang="tpn">${esc(u.t)}</div>` : ''}</div>`;
-  const tr = [u.p, u.e].filter(Boolean).map(x => `<p>${esc(x)}</p>`).join('');
+  const tr = translation(u.p);
   const bits = [u.r, !solo && u.st !== 'automatico' ? badge(u.st) : '',
     u.tree ? `<a href="arvores.html#${esc(u.id)}">${u.tree === 'revisado' ? 'árvore' : 'árvore automática'}</a>` : ''].filter(Boolean);
   const n = solo ? '' : `<a class="no" href="#${esc(u.id)}" title="Endereço desta unidade: ${esc(u.id)}">${esc(u.id.split('.').at(-1))}</a>`;

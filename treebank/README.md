@@ -14,7 +14,13 @@ O arquivo parte da [UD_Tupinamba-TuDeT](https://github.com/UniversalDependencies
 formas, lemas, traços nem dependências; só reorganizou os comentários.
 
 As 244 traduções do teatro para o português que a TuDeT traz foram retiradas, porque muitas parecem vir da
-edição de Navarro (2006). O campo `text_por` dessas sentenças está vazio.
+edição de Navarro (2006). As que não têm tradução para o
+inglês ficaram sem nenhuma.
+
+As sentenças que só tinham tradução para o inglês receberam uma em português, feita por programa a partir do
+inglês e do tupinambá: são 260, com `text_por_status = automatico`. Onde o inglês não combina com o tupinambá,
+`text_por_note` explica a escolha. Ao conferir uma tradução, corrija `text_por` e apague esses dois
+comentários.
 
 Depois, `scripts/improve_treebank.py` corrigiu o que se decide por regra: XPOS que faltava ou tinha dois
 nomes, lemas e `PronType` de palavras conhecidas, demonstrativos como `det` e cinco predicados com dois
@@ -26,6 +32,7 @@ objetos. Para recusar uma dessas mudanças, volte o valor na treebank e escreva 
 | `sent_id` | Identificador novo: `<fonte>-<número>` |
 | `tudet_id` | O `sent_id` original |
 | `text`, `text_por`, `text_eng` | Texto e traduções |
+| `text_por_status`, `text_por_note` | `automatico` se a tradução para o português não foi conferida, e a observação sobre ela |
 | `source`, `source_ref` | Fonte e lugar nela, que antes estavam dentro da tradução |
 | `source_inferred` | `yes` se a fonte não estava indicada e foi suposta igual à da sentença anterior |
 | `status` | `fonte`: formas na grafia da TuDeT. Mude para `revisado` ao passá-las à ortografia do livro |

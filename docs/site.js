@@ -12,6 +12,8 @@ const num = n => Number(n || 0).toLocaleString(EN ? 'en' : 'pt-BR');
 const load = name => fetch(`data/${name}.json`).then(r => { if (!r.ok) throw Error(`HTTP ${r.status}`); return r.json(); });
 const failed = el => () => { el.textContent = 'Não foi possível carregar os dados. Recarregue a página.'; };
 const STATUS = {fonte: ['', 'ainda na grafia da fonte'], automatico: ['auto', 'conversão automática'], revisado: ['ok', 'revisado']};
+/* Tradução, sempre em português. As feitas por programa e não conferidas vêm avisadas. */
+const translation = (text, unreviewed) => text ? `<p>${esc(text)}${unreviewed ? ' <span class="small muted">(tradução automática, não revista)</span>' : ''}</p>` : '';
 const badge = st => `<span class="badge ${STATUS[st][0]}">${STATUS[st][1]}</span>`;
 
 /* Marcas da conversão automática: {a|b} são leituras possíveis; ⟨x⟩, palavra sem forma documentada,
