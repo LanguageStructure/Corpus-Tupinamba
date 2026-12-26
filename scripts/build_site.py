@@ -10,6 +10,7 @@ from collections import Counter, defaultdict
 
 import book_text
 import common as C
+import corpus_stats
 
 DOCS = C.ROOT / 'docs'
 WORD = re.compile(r"[^\W\d_]+(?:[’'‘\-][^\W\d_]+)*")
@@ -176,11 +177,14 @@ def build():
         'catechism_trees': auto_stats, 'poem_trees': poem_stats,
         'issues': json.loads((C.ROOT / 'validation/summary.json').read_text(encoding='utf-8')),
     }
+    statistics = corpus_stats.build(sents, C.read_conllu(C.CATECHISM_TREES), C.read_conllu(C.POEM_TREES),
+                                    linked.keys() | in_poem.keys(), sections, C.read_tsv(C.POEMS / 'poems.tsv'))
     unit_rows = [{**u, 'text_book': book[u['id']][0], 'status': book[u['id']][1]} for u in units]
     return {
         DOCS / 'data/texts.json': dump(texts), DOCS / 'data/trees.json': dump(trees),
         DOCS / 'data/trees-catecismo.json': dump(auto_trees), DOCS / 'data/trees-poemas.json': dump(poem_trees),
         DOCS / 'data/lexicon.json': dump(lexicon), DOCS / 'data/stats.json': dump(stats, 1),
+        DOCS / 'data/statistics.json': dump(statistics),
         DOCS / 'downloads/tupinamba.conllu': '\n'.join(map(str, sents)) + '\n',
         DOCS / 'downloads/tupinamba-grafia-tudet.conllu': C.TREEBANK.read_text(encoding='utf-8'),
         DOCS / 'downloads/catecismo-araujo.conllu': C.CATECHISM_TREES.read_text(encoding='utf-8'),

@@ -2,6 +2,8 @@
 
 ## Não publicado
 
+- Página de estatísticas no site: palavras por texto, formas e sequências mais frequentes, diversidade lexical, classes,
+  relações e traços. A análise feita à mão e a automática são contadas à parte.
 - Os 17 poemas em tupi de Anchieta (1.091 versos), na ortografia do livro e sem tradução, em
   `corpus/poemas-anchieta/`, com pré-anotação em `treebank/poemas.conllu` (444 sentenças, 12 delas da treebank). A
   conversão e a anotação são automáticas e não foram revisadas. O site mostra os poemas em Textos, Árvores e Busca.
