@@ -1491,8 +1491,10 @@
 7	Tupã	Tupã	NOUN	n	_	8	nmod	_	_
 8	rawsuβi	awsuβ	NOUN	n	Rel=Cont	1	parataxis	_	_
 9	opɨʔape	pɨʔa	NOUN	n	Case=Loc|Reflex=Yes	8	obl	_	_
-10	seko	eko	NOUN	n	Rel=NCont	11	nmod	_	_
-11	aβɨpotareʔɨma	aβɨpotar	VERB	v	Polarity=Neg|VerbForm=Ger	1	xcomp	_	_
+10	seko	eko	NOUN	n	Rel=NCont	12	nmod	_	_
+11-12	aβɨpotareʔɨma	_	_	_	_	_	_	_	_
+11	aβɨ	aβɨ	VERB	v	_	12	xcomp	_	_
+12	potareʔɨma	potar	VERB	v	Polarity=Neg|VerbForm=Ger	1	xcomp	_	_
 
 # sent_id = araujo-0089
 # text = Omaʔeʔu wemimoʔeeta pɨri karukeme , Santo-Sacramento meʔeŋa janone .
@@ -1548,8 +1550,10 @@
 7	rawsuβi	awsuβ	NOUN	n	Rel=Cont	3	ccomp	_	_
 8	o	o	PRON	pron	PronType=Prs|Reflex=Yes	9	nmod	_	_
 9	pɨʔape	pɨʔa	NOUN	n	Case=Loc	10	nmod	_	_
-10	seko	eko	NOUN	n	Rel=NCont	11	obj	_	_
-11	aβɨpotareʔɨma	aβɨpotar	VERB	v	Polarity=Neg|VerbForm=Ger	7	dep	_	_
+10	seko	eko	NOUN	n	Rel=NCont	12	obj	_	_
+11-12	aβɨpotareʔɨma	_	_	_	_	_	_	_	_
+11	aβɨ	aβɨ	VERB	v	_	12	xcomp	_	_
+12	potareʔɨma	potar	VERB	v	Polarity=Neg|VerbForm=Ger	7	dep	_	_
 
 # sent_id = araujo-0092
 # text = Sorɨβete rako aβa tegwama porarasara moroposanoŋara mosaŋa tekoβe jara rerekoara supe ogwasema
@@ -6124,12 +6128,14 @@
 # source_ref = p. 32
 # tudet_id = 44472
 # status = automatico
-1	Iʔaŋa	ʔaŋ	NOUN	n	Case=Ref|Rel=NCont	2	obj	_	_
-2	ʔupota	ʔupotar	VERB	v	VerbForm=Ger	6	advcl	_	_
-3	e	e	PART	prcl	_	2	discourse	_	_
-4	,	,	PUNCT	punct	_	6	punct	_	_
-5	pɨsare	pɨsare	ADV	adv	_	6	advmod	_	_
-6	nakeraŋai	nakeraŋa	NOUN	n	NonFoc=Yes	0	root	_	_
+1	Iʔaŋa	ʔaŋ	NOUN	n	Case=Ref|Rel=NCont	3	obj	_	_
+2-3	ʔupota	_	_	_	_	_	_	_	_
+2	ʔu	ʔu	VERB	v	_	3	xcomp	_	_
+3	pota	potar	VERB	v	VerbForm=Ger	7	advcl	_	_
+4	e	e	PART	prcl	_	3	discourse	_	_
+5	,	,	PUNCT	punct	_	7	punct	_	_
+6	pɨsare	pɨsare	ADV	adv	_	7	advmod	_	_
+7	nakeraŋai	nakeraŋa	NOUN	n	NonFoc=Yes	0	root	_	_
 
 # sent_id = teatro-0137
 # text = Awje ! Ajeʔeŋ , Sarawaj !
@@ -7100,9 +7106,11 @@
 1	Ene	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	3	nsubj	_	_
 2	ae	ae	PART	prcl	_	1	discourse	_	_
 3	erejekoa	erejekoa	VERB	v	Number=Sing|Person=2|Reflex=Yes	0	root	_	_
-4	ʃeroka	ok	NOUN	n	Number=Sing|Person[psor]=1|Rel=Cont	5	obj	_	_
-5	poβupota	poβupotar	VERB	v	VerbForm=Ger	3	advcl	_	_
-6	.	.	PUNCT	punct	_	3	punct	_	_
+4	ʃeroka	ok	NOUN	n	Number=Sing|Person[psor]=1|Rel=Cont	6	obj	_	_
+5-6	poβupota	_	_	_	_	_	_	_	_
+5	poβu	poβu	VERB	v	_	6	xcomp	_	_
+6	pota	potar	VERB	v	VerbForm=Ger	3	advcl	_	_
+7	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = teatro-0191
 # text = nerase , ejeapirõ ! Oropɨsɨk !

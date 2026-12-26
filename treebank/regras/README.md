@@ -57,6 +57,11 @@ Na coluna MISC:
   `Reflex=Yes` (4.3).
 - `Case=Ref` só aparece onde o *-a* se vê, isto é, depois de consoante.
 - A fala citada é `ccomp` do verbo *ʔi* (10.2.2). As orações seguintes ligam-se por `parataxis`.
+- *Potar* "querer" junto de outro verbo se separa sempre, por decisão do autor: *ojkopota* é um token múltiplo com *ojko*
+  (`iko`, `xcomp`) e *pota* (`potar`), que é o núcleo e fica com os dependentes. Não há traço de desiderativo. As regras
+  dão o lema composto (`ikopotar`) e `scripts/potar.py` separa.
+- *βerameʔĩ* "parecer" é VERB e `xcomp` do verbo anterior, *jepʲakukar* tem o lema `epʲakukar`, *-eta* se escreve junto do
+  nome, com `Number=Plur`, e *taʃe-* com verbo transitivo é VERB com objeto de 1ª pessoa. Vêm da revisão do lote 1.
 - `nsubj` e `obj` de sintagmas soltos seguem a ordem SOV e a animacidade (5.6). É a parte menos segura.
 
 ## Os poemas
@@ -78,12 +83,12 @@ palavras e sem contar a pontuação:
 
 | | Sentenças de Araújo | Todas |
 |---|---|---|
-| Palavras | 1.298 | 3.433 |
-| Classe (UPOS) | 88,0% | 83,0% |
-| Lema | 80,8% | 72,0% |
-| Traços (F1) | 67,9% | 62,3% |
-| Núcleo certo (UAS) | 64,1% | 61,6% |
-| Núcleo e relação certos (LAS) | 48,1% | 45,3% |
+| Palavras | 1.300 | 3.437 |
+| Classe (UPOS) | 87,5% | 82,7% |
+| Lema | 80,9% | 72,1% |
+| Traços (F1) | 67,7% | 62,2% |
+| Núcleo certo (UAS) | 64,1% | 61,5% |
+| Núcleo e relação certos (LAS) | 48,2% | 45,3% |
 
 Os números são um pouco otimistas para o resto do catecismo: parte dos radicais foi tirada dessas mesmas
 sentenças, e o texto delas já está limpo. Também contam como erro as diferenças entre anotações da própria

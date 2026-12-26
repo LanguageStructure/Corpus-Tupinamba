@@ -97,7 +97,7 @@ NMLZ = [
     (('penwar', 'pewar', 'nwar'), '', 'CCirc', ('n',), .5),
 ]
 VERBAL = [(('ukar',), 'C', {'Voice': 'Cau'}, 'vt', .3), (('ukar',), 'V', {'Voice': 'Cau'}, 'vt', .3),
-          (('potar', 'motar'), '', {'Mood': 'Des'}, None, .5)]
+          (('potar', 'motar'), '', {}, None, .5)]
 # Consoantes que caem ou mudam diante de sufixo iniciado por consoante.
 LOST = {'s': 'rβ', 'p': 'rβ', 'k': 'r', 'n': 'r', 't': 'r', 'β': 'rβ', 'w': 'rβ', 'ŋ': 'mr', 'm': 'rm'}
 VALENCY = [('je', {'Reflex': 'Yes'}, ('vt',), 'vi', .3), ('jo', {'Voice': 'Rcp'}, ('vt',), 'vi', .5),
@@ -170,9 +170,12 @@ def stem(u, depth=0):
         for b, extra in bases(forms, ctx):
             for s in stem(b, depth + 1):
                 if s.cat in ('vt', 'vi', 'vs'):
-                    m = merge(s.feats, {} if 'Mood' in feats else feats)
+                    want = 'potar' in forms                        # potar.py separa depois o lema composto
+                    if want and (s.lemma.endswith('potar') or 'Nomzr' in s.feats):
+                        continue
+                    m = merge(s.feats, feats)
                     if m is not None:
-                        add(S(s.cost + cost + extra, cat or s.cat, s.rel, s.lemma, m))
+                        add(S(s.cost + cost + extra, cat or s.cat, s.rel, s.lemma + 'potar' * want, m))
     for p, feats, cats, cat, cost in VALENCY:
         if not u.startswith(p) or len(u) - len(p) < 2:
             continue
@@ -366,7 +369,7 @@ def core(w):
                                 c += .25
                             if obj == 's' and s.rel not in ('s', 'r'):
                                 c += .8
-                            if obj in ('i', 'j') and s.rel == 's' and 'Voice' not in s.feats:
+                            if obj in ('i', 'j') and s.rel == 's' and ('Voice' not in s.feats or s.lemma == 'epʲakukar'):
                                 c += .6
                             add(c, 'VERB', s, {**subject(f, s.cat == 'vt'), **extra, **more}, 'fin')
                 if not neg and not hort or hort:
@@ -376,6 +379,17 @@ def core(w):
                             for s in stem(x[len(p):]):
                                 if s.cat == 'vt':
                                     add(ec + .5, 'VERB', s, {**f, **extra}, 'fin')
+
+    # permissivo com objeto de 1ª pessoa: taʃemojekosuβ, que ele me faça gozar
+    if w.startswith('taʃe') and len(w) > 6:
+        obj = {'Mood': 'Per', 'Number[obj]': 'Sing', 'Person[obj]': '1', 'Person[subj]': '3'}
+        for u, kind, ef, ec in ends:
+            if kind == 'bare':
+                for p, rels in (('taʃer', 'rst'), ('taʃe', '0')):
+                    if u.startswith(p) and len(u) > len(p) + 1:
+                        for s in stem(u[len(p):]):
+                            if s.cat == 'vt' and s.rel in rels and 'Nomzr' not in s.feats:
+                                add(ec, 'VERB', s, obj, 'fin')
 
     # 2. formas nominais e gerúndio: possuidor ou relacional + tema + desinência (4.3.2, 7.8, 9.6, 10.2.3)
     pre = [('', {}, '', 0.)]                                        # (prefixo, traços, relacional, custo)
@@ -530,6 +544,8 @@ def closed(w):
         kind = 'ger'
     if w in ('jaβa', 'ʔjaβa'):
         kind = 'n'
+    if w == 'βerameʔĩ':                                            # parecer: xcomp do verbo anterior
+        kind = 'adv'
     if feats.get('Case') == 'Dat':
         kind = 'pp'
     return [A(-.4, r['upos'], r['xpos'], r['lemma'], feats, kind, False, 'Nomzr' in feats, '', False)]

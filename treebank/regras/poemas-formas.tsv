@@ -28,7 +28,7 @@ toroawsune	awsuβ	VERB	v	Mood=Per|Number[obj]=Sing|Number[subj]=Sing|Person[obj]
 toroawsu	awsuβ	VERB	v	Mood=Per|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=2|Person[subj]=1	fin	vt	
 toroawsukatu	awsuβ	VERB	v	Intens=Yes|Mood=Per|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=2|Person[subj]=1	fin	vt	
 oroawsukatu	awsuβ	VERB	v	Intens=Yes|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=2|Person[subj]=1	fin	vt	
-oroawsupotakatu	awsuβ	VERB	v	Clusivity=Ex|Intens=Yes|Number[obj]=Sing|Number[subj]=Plur|Person[obj]=2|Person[subj]=1	fin	vt	
+oroawsupotakatu	awsuβpotar	VERB	v	Clusivity=Ex|Intens=Yes|Number[obj]=Sing|Number[subj]=Plur|Person[obj]=2|Person[subj]=1	fin	vt	
 oroamotakatu	amotar	VERB	v	Intens=Yes|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=2|Person[subj]=1	fin	vt	
 toroporaka	porakar	VERB	v	Mood=Per|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=2|Person[subj]=1	fin	vt	
 toroakɨpʷereka	akɨpʷerekar	VERB	v	Mood=Per|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=2|Person[subj]=1	fin	vt	
@@ -101,7 +101,7 @@ oremoawje	moawje	NOUN	n	Clusivity=Ex|Number[psor]=Plur|Person[psor]=1	n
 ejmoiŋe	ike	VERB	v	Mood=Imp|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=Cau	fin	vt	
 erejosuβ	suβ	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=2	fin	vt	
 erejosu	suβ	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=2	fin	vt	
-ojosupota	suβ	VERB	v	Person[obj]=3|Person[subj]=3	fin	vt	
+ojosupota	suβpotar	VERB	v	Person[obj]=3|Person[subj]=3	fin	vt	
 ojopɨk	pɨk	VERB	v	Person[obj]=3|Person[subj]=3	fin	vt	
 ojopʲa	pʲa	VERB	v	Person[obj]=3|Person[subj]=3	fin	vt	
 erejopʷã	pʷã	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=2	fin	vt	
@@ -147,7 +147,7 @@ wijerureβo	jerure	VERB	v	Number=Sing|Person=1|VerbForm=Ger	ger
 jajerureβo	jerure	VERB	v	Clusivity=In|Number=Plur|Person=1|VerbForm=Ger	ger		
 orojerureβo	jerure	VERB	v	Clusivity=Ex|Number=Plur|Person=1|VerbForm=Ger	ger		
 omemɨporaŋete	memɨrporaŋ	NOUN	n	Intens=Yes|Reflex=Yes	n		
-nerepʲapota	epʲak	VERB	v	Number[psor]=Sing|Person[psor]=2|Rel=Cont|VerbForm=Ger	ger	vt	
+nerepʲapota	epʲakpotar	VERB	v	Number[psor]=Sing|Person[psor]=2|Rel=Cont|VerbForm=Ger	ger	vt	
 teʔikatu	eʔikatu	VERB	v	Mood=Per|Person=3	fin		
 Ó	ó	INTJ	intj	_	intj		
 nerɨge	ɨge	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	n		
@@ -250,7 +250,7 @@ tapʷam	puʔam	VERB	v	Mood=Per|Number=Sing|Person=1	fin
 topʷam	puʔam	VERB	v	Mood=Per|Person=3	fin		
 tijɨrõ	jɨrõ	NOUN	n	Mood=Per|Rel=NCont	pred		
 tijɨrõŋatu	jɨrõ	NOUN	n	Intens=Yes|Mood=Per|Rel=NCont	pred		
-ijɨrõŋatupota	jɨrõ	NOUN	n	Intens=Yes|Rel=NCont	pred		
+ijɨrõŋatupota	jɨrõpotar	NOUN	n	Intens=Yes|Rel=NCont	pred		
 orepokoka	pokok	VERB	v	Clusivity=Ex|Number[psor]=Plur|Person[psor]=1|VerbForm=Ger	ger	vt	
 opaβi	opaβ	PRON	pron	PronType=Tot	pron		
 nereβurusu	eβurusu	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	n		
@@ -332,7 +332,7 @@ imojasewasewaβo	jaseʔo	VERB	v	Aspect=Iter|Rel=NCont|VerbForm=Ger|Voice=Cau	ger
 iasoʔikatwaβo	asoʔi	VERB	v	Intens=Yes|Rel=NCont|VerbForm=Ger	ger	vt	
 ikamusej	kamusej	NOUN	n	Rel=NCont	pred		
 iporeawsumirĩ	poreawsuβ	NOUN	n	Degree=Dim|Rel=NCont	n		
-Janepojpota	poj	VERB	v	Clusivity=In|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	fin	vt	
+Janepojpota	pojpotar	VERB	v	Clusivity=In|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	fin	vt	
 ruj	uβ	NOUN	n	NonFoc=Yes|Rel=Cont	nfoc		
 tuj	uβ	NOUN	n	NonFoc=Yes|Rel=NCont	nfoc		
 karuape	karu	NOUN	n	Case=Loc|Nomzr=Circ	obl		
@@ -385,7 +385,7 @@ pitaŋĩporaŋete	pitaŋĩporaŋ	NOUN	n	Intens=Yes	n
 tirwã	tetiruã	ADV	adv	_	adv		
 iakuʔi	akuʔi	NOUN	n	Rel=NCont	pred		
 janepɨsɨrõ	pɨsɨrõ	VERB	v	Clusivity=In|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	fin	vt	
-asawsukatupota	awsuβ	VERB	v	Intens=Yes|Number[subj]=Sing|Person[obj]=3|Person[subj]=1	fin	vt	
+asawsukatupota	awsuβpotar	VERB	v	Intens=Yes|Number[subj]=Sing|Person[obj]=3|Person[subj]=1	fin	vt	
 timaʔenuakatu	maʔenuar	NOUN	n	Intens=Yes|Mood=Per|Rel=NCont	pred		
 janerokesɨ̃	okesɨ̃	VERB	v	Clusivity=In|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	fin	vt	
 janesenõja	enõj	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	n		

@@ -17,6 +17,7 @@ from collections import Counter, defaultdict
 import book_text
 import common as C
 import morph as M
+import potar
 
 OUT = C.CATECHISM_TREES
 TOKEN = re.compile(r"\{[^{}]*\}|⟨[^⟨⟩]*⟩|[^\W\d_](?:[^\W_]|[\u0300-\u036f]|['’‘](?=\w))*|\d+|\.{2,}|[^\w\s]")
@@ -245,6 +246,8 @@ def chunk(seg):
         if u and t.head is None and u.kind == 'propn' and t.kind in ('propn', 'n'):
             if t.form.lower().rstrip('.') in TITLES:
                 attach(t, u, 'compound')
+            elif t.an.lemma == 'Tupã' and u.form == 'Espírito':
+                attach(u, t, 'flat')
             elif t.kind == 'propn' and t.an.lemma != 'Tupã' and u.an.lemma != 'Tupã':
                 attach(u, t if t.rel != 'flat' else t.head, 'flat')
     # genitivo e argumento contíguo: o dependente precede o núcleo (4.3.2, 8.5, 9.6)
@@ -401,6 +404,9 @@ def segment(seg):
                     attach(t, left[-1], 'conj')
                     continue
             argument(t, nearest(t, heads, after=True), words, commas, main)
+        elif t.an.lemma == 'βerameʔĩ':                             # oβeβeβo βerameʔĩ, como que voando
+            p = next((x for x in reversed(words) if x.i < t.i and x.kind not in ('part', 'adp', 'adv')), None)
+            attach(t, p if p is not None and not below(p, t) else nearest(t, heads), 'xcomp')
         elif k == 'adv':
             if t.an.lemma in ('βe', 'aβe', 'jõ', 'ete') and t.i and words[0] is not t:
                 p = next(x for x in reversed(words) if x.i < t.i)
@@ -656,7 +662,7 @@ def build():
             t.form = unicodedata.normalize('NFC', t.form)
         extra = [(k, unicodedata.normalize('NFC', v)) for k, v in extra]
         meta += [('text', surface(toks)), *extra, ('text_status', status), ('annotation', 'automatico')]
-        out.append(C.Sentence(meta, rows(toks)))
+        out.append(C.Sentence(meta, potar.split(rows(toks))[0]))
     return out
 
 
@@ -747,7 +753,7 @@ def build_poems():
         for t in toks:
             t.form = unicodedata.normalize('NFC', t.form)
         meta += [('text', surface(toks)), *extra, ('text_status', status), ('annotation', 'automatico')]
-        out.append(C.Sentence(meta, rows(toks)))
+        out.append(C.Sentence(meta, potar.split(rows(toks))[0]))
     stale = [k for k in table if k not in used and k[0] not in kept]
     if stale:
         sys.exit(f'poemas-ajustes.tsv: palavras que não existem: {stale[:5]}')

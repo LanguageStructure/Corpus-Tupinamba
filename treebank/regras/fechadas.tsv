@@ -193,7 +193,7 @@ ajẽ	ajẽ	ADV	adv	_	advmod	4.3.3
 ipo	ipo	ADV	adv	_	advmod	1.4
 nipo	nipo	ADV	adv	_	advmod	6.5.1.3
 memetipo	memetipo	ADV	adv	_	advmod	4.3.1
-jakatu	jakatu	ADV	adv	_	advmod	4.3.3
+jakatu	jakatu	ADV	adv	Intens=Yes	advmod	4.3.3
 ojoja	jojaβe	ADV	adv	_	advmod	4.3.3
 jojaβe	jojaβe	ADV	adv	_	advmod	4.3.3
 ojojaβe	jojaβe	ADV	adv	_	advmod	4.3.3
@@ -335,3 +335,5 @@ koʔɨreme	koʔɨreme	ADV	adv	AdvType=Temp	advmod	4.3.3
 ourɨ	ur	VERB	v	Person=3	root	9.6
 epe	epe	PART	prcl	_	discourse	6.5
 janej	jane	PRON	pron	Clusivity=In|Number=Plur|Person=1|PronType=Prs	nmod	4.3.1
+aje	aje	ADV	adv	_	advmod	lote 1
+βerameʔĩ	βerameʔĩ	VERB	v	_	xcomp	10.2.3
