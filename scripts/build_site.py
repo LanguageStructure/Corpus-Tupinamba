@@ -210,11 +210,12 @@ def build():
     return {
         DOCS / 'data/texts.json': dump(texts), DOCS / 'data/trees.json': dump(trees),
         DOCS / 'data/trees-catecismo.json': dump(auto_trees), DOCS / 'data/trees-poemas.json': dump(poem_trees),
-        DOCS / 'data/lexicon.json': dump(lexicon), DOCS / 'data/palavras.json': dump(cards), DOCS / 'data/stats.json': dump(stats, 1),
+        DOCS / 'data/lexicon.json': dump(lexicon), DOCS / 'data/stats.json': dump(stats, 1),
         DOCS / 'downloads/tupinamba.conllu': '\n'.join(map(str, sents)) + '\n',
         DOCS / 'downloads/tupinamba-grafia-tudet.conllu': C.TREEBANK.read_text(encoding='utf-8'),
         DOCS / 'downloads/catecismo-araujo.conllu': C.CATECHISM_TREES.read_text(encoding='utf-8'),
         DOCS / 'downloads/poemas-anchieta.conllu': C.POEM_TREES.read_text(encoding='utf-8'),
+        DOCS / 'data/palavras.json': dump(cards),
         DOCS / 'downloads/glossario.tsv': C.GLOSSARY.read_text(encoding='utf-8'),
         DOCS / 'downloads/poemas-anchieta-versos.tsv': C.VERSES.read_text(encoding='utf-8'),
         DOCS / 'downloads/catecismo-araujo-unidades.tsv': C.tsv_text(C.UNIT_FIELDS, unit_rows),
