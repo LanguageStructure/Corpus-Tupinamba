@@ -59,6 +59,7 @@ a.card:hover{border-color:var(--accent)}.card p{margin:0;color:var(--muted);font
 .u .meta a{color:inherit}.u .no{font-size:13px;color:var(--muted);text-decoration:none;padding:5px 0 0 6px;font-variant-numeric:tabular-nums}.u .no:hover{color:var(--accent);text-decoration:underline}.u .ed{font-size:13.5px;color:#8a2f15}
 body.no-tb .u .tb{display:none}
 .pager{display:flex;justify-content:space-between;gap:12px;margin-top:22px}
+.alts{border-bottom:1px dotted #7f93bf}.alts i{color:var(--muted);font-style:normal;padding:0 1px}.raw{color:#8a2f15;border-bottom:1px dotted #d49a86}
 /* busca */
 .hits{list-style:none;margin:18px 0 0;padding:0}.hits li{padding:11px 0;border-bottom:1px solid #edf0f4}
 .hits .alt{font:16px/1.45 var(--tupi);color:#6b4a3f}.hits .f{font:19px/1.45 var(--tupi);overflow-wrap:anywhere}mark{background:#ffe08a;color:inherit;border-radius:3px;padding:0 1px}

@@ -14,10 +14,20 @@ O corpus segue a ortografia de Gerardi, *A Role and Reference Grammar Descriptio
 | Catecismo, unidade com sentença correspondente na treebank | A sentença da treebank | `automatico` |
 | Catecismo, calendário | Regras 40 a 44 | `automatico` |
 | Catecismo, amostra de 22 unidades | Consulta caso a caso | `automatico` |
-| Catecismo, o restante | Nenhuma: grafia de 1618 | `fonte` |
+| Catecismo, 2.494 unidades na grafia de 1618 | Cada palavra trocada por uma forma documentada | `automatico` |
+| Catecismo, o que não é tupi ou não foi reconhecido | Nenhuma | `fonte` |
 
 O impresso de 1618 não escreve a oclusiva glotal. Por isso não há regra que o converta: cada palavra
-depende de uma forma já documentada.
+depende de uma forma já documentada. Na coluna `text_book`:
+
+- `{aʔe|ae}`: há mais de uma leitura possível;
+- `⟨poai⟩`: não se achou forma documentada, e a palavra fica na grafia da fonte;
+- na coluna `note`, `conferir:` lista palavras formadas a partir de um radical documentado ou
+  aproximadas por uma letra.
+
+Em 173 frases que a treebank também tem, sem usar a treebank na conversão, 92,6% das letras e 71% das
+palavras coincidiram, contada a divisão de palavras. Uma palavra sem marca também pode estar errada.
+Ao revisar uma unidade, tire as marcas e mude `status` para `revisado`.
 
 ## Decisões em aberto
 

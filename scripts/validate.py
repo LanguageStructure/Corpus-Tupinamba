@@ -42,6 +42,8 @@ def check_corpus(add):
             bad('estado-invalido', u['status'])
         if (u['status'] == 'fonte') == bool(u['text_book']):
             bad('estado-incoerente', 'text_book e status não combinam')
+        if u['status'] == 'revisado' and re.search(r'[{}|⟨⟩]', u['text_book']):
+            bad('marca-em-texto-revisado', u['text_book'])
         if u['dup_of']:
             if u['dup_of'] not in ids:
                 bad('repeticao-sem-original', u['dup_of'])

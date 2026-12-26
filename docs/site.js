@@ -5,7 +5,7 @@ const MENU = EN
      ['cobertura.html', 'Progress'], ['downloads.html', 'Downloads'], ['sobre.html', 'About']]
   : [['textos.html', 'Textos'], ['busca.html', 'Busca'], ['lexico.html', 'Léxico'], ['arvores.html', 'Árvores'],
      ['cobertura.html', 'Andamento'], ['downloads.html', 'Downloads'], ['sobre.html', 'Sobre']];
-const REPO = 'https://github.com/LanguageStructure/Corpus-Tupinamb-';
+const REPO = 'https://github.com/LanguageStructure/Corpus-Tupinamba';
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const num = n => Number(n || 0).toLocaleString(EN ? 'en' : 'pt-BR');
@@ -13,6 +13,14 @@ const load = name => fetch(`data/${name}.json`).then(r => { if (!r.ok) throw Err
 const failed = el => () => { el.textContent = 'Não foi possível carregar os dados. Recarregue a página.'; };
 const STATUS = {fonte: ['', 'não convertido'], automatico: ['auto', 'conversão automática'], revisado: ['ok', 'revisado']};
 const badge = st => `<span class="badge ${STATUS[st][0]}">${STATUS[st][1]}</span>`;
+
+/* Marcas da conversão automática: {a|b} são leituras possíveis; ⟨x⟩, palavra sem forma documentada,
+   mantida na grafia da fonte. `parts` divide o texto em trechos com todas as leituras de cada um. */
+const parts = text => text.split(/(\{[^}]*\}|⟨[^⟩]*⟩)/).filter(Boolean).map(x =>
+  x[0] === '{' ? {read: x.slice(1, -1).split('|'), kind: 'alt'} : x[0] === '⟨' ? {read: [x.slice(1, -1)], kind: 'raw'} : {read: [x], kind: ''});
+const wrap = (kind, html) => kind === 'alt' ? `<span class="alts" title="Leituras possíveis">${html}</span>`
+  : kind === 'raw' ? `<span class="raw" title="Sem forma documentada: grafia da fonte">${html}</span>` : html;
+const tupi = text => parts(text).map(p => wrap(p.kind, p.read.map(esc).join('<i>/</i>'))).join('');
 
 /* Esqueleto comum às grafias de 1618 e fonológica (ver scripts/common.py): só para buscar. */
 const RULES = [['ſ', 's'], ['ç', 's'], ['ʃ', 's'], ['x', 's'], ['z', 's'], ['ɲ', 'n'], ['nh', 'n'], ['ŋ', 'n'], ['ng', 'n'],

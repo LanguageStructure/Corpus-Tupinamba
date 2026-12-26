@@ -7,13 +7,13 @@
   "types": 10705,
   "in_treebank": 225,
   "origin": {
+   "unidade": 2481,
    "treebank": 173,
-   "regras": 87,
-   "unidade": 22
+   "regras": 87
   },
   "status": {
-   "fonte": 2527,
-   "automatico": 282,
+   "fonte": 68,
+   "automatico": 2741,
    "revisado": 0
   },
   "spelling": {
@@ -25,55 +25,55 @@
    {
     "book": "",
     "units": 122,
-    "converted": 91,
+    "converted": 122,
     "in_treebank": 15
    },
    {
     "book": "1",
     "units": 446,
-    "converted": 50,
+    "converted": 435,
     "in_treebank": 72
    },
    {
     "book": "2",
     "units": 521,
-    "converted": 3,
+    "converted": 501,
     "in_treebank": 0
    },
    {
     "book": "3",
     "units": 331,
-    "converted": 131,
+    "converted": 323,
     "in_treebank": 134
    },
    {
     "book": "4",
     "units": 311,
-    "converted": 1,
+    "converted": 309,
     "in_treebank": 0
    },
    {
     "book": "5",
     "units": 434,
-    "converted": 1,
+    "converted": 414,
     "in_treebank": 0
    },
    {
     "book": "6",
     "units": 286,
-    "converted": 5,
+    "converted": 281,
     "in_treebank": 4
    },
    {
     "book": "7",
     "units": 155,
-    "converted": 0,
+    "converted": 153,
     "in_treebank": 0
    },
    {
     "book": "8",
     "units": 203,
-    "converted": 0,
+    "converted": 203,
     "in_treebank": 0
    }
   ]
