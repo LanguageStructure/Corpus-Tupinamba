@@ -84,9 +84,9 @@ palavras e sem contar a pontuação:
 | | Sentenças de Araújo | Todas |
 |---|---|---|
 | Palavras | 1.300 | 3.437 |
-| Classe (UPOS) | 87,5% | 82,7% |
+| Classe (UPOS) | 87,7% | 82,9% |
 | Lema | 80,9% | 72,1% |
-| Traços (F1) | 67,7% | 62,2% |
+| Traços (F1) | 68,2% | 62,5% |
 | Núcleo certo (UAS) | 64,1% | 61,5% |
 | Núcleo e relação certos (LAS) | 48,2% | 45,3% |
 
