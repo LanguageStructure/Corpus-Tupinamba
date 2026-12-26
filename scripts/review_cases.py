@@ -3,13 +3,15 @@
 
     python scripts/review_cases.py export                       grava treebank/revisao/casos.conllu
     python scripts/review_cases.py import ARQUIVO [--dry-run]   aplica as decisões do arquivo revisado
+    python scripts/review_cases.py fill                         aplica as sugestões que ficaram sem decisão
 
 O arquivo traz as sentenças inteiras, na ortografia do livro, agrupadas por tipo de dúvida. Cada caso está
 no MISC da palavra: `Duvida=` (coluna), `Sugestao=` e `Decisao=?`. Quem revisa escreve `sim` ou `nao` em
 `Decisao`, ou muda qualquer coluna. O que continuar com `?` e sem mudança segue em aberto.
 
 A importação compara com `treebank/revisao/casos.conllu`, que não deve ser editado, e registra cada mudança
-em `treebank/mudancas.tsv`.
+em `treebank/mudancas.tsv`. Os valores de `fill` não foram conferidos por ninguém: levam `Auto=` com o nome da
+coluna no MISC da palavra. Ao conferir um deles, apague a marca.
 """
 import sys
 from collections import Counter, defaultdict
@@ -22,6 +24,20 @@ ORIGINAL = C.ROOT / 'treebank/revisao/casos.conllu'
 COLUMNS = {'form': 1, 'lemma': 2, 'upos': 3, 'xpos': 4, 'feats': 5, 'head': 6, 'deprel': 7}
 HELP = ('Em cada palavra com Decisao=? no MISC, escreva Decisao=sim para aceitar a sugestão ou Decisao=nao para '
         'manter o que está. Para outra solução, mude a própria coluna; se o errado for o UPOS, mude o UPOS. O que ficar com ? continua em aberto.')
+
+
+# Sugestões das regras que o contexto mostra erradas, com o valor posto no lugar delas.
+BETTER = {
+    ('araujo-0135', '3'): ('upos', 'PROPN', 'nome próprio (Cireneu)'),
+    ('camaroes-0039', '4'): ('upos', 'PROPN', 'parte do nome Diogo da Costa'),
+    ('araujo-0168', '6'): ('lemma', 'uβ', 'o- + uβ: ao próprio pai'),
+    ('araujo-0220', '14'): ('lemma', 'katupaβẽ', 'a forma já é o lema'),
+    ('teatro-0135', '8'): ('lemma', 'monɨ', 'gerúndio em -aβo'),
+    ('poemas-0004', '20'): ('lemma', 'juβ', 'causativo-comitativo de juβ'),
+    ('poemas-0006', '20'): ('lemma', 'juβ', 'causativo-comitativo de juβ'),
+    ('camaroes-0012', '2'): ('lemma', 'maran', 'como em maramojaŋ, guerrear'),
+    ('camaroes-0037', '7'): ('lemma', 'orɨβ', '-katu já está em Intens=Yes'),
+}
 
 
 def group(row):
@@ -112,6 +128,9 @@ def decide(path, dry):
                 log.append(dict(sent_id=sid, token=o[0], form=t[1], field=field, before=t[i], after=value,
                                 rule='revisão do autor'))
                 t[i] = value
+                if field == 'form':
+                    target.meta = [(k, ' '.join(r[1] for r in target.surface()) if k == 'text' else v)
+                                   for k, v in target.meta]
                 count['valores mudados'] += 1
     print(dict(count))
     print('\n'.join(problems) or 'Nenhum problema.')
@@ -120,10 +139,32 @@ def decide(path, dry):
         C.write_tsv(I.LOG, I.FIELDS, log)
 
 
+def fill():
+    bank, log = C.read_conllu(C.TREEBANK), C.read_tsv(I.LOG)
+    words = {(s.get('sent_id'), r[0]): r for s in bank for r in s.rows}
+    done = Counter()
+    for h in C.read_tsv(I.HINTS):
+        key = h['sent_id'], h['token']
+        field, value, why = BETTER.get(key, (h['field'], h['after'], 'sugestão das regras'))
+        r = words[key]
+        log.append(dict(sent_id=key[0], token=key[1], form=r[1], field=field, before=r[COLUMNS[field]], after=value,
+                        rule=f'automático, por conferir: {why}'))
+        r[COLUMNS[field]] = value
+        marks = misc(r)
+        marks['Auto'] = ','.join(sorted({*marks.get('Auto', '').split(','), field} - {''}))
+        r[9] = '|'.join(f'{k}={v}' for k, v in sorted(marks.items()))
+        done[field] += 1
+    C.write_conllu(C.TREEBANK, bank)
+    C.write_tsv(I.LOG, I.FIELDS, log)
+    print('valores automáticos', dict(done))
+
+
 if __name__ == '__main__':
     if sys.argv[1:2] == ['export']:
         export()
     elif sys.argv[1:2] == ['import'] and len(sys.argv) > 2:
         decide(C.Path(sys.argv[2]), '--dry-run' in sys.argv)
+    elif sys.argv[1:2] == ['fill']:
+        fill()
     else:
         sys.exit(__doc__)

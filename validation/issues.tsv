@@ -15,7 +15,7 @@ treebank	araujo-0002	5	prontype-ausente	kwe DET
 treebank	araujo-0003		traducao-por-nao-revisada	
 treebank	araujo-0003	2	prontype-ausente	ko DET
 treebank	araujo-0004		traducao-por-nao-revisada	
-treebank	araujo-0004	7	lema-ausente	ɨsɨkatãsɨapwana
+treebank	araujo-0004	7	valor-automatico	ɨsɨkatãsɨapwana Auto=lemma
 treebank	araujo-0005		traducao-por-nao-revisada	
 treebank	araujo-0006		traducao-por-nao-revisada	
 treebank	araujo-0007		sem-traducao-por	
@@ -31,7 +31,7 @@ treebank	araujo-0014		traducao-por-nao-revisada
 treebank	araujo-0015		traducao-por-nao-revisada	
 treebank	araujo-0016		traducao-por-nao-revisada	
 treebank	araujo-0016	6	prontype-ausente	jepe PRON
-treebank	araujo-0016	11	lema-ausente	oreamotareʔɨmara
+treebank	araujo-0016	11	valor-automatico	oreamotareʔɨmara Auto=lemma
 treebank	araujo-0017		traducao-por-nao-revisada	
 treebank	araujo-0018		traducao-por-nao-revisada	
 treebank	araujo-0018		fonte-suposta	araujo
@@ -59,11 +59,11 @@ treebank	araujo-0034		sem-traducao-eng
 treebank	araujo-0035		traducao-por-nao-revisada	
 treebank	araujo-0036		traducao-por-nao-revisada	
 treebank	araujo-0037		traducao-por-nao-revisada	
-treebank	araujo-0037	1	lema-ausente	Ojerokɨpe
+treebank	araujo-0037	1	valor-automatico	Ojerokɨpe Auto=lemma
 treebank	araujo-0038		traducao-por-nao-revisada	
 treebank	araujo-0038		fonte-suposta	araujo
 treebank	araujo-0039		traducao-por-nao-revisada	
-treebank	araujo-0039	1	xpos-upos-incoerentes	Marã ADV/pron
+treebank	araujo-0039	1	valor-automatico	Marã Auto=xpos
 treebank	araujo-0040		traducao-por-nao-revisada	
 treebank	araujo-0041		traducao-por-nao-revisada	
 treebank	araujo-0042		traducao-por-nao-revisada	
@@ -98,7 +98,7 @@ treebank	araujo-0064		traducao-por-nao-revisada
 treebank	araujo-0064	6	acento-na-forma	memɨ́ramo
 treebank	araujo-0065		traducao-por-nao-revisada	
 treebank	araujo-0066		traducao-por-nao-revisada	
-treebank	araujo-0066	5	lema-ausente	nijɨpɨj
+treebank	araujo-0066	5	valor-automatico	nijɨpɨj Auto=lemma
 treebank	araujo-0067		traducao-por-nao-revisada	
 treebank	araujo-0068		traducao-por-nao-revisada	
 treebank	araujo-0068		fonte-suposta	araujo
@@ -116,7 +116,7 @@ treebank	araujo-0077	1	prontype-ausente	Marã PRON
 treebank	araujo-0078		traducao-por-nao-revisada	
 treebank	araujo-0079		traducao-por-nao-revisada	
 treebank	araujo-0080		traducao-por-nao-revisada	
-treebank	araujo-0080	1	xpos-upos-incoerentes	maʔepe PRON/prcl
+treebank	araujo-0080	1	valor-automatico	maʔepe Auto=xpos
 treebank	araujo-0080	1	prontype-ausente	maʔepe PRON
 treebank	araujo-0081		traducao-por-nao-revisada	
 treebank	araujo-0082		traducao-por-nao-revisada	
@@ -134,7 +134,7 @@ treebank	araujo-0093		traducao-por-nao-revisada
 treebank	araujo-0093		fonte-suposta	araujo
 treebank	araujo-0093	4	acento-na-forma	repɨ́ramo
 treebank	araujo-0093	5	lema-ausente	ojmoariβeukar
-treebank	araujo-0093	8	lema-ausente	ʃemomwerapane
+treebank	araujo-0093	8	valor-automatico	ʃemomwerapane Auto=lemma
 treebank	araujo-0093	9	lema-ausente	rea
 treebank	araujo-0094		traducao-por-nao-revisada	
 treebank	araujo-0095		traducao-por-nao-revisada	
@@ -162,7 +162,7 @@ treebank	araujo-0110		traducao-por-nao-revisada
 treebank	araujo-0110	1	prontype-ausente	maʔepe PRON
 treebank	araujo-0111		traducao-por-nao-revisada	
 treebank	araujo-0111		fonte-suposta	araujo
-treebank	araujo-0111	1	lema-ausente	Takwara
+treebank	araujo-0111	1	valor-automatico	Takwara Auto=lemma
 treebank	araujo-0111	5	lema-ausente	omemwãnamo
 treebank	araujo-0112		traducao-por-nao-revisada	
 treebank	araujo-0112	3	prontype-ausente	aʔe DET
@@ -180,8 +180,8 @@ treebank	araujo-0119	1	prontype-ausente	iko DET
 treebank	araujo-0119	16	case-sem-adp	janone ADV
 treebank	araujo-0120		traducao-por-nao-revisada	
 treebank	araujo-0121		traducao-por-nao-revisada	
-treebank	araujo-0121	2	xpos-upos-incoerentes	paβẽ PRON/prcl
-treebank	araujo-0121	15	xpos-upos-incoerentes	Cesar PROPN/pron
+treebank	araujo-0121	2	valor-automatico	paβẽ Auto=xpos
+treebank	araujo-0121	15	valor-automatico	Cesar Auto=xpos
 treebank	araujo-0122		traducao-por-nao-revisada	
 treebank	araujo-0123		traducao-por-nao-revisada	
 treebank	araujo-0124		traducao-por-nao-revisada	
@@ -200,12 +200,11 @@ treebank	araujo-0131		traducao-por-nao-revisada
 treebank	araujo-0132		traducao-por-nao-revisada	
 treebank	araujo-0132	2	prontype-ausente	aʔe DET
 treebank	araujo-0133		traducao-por-nao-revisada	
-treebank	araujo-0133	3	xpos-upos-incoerentes	nʔeʔiteʔe ADV/v
+treebank	araujo-0133	3	valor-automatico	nʔeʔiteʔe Auto=xpos|gloss_eŋ=Neg-say-for.no.reason
 treebank	araujo-0134		traducao-por-nao-revisada	
 treebank	araujo-0134	3	prontype-ausente	aʔe DET
 treebank	araujo-0135		traducao-por-nao-revisada	
-treebank	araujo-0135	3	xpos-upos-incoerentes	Cirineu PRON/propn
-treebank	araujo-0135	3	prontype-ausente	Cirineu PRON
+treebank	araujo-0135	3	valor-automatico	Cirineu Auto=upos
 treebank	araujo-0136		traducao-por-nao-revisada	
 treebank	araujo-0137		traducao-por-nao-revisada	
 treebank	araujo-0138		traducao-por-nao-revisada	
@@ -229,12 +228,12 @@ treebank	araujo-0147	5	prontype-ausente	aʔepe DET
 treebank	araujo-0148		traducao-por-nao-revisada	
 treebank	araujo-0149		traducao-por-nao-revisada	
 treebank	araujo-0150		traducao-por-nao-revisada	
-treebank	araujo-0150	4	lema-ausente	inupãsawera
-treebank	araujo-0150	5	lema-ausente	imoperepereβawera
+treebank	araujo-0150	4	valor-automatico	inupãsawera Auto=lemma|gloss_port=RELNC-beat-NOMZR-PAST-REF
+treebank	araujo-0150	5	valor-automatico	imoperepereβawera Auto=lemma|gloss_port=RELNC-wound.RED-NOMZR-PAST-REF
 treebank	araujo-0151		traducao-por-nao-revisada	
 treebank	araujo-0152		traducao-por-nao-revisada	
 treebank	araujo-0153		traducao-por-nao-revisada	
-treebank	araujo-0153	1	lema-ausente	ijukasarama
+treebank	araujo-0153	1	valor-automatico	ijukasarama Auto=lemma|gloss_port=RELNCONT-matar-NOMZR-REF
 treebank	araujo-0154		traducao-por-nao-revisada	
 treebank	araujo-0155		traducao-por-nao-revisada	
 treebank	araujo-0155	5	prontype-ausente	aʔe DET
@@ -262,7 +261,7 @@ treebank	araujo-0166		traducao-por-nao-revisada
 treebank	araujo-0167		traducao-por-nao-revisada	
 treebank	araujo-0167		nota-do-anotador	Check dependencies
 treebank	araujo-0168		traducao-por-nao-revisada	
-treebank	araujo-0168	6	lema-ausente	oguβa
+treebank	araujo-0168	6	valor-automatico	oguβa Auto=lemma
 treebank	araujo-0169		traducao-por-nao-revisada	
 treebank	araujo-0170		traducao-por-nao-revisada	
 treebank	araujo-0170	1	acento-na-forma	Ojtɨ́kɨpe
@@ -286,14 +285,14 @@ treebank	araujo-0182		traducao-por-nao-revisada
 treebank	araujo-0182	1	prontype-ausente	Eβokwe DET
 treebank	araujo-0182	10	acento-na-forma	imemɨ́ramo
 treebank	araujo-0183		traducao-por-nao-revisada	
-treebank	araujo-0183	4	xpos-upos-incoerentes	marã ADV/pron
+treebank	araujo-0183	4	valor-automatico	marã Auto=xpos
 treebank	araujo-0184		traducao-por-nao-revisada	
 treebank	araujo-0184	5	acento-na-forma	isɨ́ramo
 treebank	araujo-0185		traducao-por-nao-revisada	
 treebank	araujo-0186		traducao-por-nao-revisada	
 treebank	araujo-0186	10	prontype-ausente	jepe PRON
 treebank	araujo-0187		traducao-por-nao-revisada	
-treebank	araujo-0187	1	xpos-upos-incoerentes	Marã ADV/pron
+treebank	araujo-0187	1	valor-automatico	Marã Auto=xpos
 treebank	araujo-0187	3	prontype-ausente	aʔe DET
 treebank	araujo-0188		traducao-por-nao-revisada	
 treebank	araujo-0189		traducao-por-nao-revisada	
@@ -319,7 +318,6 @@ treebank	araujo-0204		traducao-por-nao-revisada
 treebank	araujo-0204	5	prontype-ausente	aʔepeno DET
 treebank	araujo-0205		traducao-por-nao-revisada	
 treebank	araujo-0205	7	prontype-ausente	aʔe DET
-treebank	araujo-0205	11	lema-ausente	mopena
 treebank	araujo-0206		traducao-por-nao-revisada	
 treebank	araujo-0207		traducao-por-nao-revisada	
 treebank	araujo-0208		traducao-por-nao-revisada	
@@ -330,7 +328,7 @@ treebank	araujo-0210		traducao-por-nao-revisada
 treebank	araujo-0211		traducao-por-nao-revisada	
 treebank	araujo-0212		traducao-por-nao-revisada	
 treebank	araujo-0213		traducao-por-nao-revisada	
-treebank	araujo-0213	7	lema-ausente	tɨmawereʔɨma
+treebank	araujo-0213	7	valor-automatico	tɨmawereʔɨma Auto=lemma
 treebank	araujo-0214		traducao-por-nao-revisada	
 treebank	araujo-0214	3	acento-na-forma	ipɨ́ri
 treebank	araujo-0215		traducao-por-nao-revisada	
@@ -340,18 +338,18 @@ treebank	araujo-0217	2	prontype-ausente	aʔe DET
 treebank	araujo-0218		traducao-por-nao-revisada	
 treebank	araujo-0218		fonte-suposta	araujo
 treebank	araujo-0219		traducao-por-nao-revisada	
-treebank	araujo-0220	14	lema-ausente	katupaβẽ
+treebank	araujo-0220	14	valor-automatico	katupaβẽ Auto=lemma
 treebank	araujo-0220	15	lema-ausente	nesawsuβa
 treebank	teatro-0001		traducao-por-nao-revisada	
 treebank	teatro-0001	5	prontype-ausente	ajpo DET
 treebank	teatro-0002		traducao-por-nao-revisada	
 treebank	teatro-0003		traducao-por-nao-revisada	
-treebank	teatro-0003	2	xpos-upos-incoerentes	ajõ ADV/posp
+treebank	teatro-0003	2	valor-automatico	ajõ Auto=xpos
 treebank	teatro-0003	3	prontype-ausente	ko DET
 treebank	teatro-0004		traducao-por-nao-revisada	
 treebank	teatro-0005		traducao-por-nao-revisada	
 treebank	teatro-0006		traducao-por-nao-revisada	
-treebank	teatro-0006	10	lema-ausente	imoerapwanɨmɨra
+treebank	teatro-0006	10	valor-automatico	imoerapwanɨmɨra Auto=lemma
 treebank	teatro-0007		traducao-por-nao-revisada	
 treebank	teatro-0008		traducao-por-nao-revisada	
 treebank	teatro-0009		traducao-por-nao-revisada	
@@ -363,7 +361,7 @@ treebank	teatro-0012	4	prontype-ausente	ajpo DET
 treebank	teatro-0012	7	prontype-ausente	ajpo DET
 treebank	teatro-0013		traducao-por-nao-revisada	
 treebank	teatro-0013	2	prontype-ausente	ko DET
-treebank	teatro-0013	5	lema-ausente	ikawĩwasuβaʔe
+treebank	teatro-0013	5	valor-automatico	ikawĩwasuβaʔe Auto=lemma
 treebank	teatro-0014		sem-traducao-por	
 treebank	teatro-0014		sem-traducao-eng	
 treebank	teatro-0015		sem-traducao-por	
@@ -371,9 +369,9 @@ treebank	teatro-0015		sem-traducao-eng
 treebank	teatro-0015		fonte-suposta	teatro
 treebank	teatro-0016		sem-traducao-por	
 treebank	teatro-0016		sem-traducao-eng	
-treebank	teatro-0016	14	xpos-upos-incoerentes	ʔiaβa DET/pron
+treebank	teatro-0016	14	valor-automatico	ʔiaβa Auto=xpos
 treebank	teatro-0016	14	prontype-ausente	ʔiaβa DET
-treebank	teatro-0016	18	xpos-upos-incoerentes	Tupã PROPN/pron
+treebank	teatro-0016	18	valor-automatico	Tupã Auto=xpos
 treebank	teatro-0017		sem-traducao-por	
 treebank	teatro-0017		sem-traducao-eng	
 treebank	teatro-0017	7	lema-ausente	ʃeirunamo
@@ -385,7 +383,7 @@ treebank	teatro-0020		sem-traducao-por
 treebank	teatro-0020		sem-traducao-eng	
 treebank	teatro-0021		sem-traducao-por	
 treebank	teatro-0021		sem-traducao-eng	
-treebank	teatro-0021	7	lema-ausente	ʃereminuʔune
+treebank	teatro-0021	7	valor-automatico	ʃereminuʔune Auto=lemma
 treebank	teatro-0022		sem-traducao-por	
 treebank	teatro-0022		sem-traducao-eng	
 treebank	teatro-0023		traducao-por-nao-revisada	
@@ -411,11 +409,11 @@ treebank	teatro-0035		sem-traducao-por
 treebank	teatro-0035		sem-traducao-eng	
 treebank	teatro-0036		sem-traducao-por	
 treebank	teatro-0036		sem-traducao-eng	
-treebank	teatro-0036	10	xpos-upos-incoerentes	ike ADV/posp
+treebank	teatro-0036	10	valor-automatico	ike Auto=xpos
 treebank	teatro-0037		traducao-por-nao-revisada	
 treebank	teatro-0038		sem-traducao-por	
 treebank	teatro-0038		sem-traducao-eng	
-treebank	teatro-0038	1	lema-ausente	Amoramwe
+treebank	teatro-0038	1	valor-automatico	Amoramwe Auto=lemma
 treebank	teatro-0039		traducao-por-nao-revisada	
 treebank	teatro-0040		traducao-por-nao-revisada	
 treebank	teatro-0041		traducao-por-nao-revisada	
@@ -432,7 +430,7 @@ treebank	teatro-0045		sem-traducao-por
 treebank	teatro-0045		sem-traducao-eng	
 treebank	teatro-0046		sem-traducao-por	
 treebank	teatro-0046		sem-traducao-eng	
-treebank	teatro-0046	9	xpos-upos-incoerentes	opakatu PRON/propn
+treebank	teatro-0046	9	valor-automatico	opakatu Auto=xpos
 treebank	teatro-0047		sem-traducao-por	
 treebank	teatro-0047		sem-traducao-eng	
 treebank	teatro-0048		sem-traducao-por	
@@ -473,7 +471,7 @@ treebank	teatro-0063		sem-traducao-por
 treebank	teatro-0063		sem-traducao-eng	
 treebank	teatro-0064		sem-traducao-por	
 treebank	teatro-0064		sem-traducao-eng	
-treebank	teatro-0064	6	lema-ausente	uʔuβorwera
+treebank	teatro-0064	6	valor-automatico	uʔuβorwera Auto=lemma
 treebank	teatro-0065		sem-traducao-por	
 treebank	teatro-0065		sem-traducao-eng	
 treebank	teatro-0065	1	prontype-ausente	Ako DET
@@ -481,7 +479,7 @@ treebank	teatro-0066		sem-traducao-por
 treebank	teatro-0066		sem-traducao-eng	
 treebank	teatro-0067		sem-traducao-por	
 treebank	teatro-0067		sem-traducao-eng	
-treebank	teatro-0067	5	xpos-upos-incoerentes	Sebastião PROPN/pron
+treebank	teatro-0067	5	valor-automatico	Sebastião Auto=xpos
 treebank	teatro-0068		sem-traducao-por	
 treebank	teatro-0068		sem-traducao-eng	
 treebank	teatro-0069		sem-traducao-por	
@@ -502,7 +500,7 @@ treebank	teatro-0075		sem-traducao-por
 treebank	teatro-0075		sem-traducao-eng	
 treebank	teatro-0076		sem-traducao-por	
 treebank	teatro-0076		sem-traducao-eng	
-treebank	teatro-0076	1	lema-ausente	Ejemorɨrɨj
+treebank	teatro-0076	1	valor-automatico	Ejemorɨrɨj Auto=lemma
 treebank	teatro-0077		sem-traducao-por	
 treebank	teatro-0077		sem-traducao-eng	
 treebank	teatro-0078		traducao-por-nao-revisada	
@@ -523,7 +521,7 @@ treebank	teatro-0084		sem-traducao-por
 treebank	teatro-0084		sem-traducao-eng	
 treebank	teatro-0085		sem-traducao-por	
 treebank	teatro-0085		sem-traducao-eng	
-treebank	teatro-0085	11	xpos-upos-incoerentes	teko NOUN/dem
+treebank	teatro-0085	11	valor-automatico	teko Auto=xpos
 treebank	teatro-0086		sem-traducao-por	
 treebank	teatro-0086		sem-traducao-eng	
 treebank	teatro-0087		sem-traducao-por	
@@ -583,7 +581,7 @@ treebank	teatro-0112		sem-traducao-por
 treebank	teatro-0112		sem-traducao-eng	
 treebank	teatro-0113		sem-traducao-por	
 treebank	teatro-0113		sem-traducao-eng	
-treebank	teatro-0113	7	lema-ausente	oiemoatãmo
+treebank	teatro-0113	7	valor-automatico	oiemoatãmo Auto=lemma
 treebank	teatro-0114		traducao-por-nao-revisada	
 treebank	teatro-0115		sem-traducao-por	
 treebank	teatro-0115		sem-traducao-eng	
@@ -606,7 +604,7 @@ treebank	teatro-0122		sem-traducao-eng
 treebank	teatro-0123		sem-traducao-por	
 treebank	teatro-0123		sem-traducao-eng	
 treebank	teatro-0124		traducao-por-nao-revisada	
-treebank	teatro-0124	4	xpos-upos-incoerentes	seko NOUN/dem
+treebank	teatro-0124	4	valor-automatico	seko Auto=xpos
 treebank	teatro-0125		traducao-por-nao-revisada	
 treebank	teatro-0126		traducao-por-nao-revisada	
 treebank	teatro-0127		sem-traducao-por	
@@ -627,15 +625,15 @@ treebank	teatro-0132	1	lema-ausente	Ajẽ
 treebank	teatro-0133		sem-traducao-por	
 treebank	teatro-0133		sem-traducao-eng	
 treebank	teatro-0133	7	lema-ausente	ojemoŋetaŋetaβo
-treebank	teatro-0133	10	lema-ausente	momurukatuaβo
+treebank	teatro-0133	10	valor-automatico	momurukatuaβo Auto=lemma
 treebank	teatro-0134		sem-traducao-por	
 treebank	teatro-0134		sem-traducao-eng	
-treebank	teatro-0134	2	xpos-upos-incoerentes	ruãpe PART/dem
+treebank	teatro-0134	2	valor-automatico	ruãpe Auto=xpos
 treebank	teatro-0134	3	prontype-ausente	iko DET
 treebank	teatro-0135		sem-traducao-por	
 treebank	teatro-0135		sem-traducao-eng	
-treebank	teatro-0135	1	xpos-upos-incoerentes	Pɨsare ADV/propn
-treebank	teatro-0135	8	lema-ausente	monɨaβo
+treebank	teatro-0135	1	valor-automatico	Pɨsare Auto=xpos
+treebank	teatro-0135	8	valor-automatico	monɨaβo Auto=lemma
 treebank	teatro-0136		sem-traducao-por	
 treebank	teatro-0136		sem-traducao-eng	
 treebank	teatro-0137		sem-traducao-por	
@@ -654,8 +652,8 @@ treebank	teatro-0142		sem-traducao-por
 treebank	teatro-0142		sem-traducao-eng	
 treebank	teatro-0143		sem-traducao-por	
 treebank	teatro-0143		sem-traducao-eng	
-treebank	teatro-0143	6	xpos-upos-incoerentes	ke ADV/n
-treebank	teatro-0143	8	xpos-upos-incoerentes	raa PART/v
+treebank	teatro-0143	6	valor-automatico	ke Auto=xpos
+treebank	teatro-0143	8	valor-automatico	raa Auto=xpos
 treebank	teatro-0144		sem-traducao-por	
 treebank	teatro-0144		sem-traducao-eng	
 treebank	teatro-0145		sem-traducao-por	
@@ -671,8 +669,8 @@ treebank	teatro-0148		sem-traducao-eng
 treebank	teatro-0148	8	prontype-ausente	ko DET
 treebank	teatro-0149		sem-traducao-por	
 treebank	teatro-0149		sem-traducao-eng	
-treebank	teatro-0149	4	xpos-upos-incoerentes	esapɨʔa ADV/n
-treebank	teatro-0149	6	xpos-upos-incoerentes	ʃemoaje NOUN/prcl
+treebank	teatro-0149	4	valor-automatico	esapɨʔa Auto=xpos
+treebank	teatro-0149	6	valor-automatico	ʃemoaje Auto=xpos
 treebank	teatro-0149	7	prontype-ausente	ko DET
 treebank	teatro-0150		traducao-por-nao-revisada	
 treebank	teatro-0151		sem-traducao-por	
@@ -684,43 +682,43 @@ treebank	teatro-0153		sem-traducao-por
 treebank	teatro-0153		sem-traducao-eng	
 treebank	teatro-0154		sem-traducao-por	
 treebank	teatro-0154		sem-traducao-eng	
-treebank	teatro-0154	1	xpos-upos-incoerentes	Tɨnɨse VERB/adv
+treebank	teatro-0154	1	valor-automatico	Tɨnɨse Auto=xpos
 treebank	teatro-0155		sem-traducao-por	
 treebank	teatro-0155		sem-traducao-eng	
 treebank	teatro-0156		sem-traducao-por	
 treebank	teatro-0156		sem-traducao-eng	
 treebank	teatro-0156	5	prontype-ausente	Aʔete PRON
-treebank	teatro-0156	12	xpos-upos-incoerentes	teʔi INTJ/adv
+treebank	teatro-0156	12	valor-automatico	teʔi Auto=xpos
 treebank	teatro-0157		sem-traducao-por	
 treebank	teatro-0157		sem-traducao-eng	
 treebank	teatro-0157	12	prontype-ausente	aʔepe DET
-treebank	teatro-0157	17	lema-ausente	ipotasape
+treebank	teatro-0157	17	valor-automatico	ipotasape Auto=lemma
 treebank	teatro-0158		sem-traducao-por	
 treebank	teatro-0158		sem-traducao-eng	
 treebank	teatro-0159		sem-traducao-por	
 treebank	teatro-0159		sem-traducao-eng	
-treebank	teatro-0159	5	xpos-upos-incoerentes	marã NOUN/adv
+treebank	teatro-0159	5	valor-automatico	marã Auto=xpos
 treebank	teatro-0160		sem-traducao-por	
 treebank	teatro-0160		sem-traducao-eng	
 treebank	teatro-0161		sem-traducao-por	
 treebank	teatro-0161		sem-traducao-eng	
-treebank	teatro-0161	7	xpos-upos-incoerentes	ae PART/pron
-treebank	teatro-0161	8	xpos-upos-incoerentes	aporomoiŋo VERB/dem
+treebank	teatro-0161	7	valor-automatico	ae Auto=xpos
+treebank	teatro-0161	8	valor-automatico	aporomoiŋo Auto=xpos
 treebank	teatro-0162		sem-traducao-por	
 treebank	teatro-0162		sem-traducao-eng	
 treebank	teatro-0163		sem-traducao-por	
 treebank	teatro-0163		sem-traducao-eng	
-treebank	teatro-0163	6	xpos-upos-incoerentes	marã NOUN/adv
+treebank	teatro-0163	6	valor-automatico	marã Auto=xpos
 treebank	teatro-0164		sem-traducao-por	
 treebank	teatro-0164		sem-traducao-eng	
 treebank	teatro-0164	2	prontype-ausente	ko DET
-treebank	teatro-0164	5	xpos-upos-incoerentes	eʔi VERB/propn
+treebank	teatro-0164	5	valor-automatico	eʔi Auto=xpos
 treebank	teatro-0165		sem-traducao-por	
 treebank	teatro-0165		sem-traducao-eng	
 treebank	teatro-0166		sem-traducao-por	
 treebank	teatro-0166		sem-traducao-eng	
 treebank	teatro-0166	3	prontype-ausente	Ajpo DET
-treebank	teatro-0166	8	xpos-upos-incoerentes	jepemo SCONJ/prcl
+treebank	teatro-0166	8	valor-automatico	jepemo Auto=xpos
 treebank	teatro-0167		sem-traducao-por	
 treebank	teatro-0167		sem-traducao-eng	
 treebank	teatro-0168		sem-traducao-por	
@@ -733,35 +731,31 @@ treebank	teatro-0171		sem-traducao-por
 treebank	teatro-0171		sem-traducao-eng	
 treebank	teatro-0172		sem-traducao-por	
 treebank	teatro-0172		sem-traducao-eng	
-treebank	teatro-0172	5	lema-ausente	mojɨrõŋatuaβo
+treebank	teatro-0172	5	valor-automatico	mojɨrõŋatuaβo Auto=lemma
 treebank	teatro-0173		sem-traducao-por	
 treebank	teatro-0173		sem-traducao-eng	
 treebank	teatro-0174		sem-traducao-por	
 treebank	teatro-0174		sem-traducao-eng	
 treebank	teatro-0175		sem-traducao-por	
 treebank	teatro-0175		sem-traducao-eng	
-treebank	teatro-0175	2	xpos-upos-incoerentes	jepe SCONJ/pron
-treebank	teatro-0175	4	xpos-upos-incoerentes	teʔõ NOUN/adv
-treebank	teatro-0175	11	xpos-upos-incoerentes	eʔi VERB/propn
+treebank	teatro-0175	2	valor-automatico	jepe Auto=xpos
+treebank	teatro-0175	4	valor-automatico	teʔõ Auto=xpos
+treebank	teatro-0175	11	valor-automatico	eʔi Auto=xpos
 treebank	teatro-0176		sem-traducao-por	
 treebank	teatro-0176		sem-traducao-eng	
 treebank	teatro-0177		sem-traducao-por	
 treebank	teatro-0177		sem-traducao-eng	
-treebank	teatro-0177	3	xpos-upos-incoerentes	pereko NOUN/propn
-treebank	teatro-0177	4	xpos-upos-incoerentes	aiai NOUN/propn
 treebank	teatro-0178		sem-traducao-por	
 treebank	teatro-0178		sem-traducao-eng	
 treebank	teatro-0178	2	lema-ausente	najejɨj
 treebank	teatro-0179		sem-traducao-por	
 treebank	teatro-0179		sem-traducao-eng	
 treebank	teatro-0179	5	prontype-ausente	ko DET
-treebank	teatro-0179	6	xpos-upos-incoerentes	tupãoka NOUN/propn
-treebank	teatro-0179	10	xpos-upos-incoerentes	oarõanamo NOUN/posp
 treebank	teatro-0180		sem-traducao-por	
 treebank	teatro-0180		sem-traducao-eng	
-treebank	teatro-0180	1	xpos-upos-incoerentes	eʔi VERB/propn
-treebank	teatro-0180	3	xpos-upos-incoerentes	nereroβja VERB/prcl
-treebank	teatro-0180	8	xpos-upos-incoerentes	nepo NOUN/adv
+treebank	teatro-0180	1	valor-automatico	eʔi Auto=xpos
+treebank	teatro-0180	3	valor-automatico	nereroβja Auto=xpos
+treebank	teatro-0180	8	valor-automatico	nepo Auto=xpos
 treebank	teatro-0181		sem-traducao-por	
 treebank	teatro-0181		sem-traducao-eng	
 treebank	teatro-0181	2	prontype-ausente	ko DET
@@ -788,35 +782,33 @@ treebank	teatro-0190		sem-traducao-por
 treebank	teatro-0190		sem-traducao-eng	
 treebank	teatro-0191		sem-traducao-por	
 treebank	teatro-0191		sem-traducao-eng	
-treebank	teatro-0191	1	xpos-upos-incoerentes	nerase NOUN/prcl
+treebank	teatro-0191	1	valor-automatico	nerase Auto=xpos
 treebank	teatro-0192		traducao-por-nao-revisada	
 treebank	teatro-0193		sem-traducao-por	
 treebank	teatro-0193		sem-traducao-eng	
-treebank	teatro-0193	1	xpos-upos-incoerentes	Maʔepe PRON/prcl
+treebank	teatro-0193	1	valor-automatico	Maʔepe Auto=xpos
 treebank	teatro-0193	1	prontype-ausente	Maʔepe PRON
-treebank	teatro-0193	2	xpos-upos-incoerentes	ke ADV/n
-treebank	teatro-0193	3	xpos-upos-incoerentes	tuj NOUN/adv
+treebank	teatro-0193	2	valor-automatico	ke Auto=xpos
+treebank	teatro-0193	3	valor-automatico	tuj Auto=xpos
 treebank	teatro-0194		sem-traducao-por	
 treebank	teatro-0194		sem-traducao-eng	
-treebank	teatro-0194	2	xpos-upos-incoerentes	rwãpe PART/dem
+treebank	teatro-0194	2	valor-automatico	rwãpe Auto=xpos
 treebank	teatro-0194	3	prontype-ausente	e PRON
 treebank	teatro-0195		sem-traducao-por	
 treebank	teatro-0195		sem-traducao-eng	
-treebank	teatro-0195	8	xpos-upos-incoerentes	Erĩ INTJ/punct
+treebank	teatro-0195	8	valor-automatico	Erĩ Auto=xpos
 treebank	teatro-0196		sem-traducao-por	
 treebank	teatro-0196		sem-traducao-eng	
 treebank	teatro-0197		sem-traducao-por	
 treebank	teatro-0197		sem-traducao-eng	
 treebank	teatro-0198		traducao-por-nao-revisada	
 treebank	teatro-0199		traducao-por-nao-revisada	
-treebank	teatro-0199	5	lema-ausente	upiarwera
+treebank	teatro-0199	5	valor-automatico	upiarwera Auto=lemma
 treebank	teatro-0200		traducao-por-nao-revisada	
 treebank	teatro-0200	1	prontype-ausente	Ajpo DET
 treebank	teatro-0201		traducao-por-nao-revisada	
 treebank	teatro-0202		sem-traducao-por	
 treebank	teatro-0202		sem-traducao-eng	
-treebank	teatro-0202	3	xpos-upos-incoerentes	neruʔumusu NOUN/propn
-treebank	teatro-0202	16	xpos-upos-incoerentes	ianu ADV/n
 treebank	teatro-0203		sem-traducao-por	
 treebank	teatro-0203		sem-traducao-eng	
 treebank	teatro-0204		sem-traducao-por	
@@ -827,7 +819,7 @@ treebank	teatro-0206		sem-traducao-eng
 treebank	teatro-0207		traducao-por-nao-revisada	
 treebank	teatro-0208		sem-traducao-por	
 treebank	teatro-0208		sem-traducao-eng	
-treebank	teatro-0208	2	xpos-upos-incoerentes	rokɨpe NOUN/posp
+treebank	teatro-0208	2	valor-automatico	rokɨpe Auto=xpos
 treebank	teatro-0209		sem-traducao-por	
 treebank	teatro-0209		sem-traducao-eng	
 treebank	teatro-0210		sem-traducao-por	
@@ -836,13 +828,13 @@ treebank	teatro-0211		sem-traducao-por
 treebank	teatro-0211		sem-traducao-eng	
 treebank	teatro-0212		sem-traducao-por	
 treebank	teatro-0212		sem-traducao-eng	
-treebank	teatro-0212	5	xpos-upos-incoerentes	βeʔĩ ADV/prcl
+treebank	teatro-0212	5	valor-automatico	βeʔĩ Auto=xpos
 treebank	teatro-0213		sem-traducao-por	
 treebank	teatro-0213		sem-traducao-eng	
-treebank	teatro-0213	6	xpos-upos-incoerentes	kawĩ NOUN/adv
+treebank	teatro-0213	6	valor-automatico	kawĩ Auto=xpos
 treebank	teatro-0213	8	case-sem-adp	ri PART
 treebank	teatro-0214		traducao-por-nao-revisada	
-treebank	teatro-0214	5	xpos-upos-incoerentes	opakatu PRON/propn
+treebank	teatro-0214	5	valor-automatico	opakatu Auto=xpos
 treebank	teatro-0215		sem-traducao-por	
 treebank	teatro-0215		sem-traducao-eng	
 treebank	teatro-0216		sem-traducao-por	
@@ -859,10 +851,10 @@ treebank	teatro-0221		sem-traducao-por
 treebank	teatro-0221		sem-traducao-eng	
 treebank	teatro-0222		sem-traducao-por	
 treebank	teatro-0222		sem-traducao-eng	
-treebank	teatro-0222	2	xpos-upos-incoerentes	ereβase VERB/adv
+treebank	teatro-0222	2	valor-automatico	ereβase Auto=xpos
 treebank	teatro-0223		sem-traducao-por	
 treebank	teatro-0223		sem-traducao-eng	
-treebank	teatro-0223	1	xpos-upos-incoerentes	Ajke VERB/prcl
+treebank	teatro-0223	1	valor-automatico	Ajke Auto=xpos
 treebank	teatro-0224		sem-traducao-por	
 treebank	teatro-0224		sem-traducao-eng	
 treebank	teatro-0225		sem-traducao-por	
@@ -888,7 +880,7 @@ treebank	teatro-0235		sem-traducao-por
 treebank	teatro-0235		sem-traducao-eng	
 treebank	teatro-0236		sem-traducao-por	
 treebank	teatro-0236		sem-traducao-eng	
-treebank	teatro-0236	2	xpos-upos-incoerentes	mosapɨrɨ NUM/n
+treebank	teatro-0236	2	valor-automatico	mosapɨrɨ Auto=xpos
 treebank	teatro-0237		sem-traducao-por	
 treebank	teatro-0237		sem-traducao-eng	
 treebank	teatro-0238		sem-traducao-por	
@@ -899,7 +891,7 @@ treebank	teatro-0240		sem-traducao-por
 treebank	teatro-0240		sem-traducao-eng	
 treebank	teatro-0240	1	prontype-ausente	Ko DET
 treebank	teatro-0240	3	case-sem-adp	renɨreme NOUN
-treebank	teatro-0240	9	xpos-upos-incoerentes	narojaj CCONJ/n
+treebank	teatro-0240	9	valor-automatico	narojaj Auto=xpos
 treebank	teatro-0241		sem-traducao-por	
 treebank	teatro-0241		sem-traducao-eng	
 treebank	teatro-0242		sem-traducao-por	
@@ -910,44 +902,35 @@ treebank	teatro-0242	5	prontype-ausente	ko DET
 treebank	teatro-0243		sem-traducao-por	
 treebank	teatro-0243		sem-traducao-eng	
 treebank	teatro-0243	3	prontype-ausente	ko DET
-treebank	teatro-0243	5	xpos-upos-incoerentes	βoja NOUN/prcl
-treebank	teatro-0243	12	xpos-upos-incoerentes	jẽ PART/n
+treebank	teatro-0243	5	valor-automatico	βoja Auto=xpos
+treebank	teatro-0243	12	valor-automatico	jẽ Auto=xpos
 treebank	teatro-0244		sem-traducao-por	
 treebank	teatro-0244		sem-traducao-eng	
-treebank	teatro-0244	1	xpos-upos-incoerentes	São NOUN/propn
 treebank	teatro-0244	10	lema-ausente	kɨreʔɨmβawera
-treebank	teatro-0244	13	xpos-upos-incoerentes	erimaʔe ADV/n
 treebank	teatro-0245		sem-traducao-por	
 treebank	teatro-0245		sem-traducao-eng	
-treebank	teatro-0245	5	xpos-upos-incoerentes	Jakutiŋa PROPN/n
-treebank	teatro-0245	7	xpos-upos-incoerentes	Moroʔɨ PROPN/n
-treebank	teatro-0245	9	xpos-upos-incoerentes	Sariweia PROPN/n
-treebank	teatro-0245	11	xpos-upos-incoerentes	wirɨrɨ PROPN/n
-treebank	teatro-0245	13	xpos-upos-incoerentes	Pinoβa PROPN/n
-treebank	teatro-0245	15	xpos-upos-incoerentes	Parigtiasu PROPN/n
-treebank	teatro-0245	19	xpos-upos-incoerentes	Miapeʔɨ PROPN/n
-treebank	teatro-0245	21	lema-ausente	Jaβeβirasɨka
+treebank	teatro-0245	19	valor-automatico	Miapeʔɨ Auto=xpos
+treebank	teatro-0245	21	valor-automatico	Jaβeβirasɨka Auto=lemma
 treebank	teatro-0246		sem-traducao-por	
 treebank	teatro-0246		sem-traducao-eng	
 treebank	teatro-0247		sem-traducao-por	
 treebank	teatro-0247		sem-traducao-eng	
 treebank	teatro-0248		sem-traducao-por	
 treebank	teatro-0248		sem-traducao-eng	
-treebank	teatro-0248	4	xpos-upos-incoerentes	São NOUN/propn
-treebank	teatro-0248	8	xpos-upos-incoerentes	São NOUN/punct
+treebank	teatro-0248	4	valor-automatico	São Auto=xpos
+treebank	teatro-0248	8	valor-automatico	São Auto=xpos
 treebank	teatro-0249		sem-traducao-por	
 treebank	teatro-0249		sem-traducao-eng	
-treebank	teatro-0249	1	xpos-upos-incoerentes	Memẽte ADV/vt
+treebank	teatro-0249	1	valor-automatico	Memẽte Auto=xpos
 treebank	teatro-0250		sem-traducao-por	
 treebank	teatro-0250		sem-traducao-eng	
 treebank	teatro-0251		sem-traducao-por	
 treebank	teatro-0251		sem-traducao-eng	
 treebank	teatro-0252		sem-traducao-por	
 treebank	teatro-0252		sem-traducao-eng	
-treebank	teatro-0252	6	xpos-upos-incoerentes	Jesu PROPN/n
 treebank	teatro-0253		sem-traducao-por	
 treebank	teatro-0253		sem-traducao-eng	
-treebank	teatro-0253	6	xpos-upos-incoerentes	São NOUN/propn
+treebank	teatro-0253	6	valor-automatico	São Auto=xpos
 treebank	teatro-0254		sem-traducao-por	
 treebank	teatro-0254		sem-traducao-eng	
 treebank	teatro-0255		sem-traducao-por	
@@ -959,19 +942,19 @@ treebank	poemas-0003		sem-traducao-eng
 treebank	poemas-0003	6	lema-ausente	toroʔekatu
 treebank	poemas-0004		sem-traducao-eng	
 treebank	poemas-0004	17	lema-ausente	nesunesupa
-treebank	poemas-0004	20	lema-ausente	nererupa
+treebank	poemas-0004	20	valor-automatico	nererupa Auto=lemma
 treebank	poemas-0005		sem-traducao-eng	
-treebank	poemas-0005	4	xpos-upos-incoerentes	paβẽ PRON/prcl
+treebank	poemas-0005	4	valor-automatico	paβẽ Auto=xpos
 treebank	poemas-0006		sem-traducao-eng	
-treebank	poemas-0006	20	lema-ausente	nererupa
+treebank	poemas-0006	20	valor-automatico	nererupa Auto=lemma
 treebank	poemas-0007		sem-traducao-eng	
-treebank	poemas-0007	4	xpos-upos-incoerentes	paβẽ PRON/prcl
+treebank	poemas-0007	4	valor-automatico	paβẽ Auto=xpos
 treebank	poemas-0008		sem-traducao-eng	
 treebank	poemas-0008	5	prontype-ausente	oreβo PRON
 treebank	poemas-0009		sem-traducao-eng	
 treebank	poemas-0009	2	prontype-ausente	oreβo PRON
 treebank	poemas-0010		sem-traducao-eng	
-treebank	poemas-0010	2	xpos-upos-incoerentes	ire ADP/propn
+treebank	poemas-0010	2	valor-automatico	ire Auto=xpos
 treebank	poemas-0011		sem-traducao-eng	
 treebank	poemas-0012		sem-traducao-eng	
 treebank	poemas-0013		sem-traducao-eng	
@@ -980,7 +963,7 @@ treebank	camaroes-0001		sem-traducao-eng
 treebank	camaroes-0003		sem-traducao-eng	
 treebank	camaroes-0004		sem-traducao-eng	
 treebank	camaroes-0004	3	prontype-ausente	ko DET
-treebank	camaroes-0004	11	xpos-upos-incoerentes	etekatwaβo ADV/v
+treebank	camaroes-0004	11	valor-automatico	etekatwaβo Auto=xpos
 treebank	camaroes-0005		sem-traducao-eng	
 treebank	camaroes-0005	1	prontype-ausente	Ko DET
 treebank	camaroes-0006		sem-traducao-eng	
@@ -990,15 +973,15 @@ treebank	camaroes-0008	8	prontype-ausente	ko DET
 treebank	camaroes-0009		sem-traducao-eng	
 treebank	camaroes-0009	3	prontype-ausente	ko DET
 treebank	camaroes-0010		sem-traducao-eng	
-treebank	camaroes-0010	1	lema-ausente	Nasawsuβarɨpɨramo
+treebank	camaroes-0010	1	valor-automatico	Nasawsuβarɨpɨramo Auto=lemma
 treebank	camaroes-0011		sem-traducao-eng	
 treebank	camaroes-0012		sem-traducao-eng	
-treebank	camaroes-0012	2	lema-ausente	omara
+treebank	camaroes-0012	2	valor-automatico	omara Auto=lemma
 treebank	camaroes-0013		sem-traducao-eng	
-treebank	camaroes-0013	7	lema-ausente	maramojaŋape
+treebank	camaroes-0013	7	valor-automatico	maramojaŋape Auto=lemma
 treebank	camaroes-0014		sem-traducao-eng	
 treebank	camaroes-0014	2	lema-ausente	irũramo
-treebank	camaroes-0014	3	lema-ausente	oaʔo
+treebank	camaroes-0014	3	valor-automatico	oaʔo Auto=lemma
 treebank	camaroes-0014	5	lema-ausente	omaramojãβaʔepwera
 treebank	camaroes-0015		sem-traducao-eng	
 treebank	camaroes-0015	3	prontype-ausente	ãwa PRON
@@ -1006,21 +989,21 @@ treebank	camaroes-0016		sem-traducao-eng
 treebank	camaroes-0016	3	prontype-ausente	ko DET
 treebank	camaroes-0016	6	prontype-ausente	ãwa DET
 treebank	camaroes-0017		sem-traducao-eng	
-treebank	camaroes-0017	9	lema-ausente	culpa
+treebank	camaroes-0017	9	valor-automatico	culpa Auto=lemma
 treebank	camaroes-0017	13	lema-ausente	koβaʔe
 treebank	camaroes-0017	13	prontype-ausente	koβaʔe PRON
-treebank	camaroes-0017	15	lema-ausente	pepɨsɨrõawama
+treebank	camaroes-0017	15	valor-automatico	pepɨsɨrõawama Auto=lemma
 treebank	camaroes-0018		sem-traducao-eng	
 treebank	camaroes-0018	5	lema-ausente	peremimojaŋwama
-treebank	camaroes-0018	7	lema-ausente	perekomojaŋaβa
-treebank	camaroes-0018	11	lema-ausente	tapeimoaβaíβ
+treebank	camaroes-0018	7	valor-automatico	perekomojaŋaβa Auto=lemma
+treebank	camaroes-0018	11	valor-automatico	tapeimoaβaíβ Auto=lemma
 treebank	camaroes-0018	14	lema-ausente	ojopaʔũme
 treebank	camaroes-0018	14	prontype-ausente	ojopaʔũme PRON
 treebank	camaroes-0018	16	lema-ausente	ojoirũramo
 treebank	camaroes-0018	16	prontype-ausente	ojoirũramo PRON
-treebank	camaroes-0018	17	lema-ausente	pererekoaíme
+treebank	camaroes-0018	17	valor-automatico	pererekoaíme Auto=lemma
 treebank	camaroes-0019		sem-traducao-eng	
-treebank	camaroes-0019	2	lema-ausente	pesemawama
+treebank	camaroes-0019	2	valor-automatico	pesemawama Auto=lemma
 treebank	camaroes-0020		sem-traducao-eng	
 treebank	camaroes-0021		sem-traducao-eng	
 treebank	camaroes-0022		sem-traducao-eng	
@@ -1030,13 +1013,13 @@ treebank	camaroes-0024		sem-traducao-eng
 treebank	camaroes-0024	4	xpos-ausente	de X
 treebank	camaroes-0024	4	lema-ausente	de
 treebank	camaroes-0024	6	lema-ausente	βioβɨ
-treebank	camaroes-0024	10	lema-ausente	Monteiro
+treebank	camaroes-0024	10	valor-automatico	Monteiro Auto=lemma
 treebank	camaroes-0025		sem-traducao-eng	
 treebank	camaroes-0025	4	lema-ausente	tuisamojaŋape
-treebank	camaroes-0025	5	lema-ausente	orewasemaβa
-treebank	camaroes-0025	9	lema-ausente	jemeʔeŋa
+treebank	camaroes-0025	5	valor-automatico	orewasemaβa Auto=lemma
+treebank	camaroes-0025	9	valor-automatico	jemeʔeŋa Auto=lemma
 treebank	camaroes-0026		sem-traducao-eng	
-treebank	camaroes-0026	3	lema-ausente	apɨaβ
+treebank	camaroes-0026	3	valor-automatico	apɨaβ Auto=lemma
 treebank	camaroes-0027		sem-traducao-eng	
 treebank	camaroes-0028		sem-traducao-eng	
 treebank	camaroes-0028	3	lema-ausente	soβajɨwaramo
@@ -1051,17 +1034,15 @@ treebank	camaroes-0033		sem-traducao-eng
 treebank	camaroes-0033	1	prontype-ausente	Ko DET
 treebank	camaroes-0034		sem-traducao-eng	
 treebank	camaroes-0035		sem-traducao-eng	
-treebank	camaroes-0035	4	lema-ausente	ʃerorɨβetene
+treebank	camaroes-0035	4	valor-automatico	ʃerorɨβetene Auto=lemma
 treebank	camaroes-0036		sem-traducao-eng	
 treebank	camaroes-0037		sem-traducao-eng	
 treebank	camaroes-0037	1	prontype-ausente	iko DET
-treebank	camaroes-0037	7	lema-ausente	ʃerorɨkatu
+treebank	camaroes-0037	7	valor-automatico	ʃerorɨkatu Auto=lemma
 treebank	camaroes-0038		sem-traducao-eng	
-treebank	camaroes-0038	2	lema-ausente	mojaŋawama
 treebank	camaroes-0039		sem-traducao-eng	
-treebank	camaroes-0039	4	xpos-upos-incoerentes	da PRON/propn
-treebank	camaroes-0039	4	prontype-ausente	da PRON
-treebank	camaroes-0039	15	lema-ausente	Perenosema
+treebank	camaroes-0039	4	valor-automatico	da Auto=upos
+treebank	camaroes-0039	15	valor-automatico	Perenosema Auto=lemma
 treebank	camaroes-0040		sem-traducao-eng	
 treebank	camaroes-0040	6	prontype-ausente	iko DET
 treebank	camaroes-0041		sem-traducao-eng	
@@ -1074,14 +1055,10 @@ treebank	camaroes-0049		sem-traducao-eng
 treebank	camaroes-0050		sem-traducao-eng	
 treebank	camaroes-0051		sem-traducao-eng	
 treebank	camaroes-0051	1	prontype-ausente	iko DET
-treebank	camaroes-0051	7	xpos-upos-incoerentes	sñor PROPN/pron
-treebank	camaroes-0051	8	xpos-upos-incoerentes	capitãoMor NOUN/pron
-treebank	camaroes-0051	10	xpos-upos-incoerentes	Felipe PROPN/n
-treebank	camaroes-0051	11	xpos-upos-incoerentes	Camarão PROPN/n
 treebank	camaroes-0052		sem-traducao-eng	
-treebank	camaroes-0052	6	xpos-upos-incoerentes	oreswi ADP/n
+treebank	camaroes-0052	6	valor-automatico	oreswi Auto=xpos
 treebank	camaroes-0053		sem-traducao-eng	
-treebank	camaroes-0053	2	xpos-upos-incoerentes	ore PRON/v
+treebank	camaroes-0053	2	valor-automatico	ore Auto=xpos
 treebank	camaroes-0054		sem-traducao-eng	
 treebank	camaroes-0054	4	prontype-ausente	jepe PRON
 treebank	camaroes-0055		sem-traducao-eng	
@@ -1091,7 +1068,7 @@ treebank	camaroes-0058		sem-traducao-eng
 treebank	camaroes-0059		sem-traducao-eng	
 treebank	camaroes-0060		sem-traducao-eng	
 treebank	camaroes-0061		sem-traducao-eng	
-treebank	camaroes-0061	11	xpos-upos-incoerentes	ke PART/n
+treebank	camaroes-0061	11	valor-automatico	ke Auto=xpos
 treebank	camaroes-0062		sem-traducao-eng	
 treebank	camaroes-0062	1	prontype-ausente	Ajpo DET
 treebank	camaroes-0063		sem-traducao-eng	

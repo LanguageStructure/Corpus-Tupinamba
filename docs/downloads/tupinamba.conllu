@@ -121,7 +121,7 @@
 4	seko	eko	NOUN	n	Rel=NCont	5	nmod	_	_
 5	momewaβa	momeʔu	NOUN	n	Case=Ref|Nomzr=Circ	0	root	_	_
 6	,	,	PUNCT	punct	_	5	punct	_	_
-7	ɨsɨkatãsɨapʷana	_	NOUN	n	Case=Ref	10	nsubj	_	_
+7	ɨsɨkatãsɨapʷana	ɨsɨkatãsɨapʷan	NOUN	n	Case=Ref	10	nsubj	_	Auto=lemma
 8	Tupanamo	Tupã	NOUN	n	Case=Tra	10	obl	_	_
 9	seko	eko	NOUN	n	Rel=NCont	10	nmod	_	_
 10	kʷapaβa	kʷaβ	NOUN	n	Case=Ref|Nomzr=Circ	5	parataxis	_	_
@@ -343,7 +343,7 @@
 8	Tupã	Tupã	PROPN	propn	_	5	vocative	_	_
 9	orejar	jar	NOUN	n	Clusivity=Ex|Number=Plur|Person=1|Rel=Cont	8	appos	_	_
 10	,	,	PUNCT	punct	_	9	punct	_	_
-11	oreamotareʔɨmara	_	NOUN	n	Case=Ref|Clusivity=Ex|Nomzr=Ag|Number=Plur|Person=1|Polarity=Neg	5	obl	_	_
+11	oreamotareʔɨmara	amotareʔɨm	NOUN	n	Case=Ref|Clusivity=Ex|Nomzr=Ag|Number=Plur|Person=1|Polarity=Neg	5	obl	_	Auto=lemma
 12	swi	swi	ADP	posp	Rel=Cont	11	case	_	_
 13	.	.	PUNCT	punct	_	12	punct	_	_
 14	Tuβa	uβa	NOUN	n	Rel=NCont	19	nmod	_	_
@@ -517,7 +517,7 @@
 # status = automatico
 1	maʔe	maʔe	NOUN	n	_	2	nmod	_	_
 2	ɨpɨruŋa	ɨpɨruŋ	NOUN	n	Case=Ref	0	root	_	_
-3	jaβiʔõ	jaβiʔõ	DET	dem	_	2	nmod	_	_
+3	jaβiʔõ	jaβiʔõ	DET	dem	_	2	dislocated	_	_
 4	,	,	PUNCT	punct	_	2	punct	_	_
 5	kʷepe	kʷepe	ADV	adv	_	7	advmod	_	_
 6	marãteko	marãteko	NOUN	n	_	7	nmod	_	_
@@ -674,7 +674,7 @@
 # source_ref = livro 1, cap. 2
 # tudet_id = 27
 # status = automatico
-1	Ojerokɨpe	_	VERB	vt	Person[obj]=3|Person[subj]=3|Reflex=Yes|VerbForm=Ger	0	root	_	_
+1	Ojerokɨpe	jerokɨ	VERB	vt	Person[obj]=3|Person[subj]=3|Reflex=Yes|VerbForm=Ger	0	root	_	Auto=lemma
 2	ase	ase	PRON	pron	PronType=Prs	1	nsubj	_	_
 3	Cruz	cruz	NOUN	n	_	1	obl	_	_
 4	supe	supe	ADP	posp	Rel=Cont	3	case	_	_
@@ -701,7 +701,7 @@
 # source_ref = livro 1, cap. 2
 # tudet_id = 29
 # status = automatico
-1	Marã	marã	ADV	pron	Int=Yes	6	advmod	_	_
+1	Marã	marã	ADV	adv	Int=Yes	6	advmod	_	Auto=xpos
 2	ɨβɨra	ɨβɨra	NOUN	n	_	6	obl	_	_
 3	supe	supe	ADP	posp	Rel=NCont	2	case	_	_
 4	jẽpe	jẽ	PART	prcl	Int=Yes	2	discourse	_	_
@@ -1133,7 +1133,7 @@
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	nasetej	ete	NOUN	n	Polarity=Neg	1	conj	_	_
 4	,	,	PUNCT	punct	_	3	punct	_	_
-5	nijɨpɨj	_	NOUN	n	Polarity=Neg	1	conj	_	_
+5	nijɨpɨj	ɨpɨ	NOUN	n	Polarity=Neg	1	conj	_	Auto=lemma
 6	,	,	PUNCT	punct	_	5	punct	_	_
 7	Tupãeteramo	Tupã	NOUN	n	Case=Tra|Intens=Yes	8	obl	_	_
 8	ojkoβo	iko	VERB	v	Person=3|VerbForm=Ger	1	advcl	_	_
@@ -1350,7 +1350,7 @@
 # source_ref = livro 3, cap. 1 (1)
 # tudet_id = 43456
 # status = automatico
-1	maʔepe	maʔe	PRON	prcl	Int=Yes	3	obj	_	_
+1	maʔepe	maʔe	PRON	pron	Int=Yes	3	obj	_	Auto=xpos
 2	imoŋaraiβɨpɨra	moŋaraiβ	NOUN	n	Case=Ref|Nomzr=Pas|Rel=NCont	3	nsubj	_	_
 3	jeroβjasaβete	jeroβja	NOUN	n	_	0	root	_	_
 4	Tupã	Tupã	NOUN	n	_	5	nmod	_	_
@@ -1589,7 +1589,7 @@
 5	ojmoariβeukar	_	VERB	v	_	11	parataxis	_	_
 6	ʃeswi	swi	ADP	posp	Number=Sing|Person=1	5	obl	_	_
 7	,	,	PUNCT	punct	_	5	punct	_	_
-8	ʃemomwerapane	_	NOUN	n	_	5	dep	_	_
+8	ʃemomwerapane	momweraβ	NOUN	n	_	5	dep	_	Auto=lemma
 9	rea	_	PART	prcl	_	8	discourse	_	_
 10	,	,	PUNCT	punct	_	8	punct	_	_
 11	ojaβo	ʔi	VERB	v	Person=3|VerbForm=Ger	0	root	_	_
@@ -1872,7 +1872,7 @@
 # source_inferred = yes
 # tudet_id = 2341
 # status = automatico
-1	Takʷara	_	NOUN	n	Case=Ref	0	root	_	_
+1	Takʷara	takʷara	NOUN	n	Case=Ref	0	root	_	Auto=lemma
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	oenɨpɨãeʔɨjβo	enɨpɨã	ADV	adv	_	5	advmod	_	_
 4	soβake	oβake	ADP	posp	Rel=NCont	3	case	_	_
@@ -1892,7 +1892,7 @@
 # status = automatico
 1	Marãpe	marã	ADV	adv	Int=Yes	2	advmod	_	_
 2	serekow	ereko	NOUN	n	NonFoc=Yes|Reflex=Yes	0	root	_	_
-3	aʔe	aʔe	DET	dem	_	4	nmod	_	_
+3	aʔe	aʔe	DET	dem	_	4	det	_	_
 4	takʷara	takʷara	NOUN	n	Case=Ref	5	obj	_	_
 5-6	meʔeŋire	_	_	_	_	_	_	_	_
 5	meʔeŋ	meʔeŋ	VERB	v	_	2	advcl	_	_
@@ -1916,7 +1916,7 @@
 6	,	,	PUNCT	punct	_	5	punct	_	_
 7	iakaŋa	akaŋ	NOUN	n	Case=Ref|Rel=NCont	11	obl	_	_
 8	rese	ese	ADP	posp	Rel=Cont	7	case	_	_
-9	aʔe	aʔe	DET	dem	_	10	nmod	_	_
+9	aʔe	aʔe	DET	dem	_	10	det	_	_
 10	takʷara	takʷara	NOUN	n	Case=Ref	11	obj	_	_
 11	reropʷa	eropʷa	VERB	vt	Rel=Cont|VerbForm=Ger	5	parataxis	_	_
 
@@ -2055,7 +2055,7 @@
 # tudet_id = 2351
 # status = automatico
 1	Oposẽposem	posem	VERB	v	Aspect=Iter|Person=3	0	root	_	_
-2	paβẽ	paβẽ	PRON	prcl	PronType=Tot	1	obl	_	_
+2	paβẽ	paβẽ	PRON	pron	PronType=Tot	1	obl	_	Auto=xpos
 3	jẽ	jẽ	PART	prcl	_	1	discourse	_	_
 4	sese	ese	ADP	posp	Rel=NCont	1	obl	_	_
 5	,	,	PUNCT	punct	_	1	punct	_	_
@@ -2068,7 +2068,7 @@
 12	jẽ	jẽ	PART	prcl	_	11	discourse	_	_
 13	,	,	PUNCT	punct	_	11	punct	_	_
 14	nerejkoj	iko	VERB	v	Number=Sing|Person=2|Polarity=Neg	1	parataxis	_	_
-15	Cesar	Cesar	PROPN	pron	_	17	nmod	_	_
+15	Cesar	Cesar	PROPN	propn	_	17	nmod	_	Auto=xpos
 16	neruβisaβa	uβisaβ	NOUN	n	Case=Ref|Nomzr=Circ	15	appos	_	_
 17	rawsuparamo	awsuβ	NOUN	n	Case=Tra|Rel=Cont	14	obl	_	_
 18	ojaβo	ʔi	VERB	v	Person=3|VerbForm=Ger	14	advcl	_	_
@@ -2254,7 +2254,7 @@
 # tudet_id = 1003
 # status = automatico
 1	Turusukatupe	eburusu	NOUN	n	Intens=Yes|Rel=NCont	3	nmod	_	_
-2	aʔe	aʔe	DET	dem	_	3	nmod	_	_
+2	aʔe	aʔe	DET	dem	_	3	det	_	_
 3	cruz	cruz	NOUN	n	_	0	root	_	_
 4	erimaʔe	erimaʔe	ADV	adv	_	3	advmod	_	_
 5	?	?	PUNCT	punct	_	3	punct	_	_
@@ -2270,7 +2270,7 @@
 # status = automatico
 1	Turusukatu	(eb)urusu	NOUN	n	Intens=Yes|Rel=NCont	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
-3	neʔiteʔe	neʔiteʔe	ADV	v	_	1	parataxis	_	gloss_eŋ=Neg-say-for.no.reason
+3	neʔiteʔe	neʔiteʔe	ADV	adv	_	1	parataxis	_	Auto=xpos|gloss_eŋ=Neg-say-for.no.reason
 4	seroʔaroʔa	ʔar	NOUN	n	Aspect=Iter|Rel=NCont	3	advcl	_	_
 5	serasoβo	so	VERB	v	Rel=NCont|VerbForm=Ger	4	dep	_	_
 6	iposɨja	posɨj	NOUN	n	Rel=NCont	5	obj	_	_
@@ -2305,7 +2305,7 @@
 # status = automatico
 1	Owarukar	jar	VERB	v	_	0	root	_	_
 2	Simão	Simão	PROPN	propn	_	1	obl	_	_
-3	Cirineu	Cirineu	PRON	propn	_	4	nsubj	_	_
+3	Cirineu	Cirineu	PROPN	propn	_	4	nsubj	_	Auto=upos
 4	serɨβaʔe	er	NOUN	n	Nomzr=Rel|Rel=NCont	2	dep	_	_
 5	supe	supe	ADP	posp	Rel=Cont	2	case	_	_
 
@@ -2438,7 +2438,7 @@
 7	ri	ri	ADP	posp	_	6	case	_	_
 8	tekoara	eko	NOUN	n	Case=Ref|Rel=Hum	5	conj	_	_
 9	irã	irã	ADV	adv	_	16	advmod	_	_
-10	akʷe	akʷe(j)	DET	dem	_	11	nmod	_	_
+10	akʷe	akʷe(j)	DET	dem	_	11	det	_	_
 11	taβusu	aβa	NOUN	n	Rel=Cont	14	nmod	_	_
 12	Jerusalem	Jerusalem	PROPN	propn	_	11	appos	_	_
 13	ʔiaβa	ʔi	NOUN	n	_	12	amod	_	_
@@ -2554,8 +2554,8 @@
 1	Ojaratã	jaratã	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
 2	serã	serã	ADV	adv	_	1	advmod	_	_
 3	iaoβa	aoβ	NOUN	n	Case=Ref|Rel=NCont	1	nsubj	_	_
-4	inupãsawera	_	NOUN	n	Case=Ref|Nomzr=Circ|Rel=NCont|Tense=Past	1	obl	_	gloss_port=RELNC-beat-NOMZR-PAST-REF
-5	imoperepereβawera	_	NOUN	n	Case=Ref|Nomzr=Circ|Red=Di|Rel=NCont|Tense=Past	4	appos	_	gloss_port=RELNC-wound.RED-NOMZR-PAST-REF
+4	inupãsawera	nupã	NOUN	n	Case=Ref|Nomzr=Circ|Rel=NCont|Tense=Past	1	obl	_	Auto=lemma|gloss_port=RELNC-beat-NOMZR-PAST-REF
+5	imoperepereβawera	pereβ	NOUN	n	Case=Ref|Nomzr=Circ|Red=Di|Rel=NCont|Tense=Past	4	appos	_	Auto=lemma|gloss_port=RELNC-wound.RED-NOMZR-PAST-REF
 6	rese	ese	ADP	posp	Rel=Cont	5	case	_	_
 7	?	?	PUNCT	punct	_	1	punct	_	_
 
@@ -2607,7 +2607,7 @@
 # source_ref = livro 3, cap. 9
 # tudet_id = 1024
 # status = automatico
-1	ijukasarama	_	NOUN	n	Case=Ref|Rel=NCont|Tense=Fut	2	nsubj	_	gloss_port=RELNCONT-matar-NOMZR-REF
+1	ijukasarama	juka	NOUN	n	Case=Ref|Rel=NCont|Tense=Fut	2	nsubj	_	Auto=lemma|gloss_port=RELNCONT-matar-NOMZR-REF
 2	ojmojaʔok	mojaok	VERB	v	Person[obj]=3|Person[subj]=3|Voice=Cau	0	root	_	gloss_port=3-RELNCONT-CAUS-SEPARATE
 3	ojoupe	joupe	ADP	posp	Corf=Yes	2	obl	_	_
 
@@ -2863,7 +2863,7 @@
 3	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number=Plur|Person=1|Rel=Cont	2	nsubj	_	_
 4	ojukasara	juka	NOUN	n	Case=Ref|Nomzr=Ag|Reflex=Yes	2	obl	_	_
 5	ri	ri	ADP	posp	_	4	case	_	_
-6	oguβa	_	NOUN	n	Case=Ref|Reflex=Yes	7	obj	_	_
+6	oguβa	uβ	NOUN	n	Case=Ref|Reflex=Yes	7	obj	_	Auto=lemma
 7	moŋetaβo	moŋeta	VERB	v	VerbForm=Ger	2	dep	_	_
 8	?	?	PUNCT	punct	_	2	punct	_	_
 
@@ -3118,7 +3118,7 @@
 1	aʔepe	aʔe	PART	prcl	Int=Yes	5	discourse	_	_
 2	S.João	S.João	PROPN	propn	_	5	obl	_	_
 3	supe	supe	ADP	posp	Rel=Cont	2	case	_	_
-4	marã	marã	ADV	pron	Int=Yes	5	advmod	_	_
+4	marã	marã	ADV	adv	Int=Yes	5	advmod	_	Auto=xpos
 5	eʔi	ʔi	VERB	v	Person=3	0	root	_	_
 6	?	?	PUNCT	punct	_	5	punct	_	_
 
@@ -3190,7 +3190,7 @@
 # source_ref = livro 3, cap. 10
 # tudet_id = 79
 # status = automatico
-1	Marã	marã	ADV	pron	Int=Yes	2	advmod	_	_
+1	Marã	marã	ADV	adv	Int=Yes	2	advmod	_	Auto=xpos
 2	eʔipe	ʔi	VERB	v	Int=Yes|Person=3	0	root	_	_
 3	aʔe	aʔe	DET	dem	_	2	obl	_	_
 4	rire	rire	ADP	posp	_	3	case	_	_
@@ -3488,11 +3488,11 @@
 4	marana	maran	NOUN	n	Case=Ref	6	nmod	_	_
 5	ri	ri	ADP	posp	_	4	case	_	_
 6	tekoara	eko	NOUN	n	Case=Ref|Rel=Hum	1	obl	_	_
-7	aʔe	aʔe	DET	dem	_	9	nmod	_	_
+7	aʔe	aʔe	DET	dem	_	9	det	_	_
 8	mokõj	mokõj	NUM	num	NumType=Card	9	nummod	_	_
 9	mona	mona	NOUN	n	Case=Ref	10	nmod	_	_
 10	retɨmã	etɨmã	NOUN	n	Rel=Cont	11	obj	_	_
-11	mopena	_	VERB	v	VerbForm=Ger|Voice=Cau	1	advcl	_	_
+11	mopena	pen	VERB	v	VerbForm=Ger|Voice=Cau	1	advcl	_	_
 12	,	,	PUNCT	punct	_	11	punct	_	_
 13	serojɨpa	erojɨβ	VERB	v	Rel=NCont|VerbForm=Ger|Voice=SCau	1	advcl	_	_
 
@@ -3547,7 +3547,7 @@
 # tudet_id = 100
 # status = automatico
 1	aʔepe	aʔe	PART	prcl	Int=Yes	6	discourse	_	_
-2	aʔe	aʔe	DET	dem	_	5	nmod	_	_
+2	aʔe	aʔe	DET	dem	_	5	det	_	_
 3	marana	marana	NOUN	n	_	5	nmod	_	_
 4	ri	ri	ADP	posp	_	3	case	_	_
 5	tekoara	eko	NOUN	n	Case=Ref|Nomzr=Ag|Rel=Hum	6	nmod	_	_
@@ -3638,7 +3638,7 @@
 4	,	,	PUNCT	punct	_	3	punct	_	_
 5	itakaramemwã	itakaramemwã	NOUN	n	_	9	obl	_	_
 6	aβa	aβa	NOUN	n	_	7	nmod	_	_
-7	tɨmawereʔɨma	_	NOUN	n	Case=Ref|Polarity=Neg|Rel=Cont	5	nmod	_	bury-PAST-PRIV-REF
+7	tɨmawereʔɨma	tɨm	NOUN	n	Case=Ref|Polarity=Neg|Rel=Cont	5	nmod	_	Auto=lemma
 8	pupe	pupe	ADP	posp	Rel=Cont	5	case	_	_
 9	imonepa	mone	VERB	v	Rel=NCont|VerbForm=Ger	3	advcl	_	_
 
@@ -3699,7 +3699,7 @@
 # tudet_id = 109
 # status = automatico
 1	Osokenaβ	okenaβ	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
-2	aʔe	aʔe	DET	dem	_	3	nmod	_	_
+2	aʔe	aʔe	DET	dem	_	3	det	_	_
 3	karamemwã	karamemwã	NOUN	n	_	1	obl	_	_
 4	itawasu	itawasu	NOUN	n	_	1	obl	_	_
 5	pupe	pupe	ADP	posp	Rel=Cont	4	case	_	_
@@ -3760,7 +3760,7 @@
 11	neraʔɨra	aʔɨr	NOUN	n	Case=Ref|Number=Sing|Person=2|Rel=Cont	9	conj	_	_
 12	,	,	PUNCT	punct	_	11	punct	_	_
 13	nemaʔe	maʔe	NOUN	n	Number=Sing|Person=2	14	nmod	_	_
-14	katupaβẽ	_	NOUN	n	_	11	conj	_	_
+14	katupaβẽ	katupaβẽ	NOUN	n	_	11	conj	_	Auto=lemma
 15	nesawsuβa	_	NOUN	n	_	1	advcl	_	_
 16	sose	sose	ADP	posp	_	15	case	_	_
 17	?	?	PUNCT	punct	_	1	punct	_	_
@@ -3833,7 +3833,7 @@
 # tudet_id = 5002
 # status = automatico
 1	ʃe	ʃe	PRON	pron	Number=Sing|Person=1|PronType=Prs	6	obl	_	_
-2	ajõ	ajõ	ADV	posp	_	6	advmod	_	_
+2	ajõ	ajõ	ADV	adv	_	6	advmod	_	Auto=xpos
 3	ko	ko	DET	dem	_	4	det	_	_
 4	taβa	taβa	NOUN	n	_	6	obl	_	_
 5	pupe	pupe	ADP	posp	_	4	case	_	_
@@ -3896,7 +3896,7 @@
 7	serɨβaʔe	er	NOUN	n	Nomzr=Rel|Rel=NCont	1	conj	_	_
 8	,	,	PUNCT	punct	_	7	punct	_	_
 9	kʷepe	kʷepe	ADV	adv	_	10	advmod	_	_
-10	imoerapʷanɨmɨra	_	NOUN	n	Nomzr=Pas|Rel=NCont|Voice=Cau	1	conj	_	_
+10	imoerapʷanɨmɨra	erapʷan	NOUN	n	Nomzr=Pas|Rel=NCont|Voice=Cau	1	conj	_	Auto=lemma
 
 # sent_id = teatro-0007
 # text = ʃereko iporaŋete
@@ -4002,7 +4002,7 @@
 2	ko	ko	DET	dem	_	3	det	_	_
 3	mosakara	mosakar	NOUN	n	Case=Ref	1	nsubj	_	_
 4	,	,	PUNCT	punct	_	3	punct	_	_
-5	ikawĩwasuβaʔe	_	NOUN	n	Nomzr=Rel|Rel=NCont	3	appos	_	_
+5	ikawĩwasuβaʔe	kawĩ	NOUN	n	Nomzr=Rel|Rel=NCont	3	appos	_	Auto=lemma
 6	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = teatro-0014
@@ -4081,11 +4081,11 @@
 11	tejẽ	tejẽ	ADV	adv	_	10	advmod	_	_
 12	ʃepeʔaβo	peʔa	VERB	v	Number=Sing|Person=1|VerbForm=Ger	10	advcl	_	_
 13	aβare	aβare	NOUN	n	_	10	nsubj	_	_
-14	ʔiaβa	ʔi	DET	pron	_	13	det	_	_
+14	ʔiaβa	ʔi	DET	dem	_	13	det	_	Auto=xpos
 15	,	,	PUNCT	punct	_	10	punct	_	_
 16	kori	kori	ADV	adv	AdvType=Temp	20	advmod	_	_
 17	,	,	PUNCT	punct	_	16	punct	_	_
-18	Tupã	Tupã	PROPN	pron	_	19	nmod	_	_
+18	Tupã	Tupã	PROPN	propn	_	19	nmod	_	Auto=xpos
 19	reko	eko	NOUN	n	Rel=Cont	20	obj	_	_
 20	momewaβo	momeʔu	VERB	v	VerbForm=Ger	10	advcl	_	_
 21	.	.	PUNCT	punct	_	10	punct	_	_
@@ -4174,7 +4174,7 @@
 4	Nereʔui	ʔu	VERB	v	Number=Sing|Person=2|Polarity=Neg	1	parataxis	_	_
 5	ʃo	ʃo	PART	prcl	_	4	dep	_	_
 6	kori	kori	ADV	adv	AdvType=Temp	4	advmod	_	_
-7	ʃereminuʔune	_	NOUN	n	Nomzr=DevPass|Number=Sing|Person=2|Rel=Cont|Tense=Fut	4	obj	_	_
+7	ʃereminuʔune	suʔu	NOUN	n	Nomzr=DevPass|Number=Sing|Person=2|Rel=Cont|Tense=Fut	4	obj	_	Auto=lemma
 8	!	!	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = teatro-0022
@@ -4456,7 +4456,7 @@
 7	reko	iko	NOUN	n	Rel=NCont	0	root	_	_
 8	aʔuβi	aʔuβ	NOUN	n	NonFoc=Yes|Rel=Cont	7	nmod	_	_
 9	,	,	PUNCT	punct	_	7	punct	_	_
-10	ike	ike	ADV	posp	_	11	advmod	_	_
+10	ike	ike	ADV	adv	_	11	advmod	_	Auto=xpos
 11	serupota	potar	VERB	v	Rel=NCont|Voice=SCau	7	advcl	_	_
 12	jẽ	jẽ	PART	prcl	_	11	discourse	_	_
 13	.	.	PUNCT	punct	_	11	punct	_	_
@@ -4483,7 +4483,7 @@
 # source_ref = v. 119, p. 14
 # tudet_id = 172637
 # status = automatico
-1	Amoramwe	_	VERB	vt	Number=Plur|Person[subj]=1|Voice=Cau	0	root	_	_
+1	Amoramwe	ramwer	VERB	vt	Number=Plur|Person[subj]=1|Voice=Cau	0	root	_	Auto=lemma
 2	;	;	PUNCT	punct	_	1	punct	_	_
 3	opa	opa	PRON	pron	PronType=Tot	4	nmod	_	_
 4	ʃejeʔeŋ	jeʔeŋ	NOUN	n	Number=Sing|Person[psor]=1	5	obj	_	_
@@ -4642,7 +4642,7 @@
 6	,	,	PUNCT	punct	_	3	punct	_	_
 7	iTupã	Tupã	NOUN	n	Rel=NCont	8	nmod	_	_
 8	osɨβaʔepʷera	sɨk	NOUN	n	Case=Ref|Nomzr=Rel|Tense=Past	3	appos	_	_
-9	opakatu	opaβ	PRON	propn	Intens=Yes|PronType=Tot	10	obj	_	_
+9	opakatu	opaβ	PRON	pron	Intens=Yes|PronType=Tot	10	obj	_	Auto=xpos
 10	jamoma	moma	VERB	v	Clusivity=In|Number[subj]=Plur|Person[subj]=1	0	root	_	_
 11	.	.	PUNCT	punct	_	10	punct	_	_
 
@@ -4956,7 +4956,7 @@
 3	aβe	aβe	ADV	adv	_	2	advmod	_	_
 4	Bastião	Bastião	PROPN	propn	_	2	appos	_	_
 5	,	,	PUNCT	punct	_	4	punct	_	_
-6	uʔuβorwera	_	NOUN	n	Case=Ref|Nomzr=Hab|Tense=Past	4	conj	_	_
+6	uʔuβorwera	uʔu	NOUN	n	Case=Ref|Nomzr=Hab|Tense=Past	4	conj	_	Auto=lemma
 
 # sent_id = teatro-0065
 # text = Ako ʃeremiɨβõmuera ?
@@ -4999,7 +4999,7 @@
 2	nasetaj	eta	NOUN	n	Polarity=Neg|Rel=NCont	0	root	_	_
 3	,	,	PUNCT	punct	_	2	punct	_	_
 4	São	são	NOUN	n	_	5	compound	_	_
-5	Sebastião	Sebastião	PROPN	pron	_	7	obl	_	_
+5	Sebastião	Sebastião	PROPN	propn	_	7	obl	_	Auto=xpos
 6	aʔe	aʔe	CCONJ	cconj	_	7	cc	_	_
 7	omonɨk	monɨk	VERB	v	Person[subj]=3|Voice=Cau	2	conj	_	_
 8	tata	ata	NOUN	n	Rel=Abs	7	obl	_	_
@@ -5141,7 +5141,7 @@
 # source_ref = p. 22
 # tudet_id = 4410
 # status = automatico
-1	Ejemorɨrɨj	_	VERB	v	Number=Sing|Person[subj]=2|Reflex=Yes	0	root	_	_
+1	Ejemorɨrɨj	rɨrɨj	VERB	v	Number=Sing|Person[subj]=2|Reflex=Yes	0	root	_	Auto=lemma
 2	ume	ume	PART	prcl	_	1	dep	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
 4	tiajekotɨruŋ	jekotɨruŋ	VERB	v	Clusivity=In|Mood=Per|Number=Plur|Person[subj]=1|Reflex=Yes	1	parataxis	_	_
@@ -5302,7 +5302,7 @@
 8	ʃepɨʔape	pɨʔa	NOUN	n	Case=Loc|Number=Sing|Person[psor]=1	12	obl	_	_
 9	,	,	PUNCT	punct	_	8	punct	_	_
 10	emonã	emonã	ADV	adv	_	12	advmod	_	_
-11	teko	iko	NOUN	dem	_	12	obj	_	_
+11	teko	iko	NOUN	n	_	12	obj	_	Auto=xpos
 12	pota	potar	VERB	v	VerbForm=Ger	2	advcl	_	_
 
 # sent_id = teatro-0086
@@ -5724,7 +5724,7 @@
 4	ʃeuβa	uβ	NOUN	n	Case=Ref|Number=Sing|Person[psor]=1	5	nsubj	_	_
 5	iesɨi	iesɨ	NOUN	n	Number=Sing|Person=1	1	parataxis	_	_
 6	,	,	PUNCT	punct	_	5	punct	_	_
-7	oiemoatãmo	_	VERB	v	Person=3|Reflex=Yes|VerbForm=Ger	5	advcl	_	_
+7	oiemoatãmo	jemoatã	VERB	v	Person=3|Reflex=Yes|VerbForm=Ger	5	advcl	_	Auto=lemma
 
 # sent_id = teatro-0114
 # text = Aβape ne ?
@@ -5819,7 +5819,7 @@
 # status = automatico
 1	Maʔetepe	Maʔe	PRON	pron	Int=Yes|PronType=Int	2	obl	_	_
 2	peseka	ekar	VERB	v	Number=Plur|Person[obj]=3|Person[subj]=2	0	root	_	_
-3	ko	ko	DET	dem	_	4	nmod	_	_
+3	ko	ko	DET	dem	_	4	det	_	_
 4	ʃeretama	etam	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1|Rel=Cont	2	obl	_	_
 5	pupe	pupe	ADP	posp	_	4	case	_	_
 6	?	?	PUNCT	punct	_	2	punct	_	_
@@ -5923,7 +5923,7 @@
 1	Sekote	iko	NOUN	n	Rel=NCont	2	nsubj	_	_
 2	ipoʃɨete	poʃɨ	NOUN	n	Intens=Yes|Rel=NCont	0	root	_	_
 3	,	,	PUNCT	punct	_	2	punct	_	_
-4	seko	iko	NOUN	dem	_	6	nsubj	_	_
+4	seko	iko	NOUN	n	_	6	nsubj	_	Auto=xpos
 5	aʔe	ʔ	PART	prcl	_	6	discourse	_	_
 6	niporaŋi	poraŋ	NOUN	n	Polarity=Neg|Rel=NCont	2	parataxis	_	_
 
@@ -6072,7 +6072,7 @@
 7	ojemoŋetaŋetaβo	_	VERB	v	Aspect=Iter|Person=3|Reflex=Yes|VerbForm=Ger	1	advcl	_	_
 8	,	,	PUNCT	punct	_	7	punct	_	_
 9	Tupã	Tupã	PROPN	propn	_	10	obj	_	_
-10	momurukatuaβo	_	VERB	v	Intens=Yes|VerbForm=Ger|Voice=Cau	7	conj	_	_
+10	momurukatuaβo	muru	VERB	v	Intens=Yes|VerbForm=Ger|Voice=Cau	7	conj	_	Auto=lemma
 11	,	,	PUNCT	punct	_	10	punct	_	_
 12	Sesapɨsoaʔupe	esapɨso	NOUN	n	Int=Yes|Rel=NCont	17	ccomp	_	_
 13	e	e	PART	prcl	_	12	discourse	_	_
@@ -6090,7 +6090,7 @@
 # tudet_id = 4469
 # status = automatico
 1	wabiru	wabiru	NOUN	n	_	0	root	_	_
-2	ruãpe	ko	PART	dem	Int=Yes	1	discourse	_	_
+2	ruãpe	ko	PART	prcl	Int=Yes	1	discourse	_	Auto=xpos
 3	iko	ko	DET	dem	_	1	det	_	_
 4	konipo	konipo	CCONJ	cconj	_	5	cc	_	_
 5-6	sarigweinema	_	_	_	_	_	_	_	_
@@ -6106,14 +6106,14 @@
 # source_ref = p. 32
 # tudet_id = 44471
 # status = automatico
-1	Pɨsare	pɨsare	ADV	propn	_	3	advmod	_	_
+1	Pɨsare	pɨsare	ADV	adv	_	3	advmod	_	Auto=xpos
 2	serã	serã	ADV	adv	_	3	advmod	_	_
 3	ereiko	iko	VERB	v	Number=Sing|Person[subj]=2	0	root	_	_
 4	arijama	arijama	NOUN	n	_	5	obl	_	_
 5	mokajema	mokajem	NOUN	n	_	3	advcl	_	_
 6	,	,	PUNCT	punct	_	5	punct	_	_
 7	apɨaβa	apɨaβ	NOUN	n	Case=Ref	8	obj	_	_
-8	monɨaβo	_	NOUN	n	_	3	advcl	_	_
+8	monɨaβo	monɨ	NOUN	n	_	3	advcl	_	Auto=lemma
 9	?	?	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = teatro-0136
@@ -6245,9 +6245,9 @@
 3	Ejepeʔa	Ejepeʔ	VERB	n	Mood=Imp|Number=Sing|Person=2|Reflex=Yes	1	parataxis	_	_
 4	!	!	PUNCT	punct	_	3	punct	_	_
 5	Ekʷa	kʷa	VERB	v	Mood=Imp|Number=Sing|Person=2	1	parataxis	_	_
-6	ke	ke	ADV	n	_	5	obl	_	_
+6	ke	ke	ADV	adv	_	5	obl	_	Auto=xpos
 7	swi	swi	ADP	posp	Rel=Cont	5	case	_	_
-8	raa	raa	PART	v	_	5	discourse	_	_
+8	raa	raa	PART	prcl	_	5	discourse	_	Auto=xpos
 9	!	!	PUNCT	punct	_	5	punct	_	_
 
 # sent_id = teatro-0144
@@ -6337,9 +6337,9 @@
 1	Ajẽ	ajẽ	PART	prcl	_	3	discourse	_	_
 2	,	,	PUNCT	punct	_	3	punct	_	_
 3	pekʷa	so	VERB	v	Mood=Imp|Number=Plur|Person=2	0	root	_	_
-4	esapɨʔa	esapɨʔa	ADV	n	_	3	advmod	_	_
+4	esapɨʔa	esapɨʔa	ADV	adv	_	3	advmod	_	Auto=xpos
 5	!	!	PUNCT	punct	_	3	punct	_	_
-6	ʃemoaje	moaje	NOUN	prcl	Number=Sing|Person=1	3	parataxis	_	_
+6	ʃemoaje	moaje	NOUN	n	Number=Sing|Person=1	3	parataxis	_	Auto=xpos
 7	ko	ko	DET	dem	_	8	det	_	_
 8	ʃeβoja	βoja	NOUN	n	Number=Sing|Person=1	6	nsubj	_	_
 9	,	,	PUNCT	punct	_	6	punct	_	_
@@ -6423,7 +6423,7 @@
 # source_ref = p. 36
 # tudet_id = 0044.97
 # status = automatico
-1	Tɨnɨse	tɨnɨse	VERB	adv	Rel=NCont	0	root	_	_
+1	Tɨnɨse	tɨnɨse	VERB	v	Rel=NCont	0	root	_	Auto=xpos
 2	memẽ	memẽ	ADV	adv	_	1	advmod	_	_
 3	ɨgasaβa	ɨgasaβ	NOUN	n	Case=Ref|Nomzr=Circ	1	nsubj	_	_
 4	,	,	PUNCT	punct	_	1	punct	_	_
@@ -6475,7 +6475,7 @@
 9	sowaβopa	soʔo	VERB	v	Aspect=Compl|VerbForm=Ger	7	advcl	_	_
 10	,	,	PUNCT	punct	_	9	punct	_	_
 11	Moruβisamosakara	Moruβisamosaka	NOUN	n	_	13	nsubj	_	_
-12	teʔi	teʔi	INTJ	adv	_	13	discourse	_	_
+12	teʔi	teʔi	INTJ	intj	_	13	discourse	_	Auto=xpos
 13	iseβo	ise	PRON	pron	Case=Dat|Number=Sing|Person=1|PronType=Prs	15	xcomp	_	_
 14	,	,	PUNCT	punct	_	15	punct	_	_
 15	oʔiaβo	ʔi	VERB	v	Person=3|VerbForm=Ger	7	advcl	_	_
@@ -6507,7 +6507,7 @@
 14	muku	puku	NOUN	n	_	13	nmod	_	_
 15	repejana	epejan	NOUN	n	Case=Ref|Rel=Cont	8	advcl	_	_
 16	,	,	PUNCT	punct	_	15	punct	_	_
-17	ipotasape	_	NOUN	n	Nomzr=Rel|Rel=NCont	15	obl	_	_
+17	ipotasape	potar	NOUN	n	Nomzr=Rel|Rel=NCont	15	obl	_	Auto=lemma
 18	.	.	PUNCT	punct	_	15	punct	_	_
 
 # sent_id = teatro-0158
@@ -6540,7 +6540,7 @@
 2	omorɨ	morɨ	VERB	vt	Person[subj]=3|VerbForm=Ger|Voice=Cau	0	root	_	_
 3	;	;	PUNCT	punct	_	2	punct	_	_
 4	ojoja	ojoja	ADV	adv	_	6	advmod	_	_
-5	marã	marã	NOUN	adv	_	6	nmod	_	_
+5	marã	marã	NOUN	n	_	6	nmod	_	Auto=xpos
 6	sekow	eko	NOUN	n	NonFoc=Yes|Rel=NCont	2	parataxis	_	_
 7	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -6575,8 +6575,8 @@
 4	je	je	PART	prcl	_	3	discourse	_	_
 5	;	;	PUNCT	punct	_	3	punct	_	_
 6	ʃe	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	8	nsubj	_	_
-7	ae	ae	PART	pron	_	6	discourse	_	_
-8	aporomoiŋo	aporomoiŋo	VERB	dem	_	1	parataxis	_	_
+7	ae	ae	PART	prcl	_	6	discourse	_	Auto=xpos
+8	aporomoiŋo	aporomoiŋo	VERB	v	_	1	parataxis	_	Auto=xpos
 9	moropotara	moropotar	NOUN	n	Case=Ref	8	obl	_	_
 10	rese	ese	ADP	posp	Rel=Cont	9	case	_	_
 11	.	.	PUNCT	punct	_	8	punct	_	_
@@ -6606,7 +6606,7 @@
 3	,	,	PUNCT	punct	_	1	punct	_	_
 4	ojoamotareʔɨ̃	potar	VERB	v	Hum=Yes|Priv=Yes|Recip=Yes|VerbForm=Ger	1	parataxis	_	_
 5	,	,	PUNCT	punct	_	4	punct	_	_
-6	marã	marã	NOUN	adv	_	7	obj	_	_
+6	marã	marã	NOUN	n	_	7	obj	_	Auto=xpos
 7	ʔe	ʔe	VERB	v	_	8	ccomp	_	_
 8	nopɨkisone	nopɨk	VERB	v	Person=3|Polarity=Neg|Tense=Fut	1	parataxis	_	_
 9	;	;	PUNCT	punct	_	8	punct	_	_
@@ -6627,7 +6627,7 @@
 2	ko	ko	DET	dem	_	3	det	_	_
 3	kenaʔĩ	kenaʔĩ	NOUN	n	_	1	nsubj	_	_
 4	,	,	PUNCT	punct	_	1	punct	_	_
-5	eʔi	ʔi	VERB	propn	_	1	parataxis	_	_
+5	eʔi	ʔi	VERB	v	_	1	parataxis	_	Auto=xpos
 6	moʔema	moʔem	NOUN	n	Case=Ref	7	obj	_	_
 7	mojaŋa	mojaŋ	VERB	n	VerbForm=Ger	5	advcl	_	_
 8	,	,	PUNCT	punct	_	5	punct	_	_
@@ -6679,7 +6679,7 @@
 5	,	,	PUNCT	punct	_	4	punct	_	_
 6	kʷarasɨmo	kʷarasɨmo	NOUN	n	_	7	nsubj	_	_
 7	ojke	ike	VERB	v	Person=3	4	xcomp	_	_
-8	jepemo	jepemo	SCONJ	prcl	Mood=Cnd	7	conj	_	_
+8	jepemo	jepemo	SCONJ	sconj	Mood=Cnd	7	conj	_	Auto=xpos
 9	.	.	PUNCT	punct	_	7	punct	_	_
 
 # sent_id = teatro-0167
@@ -6777,7 +6777,7 @@
 2	aβare	aβare	NOUN	n	_	1	nsubj	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
 4	Tupã	Tupã	NOUN	n	_	5	obj	_	_
-5	mojɨrõŋatuaβo	_	VERB	v	VerbForm=Ger|Voice=Cau	1	advcl	_	_
+5	mojɨrõŋatuaβo	jɨrõ	VERB	v	VerbForm=Ger|Voice=Cau	1	advcl	_	Auto=lemma
 6	.	.	PUNCT	punct	_	5	punct	_	_
 
 # sent_id = teatro-0173
@@ -6819,9 +6819,9 @@
 # tudet_id = 0044.121
 # status = automatico
 1	Sesemõ	Sesemõ	NOUN	n	Rel=NCont	11	advcl	_	_
-2	jepe	jepe	SCONJ	pron	_	1	mark	_	_
+2	jepe	jepe	SCONJ	sconj	_	1	mark	_	Auto=xpos
 3	,	,	PUNCT	punct	_	1	punct	_	_
-4	teʔõ	teʔõ	NOUN	adv	Rel=Hum	5	obj	_	_
+4	teʔõ	teʔõ	NOUN	n	Rel=Hum	5	obj	_	Auto=xpos
 5	reroβɨka	eroβɨk	NOUN	n	Rel=Cont|VerbForm=Ger|Voice=SCau	10	advcl	_	_
 6	e	e	PART	prcl	_	5	discourse	_	_
 7	,	,	PUNCT	punct	_	5	punct	_	_
@@ -6829,7 +6829,7 @@
 8	ʃeaŋaipa	aŋaipaβ	NOUN	n	Number=Sing|Person[psor]=1	10	obj	_	_
 9	tuβisawera	uβisaβ	NOUN	n	Case=Ref|Rel=NCont|Tense=Past	8	nmod	_	_
 10	amosene	amose	VERB	v	Number=Sing|Person[subj]=1|Tense=Fut|Voice=Cau	11	xcomp	_	_
-11	eʔi	ʔi	VERB	propn	_	0	root	_	_
+11	eʔi	ʔi	VERB	v	_	0	root	_	Auto=xpos
 12	jẽ	jẽ	PART	prcl	_	11	discourse	_	_
 13	.	.	PUNCT	punct	_	11	punct	_	_
 
@@ -6860,8 +6860,8 @@
 # status = automatico
 1	Iamotareʔɨmeteβo	iamotareʔɨmete	VERB	v	Intens=Yes|Priv=Yes|Rel=NCont|VerbForm=Ger	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
-3	pereko	pereko	NOUN	propn	Number=Sing|Person=2|Rel=NCont	1	appos	_	_
-4	aiai	aiβ	NOUN	propn	_	3	nmod	_	_
+3	pereko	pereko	NOUN	n	Number=Sing|Person=2|Rel=NCont	1	appos	_	_
+4	aiai	aiβ	NOUN	n	_	3	nmod	_	_
 5	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = teatro-0178
@@ -6897,11 +6897,11 @@
 3	;	;	PUNCT	punct	_	2	punct	_	_
 4	ojmojaŋ	mojaŋ	VERB	vt	Person[obj]=3|Person[subj]=3	2	parataxis	_	_
 5	ko	ko	DET	dem	_	6	det	_	_
-6	tupãoka	tupãoka	NOUN	propn	Case=Ref	4	obj	_	_
+6	tupãoka	tupãoka	NOUN	n	Case=Ref	4	obj	_	_
 7	tekopʷera	eko	NOUN	n	Case=Ref|Rel=Abs|Tense=Past	8	obj	_	_
 8	rekoaβoka	ekoaβok	VERB	n	Rel=Cont|VerbForm=Ger	4	advcl	_	_
 9	,	,	PUNCT	punct	_	8	punct	_	_
-10	oarõanamo	arõan	NOUN	posp	Number=Sing|Person=1	11	obl	_	_
+10	oarõanamo	arõan	NOUN	n	Number=Sing|Person=1	11	obl	_	_
 11	ʃera	jar	NOUN	n	Number=Sing|Person=1|VerbForm=Ger	4	advcl	_	_
 12	,	,	PUNCT	punct	_	11	punct	_	_
 13	ʃeresekatu	resek	NOUN	n	Intens=Yes|Number=Sing|Person[psor]=1|Rel=Cont	14	obl	_	_
@@ -6916,14 +6916,14 @@
 # source_ref = p. 42
 # tudet_id = 0044.127
 # status = automatico
-1	eʔi	ʔi	VERB	propn	_	3	dep	_	_
+1	eʔi	ʔi	VERB	v	_	3	dep	_	Auto=xpos
 2	tejẽ	tejẽ	PART	prcl	_	1	discourse	_	_
-3	nereroβja	eroβjar	VERB	prcl	_	0	root	_	_
+3	nereroβja	eroβjar	VERB	v	_	0	root	_	Auto=xpos
 4	;	;	PUNCT	punct	_	3	punct	_	_
 5	erejpɨsɨrõ	pɨsɨrõ	VERB	v	Person[obj]=3|Person[subj]=3	10	advcl	_	_
 6	jepene	jepe	SCONJ	sconj	Tense=Fut	5	mark	_	_
 7	,	,	PUNCT	punct	_	10	punct	_	_
-8	nepo	po	NOUN	adv	Number=Sing|Person[psor]=2	10	obl	_	_
+8	nepo	po	NOUN	n	Number=Sing|Person[psor]=2	10	obl	_	Auto=xpos
 9	swi	swi	ADP	posp	Rel=Cont	8	case	_	_
 10	anosene	anose	VERB	v	Number=Sing|Person[subj]=1|Tense=Fut|Voice=SCau	3	parataxis	_	_
 11	.	.	PUNCT	punct	_	10	punct	_	_
@@ -7112,7 +7112,7 @@
 # source_ref = p. 44
 # tudet_id = 0044.142
 # status = automatico
-1	nerase	nerase	NOUN	prcl	Number=Sing|Person=2	0	root	_	_
+1	nerase	nerase	NOUN	n	Number=Sing|Person=2	0	root	_	Auto=xpos
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	ejeapirõ	apirõ	VERB	v	Mood=Imp|Person[subj]=2|Reflex=Yes	1	parataxis	_	_
 4	!	!	PUNCT	punct	_	3	punct	_	_
@@ -7139,9 +7139,9 @@
 # source_ref = p. 44
 # tudet_id = 0044.145
 # status = automatico
-1	Maʔepe	maʔe	PRON	prcl	Int=Yes	3	nsubj	_	_
-2	ke	ke	ADV	n	_	1	advmod	_	_
-3	tuj	juβ	NOUN	adv	Rel=NCont	0	root	_	_
+1	Maʔepe	maʔe	PRON	pron	Int=Yes	3	nsubj	_	Auto=xpos
+2	ke	ke	ADV	adv	_	1	advmod	_	Auto=xpos
+3	tuj	juβ	NOUN	n	Rel=NCont	0	root	_	Auto=xpos
 4	opɨka	pɨk	VERB	v	Corf=Yes|Person=3|Reflex=Yes|VerbForm=Ger	3	advcl	_	_
 5	?	?	PUNCT	punct	_	3	punct	_	_
 
@@ -7154,7 +7154,7 @@
 # tudet_id = 0044.146
 # status = automatico
 1	Anɨra	anɨra	NOUN	n	_	0	root	_	_
-2	rwãpe	ko	PART	dem	Int=Yes	1	discourse	_	_
+2	rwãpe	ko	PART	prcl	Int=Yes	1	discourse	_	Auto=xpos
 3	e	e	PRON	pron	_	1	nsubj	_	_
 4	,	,	PUNCT	punct	_	1	punct	_	_
 5	Panama	Panama	NOUN	n	_	1	conj	_	_
@@ -7178,7 +7178,7 @@
 5	kururu	kururu	NOUN	v	VerbForm=Ger	0	root	_	_
 6	asɨka	asɨk	NOUN	v	VerbForm=Ger	5	nmod	_	_
 7	!	!	PUNCT	punct	_	5	punct	_	_
-8	Erĩ	erĩ	INTJ	punct	_	10	discourse	_	_
+8	Erĩ	erĩ	INTJ	intj	_	10	discourse	_	Auto=xpos
 9	,	,	PUNCT	punct	_	10	punct	_	_
 10	sarigweja	sarigweja	NOUN	n	Case=Ref	5	parataxis	_	_
 11	e	e	PART	prcl	_	10	discourse	_	_
@@ -7257,7 +7257,7 @@
 3-5	ajurujuβupiarwera	_	_	_	_	_	_	_	_
 3	ajuru	ajuru	NOUN	n	_	4	nmod	_	_
 4	juβ	juβ	NOUN	n	_	5	nmod	_	_
-5	upiarwera	_	NOUN	n	Case=Ref|Tense=Past	1	appos	_	_
+5	upiarwera	upiar	NOUN	n	Case=Ref|Tense=Past	1	appos	_	Auto=lemma
 6	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = teatro-0200
@@ -7303,7 +7303,7 @@
 # status = automatico
 1	neʔi	ʔi	VERB	v	Person=3|Polarity=Neg	6	discourse	_	_
 2	teʔe	teʔe	PART	prcl	_	1	discourse	_	_
-3	neruʔumusu	uʔum	NOUN	propn	Degree=Aug|Number=Sing|Person=2|Rel=NCont	6	nsubj	_	_
+3	neruʔumusu	uʔum	NOUN	n	Degree=Aug|Number=Sing|Person=2|Rel=NCont	6	nsubj	_	_
 4	aβa	aβa	NOUN	n	_	5	nmod	_	_
 5	ʔaŋa	ʔaŋ	NOUN	n	Case=Ref	6	obj	_	_
 6	momoʃɨaβo	poʃɨ̃	VERB	v	VerbForm=Ger|Voice=Cau	0	root	_	_
@@ -7317,7 +7317,7 @@
 13	oroapɨ	roapɨ	VERB	vt	Number[obj]=Sing|Number[subj]=Sing|Person[obj]=2|Person[subj]=1|VerbForm=Ger	6	parataxis	_	_
 14	kori	kori	ADV	adv	AdvType=Temp	13	advmod	_	_
 15	,	,	PUNCT	punct	_	13	punct	_	_
-16	ianu	anu	ADV	n	_	13	advmod	_	_
+16	ianu	anu	ADV	adv	_	13	advmod	_	_
 17	!	!	PUNCT	punct	_	13	punct	_	_
 
 # sent_id = teatro-0203
@@ -7406,7 +7406,7 @@
 # tudet_id = 0044.160
 # status = automatico
 1	Aβa	aβa	NOUN	n	_	2	nmod	_	_
-2	rokɨpe	ok	NOUN	posp	Int=Yes|Rel=Cont	3	obj	_	_
+2	rokɨpe	ok	NOUN	n	Int=Yes|Rel=Cont	3	obj	_	Auto=xpos
 3	erekʷa	kʷaβ	NOUN	n	_	0	root	_	_
 4	,	,	PUNCT	punct	_	3	punct	_	_
 5	ta	jar	NOUN	n	VerbForm=Ger	3	advcl	_	_
@@ -7472,7 +7472,7 @@
 2	gwisoβo	so	NOUN	n	Number=Sing|Person=1|VerbForm=Ger	4	advcl	_	_
 3	,	,	PUNCT	punct	_	4	punct	_	_
 4	nipori	por	VERB	n	Polarity=Neg|Rel=NCont	0	root	_	_
-5	βeʔĩ	βe_ʔĩ	ADV	prcl	_	4	advmod	_	_
+5	βeʔĩ	βe_ʔĩ	ADV	adv	_	4	advmod	_	Auto=xpos
 6	ʃeajo	ajo	NOUN	n	_	4	nsubj	_	_
 7	.	.	PUNCT	punct	_	4	punct	_	_
 
@@ -7489,7 +7489,7 @@
 3	akʷejme	akʷej	ADV	adv	_	10	advmod	_	_
 4	βe	βe	ADV	adv	_	10	advmod	_	_
 5	,	,	PUNCT	punct	_	10	punct	_	_
-6	kawĩ	kawĩ	NOUN	adv	_	7	nmod	_	_
+6	kawĩ	kawĩ	NOUN	n	_	7	nmod	_	Auto=xpos
 7	repɨrama	epɨram	NOUN	n	Case=Ref|Voice=SCau	10	obl	_	_
 8	ri	ri	PART	prcl	_	7	case	_	_
 9	,	,	PUNCT	punct	_	10	punct	_	_
@@ -7511,7 +7511,7 @@
 2	useja	usej	VERB	v	VerbForm=Ger	6	advcl	_	_
 3	e	e	PART	prcl	_	2	discourse	_	_
 4	,	,	PUNCT	punct	_	2	punct	_	_
-5	opakatu	opaβ	PRON	propn	Intens=Yes|PronType=Tot	6	obj	_	_
+5	opakatu	opaβ	PRON	pron	Intens=Yes|PronType=Tot	6	obj	_	Auto=xpos
 6	amoapɨ	amoapɨ	VERB	v	Number[subj]=Sing|Person[subj]=1|Voice=SCau	0	root	_	_
 7	.	.	PUNCT	punct	_	6	punct	_	_
 
@@ -7641,7 +7641,7 @@
 # tudet_id = 0044.174
 # status = automatico
 1	Mɨpe	m	NOUN	n	Case=All	2	obl	_	_
-2	ereβase	βasew	VERB	adv	Number[subj]=Sing|Person[subj]=2	0	root	_	_
+2	ereβase	βasew	VERB	v	Number[subj]=Sing|Person[subj]=2	0	root	_	Auto=xpos
 3	isupe	supe	ADP	posp	Rel=NCont	2	obl	_	_
 4	?	?	PUNCT	punct	_	2	punct	_	_
 
@@ -7653,7 +7653,7 @@
 # source_ref = p. 48
 # tudet_id = 0044.175
 # status = automatico
-1	Ajke	ajke	VERB	prcl	_	0	root	_	_
+1	Ajke	ajke	VERB	v	_	0	root	_	Auto=xpos
 2	jãjmjara	jãjmjara	NOUN	n	_	1	obl	_	_
 3	pupe	pupe	ADP	posp	Rel=Cont	2	case	_	_
 4	;	;	PUNCT	punct	_	1	punct	_	_
@@ -7879,7 +7879,7 @@
 # tudet_id = 0044.188
 # status = automatico
 1	Ija	jar	ADV	adv	_	4	advmod	_	_
-2	mosapɨrɨ	mosapɨrɨ	NUM	n	NumType=Card	4	nsubj	_	_
+2	mosapɨrɨ	mosapɨrɨ	NUM	num	NumType=Card	4	nsubj	_	Auto=xpos
 3	βe	βe	ADV	adv	_	4	advmod	_	_
 4	pekaj	kaj	VERB	v	Number[subj]=Plur|Person[subj]=2	0	root	_	_
 5	ojepewasune	ojepewasu	ADV	adv	Tense=Fut	4	advmod	_	_
@@ -7959,7 +7959,7 @@
 6	jẽ	jẽ	PART	prcl	_	7	discourse	_	_
 7	ʃerekow	rekow	NOUN	n	Number[psor]=Sing|Person[psor]=1	0	root	_	_
 8	.	.	PUNCT	punct	_	7	punct	_	_
-9	narojaj	ʔnaroj	CCONJ	n	_	11	cc	_	_
+9	narojaj	ʔnaroj	CCONJ	cconj	_	11	cc	_	Auto=xpos
 10	mamõ	mamõ	ADV	adv	_	11	obl	_	_
 11	ʃesow	so	NOUN	n	NonFoc=Yes|Number[psor]=Sing|Person[psor]=1	7	parataxis	_	_
 12	taβa	taβ	NOUN	n	Case=Ref	13	nmod	_	_
@@ -8017,7 +8017,7 @@
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	ko	ko	DET	dem	_	5	det	_	_
 4	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	5	nmod	_	_
-5	βoja	βoja	NOUN	prcl	_	11	nsubj	_	_
+5	βoja	βoja	NOUN	n	_	11	nsubj	_	Auto=xpos
 6	,	,	PUNCT	punct	_	5	punct	_	_
 7	São	são	NOUN	n	_	5	appos	_	_
 8-9	Lourençoaŋaturama	_	_	_	_	_	_	_	_
@@ -8025,7 +8025,7 @@
 9	aŋaturama	aŋaturam	NOUN	n	Case=Ref	8	nmod	_	_
 10	,	,	PUNCT	punct	_	11	punct	_	_
 11	osarõ	arõ	NOUN	n	Number[psor]=Sing|Person[psor]=3	0	root	_	_
-12	jẽ	jẽ	PART	n	_	11	discourse	_	_
+12	jẽ	jẽ	PART	prcl	_	11	discourse	_	Auto=xpos
 13	peretama	peretama	NOUN	n	Number[psor]=Plur|Person[psor]=2|Rel=Cont	11	obj	_	_
 14	,	,	PUNCT	punct	_	11	punct	_	_
 15	Ajaŋa	Ajaŋa	PROPN	propn	_	16	obj	_	_
@@ -8044,7 +8044,7 @@
 # source = teatro
 # tudet_id = 0044.196
 # status = automatico
-1	São	são	NOUN	propn	_	12	nsubj	_	_
+1	São	são	NOUN	n	_	12	nsubj	_	_
 2	Seβastião	Seβastião	PROPN	propn	_	1	compound	_	_
 3	aβe	aβe	ADV	adv	_	1	advmod	_	_
 4	,	,	PUNCT	punct	_	1	punct	_	_
@@ -8056,7 +8056,7 @@
 10	kɨreʔɨmβawera	_	NOUN	n	Case=Ref|Nomzr=Hab|Tense=Past	8	conj	_	_
 11	,	,	PUNCT	punct	_	10	punct	_	_
 12	omopaβ	omopaβ	VERB	vt	Person[obj]=3|Person[subj]=3	0	root	_	_
-13	erimaʔe	erimaʔe	ADV	n	_	12	advmod	_	_
+13	erimaʔe	erimaʔe	ADV	adv	_	12	advmod	_	_
 14	;	;	PUNCT	punct	_	12	punct	_	_
 15-16	nitɨβaŋai	_	_	_	_	_	_	_	_
 15	nitɨβ	tɨβaŋa	NOUN	n	Polarity=Neg|Rel=NCont	12	parataxis	_	_
@@ -8075,23 +8075,23 @@
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	Paranapuku	Paranapuku	PROPN	propn	_	1	appos	_	_
 4	,	,	PUNCT	punct	_	3	punct	_	_
-5	Jakutiŋa	akutiŋ	PROPN	n	_	3	conj	_	_
+5	Jakutiŋa	akutiŋ	PROPN	propn	_	3	conj	_	_
 6	,	,	PUNCT	punct	_	5	punct	_	_
-7	Moroʔɨ	Moroʔɨ	PROPN	n	_	3	conj	_	_
+7	Moroʔɨ	Moroʔɨ	PROPN	propn	_	3	conj	_	_
 8	,	,	PUNCT	punct	_	7	punct	_	_
-9	Sariweia	Sariwei	PROPN	n	_	3	conj	_	_
+9	Sariweia	Sariwei	PROPN	propn	_	3	conj	_	_
 10	,	,	PUNCT	punct	_	9	punct	_	_
-11	wirɨrɨ	wirɨrɨ	PROPN	n	_	3	conj	_	_
+11	wirɨrɨ	wirɨrɨ	PROPN	propn	_	3	conj	_	_
 12	,	,	PUNCT	punct	_	11	punct	_	_
-13	Pinoβa	Pinoβ	PROPN	n	_	3	conj	_	_
+13	Pinoβa	Pinoβ	PROPN	propn	_	3	conj	_	_
 14	,	,	PUNCT	punct	_	13	punct	_	_
-15	Parigtiasu	Parigtiasu	PROPN	n	_	3	conj	_	_
+15	Parigtiasu	Parigtiasu	PROPN	propn	_	3	conj	_	_
 16	,	,	PUNCT	punct	_	15	punct	_	_
 17	Kurusa	Kurusa	PROPN	propn	_	3	conj	_	_
 18	,	,	PUNCT	punct	_	3	punct	_	_
-19	Miapeʔɨ	Miapeʔɨ	PROPN	n	_	3	conj	_	_
+19	Miapeʔɨ	Miapeʔɨ	PROPN	propn	_	3	conj	_	Auto=xpos
 20	,	,	PUNCT	punct	_	3	punct	_	_
-21	Jaβeβirasɨka	_	PROPN	propn	_	3	conj	_	_
+21	Jaβeβirasɨka	Jaβeβirasɨka	PROPN	propn	_	3	conj	_	Auto=lemma
 22	tapera	taβ	NOUN	n	Tense=Past	24	nmod	_	_
 23	akʷeime	akʷeime	ADV	adv	_	24	advmod	_	_
 24	niporetai	poreta	NOUN	n	Intens=Yes|Polarity=Neg|Rel=NCont	0	root	_	_
@@ -8140,11 +8140,11 @@
 1	iaβaete	aβaete	NOUN	n	Rel=NCont	0	root	_	_
 2	muru	muru	NOUN	n	_	1	obl	_	_
 3	supe	supe	ADP	posp	Rel=Cont	2	case	_	_
-4	São	são	NOUN	propn	_	6	nmod	_	_
+4	São	são	NOUN	n	_	6	nmod	_	Auto=xpos
 5	Seβastião	Seβastião	PROPN	propn	_	4	compound	_	_
 6	ruʔuβa	uʔuβ	NOUN	n	Case=Ref|Rel=Cont	1	nsubj	_	_
 7	,	,	PUNCT	punct	_	1	punct	_	_
-8	São	são	NOUN	punct	_	1	obl	_	_
+8	São	são	NOUN	n	_	1	obl	_	Auto=xpos
 9	Lourenço	Lourenço	PROPN	propn	_	8	compound	_	_
 10	pɨri	pɨri	ADP	posp	_	8	case	_	_
 11	βe	βe	ADV	adv	_	1	advmod	_	_
@@ -8158,7 +8158,7 @@
 # source_ref = p. 56
 # tudet_id = 0044.201
 # status = automatico
-1	Memẽte	Memẽte	ADV	vt	Foc=Yes	5	advmod	_	_
+1	Memẽte	Memẽte	ADV	adv	Foc=Yes	5	advmod	_	Auto=xpos
 2	nipo	nipo	ADV	adv	_	5	advmod	_	_
 3	,	,	PUNCT	punct	_	5	punct	_	_
 4	peʔaŋa	peʔaŋ	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2	5	obj	_	_
@@ -8240,7 +8240,7 @@
 3	,	,	PUNCT	punct	_	1	punct	_	_
 4	peimoete	peimo	VERB	v	Intens=Yes|Mood=Imp|Number[subj]=Plur|Person[obj]=3|Person[subj]=2	1	parataxis	_	_
 5	paʔi	paʔi	NOUN	n	_	4	obj	_	_
-6	Jesu	Jesu	PROPN	n	_	5	compound	_	_
+6	Jesu	Jesu	PROPN	propn	_	5	compound	_	_
 7	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = teatro-0253
@@ -8257,7 +8257,7 @@
 3	peretama	peretama	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2|Rel=Cont	4	nmod	_	_
 4	rerekoara	erekoar	NOUN	n	Case=Ref|Rel=Cont	10	nsubj	_	_
 5	,	,	PUNCT	punct	_	4	punct	_	_
-6	São	são	NOUN	propn	_	4	appos	_	_
+6	São	são	NOUN	n	_	4	appos	_	Auto=xpos
 7	Lourenço	Lourenço	PROPN	propn	_	6	compound	_	_
 8	,	,	PUNCT	punct	_	10	punct	_	_
 9	ajẽ	ajẽ	ADV	adv	_	10	advmod	_	_
@@ -8396,7 +8396,7 @@
 17	nesunesupa	_	VERB	v	Number=Sing|Person=2|VerbForm=Ger	10	advcl	_	_
 18	,	,	PUNCT	punct	_	10	punct	_	_
 19	oreɨβɨjme	ɨβɨj	NOUN	n	Case=Loc|Clusivity=Ex|Number=Plur|Person=1	20	obl	_	_
-20	nererupa	_	NOUN	n	Number=Sing|Person=2|VerbForm=Ger|Voice=SCau	10	advcl	_	_
+20	nererupa	juβ	NOUN	n	Number=Sing|Person=2|VerbForm=Ger|Voice=SCau	10	advcl	_	Auto=lemma
 21	.	.	PUNCT	punct	_	10	punct	_	_
 
 # sent_id = poemas-0005
@@ -8410,7 +8410,7 @@
 1	Morawsuβerekosara	Morawsuβerekosar	NOUN	n	Case=Ref	3	dislocated	_	_
 2	,	,	PUNCT	punct	_	3	punct	_	_
 3	oroʔe	ʔi	VERB	v	Clusivity=Ex|Number=Sing|Person=1	0	root	_	_
-4	paβẽ	paβẽ	PRON	prcl	PronType=Tot	3	nsubj	_	_
+4	paβẽ	paβẽ	PRON	pron	PronType=Tot	3	nsubj	_	Auto=xpos
 5	eneβo	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	3	obl	_	_
 6	.	.	PUNCT	punct	_	3	punct	_	_
 
@@ -8442,7 +8442,7 @@
 17	nesunesupa	suβ	VERB	v	Aspect=Iter|Number=Sing|Person=2|VerbForm=Ger	10	advcl	_	_
 18	,	,	PUNCT	punct	_	10	punct	_	_
 19	oreɨβɨjme	ɨβɨjme	NOUN	n	Case=Loc	20	nmod	_	_
-20	nererupa	_	NOUN	n	Number=Sing|Person=2|VerbForm=Ger|Voice=SCau	10	obl	_	_
+20	nererupa	juβ	NOUN	n	Number=Sing|Person=2|VerbForm=Ger|Voice=SCau	10	obl	_	Auto=lemma
 21	.	.	PUNCT	punct	_	10	punct	_	_
 
 # sent_id = poemas-0007
@@ -8456,7 +8456,7 @@
 1	Morawsuβerekosara	Morawsuβerekosar	NOUN	n	Case=Ref	3	vocative	_	_
 2	,	,	PUNCT	punct	_	3	punct	_	_
 3	oroʔe	ʔi	VERB	v	Clusivity=Ex|Number=Plur|Person=1	0	root	_	_
-4	paβẽ	paβẽ	PRON	prcl	PronType=Tot	3	nsubj	_	_
+4	paβẽ	paβẽ	PRON	pron	PronType=Tot	3	nsubj	_	Auto=xpos
 5	eneβo	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	3	obl	_	_
 6	.	.	PUNCT	punct	_	3	punct	_	_
 
@@ -8522,7 +8522,7 @@
 # status = automatico
 1-2	janekajemire	_	_	_	_	_	_	_	_
 1	janekajem	kajem	NOUN	n	Clusivity=In|Number=Sing|Person=1	9	obl	_	_
-2	ire	ire	ADP	propn	_	1	case	_	_
+2	ire	ire	ADP	posp	_	1	case	_	Auto=xpos
 3	,	,	PUNCT	punct	_	4	punct	_	_
 4	janerawsupa	awsuβ	VERB	v	Clusivity=In|Number=Sing|Person=1|Rel=Cont|VerbForm=Ger	9	advcl	_	_
 5	,	,	PUNCT	punct	_	4	punct	_	_
@@ -8673,7 +8673,7 @@
 9	pupe	pupe	ADP	posp	_	8	case	_	_
 10-11	pekajemetekatwaβo	_	_	_	_	_	_	_	_
 10	pekajem	kajem	NOUN	n	Intens=Yes|Number[psor]=Plur|Person[psor]=2|Rel=Cont	1	parataxis	_	_
-11	etekatwaβo	etekatu	ADV	v	_	10	advmod	_	_
+11	etekatwaβo	etekatu	ADV	adv	_	10	advmod	_	Auto=xpos
 12	,	,	PUNCT	punct	_	10	punct	_	_
 13	ʃeswi	swi	ADP	posp	_	10	discourse	_	_
 14	,	,	PUNCT	punct	_	10	punct	_	_
@@ -8788,7 +8788,7 @@
 # source_ref = carta 1, 10
 # tudet_id = cat_let1_10
 # status = automatico
-1	Nasawsuβarɨpɨramo	_	NOUN	n	Case=Tra|Nomzr=Pas|Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Polarity=Neg	0	root	_	_
+1	Nasawsuβarɨpɨramo	awsuβar	NOUN	n	Case=Tra|Nomzr=Pas|Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Polarity=Neg	0	root	_	Auto=lemma
 2	ruã	ruã	PART	prcl	Polarity=Neg	1	dep	_	_
 3	sekow	iko	NOUN	n	NonFoc=Yes|Rel=NCont	1	parataxis	_	_
 4	?	?	PUNCT	punct	_	3	punct	_	_
@@ -8820,7 +8820,7 @@
 # status = automatico
 1	Orerese	ese	ADP	posp	Clusivity=Ex|Number=Sing|Person=1	2	nmod	_	_
 2-3	omaramojãβaʔe	_	_	_	_	_	_	_	_
-2	omara	_	NOUN	n	Person=3	3	nmod	_	_
+2	omara	maran	NOUN	n	Person=3	3	nmod	_	Auto=lemma
 3	mojãβaʔe	mojaŋ	NOUN	n	Nomzr=Rel	0	root	_	_
 4	,	,	PUNCT	punct	_	3	punct	_	_
 5-6	apɨaβaiβa	_	_	_	_	_	_	_	_
@@ -8848,7 +8848,7 @@
 4	ikajemi	kajem	NOUN	n	_	0	root	_	_
 5	kʷese	kʷese	ADV	adv	_	4	advmod	_	_
 6	akɨ̃	akɨ̃	INTJ	intj	_	4	discourse	_	_
-7	maramojaŋape	_	NOUN	n	_	4	obl	_	_
+7	maramojaŋape	maramojaŋ	NOUN	n	_	4	obl	_	Auto=lemma
 8	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = camaroes-0014
@@ -8861,7 +8861,7 @@
 # status = automatico
 1	Apɨaβaiβa	apɨaβaiβ	NOUN	n	_	5	obl	_	_
 2	irũramo	_	ADP	posp	_	1	case	_	_
-3	oaʔo	_	NOUN	n	_	5	obl	_	_
+3	oaʔo	aʔo	NOUN	n	_	5	obl	_	Auto=lemma
 4	rese	ese	ADP	posp	Rel=Cont	3	case	_	_
 5	omaramojãβaʔepʷera	_	NOUN	n	_	0	root	_	_
 6	,	,	PUNCT	punct	_	5	punct	_	_
@@ -8918,13 +8918,13 @@
 6	rese	ese	ADP	posp	Rel=Cont	4	case	_	_
 7	,	,	PUNCT	punct	_	1	punct	_	_
 8	opaβẽ	opaβ	PRON	pron	PronType=Tot	9	nmod	_	_
-9	culpa	_	NOUN	n	_	10	obj	_	_
+9	culpa	culpa	NOUN	n	_	10	obj	_	Auto=lemma
 10	sejtɨkite	ejtɨk	NOUN	n	_	1	parataxis	_	_
 11	aʔereme	aʔereme	ADV	adv	_	10	advmod	_	_
 12	,	,	PUNCT	punct	_	10	punct	_	_
 13	koβaʔe	_	PRON	pron	_	15	obl	_	_
 14	swi	swi	ADP	posp	_	13	case	_	_
-15	pepɨsɨrõawama	_	NOUN	n	_	10	xcomp	_	_
+15	pepɨsɨrõawama	pɨsɨrõ	NOUN	n	_	10	xcomp	_	Auto=lemma
 16	rese	ese	ADP	posp	Rel=Cont	15	obl	_	_
 
 # sent_id = camaroes-0018
@@ -8941,17 +8941,17 @@
 4	,	,	PUNCT	punct	_	3	punct	_	_
 5	peremimojaŋwama	_	NOUN	n	_	3	conj	_	_
 6	,	,	PUNCT	punct	_	5	punct	_	_
-7	perekomojaŋaβa	_	NOUN	n	_	5	conj	_	_
+7	perekomojaŋaβa	ekomojaŋ	NOUN	n	_	5	conj	_	Auto=lemma
 8	aimono	so	VERB	v	_	0	root	_	_
 9	βejẽ	βejẽ	ADV	adv	_	8	advmod	_	_
 10	peẽβe	peẽ	PRON	pron	PronType=Prs	8	obl	_	_
-11	tapeimoaβaiβ	_	VERB	v	_	8	advcl	_	_
+11	tapeimoaβaiβ	aβaiβ	VERB	v	_	8	advcl	_	Auto=lemma
 12	ɨmẽ	umẽ	PART	prcl	_	11	dep	_	_
 13	apɨaβaiβa	apɨaβaiβ	NOUN	n	_	11	obj	_	_
 14	ojopaʔũme	_	PRON	pron	_	17	obl	_	_
 15	,	,	PUNCT	punct	_	17	punct	_	_
 16	ojoirũramo	_	PRON	pron	_	17	obl	_	_
-17	pererekoaime	_	NOUN	n	_	13	advcl	_	_
+17	pererekoaime	erekoaiβ	NOUN	n	_	13	advcl	_	Auto=lemma
 18	.	.	PUNCT	punct	_	17	punct	_	_
 
 # sent_id = camaroes-0019
@@ -8963,7 +8963,7 @@
 # tudet_id = cat_let1_19
 # status = automatico
 1	Iswi	swi	ADP	posp	_	2	nmod	_	_
-2	pesemawama	_	NOUN	n	_	3	nsubj	_	_
+2	pesemawama	sem	NOUN	n	_	3	nsubj	_	Auto=lemma
 3	maʔe	maʔe	NOUN	n	_	0	root	_	_
 4	apɨaβaiβa	apɨaβaiβ	NOUN	n	_	5	nmod	_	_
 5	rɨrɨja	rɨrɨj	NOUN	n	_	3	obl	_	_
@@ -9053,7 +9053,7 @@
 7	,	,	PUNCT	punct	_	3	punct	_	_
 8	capitão	capitão	NOUN	n	_	9	nmod	_	_
 9	Matheus	Matheus	PROPN	propn	_	3	conj	_	_
-10	Monteiro	_	PROPN	propn	_	9	flat	_	_
+10	Monteiro	Monteiro	PROPN	propn	_	9	flat	_	Auto=lemma
 11	,	,	PUNCT	punct	_	9	punct	_	_
 12	capitão	capitão	NOUN	n	_	13	nmod	_	_
 13	Gaspar	Gaspar	PROPN	propn	_	3	conj	_	_
@@ -9075,11 +9075,11 @@
 2	ɨmẽ	ɨmẽ	PART	prcl	Polarity=Neg	1	dep	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
 4	tuisamojaŋape	_	NOUN	n	_	1	obl	_	_
-5	orewasemaβa	_	NOUN	n	Case=Ref|Clusivity=Ex|Nomzr=Circ|Number=Plur|Person=1	4	nmod	_	_
+5	orewasemaβa	wasem	NOUN	n	Case=Ref|Clusivity=Ex|Nomzr=Circ|Number=Plur|Person=1	4	nmod	_	Auto=lemma
 6	supe	supe	ADP	posp	Case=Dat	5	case	_	_
 7	,	,	PUNCT	punct	_	1	punct	_	_
 8	quartel	quartel	NOUN	n	_	9	obj	_	_
-9	jemeʔeŋa	_	NOUN	n	Reflex=Yes|VerbForm=Ger	1	xcomp	_	_
+9	jemeʔeŋa	meʔeŋ	NOUN	n	Reflex=Yes|VerbForm=Ger	1	xcomp	_	Auto=lemma
 10	.	.	PUNCT	punct	_	9	punct	_	_
 
 # sent_id = camaroes-0026
@@ -9093,7 +9093,7 @@
 1	Pejmoʔaŋ	moʔaŋ	VERB	v	Mood=Imp|Number=Plur|Person[obj]=3|Person[subj]=2	0	root	_	_
 2	ɨmẽ	umẽ	PART	prcl	_	1	dep	_	_
 3-4	apɨaβaiβa	_	_	_	_	_	_	_	_
-3	apɨaβ	_	NOUN	n	_	6	nmod	_	_
+3	apɨaβ	apɨaβ	NOUN	n	_	6	nmod	_	Auto=lemma
 4	aiβa	aiβ	NOUN	n	_	3	nmod	_	_
 5	oreswi	swi	ADP	posp	_	6	nmod	_	_
 6	pepɨsɨrõ	pɨsɨrõ	NOUN	n	_	1	obj	_	_
@@ -9248,7 +9248,7 @@
 1	Emonã	emonã	ADV	adv	_	2	advmod	_	_
 2	perekoreme	eko	NOUN	n	Mood=Irr|Number[psor]=Plur|Person[psor]=2|Rel=Cont	4	advcl	_	_
 3	,	,	PUNCT	punct	_	4	punct	_	_
-4	ʃerorɨβetene	_	NOUN	n	Intens=Yes|Number[psor]=Sing|Person[psor]=1|Rel=Cont|Tense=Fut	0	root	_	_
+4	ʃerorɨβetene	orɨβ	NOUN	n	Intens=Yes|Number[psor]=Sing|Person[psor]=1|Rel=Cont|Tense=Fut	0	root	_	Auto=lemma
 5	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = camaroes-0036
@@ -9281,7 +9281,7 @@
 4	sepʲak	epʲak	NOUN	n	Rel=NCont	7	advcl	_	_
 5	janone	janone	SCONJ	sconj	_	4	mark	_	_
 6	,	,	PUNCT	punct	_	4	punct	_	_
-7	ʃerorɨkatu	_	NOUN	n	Intens=Yes|Number=Sing|Person=1|Rel=Cont	0	root	_	_
+7	ʃerorɨkatu	orɨβ	NOUN	n	Intens=Yes|Number=Sing|Person=1|Rel=Cont	0	root	_	Auto=lemma
 8	ʔã	ʔã	PART	prcl	_	7	discourse	_	_
 9	opaβejẽ	opaβejẽ	PRON	pron	PronType=Tot	10	nmod	_	_
 10	maraneʔɨma	maran	NOUN	n	Case=Ref|Priv=Yes	12	obl	_	_
@@ -9312,7 +9312,7 @@
 # tudet_id = cam_let5_3
 # status = automatico
 1	Maʔe	maʔe	NOUN	n	_	5	obl	_	_
-2	mojaŋawama	_	NOUN	n	_	1	nmod	_	_
+2	mojaŋawama	mojaŋ	NOUN	n	_	1	nmod	_	_
 3	rese	ese	ADP	posp	_	1	case	_	_
 4	,	,	PUNCT	punct	_	5	punct	_	_
 5	ajmono	mono	VERB	v	Number=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
@@ -9342,7 +9342,7 @@
 1	Ajmono	mono	VERB	v	Number=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
 2	Capitão	capitão	NOUN	n	Foreign=Yes	3	compound	_	_
 3	Diogo	Diogo	PROPN	propn	_	1	obj	_	_
-4	da	da	PRON	propn	_	3	compound	_	_
+4	da	da	PROPN	propn	_	3	compound	_	Auto=upos
 5	Costa	Costa	PROPN	propn	_	4	compound	_	_
 6	,	,	PUNCT	punct	_	1	punct	_	_
 7	ipɨsɨk	pɨsɨk	VERB	v	_	30	ccomp	_	_
@@ -9353,7 +9353,7 @@
 12	amõ	amõ	PRON	pron	PronType=Ind	11	nmod	_	_
 13	tajmoŋeta	moŋeta	VERB	v	Mood=Per|Person[obj]=3|Person[subj]=1|Voice=Cau	8	xcomp	_	_
 14	.	.	PUNCT	punct	_	13	punct	_	_
-15	Perenosema	_	NOUN	n	Number=Plur|Person=2|Rel=Cont	17	advcl	_	_
+15	Perenosema	sem	NOUN	n	Number=Plur|Person=2|Rel=Cont	17	advcl	_	Auto=lemma
 16	iko	iko	ADV	adv	_	17	advmod	_	_
 17	orojur	ur	VERB	v	Clusivity=Ex|Number=Plur|Person=1	18	ccomp	_	_
 18	peje	ʔi	VERB	v	Mood=Imp|Number=Plur|Person=2	7	parataxis	_	_
@@ -9551,7 +9551,7 @@
 10	?	?	PUNCT	punct	_	9	punct	_	_
 
 # sent_id = camaroes-0051
-# text = iko βe orojko renosema mota , sñor capitãoMor Antonio Felipe Camarão jeʔeŋa rupi , opaβejẽ karaiβa ruβisaβa jeʔeŋa rupi βe .
+# text = iko βe orojko renosema mota , senhor capitãoMor Antonio Felipe Camarão jeʔeŋa rupi , opaβejẽ karaiβa ruβisaβa jeʔeŋa rupi βe .
 # text_por = Eis que aqui estamos, querendo vossa retirada, conforme as palavras do senhor capitão-mor Antonio Felipe Camarão, e tambem conforme as palavras do chefe de todos os brancos
 # text_eng =
 # source = camaroes
@@ -9564,11 +9564,11 @@
 4	renosema	enosem	NOUN	n	Case=Ref|Voice=SCau	5	obj	_	_
 5	mota	potar	VERB	vt	VerbForm=Ger	3	advcl	_	_
 6	,	,	PUNCT	punct	_	5	punct	_	_
-7	sñor	sñor	PROPN	pron	_	8	compound	_	_
-8	capitãoMor	capitãoMor	NOUN	pron	_	12	nmod	_	_
+7	senhor	senhor	PROPN	propn	_	8	compound	_	_
+8	capitãoMor	capitãoMor	NOUN	n	_	12	nmod	_	_
 9	Antonio	Antonio	PROPN	propn	_	8	compound	_	_
-10	Felipe	Felipe	PROPN	n	_	9	compound	_	_
-11	Camarão	Camarão	PROPN	n	_	10	compound	_	_
+10	Felipe	Felipe	PROPN	propn	_	9	compound	_	_
+11	Camarão	Camarão	PROPN	propn	_	10	compound	_	_
 12	jeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref	5	obl	_	_
 13	rupi	upi	ADP	posp	Rel=Cont	12	case	_	_
 14	,	,	PUNCT	punct	_	5	punct	_	_
@@ -9593,7 +9593,7 @@
 3	witekoβo	iko	VERB	v	Number=Sing|Person=1|VerbForm=Ger	1	xcomp	_	_
 4	rese	ese	ADP	posp	Rel=Cont	1	case	_	_
 5	,	,	PUNCT	punct	_	1	punct	_	_
-6	oreswi	oreswiβ	ADP	n	Clusivity=Ex|Number=Plur|Person=1	8	obl	_	_
+6	oreswi	oreswiβ	ADP	posp	Clusivity=Ex|Number=Plur|Person=1	8	obl	_	Auto=xpos
 7	jewasema	jeŋwasem	NOUN	n	Case=Ref|Reflex=Yes	8	obj	_	_
 8	repʲaka	epʲak	VERB	n	Rel=Cont|VerbForm=Ger	1	advcl	_	_
 9	.	.	PUNCT	punct	_	1	punct	_	_
@@ -9607,7 +9607,7 @@
 # tudet_id = cam_let5_18
 # status = automatico
 1	Naanamaruãte	anam	VERB	vt	Foc=Yes|Polarity=Neg	0	root	_	_
-2	ore	re	PRON	v	Clusivity=Ex|Number=Plur|Person=1|PronType=Prs	1	nsubj	_	_
+2	ore	re	PRON	pron	Clusivity=Ex|Number=Plur|Person=1|PronType=Prs	1	nsubj	_	Auto=xpos
 3	?	?	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = camaroes-0054
@@ -9747,7 +9747,7 @@
 8	rerasoβo	eraso	VERB	v	Rel=Cont|VerbForm=Ger|Voice=SCau	4	advcl	_	_
 9	,	,	PUNCT	punct	_	8	punct	_	_
 10	tomomβeʔu	momβeʔu	VERB	vt	Mood=Per|Person[subj]=3|Voice=Cau	4	parataxis	_	_
-11	ke	ke	PART	n	_	10	discourse	_	_
+11	ke	ke	PART	prcl	_	10	discourse	_	Auto=xpos
 12	ʃereko	eko	NOUN	n	Number=Sing|Person[psor]=1|Rel=Cont	10	obj	_	_
 13	eneβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	10	obl	_	_
 14	.	.	PUNCT	punct	_	10	punct	_	_

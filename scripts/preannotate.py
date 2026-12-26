@@ -678,7 +678,7 @@ def evaluate(source=None, show=0):
             head = 0 if t.head == 0 else t.head.i + 1
             c['n'] += 1
             c['upos'] += t.an.upos == r[3]
-            if r[2] != '_':
+            if r[2] != '_' and 'lemma' not in dict(x.split('=', 1) for x in r[9].split('|') if '=' in x).get('Auto', ''):
                 c['lemma_n'] += 1
                 c['lemma'] += t.an.lemma.lower() == r[2].lower()
             gf = {f for f in r[5].split('|') if f != '_'}

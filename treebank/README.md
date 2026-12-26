@@ -5,7 +5,8 @@
 | `tupinamba.conllu` | A treebank anotada à mão |
 | `catecismo.conllu` | O catecismo inteiro, pré-anotado por regras. Veja [`regras/README.md`](regras/README.md) |
 | `mudancas.tsv` | Cada valor mudado na `tupinamba.conllu` depois da importação, com o anterior |
-| `sugestoes.tsv` | Casos que dependem de análise, com a proposta das regras. Nada neles foi mudado |
+| `sugestoes.tsv` | Casos que dependem de análise, com a proposta das regras. Agora vazio |
+| `revisao/` | O arquivo com os casos em aberto entregue ao autor. `scripts/review_cases.py` o gera e lê as decisões |
 
 ## `tupinamba.conllu`
 
@@ -41,6 +42,12 @@ objetos. Para recusar uma dessas mudanças, volte o valor na treebank e escreva 
 Enquanto `status` for `fonte`, o site e `docs/downloads/tupinamba.conllu` mostram as formas e os lemas
 convertidos por regra. As outras intervenções da importação, como traduções em campo trocado, estão em
 [`validation/import_log.tsv`](../validation/import_log.tsv).
+
+## Valores por conferir
+
+`Auto=lemma`, `Auto=xpos` ou `Auto=upos` no MISC de uma palavra diz que o valor dessa coluna foi proposto por
+programa e que ninguém o conferiu. Para achá-los, procure `Auto=` em `tupinamba.conllu`. Ao
+conferir um, corrija a coluna, se for o caso, e apague a marca.
 
 ## A corrigir
 

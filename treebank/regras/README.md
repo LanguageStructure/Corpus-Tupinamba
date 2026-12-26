@@ -66,10 +66,10 @@ palavras e sem contar a pontuação:
 |---|---|---|
 | Palavras | 1.298 | 3.451 |
 | Classe (UPOS) | 88,0% | 83,1% |
-| Lema | 80,5% | 71,4% |
-| Traços (F1) | 67,5% | 61,9% |
-| Núcleo certo (UAS) | 64,0% | 61,8% |
-| Núcleo e relação certos (LAS) | 47,1% | 44,7% |
+| Lema | 80,8% | 72,1% |
+| Traços (F1) | 67,9% | 62,3% |
+| Núcleo certo (UAS) | 64,1% | 61,8% |
+| Núcleo e relação certos (LAS) | 48,0% | 45,5% |
 
 Os números são um pouco otimistas para o resto do catecismo: parte dos radicais foi tirada dessas mesmas
 sentenças, e o texto delas já está limpo. Também contam como erro as diferenças entre anotações da própria

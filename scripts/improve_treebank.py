@@ -22,7 +22,8 @@ FIELDS = ['sent_id', 'token', 'form', 'field', 'before', 'after', 'rule', 'decis
 COL = {'lemma': 2, 'xpos': 4, 'feats': 5, 'deprel': 7}
 FROM_UPOS = {'NOUN': 'n', 'PROPN': 'propn', 'VERB': 'v', 'ADV': 'adv', 'ADP': 'posp', 'PRON': 'pron', 'PART': 'prcl',
              'NUM': 'num', 'INTJ': 'intj', 'CCONJ': 'cconj', 'SCONJ': 'sconj', 'PUNCT': 'punct', 'DET': 'dem'}
-DEMONSTRATIVES = {'ko', 'iko', 'ajpo', 'ako', 'kʷe', 'akʷe', 'eβokʷe'}
+# Antes do nome são `det`. O autor confirmou aʔe e akʷe nos casos que estavam em dúvida.
+DEMONSTRATIVES = {'ko', 'iko', 'ajpo', 'ako', 'kʷe', 'akʷe', 'eβokʷe', 'aʔe'}
 
 # Predicados com dois objetos, o que o UD não aceita, resolvidos um a um.
 BY_HAND = {

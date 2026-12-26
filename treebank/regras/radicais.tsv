@@ -559,7 +559,7 @@ karuk	vi	0			1
 karukasɨ	n	0			1
 katu	vs	0			
 katuaβ	n	0			1
-katupaβe	n	0			1
+katupaβe	n	0	katupaβẽ		1
 kaui	n	-			
 kauĩ	n	0			
 kawar	n	0			1
@@ -648,7 +648,6 @@ marat	n	0			1
 maraŋatu	n	0			1
 maraʔar	n	0			1
 maraʔar	vs	0			
-maraβ	n	0			1
 marã	n	-			
 marã	vs	0			
 marãmotar	n	0			1
@@ -759,7 +758,7 @@ moneβ	vt	0			1
 mono	vt	0	so	Voice=Cau	
 monoaβ	n	0			
 monok	vt	0			1
-monɨaβor	vt	0			1
+monɨ	vt	0			1
 monɨj	vt	0			1
 monɨk	vt	0			1
 mopanem	vt	0			1
@@ -1070,7 +1069,6 @@ rem	n	0			1
 remoiŋoβe	x	0			
 renõi	n	0			
 reri	n	0			1
-reruβ	n	0			1
 reʔaŋ	n	0			
 roapɨ	x	0			
 ropesɨi	n	0			
@@ -1325,3 +1323,4 @@ wɨra	n	-
 βok	vi	0			1
 βɨk	vi	0			1
 βɨʔar	vi	0			1
+mara	n	0	maran		
