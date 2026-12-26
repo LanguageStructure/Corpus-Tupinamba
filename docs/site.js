@@ -5,7 +5,7 @@ const MENU = EN
      ['cobertura.html', 'Progress'], ['downloads.html', 'Downloads'], ['sobre.html', 'About']]
   : [['textos.html', 'Textos'], ['busca.html', 'Busca'], ['lexico.html', 'Léxico'], ['arvores.html', 'Árvores'],
      ['cobertura.html', 'Andamento'], ['downloads.html', 'Downloads'], ['sobre.html', 'Sobre']];
-const REPO = 'https://github.com/LanguageStructure/Corpus-Tupinamb-';
+const REPO = 'https://github.com/LanguageStructure/Corpus-Tupinamba';
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const num = n => Number(n || 0).toLocaleString(EN ? 'en' : 'pt-BR');
