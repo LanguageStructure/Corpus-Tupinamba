@@ -4,6 +4,7 @@
 |---|---|
 | `tupinamba.conllu` | A treebank anotada à mão |
 | `catecismo.conllu` | O catecismo inteiro, pré-anotado por regras. Veja [`regras/README.md`](regras/README.md) |
+| `poemas.conllu` | Os poemas em tupi de Anchieta inteiros, pré-anotados pelas mesmas regras |
 | `mudancas.tsv` | Cada valor mudado na `tupinamba.conllu` depois da importação, com o anterior |
 | `sugestoes.tsv` | Casos que dependem de análise, com a proposta das regras. Agora vazio |
 | `revisao/` | O arquivo com os casos em aberto entregue ao autor. `scripts/review_cases.py` o gera e lê as decisões |
@@ -15,7 +16,7 @@ O arquivo parte da [UD_Tupinamba-TuDeT](https://github.com/UniversalDependencies
 formas, lemas, traços nem dependências; só reorganizou os comentários.
 
 As 244 traduções do teatro para o português que a TuDeT traz foram retiradas, porque muitas parecem vir da
-edição de Navarro (2006). As que não têm tradução para o
+edição de Navarro (2006). As das 14 frases dos poemas também saíram: são as da edição de Navarro (1997). As que não têm tradução para o
 inglês ficaram sem nenhuma.
 
 As sentenças que só tinham tradução para o inglês receberam uma em português, feita por programa a partir do

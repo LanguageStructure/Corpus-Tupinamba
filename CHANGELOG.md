@@ -2,6 +2,11 @@
 
 ## Não publicado
 
+- Os 17 poemas em tupi de Anchieta (1.091 versos), na ortografia do livro e sem tradução, em
+  `corpus/poemas-anchieta/`, com pré-anotação em `treebank/poemas.conllu` (444 sentenças, 12 delas da treebank). A
+  conversão e a anotação são automáticas e não foram revisadas. O site mostra os poemas em Textos, Árvores e Busca.
+- Retiradas as traduções para o português das 14 frases dos poemas que já estavam na treebank: são as da edição de
+  Navarro (1997).
 - Decisões do autor em 30 casos em aberto da treebank. Os outros 109 receberam a proposta das regras, ainda
   não conferida, com `Auto=` na coluna MISC da palavra.
 

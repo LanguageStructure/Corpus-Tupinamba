@@ -1,7 +1,7 @@
 # Fontes
 
-Cópias sem alteração, com uma exceção: em `tudet/`, foram retiradas as 244 traduções do teatro de Anchieta para o português,
-porque muitas parecem vir da edição de Navarro (2006). Os arquivos canônicos, em `corpus/` e `treebank/`, foram criados a partir delas.
+Cópias sem alteração, com uma exceção: em `tudet/`, foram retiradas as traduções para o português do teatro de Anchieta
+(244) e dos poemas (14), porque muitas parecem vir das edições de Navarro (2006 e 1997). Os arquivos canônicos, em `corpus/` e `treebank/`, foram criados a partir delas.
 
 | Arquivo | Origem |
 |---|---|

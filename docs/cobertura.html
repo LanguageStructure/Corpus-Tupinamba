@@ -18,6 +18,7 @@
 <section><h2>Catecismo de Araújo</h2><p id="cat" class="prose"></p><div class="stack" id="bar" aria-hidden="true"></div><ul class="legend" id="states"></ul><div class="scroll"><table><thead><tr><th>Parte</th><th class="n">Unidades</th><th class="n">Na ortografia do livro</th><th></th><th class="n">Na treebank</th><th></th></tr></thead><tbody id="books"></tbody></table></div></section>
 <section class="sub"><h2>Treebank</h2><p id="tb"></p><div class="scroll"><table><thead><tr><th>Texto</th><th class="n">Frases</th></tr></thead><tbody id="srcs"></tbody></table></div></section>
 <section class="sub"><h2>Catecismo pré-anotado</h2><p id="auto" class="prose"></p></section>
+<section class="sub"><h2>Poemas de Anchieta</h2><p id="poems" class="prose"></p></section>
 <section class="sub"><h2>A corrigir</h2><p class="muted">Problemas encontrados pela validação automática. A lista completa, com o identificador de cada caso, está em <a href="https://github.com/LanguageStructure/Corpus-Tupinamba/blob/main/validation/issues.tsv"><code>validation/issues.tsv</code></a>.</p><div class="scroll"><table><thead><tr><th>Problema</th><th class="n">Casos</th></tr></thead><tbody id="issues"></tbody></table></div></section>
 </div>
 </main>
@@ -28,7 +29,7 @@ const KIND = {'corpus/caractere-suspeito': 'Catecismo: caractere suspeito na tra
   'treebank/valor-automatico': 'Valor proposto por programa, por conferir', 'treebank/traducao-por-nao-revisada': 'Tradução automática para o português, por rever', 'treebank/sem-traducao-eng': 'Frase sem tradução em inglês', 'treebank/sem-traducao-por': 'Frase sem tradução em português', 'treebank/xpos-ausente': 'Palavra sem XPOS', 'treebank/xpos-invalido': 'XPOS inválido',
   'treebank/xpos-upos-incoerentes': 'XPOS e UPOS incoerentes', 'treebank/xpos-variante': 'XPOS com nome variante (pro/pron, pcl/prcl…)'};
 const bar = (a, b) => `<td><div class="meter"><i style="width:${b ? 100 * a / b : 0}%"></i></div></td>`;
-load('stats').then(({catechism: c, treebank: t, catechism_trees: a, issues}) => {
+load('stats').then(({catechism: c, treebank: t, catechism_trees: a, poems: p, poem_trees: b, issues}) => {
   const done = c.units - c.status.fonte;
   $('#cat').innerHTML = `${num(c.units)} unidades em ${num(c.sections)} seções. ${num(done)} estão na ortografia do livro e ${num(c.in_treebank)} têm análise na treebank. Outras ${num(c.repeated)} unidades repetidas na transcrição não entram na conta.`;
   const states = [['ok', c.status.revisado, 'revisadas'], ['auto', c.status.automatico, 'por conversão automática, não revistas'], ['', c.status.fonte, 'ainda na grafia da fonte']];
@@ -37,6 +38,7 @@ load('stats').then(({catechism: c, treebank: t, catechism_trees: a, issues}) => 
   $('#books').innerHTML = c.by_book.map(b => `<tr><td>${b.book ? 'Livro ' + b.book : 'Calendário e tempos litúrgicos'}</td><td class="n">${num(b.units)}</td><td class="n">${num(b.converted)}</td>${bar(b.converted, b.units)}<td class="n">${num(b.in_treebank)}</td>${bar(b.in_treebank, b.units)}</tr>`).join('');
   $('#tb').textContent = `${num(t.sentences)} frases e ${num(t.words)} palavras, contada a pontuação. ${num(t.por)} têm tradução em português, ${num(t.por_unreviewed)} delas feitas por programa a partir do inglês e ainda não revistas.`;
   $('#auto').innerHTML = `O catecismo inteiro tem uma <a href="arvores.html?src=catecismo">primeira análise</a>, feita por regras a partir da gramática: ${num(a.sentences)} frases e ${num(a.words)} palavras, contada a pontuação. ${num(a.annotation.revisado)} frases foram revistas, ${num(a.annotation.treebank)} vêm da treebank e ${num(a.annotation.automatico)} são automáticas. Nestas, ${num(a.confidence.baixa)} palavras têm análise de baixa confiança.`;
+  $('#poems').innerHTML = `Os ${num(p.poems)} <a href="textos.html#poemas.01">poemas em tupi</a> têm ${num(p.verses)} versos, todos na ortografia do livro por conversão automática, e uma <a href="arvores.html?src=poemas-inteiros">primeira análise</a>: ${num(b.sentences)} frases, das quais ${num(b.annotation.revisado)} foram revistas, ${num(b.annotation.treebank)} vêm da treebank e ${num(b.annotation.automatico)} são automáticas.`;
   $('#srcs').innerHTML = t.by_source.map(s => `<tr><td>${esc(s.title)}</td><td class="n">${num(s.sentences)}</td></tr>`).join('');
   $('#issues').innerHTML = Object.entries(issues).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<tr><td>${esc(KIND[k] || k)}</td><td class="n">${num(n)}</td></tr>`).join('');
 }).catch(failed($('#cat')));

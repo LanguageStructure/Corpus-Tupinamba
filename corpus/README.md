@@ -46,7 +46,28 @@ mantidas quando o alinhamento roda de novo.
 - Do livro 1, cap. 2, faltam as últimas falas do diálogo, que a treebank tem.
 - Um trecho em latim da instituição do domingo não foi transcrito.
 
+## `poemas-anchieta/`
+
+Os 17 poemas em tupi de José de Anchieta, 1.091 versos, a partir de *Poemas: lírica portuguesa e tupi*
+(ed. Eduardo de Almeida Navarro, Martins Fontes, 1997). Estão aqui só os versos, já na ortografia do livro. A grafia da
+edição, as traduções e as notas não entram no repositório.
+
+| Arquivo | Conteúdo |
+|---|---|
+| `verses.tsv` | Um verso por linha, com o identificador `poemas.<poema>.v<verso>` |
+| `poems.tsv` | Título, número de versos e páginas de cada poema |
+| `treebank-links.tsv` | As sentenças da `tupinamba.conllu` que são trechos dos poemas |
+
+Em `verses.tsv`, `sentence` é a sentença de `treebank/poemas.conllu` a que o verso pertence, `lang` é `por` nos cinco
+versos em português do poema 17 (que não têm árvore), `page` é a página da edição e `note` traz as leituras por
+conferir. `status` tem os mesmos valores do catecismo. Hoje todos os versos são `automatico`: a passagem para a
+ortografia do livro foi feita por programa. Para corrigir um verso, edite `text_book`, mude `status` para `revisado` e
+rode `scripts/preannotate.py`.
+
+A coluna `note` também marca as letras que a edição restitui e a glotal acrescentada a uma palavra conhecida (`teʔõ`). No refrão
+do poema 8, `ʔara` recebeu a glotal sem nota. As elisões ficaram como no verso.
+
 ## Outros textos
 
-O teatro e os poemas de Anchieta, as cartas dos Camarões e os exemplos das gramáticas estão, por ora,
+O teatro de Anchieta, as cartas dos Camarões e os exemplos das gramáticas estão, por ora,
 só na [treebank](../treebank/README.md), e o site os lê de lá.

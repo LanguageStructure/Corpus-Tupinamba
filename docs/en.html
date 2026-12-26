@@ -38,7 +38,8 @@
 <h2>What the corpus holds</h2>
 <div class="works" id="works">
 <a href="textos.html#araujo.l1c02.d1.1"><h3>Araújo’s catechism</h3><p><i>Catecismo na língua brasílica</i>, 1618. Calendar, prayers, dialogues, confession questions and exhortations, in eight books.</p><span class="n" data-src="araujo"></span></a>
-<a href="textos.html#tb-teatro"><h3>Anchieta’s plays and poems</h3><p>Annotated sentences.</p><span class="n" data-src="teatro poemas"></span></a>
+<a href="textos.html#poemas.01"><h3>Anchieta’s poems</h3><p>Seventeen poems in Tupi, with a first analysis not yet reviewed.</p><span class="n" data-poems></span></a>
+<a href="textos.html#tb-teatro"><h3>Anchieta’s plays</h3><p>Annotated sentences.</p><span class="n" data-src="teatro"></span></a>
 <a href="textos.html#tb-camaroes"><h3>The Camarão letters</h3><p>Written in Tupi in 1645, during the war against the Dutch.</p><span class="n" data-src="camaroes"></span></a>
 <a href="textos.html#tb-anchieta-arte"><h3>Examples from the grammars</h3><p>Sentences quoted in the grammars of Anchieta and Figueira.</p><span class="n" data-src="anchieta-arte figueira"></span></a>
 </div>
@@ -55,10 +56,11 @@ const FACTS = (c, t) => [[c.units, "catechism units"], [c.words, "words"], [t.se
 load('stats').then(s => {
   const c = s.catechism, t = s.treebank;
   const SRC = Object.fromEntries(t.by_source.map(x => [x.id, x.sentences]));
-  for (const el of document.querySelectorAll('#works .n')) {
+  for (const el of document.querySelectorAll('#works [data-src]')) {
     const catechism = el.dataset.src === 'araujo', n = catechism ? c.units : el.dataset.src.split(' ').reduce((a, k) => a + SRC[k], 0);
     el.innerHTML = `<b>${num(n)}</b> ${catechism ? 'units' : 'sentences'}`;
   }
+  $('#works [data-poems]').innerHTML = `<b>${num(s.poems.verses)}</b> verses`;
   $('#facts').innerHTML = FACTS(c, t).map(([n, l]) => `<li><b>${num(n)}</b> ${l}</li>`).join('');
 }).catch(() => { $('#facts').textContent = ''; });
 </script>

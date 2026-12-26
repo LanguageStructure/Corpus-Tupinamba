@@ -15,7 +15,11 @@ O corpus segue a ortografia de Gerardi, *A Role and Reference Grammar Descriptio
 | Catecismo, calendário | Regras 40 a 44 | `automatico` |
 | Catecismo, amostra de 22 unidades | Consulta caso a caso | `automatico` |
 | Catecismo, 2.494 unidades na grafia de 1618 | Cada palavra trocada por uma forma documentada | `automatico` |
+| Poemas de Anchieta | A grafia da edição de 1997, por regra | `automatico` |
 | Catecismo, o que não é tupi ou não foi reconhecido | Nenhuma | `fonte` |
+
+A edição dos poemas marca a glotal, a consoante velar e a vogal central, e por isso eles passaram à ortografia do livro
+por regra, com os valores das linhas 60 a 69 de `rules.tsv`.
 
 O impresso de 1618 não escreve a oclusiva glotal. Por isso não há regra que o converta: cada palavra
 depende de uma forma já documentada. Na coluna `text_book`:

@@ -123,6 +123,11 @@ summary::-webkit-details-marker{display:none}summary::before{content:"";width:8p
 .u .meta,.u .ed,.u .no{font-size:var(--t-1);color:var(--tinta-2)}.u .meta a{color:inherit}.u .ed{color:var(--elo)}
 .u .no{text-decoration:none;padding:4px 0 8px var(--e3);font-variant-numeric:tabular-nums}.u .no:hover{color:var(--elo);text-decoration:underline}
 body.no-tb .u .tb{display:none}
+.v{display:grid;grid-template-columns:2.4em minmax(0,1fr) auto;gap:0 var(--e3);align-items:baseline}.v.z{margin-top:var(--e4)}
+.v:target,.v.hit{background:color-mix(in srgb,var(--marca) 45%,transparent)}
+.v .t{font:var(--t1)/1.5 var(--texto);overflow-wrap:anywhere}.v .no,.v .meta,.v .ed{font-size:var(--t-1);color:var(--tinta-2)}
+.v .no{text-decoration:none;text-align:right;font-variant-numeric:tabular-nums}.v .no:hover{color:var(--elo);text-decoration:underline}
+.v .ed{grid-column:2/4}.poem .part{margin:var(--e6) 0 0}
 .pager{display:flex;justify-content:space-between;gap:var(--e5);margin-top:var(--e6);font:var(--t1)/1.3 var(--texto)}.pager a:last-child{text-align:right}
 @media(min-width:1180px){.pair:has(.src){grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.pair .src{padding-top:3px}}
 

@@ -1,6 +1,6 @@
 # Regras da pré-anotação
 
-`catecismo.conllu` é um **rascunho feito por regras**, para ser corrigido. As regras vêm de Ferraz
+`catecismo.conllu` é um **rascunho feito por regras**, para ser corrigido, e `poemas.conllu` também. As regras vêm de Ferraz
 Gerardi, *A Role and Reference Grammar Description of Tupinambá* (2023), e as convenções de anotação
 seguem as da `tupinamba.conllu`. Os números entre parênteses, aqui e no código, são seções do livro.
 
@@ -23,6 +23,8 @@ Um erro que se repete se corrige melhor na regra: uma linha em `fechadas.tsv` ou
 |---|---|
 | `fechadas.tsv` | Palavras gramaticais, uma forma por linha, com a seção do livro que trata da classe |
 | `radicais.tsv` | Radicais usados nos textos: classe (`n`, `vt`, `vi`, `vs` nominal predicativo, `x` incerta), relacional (`r`, `s`, `t` ou `0`), lema se diferente do radical, e `rare` para homônimos menos prováveis |
+| `poemas-formas.tsv` | Leituras de formas que só valem para os poemas: compostos longos, licenças do verso. `sents` limita a leitura a algumas sentenças |
+| `poemas-ajustes.tsv` | Núcleos e relações dos poemas corrigidos caso a caso. `form` tem de conferir com a palavra |
 | `tracos_ud.tsv` | Traços e valores registrados para o tupinambá no UD. O que não está aqui não é escrito |
 
 A morfologia está em `scripts/morph.py` e a sintaxe, em `scripts/preannotate.py`.
@@ -56,6 +58,18 @@ Na coluna MISC:
 - `Case=Ref` só aparece onde o *-a* se vê, isto é, depois de consoante.
 - A fala citada é `ccomp` do verbo *ʔi* (10.2.2). As orações seguintes ligam-se por `parataxis`.
 - `nsubj` e `obj` de sintagmas soltos seguem a ordem SOV e a animacidade (5.6). É a parte menos segura.
+
+## Os poemas
+
+`poemas.conllu` tem uma sentença por período e usa as mesmas regras, com três diferenças:
+
+- `verses` diz os versos da sentença, `source_ref` a página, e `treebank_id` as sentenças da `tupinamba.conllu` de que
+  veio a árvore. Nesse caso `text` é o da treebank e `text_verses`, o do poema.
+- No verso, um nome solto depois de outro é quase sempre vocativo ou aposto, e assim é ligado.
+- As palavras que as regras não resolviam têm a leitura em `poemas-formas.tsv`, sempre com `Conf=media`. Ela foi
+  proposta por programa a partir da gramática e do contexto, e ninguém a conferiu.
+
+Para revisar, siga os mesmos passos, em `treebank/poemas.conllu`.
 
 ## Acerto
 

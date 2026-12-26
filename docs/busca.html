@@ -32,6 +32,9 @@ function rows(texts, trees) {
   for (const t of texts) for (const s of t.sections) for (const u of s.units) if (u.by === 'treebank') shown.add(u.ud[0][0]);
   for (const t of texts) if (t.id === 'araujo') for (const s of t.sections) for (const u of s.units) if (!u.dup)
     out.push({text: u.b || u.t, alt: u.b && u.b !== u.t ? u.t : '', tr: [u.p, ...(u.ud || []).map(([id]) => BY[id].p)].filter(Boolean).join(' / '), where: `Araújo · ${s.title}`, href: `textos.html#${u.id}`, kind: !u.b ? 'ainda na grafia da fonte' : u.st === 'automatico' ? 'conversão automática' : ''});
+  for (const t of texts) if (t.id === 'poemas') for (const s of t.sections) for (const u of s.units)
+    out.push({text: u.b, alt: '', tr: '', where: `Anchieta, Poemas · ${s.title}, v. ${u.v}`, href: `textos.html#${u.id}`, kind: u.st === 'automatico' ? 'conversão automática' : ''});
+  for (const s of trees) if (s.units[0]?.startsWith('poemas.')) shown.add(s.id);   // já estão nos versos
   const NAME = Object.fromEntries(texts.map(t => [t.id.replace('tb-', ''), t.title.split(' · ')[0].split(' (')[0]]));
   for (const s of trees) if (!shown.has(s.id)) out.push({text: s.text, alt: '', tr: s.p || '', where: `${NAME[s.src] || s.src}${s.ref ? ', ' + s.ref : ''}`, href: `arvores.html#${s.id}`, kind: 'treebank'});
   return out;

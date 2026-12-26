@@ -27,9 +27,9 @@ def display(text):
 CONFIDENCE = re.compile(r'Conf=(\w+)')
 
 
-def catechism_trees():
-    """O catecismo pré-anotado, em arquivo à parte: só a página das árvores o carrega, e quando pedido."""
-    sents = C.read_conllu(C.CATECHISM_TREES)
+def preannotated(path):
+    """Um texto pré-anotado, em arquivo à parte: só a página das árvores o carrega, e quando pedido."""
+    sents = C.read_conllu(path)
     out, conf = [], Counter()
     for s in sents:
         rows = []
@@ -44,6 +44,32 @@ def catechism_trees():
              'annotation': {k: sum(s.get('annotation') == k for s in sents) for k in C.ANNOTATIONS},
              'confidence': {k: conf[k] for k in ('alta', 'media', 'baixa')}}
     return out, stats
+
+
+def poem_texts(trees):
+    """Os poemas, um verso por unidade, e o primeiro verso de cada sentença."""
+    annotation, first, sections = {t['id']: t['an'] for t in trees}, {}, defaultdict(list)
+    heading = stanza = None
+    for v in C.read_tsv(C.VERSES):
+        sid, poem = v['sentence'], v['poem']
+        item = {'id': v['id'], 'v': int(v['verse']), 'b': v['text_book'], 'st': v['status']}
+        if (poem, v['stanza']) != stanza:
+            item['z'] = 1
+        if v['section'] and (poem, v['section']) != heading:
+            item['h'] = v['section']
+        stanza, heading = (poem, v['stanza']), (poem, v['section'])
+        if sid and sid not in first:
+            first[sid] = v['id']
+            item['s'], item['tree'] = sid, annotation[sid]
+        if v['lang'] != 'tpn':
+            item['lang'] = v['lang']
+        if v['note']:
+            item['note'] = v['note']
+        sections[poem].append(item)
+    text = {'id': 'poemas', 'title': 'Anchieta, Poemas', 'sections': [
+        {'id': f'poemas.{p["poem"]}', 'title': p['title'], 'pages': p['pages'], 'book': '', 'chapter': '', 'spelling': 'treebank',
+         'note': p['note'], 'units': sections[p['poem']]} for p in C.read_tsv(C.POEMS / 'poems.tsv')]}
+    return text, first
 
 
 def build():
@@ -66,7 +92,12 @@ def build():
         cover = covering[u['id']]
         book[u['id']] = book_text.unit(u, spelling[u['section']], [s for s, _ in cover], [n for _, n in cover])
 
-    auto_trees, auto_stats = catechism_trees()
+    auto_trees, auto_stats = preannotated(C.CATECHISM_TREES)
+    poem_trees, poem_stats = preannotated(C.POEM_TREES)
+    poem_text, first_verse = poem_texts(poem_trees)
+    for t in poem_trees:
+        t['units'] = [first_verse[t['id']]]
+    in_poem = {x: first_verse[r['sentence']] for r in C.read_tsv(C.POEM_LINKS) for x in r['treebank_ids'].split()}
     annotation = {t['id']: t['an'] for t in auto_trees}
 
     by_section = defaultdict(list)
@@ -82,7 +113,7 @@ def build():
         by_section[u['section']].append(item)
     texts = [{'id': 'araujo', 'title': 'Araújo, Catecismo na língua brasílica (1618)', 'sections': [
         {'id': f'araujo.{s["section"]}', 'title': s['title'], 'book': s['book'], 'chapter': s['chapter'],
-         'spelling': s['spelling'], 'note': s['note'], 'units': by_section[s['section']]} for s in sections]}]
+         'spelling': s['spelling'], 'note': s['note'], 'units': by_section[s['section']]} for s in sections]}, poem_text]
 
     trees, extra = [], defaultdict(list)
     for s in sents:
@@ -91,8 +122,8 @@ def build():
         trees.append({'id': sid, 'orig': source_text if source_text != display(s.get('text')) else '', 'text': display(s.get('text')), 'p': s.get('text_por'),
                       'pa': int(s.get('text_por_status') == 'automatico'),
                       'src': s.get('source'), 'ref': s.get('source_ref'), 'units': linked[sid]['unit_ids'].split()
-                      if sid in linked else [], 'rows': [[r[i] for i in (0, 1, 2, 3, 4, 5, 6, 7)] for r in s.rows]})
-        if sid not in linked:
+                      if sid in linked else [in_poem[sid]] if sid in in_poem else [], 'rows': [[r[i] for i in (0, 1, 2, 3, 4, 5, 6, 7)] for r in s.rows]})
+        if sid not in linked and sid not in in_poem:
             extra[s.get('source')].append({'id': f'tb.{sid}', 't': '', 'st': s.get('status'), 'r': s.get('source_ref'),
                                            'ud': [[sid, 1]]})
     for src, (title, _) in C.TREEBANK_SOURCES.items():
@@ -140,17 +171,21 @@ def build():
             'by_source': [{'id': k, 'title': v[0], 'sentences': sum(s.get('source') == k for s in sents)}
                           for k, v in C.TREEBANK_SOURCES.items()],
             'upos': dict(Counter(r[3] for r in tb_words).most_common())},
-        'catechism_trees': auto_stats,
+        'poems': {'poems': len(poem_text['sections']), 'verses': len(verses := [u for s in poem_text['sections'] for u in s['units']]),
+                  'words': sum(len(words(u['b'])) for u in verses)},
+        'catechism_trees': auto_stats, 'poem_trees': poem_stats,
         'issues': json.loads((C.ROOT / 'validation/summary.json').read_text(encoding='utf-8')),
     }
     unit_rows = [{**u, 'text_book': book[u['id']][0], 'status': book[u['id']][1]} for u in units]
     return {
         DOCS / 'data/texts.json': dump(texts), DOCS / 'data/trees.json': dump(trees),
-        DOCS / 'data/trees-catecismo.json': dump(auto_trees),
+        DOCS / 'data/trees-catecismo.json': dump(auto_trees), DOCS / 'data/trees-poemas.json': dump(poem_trees),
         DOCS / 'data/lexicon.json': dump(lexicon), DOCS / 'data/stats.json': dump(stats, 1),
         DOCS / 'downloads/tupinamba.conllu': '\n'.join(map(str, sents)) + '\n',
         DOCS / 'downloads/tupinamba-grafia-tudet.conllu': C.TREEBANK.read_text(encoding='utf-8'),
         DOCS / 'downloads/catecismo-araujo.conllu': C.CATECHISM_TREES.read_text(encoding='utf-8'),
+        DOCS / 'downloads/poemas-anchieta.conllu': C.POEM_TREES.read_text(encoding='utf-8'),
+        DOCS / 'downloads/poemas-anchieta-versos.tsv': C.VERSES.read_text(encoding='utf-8'),
         DOCS / 'downloads/catecismo-araujo-unidades.tsv': C.tsv_text(C.UNIT_FIELDS, unit_rows),
         DOCS / 'downloads/catecismo-araujo-secoes.tsv': C.SECTIONS.read_text(encoding='utf-8'),
         DOCS / 'downloads/catecismo-araujo-treebank.tsv':
