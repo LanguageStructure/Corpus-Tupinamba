@@ -7011,7 +7011,7 @@
 6	Seβastião	Seβastião	PROPN	propn	_	7	nmod	_	_
 7	irũ	irũ	NOUN	n	_	3	appos	_	_
 8	,	,	PUNCT	punct	_	11	punct	_	_
-9	São	são	PUNCT	punct	_	10	punct	_	_
+9	São	são	PROPN	propn	_	10	compound	_	_
 10	Lourenço	Lourenço	PROPN	propn	_	11	nmod	_	_
 11	pɨtɨβõana	pɨtɨβõ	NOUN	n	Case=Ref|Nomzr=Ag	7	conj	_	_
 12	.	.	PUNCT	punct	_	11	punct	_	_

@@ -671,3 +671,6 @@ teatro-0016	7	taʃereroβjar	feats	Mood=Per|Number=Sing|Person=1|Rel=Cont	Mood=P
 teatro-0152	3	taʃereroβja	upos	NOUN	VERB	taʃe- + verbo transitivo é VERB, por decisão do autor	
 teatro-0152	3	taʃereroβja	xpos	n	v	taʃe- + verbo transitivo é VERB, por decisão do autor	
 teatro-0152	3	taʃereroβja	feats	Mood=Per|Number=Sing|Person[psor]=1	Mood=Per|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=1|Person[subj]=2	taʃe- + verbo transitivo é VERB, por decisão do autor; sujeito de 2ª pessoa por causa de jepe (4.3)	
+teatro-0184	9	São	upos	PUNCT	PROPN	erro: estava como pontuação; igual a São Seβastião na mesma frase	
+teatro-0184	9	São	xpos	punct	propn	erro: estava como pontuação; igual a São Seβastião na mesma frase	
+teatro-0184	9	São	deprel	punct	compound	erro: estava como pontuação; igual a São Seβastião na mesma frase	
