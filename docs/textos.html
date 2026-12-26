@@ -5,10 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Textos · Corpus Tupinambá</title>
 <meta name="description" content="Corpus digital de textos em tupinambá dos séculos XVI e XVII, com treebank em Universal Dependencies.">
+<link rel="icon" href="img/marca.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gentium-book-plus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<main>
+<main class="band tight">
 <div class="reader">
 <nav class="toc" id="toc" aria-label="Seções"></nav>
 <div>
@@ -36,9 +38,9 @@ function treebankLine([sid, span], solo, same) {
 function unit(u) {
   const solo = !u.t;
   const text = solo ? treebankLine(u.ud[0], true)
-    : `<div class="t" lang="tpn">${u.b ? tupi(u.b) : esc(u.t)}</div>${u.b && u.b !== u.t ? `<div class="src" lang="tpn">${esc(u.t)}</div>` : ''}`;
+    : `<div class="pair"><div class="${u.b ? 't' : 'src'}" lang="tpn">${u.b ? tupi(u.b) : esc(u.t)}</div>${u.b && u.b !== u.t ? `<div class="src" lang="tpn">${esc(u.t)}</div>` : ''}</div>`;
   const tr = [u.p, u.e].filter(Boolean).map(x => `<p>${esc(x)}</p>`).join('');
-  const bits = [u.r, u.st === 'revisado' ? badge(u.st) : ''].filter(Boolean);
+  const bits = [u.r, !solo && u.st !== 'automatico' ? badge(u.st) : ''].filter(Boolean);
   const n = solo ? '' : `<a class="no" href="#${esc(u.id)}" title="Endereço desta unidade: ${esc(u.id)}">${esc(u.id.split('.').at(-1))}</a>`;
   return `<div class="u" id="${esc(u.id)}"><div class="sp">${esc(SP[u.sp] || (u.sp ? u.sp + '.' : ''))}</div><div>${text}${tr}
     ${solo ? '' : (u.ud || []).map(x => treebankLine(x, false, u.by === 'treebank')).join('')}
@@ -53,9 +55,9 @@ function show() {
   const s = FLAT[i];
   const pending = s.units.filter(u => u.st === 'fonte').length, all = pending === s.units.length;
   const state = !pending ? 'Todas na ortografia do livro, por conversão automática.' : all ? badge('fonte') : `${num(s.units.length - pending)} na ortografia do livro, por conversão automática; as outras ainda na grafia da fonte.`;
-  $('#doc').innerHTML = `<p class="muted small">${esc(s.book || s.text)}${s.chapter ? `, capítulo ${s.chapter}` : ''}</p><h1>${esc(s.title)}</h1>
+  $('#doc').innerHTML = `<p class="muted">${esc(s.book || s.text)}${s.chapter ? `, capítulo ${s.chapter}` : ''}</p><h1>${esc(s.title)}</h1>
     <p class="small muted">${num(s.units.length)} unidades. ${SPELL[s.spelling]} ${state}</p>${s.note ? `<p class="note">${esc(s.note)}</p>` : ''}
-    ${s.units.some(u => /[{⟨]/.test(u.b || '')) ? `<p class="small muted">Conversão não revisada, com erros. ${tupi('{aʔe|ae}')}: duas leituras possíveis. ${tupi('⟨poai⟩')}: palavra sem forma documentada, na grafia da fonte. Abaixo de cada linha está o texto da transcrição.</p>` : ''}
+    ${s.units.some(u => /[{⟨]/.test(u.b || '')) ? `<p class="small muted">Conversão não revisada, com erros. ${tupi('{aʔe|ae}')}: duas leituras possíveis. ${tupi('⟨poai⟩')}: palavra sem forma documentada, na grafia da fonte. O texto da transcrição acompanha cada linha, em verde.</p>` : ''}
     ${s.units.some(u => u.t && u.ud) ? '<p class="row"><label><input type="checkbox" id="tb" checked> mostrar treebank e tradução</label></p>' : ''}
     ${s.units.map(unit).join('')}
     <div class="pager">${i ? `<a href="#${FLAT[i - 1].id}">← ${esc(FLAT[i - 1].title)}</a>` : '<span></span>'}${i < FLAT.length - 1 ? `<a href="#${FLAT[i + 1].id}">${esc(FLAT[i + 1].title)} →</a>` : ''}</div>`;

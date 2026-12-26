@@ -5,6 +5,8 @@
 - Conversão automática de mais 2.494 unidades do catecismo para a ortografia do livro, sem revisão.
   O site marca as leituras alternativas e as palavras sem forma documentada, e a busca encontra
   todas as leituras.
+- Novo desenho do site, com um sistema visual descrito em `docs/design.html`. A ortografia do livro é
+  sempre o texto principal, e a grafia da fonte vem depois, em segundo plano.
 
 ## 0.1.0 (26/12/2026)
 

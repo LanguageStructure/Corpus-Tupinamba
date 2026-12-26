@@ -5,15 +5,20 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Andamento · Corpus Tupinambá</title>
 <meta name="description" content="Corpus digital de textos em tupinambá dos séculos XVI e XVII, com treebank em Universal Dependencies.">
+<link rel="icon" href="img/marca.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gentium-book-plus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
 <main>
-<h1>Andamento</h1>
-<p class="lead muted">O que já foi convertido, relacionado e revisto, e o que falta. Os números são recalculados a partir dos arquivos do repositório.</p>
-<section><h2>Catecismo de Araújo</h2><p id="cat"></p><div class="scroll"><table><thead><tr><th>Parte</th><th class="n">Unidades</th><th class="n">Na ortografia do livro</th><th></th><th class="n">Na treebank</th><th></th></tr></thead><tbody id="books"></tbody></table></div></section>
-<section><h2>Treebank</h2><p id="tb"></p><div class="scroll"><table><thead><tr><th>Texto</th><th class="n">Frases</th></tr></thead><tbody id="srcs"></tbody></table></div></section>
-<section><h2>A corrigir</h2><p class="muted">Problemas encontrados pela validação automática. A lista completa, com o identificador de cada caso, está em <a href="https://github.com/LanguageStructure/Corpus-Tupinamba/blob/main/validation/issues.tsv"><code>validation/issues.tsv</code></a>.</p><div class="scroll"><table><thead><tr><th>Problema</th><th class="n">Casos</th></tr></thead><tbody id="issues"></tbody></table></div></section>
+<div class="head"><h1>Andamento</h1>
+<p>O que já foi convertido, relacionado e revisto, e o que falta. Os números são recalculados a partir dos arquivos do repositório.</p>
+</div>
+<div class="band tight">
+<section><h2>Catecismo de Araújo</h2><p id="cat" class="prose"></p><div class="stack" id="bar" aria-hidden="true"></div><ul class="legend" id="states"></ul><div class="scroll"><table><thead><tr><th>Parte</th><th class="n">Unidades</th><th class="n">Na ortografia do livro</th><th></th><th class="n">Na treebank</th><th></th></tr></thead><tbody id="books"></tbody></table></div></section>
+<section class="sub"><h2>Treebank</h2><p id="tb"></p><div class="scroll"><table><thead><tr><th>Texto</th><th class="n">Frases</th></tr></thead><tbody id="srcs"></tbody></table></div></section>
+<section class="sub"><h2>A corrigir</h2><p class="muted">Problemas encontrados pela validação automática. A lista completa, com o identificador de cada caso, está em <a href="https://github.com/LanguageStructure/Corpus-Tupinamba/blob/main/validation/issues.tsv"><code>validation/issues.tsv</code></a>.</p><div class="scroll"><table><thead><tr><th>Problema</th><th class="n">Casos</th></tr></thead><tbody id="issues"></tbody></table></div></section>
+</div>
 </main>
 <script src="site.js"></script>
 <script>
@@ -24,7 +29,10 @@ const KIND = {'corpus/caractere-suspeito': 'Catecismo: caractere suspeito na tra
 const bar = (a, b) => `<td><div class="meter"><i style="width:${b ? 100 * a / b : 0}%"></i></div></td>`;
 load('stats').then(({catechism: c, treebank: t, issues}) => {
   const done = c.units - c.status.fonte;
-  $('#cat').innerHTML = `${num(c.units)} unidades em ${num(c.sections)} seções. ${num(done)} estão na ortografia do livro (${num(c.status.automatico)} por conversão automática, ${num(c.status.revisado)} revisadas) e ${num(c.in_treebank)} têm análise na treebank. Outras ${num(c.repeated)} unidades repetidas na transcrição não entram na conta.`;
+  $('#cat').innerHTML = `${num(c.units)} unidades em ${num(c.sections)} seções. ${num(done)} estão na ortografia do livro e ${num(c.in_treebank)} têm análise na treebank. Outras ${num(c.repeated)} unidades repetidas na transcrição não entram na conta.`;
+  const states = [['ok', c.status.revisado, 'revisadas'], ['auto', c.status.automatico, 'por conversão automática, não revistas'], ['', c.status.fonte, 'ainda na grafia da fonte']];
+  $('#bar').innerHTML = states.map(([k, n]) => `<i class="${k}" style="width:${100 * n / c.units}%"></i>`).join('');
+  $('#states').innerHTML = states.map(([k, n, t]) => `<li class="${k}"><b>${num(n)}</b> ${t}</li>`).join('');
   $('#books').innerHTML = c.by_book.map(b => `<tr><td>${b.book ? 'Livro ' + b.book : 'Calendário e tempos litúrgicos'}</td><td class="n">${num(b.units)}</td><td class="n">${num(b.converted)}</td>${bar(b.converted, b.units)}<td class="n">${num(b.in_treebank)}</td>${bar(b.in_treebank, b.units)}</tr>`).join('');
   $('#tb').textContent = `${num(t.sentences)} frases e ${num(t.words)} palavras, contada a pontuação. ${num(t.por)} têm tradução em português e ${num(t.eng)}, em inglês; ${num(t.any_translation)} têm ao menos uma das duas.`;
   $('#srcs').innerHTML = t.by_source.map(s => `<tr><td>${esc(s.title)}</td><td class="n">${num(s.sentences)}</td></tr>`).join('');
