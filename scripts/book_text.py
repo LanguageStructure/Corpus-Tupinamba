@@ -9,14 +9,12 @@ from difflib import SequenceMatcher
 import common as C
 from tupi_ortho import tb_to_book
 
-# Nomes próprios estrangeiros a que as regras não se aplicam.
-KEEP = {'Andre'}
 # Semelhança mínima para que a frase da treebank valha como versão da unidade inteira.
 MIN_WHOLE = .9
 
 
 def word(form):
-    return form if form in KEEP or form == '_' else tb_to_book(form)
+    return form if form == '_' else tb_to_book(form)
 
 
 def sentence(s):

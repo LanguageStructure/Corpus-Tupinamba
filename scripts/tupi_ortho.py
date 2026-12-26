@@ -22,10 +22,10 @@ def tb_to_book(s):
     s = re.sub("[’‘']", 'ʔ', s)
     s = re.sub(r'(?<=[áéóɨ])u\b|(?<=[skr]o)u\b', 'w', s)             # iʃóu -> isow
     s = _strip_stress(s).replace('ɲ', 'j')
-    s = re.sub(r'(?<=[bkmnprstβ])ʔ', '', s)
+    s = re.sub(r'(?<=[bdkmnprstβ])ʔ', '', s, flags=re.I)             # Nd’eʔi -> Neʔi
     s = re.sub(rf'([kp])[wu](?=[aeã])', r'\1ʷ', s)
     s = re.sub(rf'pj(?={VS})', 'pʲ', s)
     s = re.sub(r'(?<=[iɨ])ʃ', 's', s)
-    s = re.sub(r'mb', 'm', s)
-    s = re.sub(r'nd', 'n', s)
+    s = re.sub(r'(m)b(?![rl])', r'\1', s, flags=re.I)                # nomes ficam: Ambrosio
+    s = re.sub(r'(n)d(?![rl])', r'\1', s, flags=re.I)                # nomes ficam: Andre
     return s
