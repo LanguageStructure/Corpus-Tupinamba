@@ -1,0 +1,933 @@
+# como_revisar_1 = Leia cada frase e corrija o que estiver errado, em qualquer coluna. As dúvidas estão nas linhas "# duvida" e, na palavra, em Duvida= (MISC): a proposta já está na coluna.
+# como_revisar_2 = Quando a frase estiver boa, com ou sem mudanças, troque "# revisao = ?" por "# revisao = sim". Não precisa apagar as dúvidas nem mexer nas outras linhas.
+# como_revisar_3 = Frase que ficar com ? continua em aberto. Pode devolver o arquivo com só uma parte feita. "# leitura" é só a minha interpretação, para conferir a análise.
+# frase = 1 de 50
+# revisao = ?
+# sent_id = araujo.l1c05.d4.0.014
+# text = Na ase ruβa ruãtepe ase rete ojmojaŋ?
+# text_antes = Nase ruβa ruãtepe ase rete ojmojaŋ?
+# text_orig = Naceruba ruã tepe acerete oimonhang?
+# leitura = Mas então não foi o pai da gente que fez o corpo da gente?
+# duvida = palavra 1 (Na), form: nase, que aparece 9 vezes, é na + ase? Aqui separei
+# duvida = palavra 6 (rete), lemma: ete "corpo", e não o intensificador
+1	Na	na	PART	prcl	Polarity=Neg	3	advmod	_	Duvida=form
+2	ase	ase	PRON	pron	PronType=Prs	3	nmod	_	_
+3	ruβa	uβ	NOUN	n	Case=Ref|Rel=Cont	7	nsubj	_	_
+4	ruãtepe	ruã	PART	prcl	Foc=Yes|Int=Yes|Polarity=Neg	3	discourse	_	_
+5	ase	ase	PRON	pron	PronType=Prs	6	nmod	_	_
+6	rete	ete	NOUN	n	Rel=Cont	7	obj	_	Duvida=lemma
+7	ojmojaŋ	mojaŋ	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	SpaceAfter=No
+8	?	?	PUNCT	punct	_	7	punct	_	_
+
+# frase = 2 de 50
+# revisao = ?
+# sent_id = araujo.l1c05.d4.estais.002
+# text = Ɨβakɨpe, ɨβɨpe, opakatu mamõ mopori.
+# text_orig = Igbacupe, ibipe, opacatu mamomo pori.
+# leitura = Nos céus e na terra, enchendo todos os lugares.
+# duvida = palavra 7 (mopori), upos: forma não focal em -i (NOUN com NonFoc=Yes, lema por), ou outra coisa?
+1	Ɨβakɨpe	ɨβak	NOUN	n	Case=Loc	7	obl	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	ɨβɨpe	ɨβɨ	NOUN	n	Case=Loc	1	conj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	7	punct	_	_
+5	opakatu	opaβ	PRON	pron	Intens=Yes|PronType=Tot	6	nmod	_	_
+6	mamõ	mamõ	NOUN	n	_	7	obj	_	_
+7	mopori	por	NOUN	n	NonFoc=Yes|Voice=Cau	0	root	_	Duvida=upos|SpaceAfter=No
+8	.	.	PUNCT	punct	_	7	punct	_	_
+
+# frase = 3 de 50
+# revisao = ?
+# sent_id = araujo.l1c06.d5.0.018
+# text = Ase jakatu jẽ karaiβeβe jepʲakukari isupe, kunumiwasu porãŋaturamo jẽ
+# text_antes = Aseja katuje karaiβeβe jepʲakukari isupe, kunumiwasuporãŋaturamo jẽ
+# text_orig = Acé yâcatûnhé carainêbê yepiacucari Yxupe, cunumi goa çu porangaturamonhé
+# leitura = Como uma pessoa o anjo se mostrou a ela, como um moço formoso.
+# duvida = palavra 2 (jakatu), upos: posposição (ADP, case) ou advérbio? A treebank tem ADP em um exemplo
+# duvida = palavra 5 (jepʲakukari), lemma: epʲak com Voice=Cau e Reflex=Yes, ou o tema inteiro jepʲakukar?
+1	Ase	ase	PRON	pron	PronType=Prs	5	obl	_	_
+2	jakatu	jakatu	ADP	posp	Intens=Yes	1	case	_	Duvida=upos
+3	jẽ	jẽ	PART	prcl	_	1	discourse	_	_
+4	karaiβeβe	karaiβeβe	NOUN	n	_	5	nsubj	_	_
+5	jepʲakukari	epʲak	NOUN	n	NonFoc=Yes|Reflex=Yes|Voice=Cau	0	root	_	Duvida=lemma
+6	isupe	supe	ADP	posp	Rel=NCont	5	obl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	5	punct	_	_
+8	kunumiwasu	kunumĩ	NOUN	n	Degree=Aug	9	nmod	_	_
+9	porãŋaturamo	poraŋ	NOUN	n	Case=Tra|Intens=Yes	5	obl	_	_
+10	jẽ	jẽ	PART	prcl	_	9	discourse	_	_
+
+# frase = 4 de 50
+# revisao = ?
+# sent_id = araujo.l1c06.d5.5.004
+# text = Sorɨkatu, Tupã sɨramo ojkoβo e iaŋaturamaβeteramo sekow.
+# text_orig = çorî catu, Tupa ciramo oicoboè yangaturam bâbetéramo cecou.
+# leitura = Está contente, sendo mãe de Deus, e sendo ela verdadeiramente boa.
+# duvida = palavra 1 (Sorɨkatu), lemma: orɨβ com Intens=Yes, ou orɨβkatu?
+# duvida = palavra 4 (sɨramo), lemma: sɨ "mãe". As regras davam sɨr nas 14 ocorrências
+1	Sorɨkatu	orɨβ	NOUN	n	Intens=Yes|Rel=NCont	0	root	_	Duvida=lemma|SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	Tupã	Tupã	PROPN	propn	_	4	nmod	_	_
+4	sɨramo	sɨ	NOUN	n	Case=Tra	5	obl	_	Duvida=lemma
+5	ojkoβo	iko	VERB	v	Person=3|VerbForm=Ger	1	advcl	_	_
+6	e	e	PART	prcl	_	5	discourse	_	_
+7	iaŋaturamaβeteramo	aŋaturam	NOUN	n	Case=Tra|Intens=Yes|Rel=NCont	8	obl	_	_
+8	sekow	eko	NOUN	n	NonFoc=Yes|Rel=NCont	1	parataxis	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	1	punct	_	_
+
+# frase = 5 de 50
+# revisao = ?
+# sent_id = araujo.l1c06.d5.5.031
+# text = Tekoteβeβoramo ojkoβo taʃemojekosuβ, ojaβo.
+# text_antes = Tekoteβeβoramo ojkoβo tase mo jekosuβ, ojaβo.
+# text_orig = Tecô tebeboramo oicobo taxe moyecoçub, oyâbo.
+# leitura = Estando necessitado, dizendo: "que ele me faça gozar disso".
+# duvida = palavra 3 (taʃemojekosuβ), form: taxe do impresso é ta + ʃe (permissivo)? A conversão trazia tase, 12 vezes
+1	Tekoteβeβoramo	ekoteβẽ	NOUN	n	Case=Tra|Nomzr=Hab|Rel=Hum	2	obl	_	_
+2	ojkoβo	iko	VERB	v	Person=3|VerbForm=Ger	5	advcl	_	_
+3	taʃemojekosuβ	jekosuβ	VERB	v	Mood=Per|Number[obj]=Sing|Person[obj]=1|Person[subj]=3|Voice=Cau	5	ccomp	_	Duvida=form|SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	ojaβo	ʔi	VERB	v	Person=3|VerbForm=Ger	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	5	punct	_	_
+
+# frase = 6 de 50
+# revisao = ?
+# sent_id = araujo.l1c06.d5.5.035
+# text = Iapɨsɨkatu, sawsuβa rerekoβo, sekokatu rupi ojkopota osɨ aŋaturama remimotara, aβɨpotareʔɨma.
+# text_orig = Y a pîcî catû, çauçûba rerecobo, Cecò catu rupi oicopotâ Oci angaturama remimotara, Abi potareima.
+# leitura = Está satisfeita tendo o amor dele, querendo viver segundo a bondade dele, sem querer transgredir a vontade de sua boa mãe.
+# duvida = palavra 8 (ojkopota), lemma: ikopotar, com o desiderativo dentro do lema, como aβɨpotar na treebank?
+# duvida = palavra 10 (aŋaturama), deprel: adjetivo depois do nome (osɨ aŋaturama): nmod ou acl?
+1	Iapɨsɨkatu	apɨsɨk	NOUN	n	Intens=Yes|Rel=NCont	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	sawsuβa	awsuβ	NOUN	n	Case=Ref|Rel=NCont	4	obj	_	_
+4	rerekoβo	ereko	VERB	v	Rel=Cont|VerbForm=Ger	1	advcl	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	1	punct	_	_
+6	sekokatu	ekokatu	NOUN	n	Rel=NCont	8	obl	_	_
+7	rupi	upi	ADP	posp	Rel=Cont	6	case	_	_
+8	ojkopota	ikopotar	VERB	v	Person=3|VerbForm=Ger	1	advcl	_	Duvida=lemma
+9	osɨ	sɨ	NOUN	n	Reflex=Yes	11	nmod	_	_
+10	aŋaturama	aŋaturam	NOUN	n	Case=Ref	9	nmod	_	Duvida=deprel
+11	remimotara	emimotar	NOUN	n	Case=Ref|Rel=Cont	13	obj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	aβɨpotareʔɨma	aβɨpotar	VERB	v	Polarity=Neg|Priv=Yes|VerbForm=Ger	1	advcl	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	1	punct	_	_
+
+# frase = 7 de 50
+# revisao = ?
+# sent_id = araujo.l1c04.d3.051
+# text = Marã eʔipe ase tupãokupe ojkeaβo? ɨkaraiβɨ pupe ojepɨja?
+# text_antes = Marã eʔipe ase tupãok ʔupe ojkɨaβo? ikaraiβ ipupe oje ipɨʔa?
+# text_orig = Marâ eype ace Tûpâ ocupe oiquiabo? Igcaraibi pupê oye ipiia?
+# leitura = O que a gente diz ao entrar na igreja, aspergindo-se com água benta?
+# duvida = palavra 4 (tupãokupe), form: a conversão separava tupãok ʔupe. Juntei as duas partes
+# duvida = palavra 5 (ojkeaβo), form: oiquiabo = ojkeaβo, de ike "entrar"?
+# duvida = palavra 9 (ojepɨja), lemma: pɨj "aspergir"?
+1	Marã	marã	ADV	adv	_	2	advmod	_	_
+2	eʔipe	ʔi	VERB	v	Int=Yes|Person=3	0	root	_	_
+3	ase	ase	PRON	pron	PronType=Prs	2	nsubj	_	_
+4	tupãokupe	tupãok	NOUN	n	Case=Loc	5	obl	_	Duvida=form
+5	ojkeaβo	ike	VERB	v	Person=3|VerbForm=Ger	2	advcl	_	Duvida=form|SpaceAfter=No
+6	?	?	PUNCT	punct	_	2	punct	_	_
+7	ɨkaraiβɨ	ɨkaraiβ	NOUN	n	_	9	obl	_	_
+8	pupe	pupe	ADP	posp	Rel=Cont	7	case	_	_
+9	ojepɨja	pɨj	VERB	v	Person=3|Reflex=Yes|VerbForm=Ger	2	advcl	_	Duvida=lemma|SpaceAfter=No
+10	?	?	PUNCT	punct	_	2	punct	_	_
+
+# frase = 8 de 50
+# revisao = ?
+# sent_id = araujo.l2c02.d2.022
+# text = Koriteʔĩaiβete oβeβeβo βerameʔĩ kʷepe oemimotarɨβo isoreme karaiβeβe, ase iʔew isupe.
+# text_antes = Koriteʔiaiβete oβeβeβo βerameʔi kʷepe oemimotarɨβo isoreme karaiβeβe, ase iʔew isupe.
+# text_orig = Coritei aîbetè obèbèbô beramei Coepe oemimotarido yxoreme Caraibebè, acè yeû y xupe.
+# leitura = Quando o anjo vai muito depressa, como que voando, por onde quer, a gente diz isso dele.
+# duvida = palavra 3 (βerameʔĩ), upos: advérbio "como que", com lema βerameʔĩ?
+1	Koriteʔĩaiβete	koriteʔĩ	ADV	adv	Intens=Yes	6	advmod	_	_
+2	oβeβeβo	βeβe	VERB	v	Person=3|VerbForm=Ger	6	advcl	_	_
+3	βerameʔĩ	βerameʔĩ	ADV	adv	_	2	advmod	_	Duvida=upos
+4	kʷepe	kʷepe	ADV	adv	_	6	advmod	_	_
+5	oemimotarɨβo	emimotar	NOUN	n	Case=Per|Reflex=Yes	6	obl	_	_
+6	isoreme	so	NOUN	n	Mood=Sub|Rel=NCont	10	advcl	_	_
+7	karaiβeβe	karaiβeβe	NOUN	n	_	6	nsubj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	10	punct	_	_
+9	ase	ase	PRON	pron	PronType=Prs	10	nsubj	_	_
+10	iʔew	ʔi	NOUN	n	NonFoc=Yes|Rel=NCont	0	root	_	_
+11	isupe	supe	ADP	posp	Rel=NCont	10	obl	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	10	punct	_	_
+
+# frase = 9 de 50
+# revisao = ?
+# sent_id = araujo.l2c02.d2.044
+# text = Ajaŋamo jẽ imonow, awjejẽ ɨβɨ apɨterɨpe tataamõrore oweβaʔerameʔɨma mojaŋa, aʔepe sejtɨka
+# text_orig = Anhangamonhe ymondou, aunhenhe Igbi apiteri pe tatá amororè Ogoebaerameima monhanga, aepê ceîtica
+# leitura = Mandou-os simplesmente como diabos, fazendo no meio da terra um fogo enorme que nunca vai se apagar, lançando-os ali.
+# duvida = palavra 3 (imonow), lemma: so com Voice=Cau, ou mono?
+# duvida = palavra 9 (oweβaʔerameʔɨma), deprel: relativa em -βaʔe depois do nome: acl?
+1	Ajaŋamo	ajaŋ	NOUN	n	Case=Tra	3	obl	_	_
+2	jẽ	jẽ	PART	prcl	_	1	discourse	_	_
+3	imonow	so	NOUN	n	NonFoc=Yes|Rel=NCont|Voice=Cau	0	root	_	Duvida=lemma|SpaceAfter=No
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	awjejẽ	awje	ADV	adv	_	10	advmod	_	_
+6	ɨβɨ	ɨβɨ	NOUN	n	_	7	nmod	_	_
+7	apɨterɨpe	apɨter	NOUN	n	Case=Loc	10	obl	_	_
+8	tataamõrore	tataamõrore	NOUN	n	_	10	obj	_	_
+9	oweβaʔerameʔɨma	weβ	NOUN	n	Case=Ref|Nomzr=Rel|Person=3|Polarity=Neg|Priv=Yes|Tense=Fut	8	acl	_	Duvida=deprel
+10	mojaŋa	mojaŋ	VERB	v	VerbForm=Ger	3	advcl	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	3	punct	_	_
+12	aʔepe	aʔepe	ADV	adv	_	13	advmod	_	_
+13	sejtɨka	ejtɨk	VERB	v	Rel=NCont|VerbForm=Ger	3	advcl	_	_
+
+# frase = 10 de 50
+# revisao = ?
+# sent_id = araujo.l2c03.d3.023
+# text = Marãpe erimaʔe Tupã janeruβɨpɨ ʔaŋa rerekow imojaŋa βe?
+# text_orig = Marape erimbae T. yande rubi pi anga rerecou ymonhangâbe?
+# leitura = Como Deus tratou a alma do nosso primeiro pai ao fazê-lo?
+# duvida = palavra 7 (imojaŋa), upos: gerúndio (VERB) ou nome em -a (NOUN, Case=Ref)?
+# duvida = palavra 8 (βe), upos: βe junto do gerúndio: advérbio (advmod) ou posposição (mark)?
+1	Marãpe	marã	ADV	adv	Int=Yes	6	advmod	_	_
+2	erimaʔe	erimaʔe	ADV	adv	AdvType=Temp	6	advmod	_	_
+3	Tupã	Tupã	PROPN	propn	_	6	nsubj	_	_
+4	janeruβɨpɨ	uβɨpɨ	NOUN	n	Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	5	nmod	_	_
+5	ʔaŋa	ʔaŋ	NOUN	n	Case=Ref	6	obj	_	_
+6	rerekow	ereko	NOUN	n	NonFoc=Yes|Rel=Cont	0	root	_	_
+7	imojaŋa	mojaŋ	VERB	v	Rel=NCont|VerbForm=Ger	6	advcl	_	Duvida=upos
+8	βe	βe	ADV	adv	_	7	advmod	_	Duvida=upos|SpaceAfter=No
+9	?	?	PUNCT	punct	_	6	punct	_	_
+
+# frase = 11 de 50
+# revisao = ?
+# sent_id = araujo.l2c07.d7.013
+# text = Ojepʲakukape osɨ supe oβoja eta supe βe oekoβejeβɨri re.
+# text_antes = Oje pɨʔa kuʔukape osɨ supe oβoja eta supe βe oekoβejeβɨri re.
+# text_orig = Oye piâcûca pe oci çupé oboyâ età çupebe Oecobê yebirirè.
+# leitura = Ele se mostrou à mãe e também aos discípulos depois de ressuscitar?
+# duvida = palavra 1 (Ojepʲakukape), form: a conversão trazia oje pɨʔa kuʔukape. Leio ojepʲakukape
+# duvida = palavra 5 (eta), form: eta solto: palavra à parte (NOUN, núcleo), ou juntar em oβojaeta com Number=Plur?
+1	Ojepʲakukape	epʲak	VERB	v	Int=Yes|Person=3|Reflex=Yes|Voice=Cau	0	root	_	Duvida=form
+2	osɨ	sɨ	NOUN	n	Reflex=Yes	1	obl	_	_
+3	supe	supe	ADP	posp	Rel=Cont	2	case	_	_
+4	oβoja	βoja	NOUN	n	Reflex=Yes	5	nmod	_	_
+5	eta	eta	NOUN	n	_	1	obl	_	Duvida=form
+6	supe	supe	ADP	posp	Rel=Cont	5	case	_	_
+7	βe	βe	ADV	adv	_	5	advmod	_	_
+8	oekoβejeβɨri	ekoβe	NOUN	n	Aspect=Iter|Reflex=Yes	1	advcl	_	_
+9	re	rire	ADP	posp	_	8	case	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	1	punct	_	_
+
+# frase = 12 de 50
+# revisao = ?
+# sent_id = araujo.l2c07.d7.031
+# text = Tupã Espírito Santo ajepe aʔe tata?
+# text_orig = Tupã Espirito Sancto anhepeaè tata?
+# leitura = Aquele fogo era mesmo o Espírito Santo?
+# duvida = palavra 1 (Tupã), deprel: Tupã Espírito Santo é o predicado, e aʔe tata, o sujeito?
+# duvida = palavra 4 (ajepe), upos: aje "deveras" + pe, advérbio?
+1	Tupã	Tupã	PROPN	propn	_	0	root	_	Duvida=deprel
+2	Espírito	Espírito	PROPN	propn	_	1	flat	_	_
+3	Santo	Santo	PROPN	propn	_	1	flat	_	_
+4	ajepe	aje	ADV	adv	Int=Yes	1	advmod	_	Duvida=upos
+5	aʔe	aʔe	DET	dem	_	6	det	_	_
+6	tata	tata	NOUN	n	_	1	nsubj	_	SpaceAfter=No
+7	?	?	PUNCT	punct	_	1	punct	_	_
+
+# frase = 13 de 50
+# revisao = ?
+# sent_id = araujo.l2c08.d8.022
+# text = Iporãŋatu kʷarasɨ sose oβerapane.
+# text_antes = Iporãŋatu ko arasɨ sose oβerapane.
+# text_orig = Y porangatu coaraci çocè oberapane.
+# leitura = Ficará belo, brilhando mais do que o sol.
+# duvida = palavra 2 (kʷarasɨ), form: coaraci = kʷarasɨ. A conversão trazia ko arasɨ
+# duvida = palavra 4 (oβerapane), feats: gerúndio com futuro -ne?
+1	Iporãŋatu	poraŋ	NOUN	n	Intens=Yes|Rel=NCont	0	root	_	_
+2	kʷarasɨ	kʷarasɨ	NOUN	n	_	4	obl	_	Duvida=form
+3	sose	sose	ADP	posp	Rel=Cont	2	case	_	_
+4	oβerapane	βeraβ	VERB	v	Person=3|Tense=Fut|VerbForm=Ger	1	advcl	_	Duvida=feats|SpaceAfter=No
+5	.	.	PUNCT	punct	_	1	punct	_	_
+
+# frase = 14 de 50
+# revisao = ?
+# sent_id = araujo.l3c02.d2.007
+# text = Marã eʔipe oβoja mosapɨr supe mitɨme oike re?
+# text_antes = Marã eʔipe oβoja mosapɨr supe mitjime oike re?
+# text_orig = Marâ eype oboiâ moçapir çúpê mitîme oiquê rê?
+# leitura = O que ele disse a três dos seus discípulos depois de entrar no horto?
+# duvida = palavra 7 (oike), upos: forma antes de rire: NOUN com Reflex=Yes ou VERB?
+1	Marã	marã	ADV	adv	_	2	advmod	_	_
+2	eʔipe	ʔi	VERB	v	Int=Yes|Person=3	0	root	_	_
+3	oβoja	βoja	NOUN	n	Reflex=Yes	2	obl	_	_
+4	mosapɨr	mosapɨr	NUM	num	NumType=Card	3	nummod	_	_
+5	supe	supe	ADP	posp	Rel=Cont	3	case	_	_
+6	mitɨme	mitɨm	NOUN	n	Case=Loc	7	obl	_	_
+7	oike	ike	NOUN	n	Reflex=Yes	2	advcl	_	Duvida=upos
+8	re	rire	ADP	posp	_	7	case	_	SpaceAfter=No
+9	?	?	PUNCT	punct	_	2	punct	_	_
+
+# frase = 15 de 50
+# revisao = ?
+# sent_id = araujo.l3c03.d3.030
+# text = Marãpe iβoja rekow emonã ojara rereko repʲaka?
+# text_orig = Marãpe yboia recou emonã ojára rereco repiâca?
+# leitura = Como ficaram os discípulos dele ao ver o seu senhor ser tratado assim?
+# duvida = palavra 5 (ojara), deprel: argumento de um nome verbal (ojara rereko): nmod ou obj?
+# duvida = palavra 7 (repʲaka), upos: gerúndio (VERB) ou nome em -a (NOUN, Case=Ref)?
+1	Marãpe	marã	ADV	adv	Int=Yes	3	advmod	_	_
+2	iβoja	βoja	NOUN	n	Rel=NCont	3	nsubj	_	_
+3	rekow	eko	NOUN	n	NonFoc=Yes|Rel=Cont	0	root	_	_
+4	emonã	emonã	ADV	adv	_	6	advmod	_	_
+5	ojara	jar	NOUN	n	Case=Ref|Reflex=Yes	6	nmod	_	Duvida=deprel
+6	rereko	ereko	NOUN	n	Rel=Cont	7	obj	_	_
+7	repʲaka	epʲak	VERB	v	Rel=Cont|VerbForm=Ger	3	advcl	_	Duvida=upos|SpaceAfter=No
+8	?	?	PUNCT	punct	_	3	punct	_	_
+
+# frase = 16 de 50
+# revisao = ?
+# sent_id = araujo.l4c02.d2.040
+# text = Paje reroβjarawama rese aβa morɨpara marãpe?
+# text_antes = Paje reroβjara oʔama rese aβa morɨpara marãpe?
+# text_orig = Paye rerobia raoãma rece abá mbori para marã pe?
+# leitura = E quem consente com alguém em acreditar nos pajés?
+# duvida = palavra 2 (reroβjarawama), form: rerobia raoãma: juntei reroβjar + awama
+# duvida = palavra 6 (marãpe), deprel: marãpe no fim: advérbio do nome, ou é ele a raiz?
+1	Paje	paje	NOUN	n	_	2	nmod	_	_
+2	reroβjarawama	eroβjar	NOUN	n	Case=Ref|Nomzr=Circ|Rel=Cont|Tense=Fut	5	obl	_	Duvida=form
+3	rese	ese	ADP	posp	Rel=Cont	2	case	_	_
+4	aβa	aβa	NOUN	n	_	5	nmod	_	_
+5	morɨpara	morɨβ	NOUN	n	Case=Ref|Nomzr=Ag	0	root	_	_
+6	marãpe	marã	ADV	adv	Int=Yes	5	advmod	_	Duvida=deprel|SpaceAfter=No
+7	?	?	PUNCT	punct	_	5	punct	_	_
+
+# frase = 17 de 50
+# revisao = ?
+# sent_id = araujo.l4c03.d3.017
+# text = Maʔekatu mojaŋawama rese Tupã renõjnara, najmopopotaruwan, marãpe?
+# text_antes = Maʔekatu mojawama rese Tupã renõjnara, najmopo potar uwan, marãpe?
+# text_orig = Maecatu monhagoãma recê T. renoindara, nã ymopo potaruan, marãpe?
+# leitura = E quem invoca Deus prometendo fazer uma coisa boa e já não quer cumpri-la?
+# duvida = palavra 7 (najmopopotaruwan), form: potaruan = potar(i) + uwan "já" numa palavra só, ou separo uwan?
+# duvida = palavra 7 (najmopopotaruwan), lemma: mopopotar, com o desiderativo no lema?
+1	Maʔekatu	maʔe	NOUN	n	Intens=Yes	2	nmod	_	_
+2	mojaŋawama	mojaŋ	NOUN	n	Case=Ref|Nomzr=Circ|Tense=Fut	5	obl	_	_
+3	rese	ese	ADP	posp	Rel=Cont	2	case	_	_
+4	Tupã	Tupã	PROPN	propn	_	5	nmod	_	_
+5	renõjnara	enõj	NOUN	n	Case=Ref|Nomzr=Ag|Rel=Cont	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	najmopopotaruwan	mopopotar	NOUN	n	Polarity=Neg|Rel=NCont	5	parataxis	_	Duvida=form,lemma|SpaceAfter=No
+8	,	,	PUNCT	punct	_	5	punct	_	_
+9	marãpe	marã	ADV	adv	Int=Yes	5	advmod	_	SpaceAfter=No
+10	?	?	PUNCT	punct	_	5	punct	_	_
+
+# frase = 18 de 50
+# revisao = ?
+# sent_id = araujo.l4c07.d7.008
+# text = Isupe ojeʔeŋa sese ojkopota, isupe ojepʲakuka taʃepota, ojaβo.
+# text_antes = Isupe ojeʔeŋa sese ojkopota isupe oje pɨʔa kuʔuka tase pota, ojaβo.
+# text_orig = Yxupe onheenga cecê oicó pótâ y xu pé oye piacucâ taxe potà, oyabo.
+# leitura = Falando com ela, querendo ter trato com ela, mostrando-se a ela, dizendo: "que ela me queira".
+# duvida = palavra 2 (ojeʔeŋa), upos: ojeʔeŋa: gerúndio de jeʔeŋ (VERB) ou nome com reflexivo (NOUN)? São 21 casos
+# duvida = palavra 7 (ojepʲakuka), form: a conversão trazia oje pɨʔa kuʔuka. Leio ojepʲakuka, de jepʲakukar
+1	Isupe	supe	ADP	posp	Rel=NCont	2	obl	_	_
+2	ojeʔeŋa	jeʔeŋ	VERB	v	Person=3|VerbForm=Ger	0	root	_	Duvida=upos
+3	sese	ese	ADP	posp	Rel=NCont	4	obl	_	_
+4	ojkopota	ikopotar	VERB	v	Person=3|VerbForm=Ger	2	advcl	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	2	punct	_	_
+6	isupe	supe	ADP	posp	Rel=NCont	7	obl	_	_
+7	ojepʲakuka	epʲak	VERB	v	Person=3|Reflex=Yes|VerbForm=Ger|Voice=Cau	2	advcl	_	Duvida=form
+8	taʃepota	potar	VERB	v	Mood=Per|Number[obj]=Sing|Person[obj]=1|Person[subj]=3	10	ccomp	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	ojaβo	ʔi	VERB	v	Person=3|VerbForm=Ger	2	advcl	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	2	punct	_	_
+
+# frase = 19 de 50
+# revisao = ?
+# sent_id = araujo.l4c07.d7.014
+# text = Maʔepoʃɨ rese oposawsuβawera morɨpa, ikatupe jẽ temõ moʔa ojaβo.
+# text_orig = Baè poxi recè opoçauęubagoera mboripa, ycatupenhe temomoã oyâbo.
+# leitura = Consentindo no seu sonho com coisa feia, dizendo: "quem dera tivesse sido de verdade".
+# duvida = palavra 6 (ikatupe), lemma: katu com Case=Loc? Não tenho certeza do sentido de ikatupe aqui
+# duvida = palavra 9 (moʔa), lemma: temõ moʔã, partícula, e não o causativo de ʔar? São 13 casos
+1	Maʔepoʃɨ	maʔepoʃɨ	NOUN	n	_	3	obl	_	_
+2	rese	ese	ADP	posp	Rel=Cont	1	case	_	_
+3	oposawsuβawera	posawsuβ	NOUN	n	Case=Ref|Nomzr=Circ|Reflex=Yes|Tense=Past	4	obj	_	_
+4	morɨpa	morɨβ	VERB	v	VerbForm=Ger	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	ikatupe	katu	NOUN	n	Case=Loc|Rel=NCont	10	ccomp	_	Duvida=lemma
+7	jẽ	jẽ	PART	prcl	_	6	discourse	_	_
+8	temõ	temõ	PART	prcl	Mood=Opt	6	discourse	_	_
+9	moʔa	moʔã	PART	prcl	_	6	discourse	_	Duvida=lemma
+10	ojaβo	ʔi	VERB	v	Person=3|VerbForm=Ger	4	advcl	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	4	punct	_	_
+
+# frase = 20 de 50
+# revisao = ?
+# sent_id = araujo.l4c11.d11.1.020
+# text = Aβare missa mojaŋeʔɨmeβe kʷepe osoβo, missa renuβa reja.
+# text_antes = Aβare missa mojaŋʔeʔɨmeβe kʷepe osoβo, missa renuβa reja.
+# text_orig = Abarè Missa monhang-eimebè coepé oçóbo, Missa rendûba reya.
+# leitura = Indo embora antes de o padre rezar a missa, deixando de ouvir a missa.
+# duvida = palavra 3 (mojaŋeʔɨmeβe), feats: -eʔɨmeβe "antes de" preso ao verbo: estes traços servem?
+1	Aβare	aβare	NOUN	n	_	3	nsubj	_	_
+2	missa	missa	NOUN	n	_	3	obj	_	_
+3	mojaŋeʔɨmeβe	mojaŋ	NOUN	n	Mood=Sub|Polarity=Neg|Priv=Yes	5	advcl	_	Duvida=feats
+4	kʷepe	kʷepe	ADV	adv	_	5	advmod	_	_
+5	osoβo	so	VERB	v	Person=3|VerbForm=Ger	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	missa	missa	NOUN	n	_	8	nmod	_	_
+8	renuβa	enuβ	NOUN	n	Case=Ref|Rel=Cont	9	obj	_	_
+9	reja	ejar	VERB	v	Rel=Cont|VerbForm=Ger	5	advcl	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	5	punct	_	_
+
+# frase = 21 de 50
+# revisao = ?
+# sent_id = araujo.l5c03.d3.002
+# text = Ase sɨβape aβarewasu bispo serɨβaʔe janɨkarajβa noŋa,
+# text_orig = Acè cibape Abarè goaçû Bispo ceribae yandi caraîba nonga,
+# leitura = O padre principal, chamado bispo, pondo o óleo bento na testa da gente,
+# duvida = palavra 4 (bispo), deprel: nome dado com serɨβaʔe (bispo serɨβaʔe): nmod de er?
+# duvida = palavra 7 (noŋa), upos: gerúndio como predicado da resposta: VERB, raiz?
+1	Ase	ase	PRON	pron	PronType=Prs	2	nmod	_	_
+2	sɨβape	sɨβa	NOUN	n	Case=Loc	7	obl	_	_
+3	aβarewasu	aβare	NOUN	n	Degree=Aug	7	nsubj	_	_
+4	bispo	bispo	NOUN	n	_	5	nmod	_	Duvida=deprel
+5	serɨβaʔe	er	NOUN	n	Nomzr=Rel|Rel=NCont	3	acl	_	_
+6	janɨkarajβa	jandɨkaraiβ	NOUN	n	Case=Ref	7	obj	_	_
+7	noŋa	noŋ	VERB	v	VerbForm=Ger	0	root	_	Duvida=upos|SpaceAfter=No
+8	,	,	PUNCT	punct	_	7	punct	_	_
+
+# frase = 22 de 50
+# revisao = ?
+# sent_id = araujo.l5c04.011
+# text = Nojkoj rako miaperamo aβare ajpo janejara jeʔeŋuera raʔaŋireme sepʲaka jõ, miape βerameʔĩ.
+# text_antes = Nojkoj rako miaperamo aβare ajpo janejara jeʔeŋuera raʔaŋireme sepʲaka jõ, miape βe ram ʔeɨm.
+# text_orig = Doicoiracô miaperamo abarè aipô yande jara nheengoera raang i remé cepiacanho, mia pêberameim.
+# leitura = Já não é pão quando o padre repete aquelas palavras de Nosso Senhor; só à vista parece pão.
+# duvida = palavra 8 (raʔaŋireme), feats: forma em -reme como NOUN com Mood=Sub: está bem assim?
+# duvida = palavra 13 (βerameʔĩ), upos: βerameʔĩ "parece": advérbio, posposição ou predicado?
+1	Nojkoj	iko	VERB	v	Person=3|Polarity=Neg	0	root	_	_
+2	rako	rako	PART	prcl	Evident=Fh	1	discourse	_	_
+3	miaperamo	miape	NOUN	n	Case=Tra	1	obl	_	_
+4	aβare	aβare	NOUN	n	_	8	nsubj	_	_
+5	ajpo	ajpo	DET	dem	_	7	det	_	_
+6	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	7	nmod	_	_
+7	jeʔeŋuera	jeʔeŋ	NOUN	n	Case=Ref|Tense=Past	8	obj	_	_
+8	raʔaŋireme	aʔaŋ	NOUN	n	Mood=Sub|Rel=Cont	1	advcl	_	Duvida=feats
+9	sepʲaka	epʲak	VERB	v	Rel=NCont|VerbForm=Ger	12	advcl	_	_
+10	jõ	jõ	ADV	adv	_	9	advmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	miape	miape	NOUN	n	_	1	parataxis	_	_
+13	βerameʔĩ	βerameʔĩ	ADV	adv	_	12	advmod	_	Duvida=upos|SpaceAfter=No
+14	.	.	PUNCT	punct	_	1	punct	_	_
+
+# frase = 23 de 50
+# revisao = ?
+# sent_id = araujo.l5c07.d5.032
+# text = Opakatu ase ojeʔeŋaβɨawera rese aseβe ijɨrõnamo.
+# text_antes = Opakatu ase ojeʔeŋa βjawera rese aseβe ijɨrõnamo.
+# text_orig = Opacâtû acè onheenga biagoera recè acébe ynhirõnamo.
+# leitura = Perdoando à gente todas as transgressões da sua palavra.
+# duvida = palavra 3 (ojeʔeŋaβɨawera), form: onheenga biagoera: juntei jeʔeŋ + aβɨ + awer
+# duvida = palavra 1 (Opakatu), deprel: opakatu antes do nome: nmod ou det?
+1	Opakatu	opaβ	PRON	pron	Intens=Yes|PronType=Tot	3	nmod	_	Duvida=deprel
+2	ase	ase	PRON	pron	PronType=Prs	3	nmod	_	_
+3	ojeʔeŋaβɨawera	jeʔeŋaβɨ	NOUN	n	Case=Ref|Nomzr=Circ|Reflex=Yes|Tense=Past	6	obl	_	Duvida=form
+4	rese	ese	ADP	posp	Rel=Cont	3	case	_	_
+5	aseβe	ase	PRON	pron	Case=Dat|PronType=Prs	6	obl	_	_
+6	ijɨrõnamo	jɨrõ	NOUN	n	Case=Tra|Rel=NCont	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	6	punct	_	_
+
+# frase = 24 de 50
+# revisao = ?
+# sent_id = araujo.l5c08.d6.031
+# text = Maʔe retuna ase Tupã jeʔeŋaβɨawera posanoŋa.
+# text_antes = Maʔe retuna ase Tupã iʔeŋaβɨawera posanoŋa.
+# text_orig = Baê retûna acè Túpã nheengabiagoéra poçanonga.
+# leitura = Curando as transgressões da palavra de Deus que a gente fez ao cheirar coisas.
+# duvida = palavra 5 (jeʔeŋaβɨawera), form: nheengabiagoéra = jeʔeŋaβɨawera. A conversão trazia iʔeŋaβɨawera, 18 vezes
+# duvida = palavra 5 (jeʔeŋaβɨawera), lemma: o composto jeʔeŋaβɨ, ou só aβɨ?
+1	Maʔe	maʔe	NOUN	n	_	2	obj	_	_
+2	retuna	etun	VERB	v	Rel=Cont|VerbForm=Ger	5	advcl	_	_
+3	ase	ase	PRON	pron	PronType=Prs	5	nmod	_	_
+4	Tupã	Tupã	PROPN	propn	_	5	nmod	_	_
+5	jeʔeŋaβɨawera	jeʔeŋaβɨ	NOUN	n	Case=Ref|Nomzr=Circ|Tense=Past	6	obj	_	Duvida=form,lemma
+6	posanoŋa	posanoŋ	VERB	v	VerbForm=Ger	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	6	punct	_	_
+
+# frase = 25 de 50
+# revisao = ?
+# sent_id = araujo.l5c08.d6.059
+# text = Santa cruz, kojpo janejara reʔõmʷera raʔaŋaβa.
+# text_antes = Santa cruz, kojpo janejara reʔõβo era raʔaŋaβa.
+# text_orig = Sancta Cruz, coipo yandejara reõboèra raangaba.
+# leitura = A santa cruz, ou a imagem do corpo morto de Nosso Senhor.
+# duvida = palavra 6 (reʔõmʷera), form: reõboèra = reʔõmʷera "cadáver"? A conversão trazia reʔõβo era
+1	Santa	Santa	PROPN	propn	_	2	compound	_	_
+2	cruz	cruz	NOUN	n	_	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	2	punct	_	_
+4	kojpo	kojpo	CCONJ	cconj	ConjType=Disj	7	cc	_	_
+5	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	6	nmod	_	_
+6	reʔõmʷera	eʔõ	NOUN	n	Case=Ref|Rel=Cont|Tense=Past	7	nmod	_	Duvida=form
+7	raʔaŋaβa	aʔaŋ	NOUN	n	Case=Ref|Nomzr=Circ|Rel=Cont	2	conj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	2	punct	_	_
+
+# frase = 26 de 50
+# revisao = ?
+# sent_id = araujo.l5c09.d7.010
+# text = Missa raʔaŋa, aseβe Santo Sacramento meʔeŋa, ase rese janɨkarajβa noŋa.
+# text_antes = Missa raʔaŋa aseβe Santo sacramento meʔeŋa, ase rese janɨ kaʔa raβa noŋa.
+# text_orig = Missa raanga acebe Sancto Sacramento meenga, acè recé yandi caraaba nonga.
+# leitura = Rezando a missa, dando à gente o Santo Sacramento, pondo na gente o óleo bento.
+# duvida = palavra 2 (raʔaŋa), upos: gerúndio (VERB) ou nome em -a (NOUN, Case=Ref)? Vale para meʔeŋa (39 casos) e noŋa
+# duvida = palavra 7 (meʔeŋa), deprel: gerúndios em sequência: advcl ou conj?
+1	Missa	missa	NOUN	n	_	2	obj	_	_
+2	raʔaŋa	aʔaŋ	VERB	v	Rel=Cont|VerbForm=Ger	0	root	_	Duvida=upos|SpaceAfter=No
+3	,	,	PUNCT	punct	_	2	punct	_	_
+4	aseβe	ase	PRON	pron	Case=Dat|PronType=Prs	7	obl	_	_
+5	Santo	Santo	PROPN	propn	_	6	compound	_	_
+6	Sacramento	sacramento	NOUN	n	_	7	obj	_	_
+7	meʔeŋa	meʔeŋ	VERB	v	VerbForm=Ger	2	advcl	_	Duvida=deprel|SpaceAfter=No
+8	,	,	PUNCT	punct	_	2	punct	_	_
+9	ase	ase	PRON	pron	PronType=Prs	12	obl	_	_
+10	rese	ese	ADP	posp	Rel=Cont	9	case	_	_
+11	janɨkarajβa	jandɨkaraiβ	NOUN	n	Case=Ref	12	obj	_	_
+12	noŋa	noŋ	VERB	v	VerbForm=Ger	2	advcl	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	2	punct	_	_
+
+# frase = 27 de 50
+# revisao = ?
+# sent_id = araujo.l5c10.d9.017
+# text = Eʔikatupe aβare aani aβa ʔereme, imomena?
+# text_orig = Eicatûpe Abarè aanni abâ éreme, ymomenda?
+# leitura = O padre pode casar alguém quando a pessoa diz não?
+# duvida = palavra 7 (imomena), deprel: complemento de eʔikatu "poder": xcomp?
+1	Eʔikatupe	eʔikatu	VERB	v	Int=Yes|Person=3	0	root	_	_
+2	aβare	aβare	NOUN	n	_	1	nsubj	_	_
+3	aani	aani	INTJ	intj	Polarity=Neg	5	ccomp	_	_
+4	aβa	aβa	NOUN	n	_	5	nsubj	_	_
+5	ʔereme	ʔi	NOUN	n	Mood=Sub	1	advcl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	1	punct	_	_
+7	imomena	menar	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	1	xcomp	_	Duvida=deprel|SpaceAfter=No
+8	?	?	PUNCT	punct	_	1	punct	_	_
+
+# frase = 28 de 50
+# revisao = ?
+# sent_id = araujo.l6c07.1.037
+# text = Pejeʔeŋ poʃɨpoʃɨpe pejoupe, maʔe poʃɨ renõja, perekopoʃɨpʷera momoraŋa.
+# text_antes = Pejeʔeŋ poʃɨ poʃɨpepe joupeβaʔe poʃɨ renõja, pe rekopoʃɨpʷera momoraŋa.
+# text_orig = Penhèg poxi poxi pe peyôupe bae poxi renõya, perecò poxi poêra momorága.
+# leitura = Vocês falam feio uns com os outros, dizendo coisas feias, elogiando a sua má vida passada?
+# duvida = palavra 2 (poʃɨpoʃɨpe), upos: poʃɨ repetido depois do verbo: advérbio?
+# duvida = palavra 3 (pejoupe), lemma: pejoupe "uns aos outros": supe?
+1	Pejeʔeŋ	jeʔeŋ	VERB	v	Number=Plur|Person=2	0	root	_	_
+2	poʃɨpoʃɨpe	poʃɨ	ADV	adv	Int=Yes	1	advmod	_	Duvida=upos
+3	pejoupe	supe	ADP	posp	Number[psor]=Plur|Person[psor]=2	1	obl	_	Duvida=lemma|SpaceAfter=No
+4	,	,	PUNCT	punct	_	1	punct	_	_
+5	maʔe	maʔe	NOUN	n	_	7	obj	_	_
+6	poʃɨ	poʃɨ	NOUN	n	_	5	nmod	_	_
+7	renõja	enõj	VERB	v	Rel=Cont|VerbForm=Ger	1	advcl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	1	punct	_	_
+9	perekopoʃɨpʷera	ekopoʃɨ	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2|Rel=Cont|Tense=Past	10	obj	_	_
+10	momoraŋa	momoraŋ	VERB	v	VerbForm=Ger	1	advcl	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	1	punct	_	_
+
+# frase = 29 de 50
+# revisao = ?
+# sent_id = araujo.l6c07.5.003
+# text = Erejmomarãpe nemena, nerese seko potareme; iamotareʔɨma jẽ, kojpo nememɨpotareʔɨmamo?
+# text_antes = Erejmo marãpe nemena, nerese seko potareme; iamotareʔɨma jẽ, kojpone memɨpotareʔɨmamo?
+# text_orig = Ereimomarãpe ndemena, nde recé cecô potáreme; yamotareimanhe, coipônde membî potareima mo?
+# leitura = Você tratou mal o seu marido quando ele quis ter trato com você, detestando-o ou não querendo ter filhos?
+# duvida = palavra 1 (Erejmomarãpe), lemma: maran com Voice=Cau?
+# duvida = palavra 8 (iamotareʔɨma), lemma: amotareʔɨm "detestar", ou amotar com Polarity=Neg?
+1	Erejmomarãpe	maran	VERB	v	Int=Yes|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=Cau	0	root	_	Duvida=lemma
+2	nemena	men	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2	1	obj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	1	punct	_	_
+4	nerese	ese	ADP	posp	Number[psor]=Sing|Person[psor]=2|Rel=Cont	5	obl	_	_
+5	seko	eko	NOUN	n	Rel=NCont	6	obj	_	_
+6	potareme	potar	NOUN	n	Mood=Sub	1	advcl	_	SpaceAfter=No
+7	;	;	PUNCT	punct	_	1	punct	_	_
+8	iamotareʔɨma	amotareʔɨm	VERB	v	Rel=NCont|VerbForm=Ger	1	advcl	_	Duvida=lemma
+9	jẽ	jẽ	PART	prcl	_	8	discourse	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	8	punct	_	_
+11	kojpo	kojpo	CCONJ	cconj	ConjType=Disj	12	cc	_	_
+12	nememɨpotareʔɨmamo	memɨpotar	NOUN	n	Case=Tra|Number[psor]=Sing|Person[psor]=2|Polarity=Neg|Priv=Yes	8	conj	_	SpaceAfter=No
+13	?	?	PUNCT	punct	_	1	punct	_	_
+
+# frase = 30 de 50
+# revisao = ?
+# sent_id = araujo.l6c07.6.003
+# text = Emonãnamo ejenojen esapɨʔa, teʔõ neresapɨʔa eʔɨmeβe.
+# text_orig = Emonanamo enhenonhen eçapiá, teõ ndereçâ biâ eîmebè.
+# leitura = Por isso corrija-se logo, antes que a morte o surpreenda.
+# duvida = palavra 7 (eʔɨmeβe), upos: eʔɨmeβe solto, 17 casos: SCONJ com mark? Ou junto ao verbo, como em mojaŋeʔɨmeβe?
+1	Emonãnamo	emonãnamo	ADV	adv	_	2	advmod	_	_
+2	ejenojen	jenojen	VERB	v	Mood=Imp|Number=Sing|Person=2	0	root	_	_
+3	esapɨʔa	esapɨʔa	ADV	adv	_	2	advmod	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	2	punct	_	_
+5	teʔõ	eʔõ	NOUN	n	Rel=Hum	6	nsubj	_	_
+6	neresapɨʔa	esapɨʔar	VERB	v	Person[psor]=2|Rel=Cont|VerbForm=Ger	2	advcl	_	_
+7	eʔɨmeβe	eʔɨmeβe	SCONJ	sconj	_	6	mark	_	Duvida=upos|SpaceAfter=No
+8	.	.	PUNCT	punct	_	2	punct	_	_
+
+# frase = 31 de 50
+# revisao = ?
+# sent_id = araujo.l6c08.001
+# text = Nemonape maʔe amõ rese, kojpo erejomimpe?
+# text_antes = Nemonape βaʔe amõ rese, kojpo erejomim pe?
+# text_orig = Nde mondape baè amô recè, coipo erenhomimpe?
+# leitura = Você roubou alguma coisa ou a escondeu?
+# duvida = palavra 2 (maʔe), form: bae = maʔe. A conversão trazia βaʔe solto, 28 vezes
+# duvida = palavra 7 (erejomimpe), feats: jo- como objeto de 3ª pessoa?
+1	Nemonape	mona	NOUN	n	Int=Yes|Number[psor]=Sing|Person[psor]=2	0	root	_	_
+2	maʔe	maʔe	NOUN	n	_	1	obl	_	Duvida=form
+3	amõ	amõ	PRON	pron	PronType=Ind	2	nmod	_	_
+4	rese	ese	ADP	posp	Rel=Cont	2	case	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	1	punct	_	_
+6	kojpo	kojpo	CCONJ	cconj	ConjType=Disj	7	cc	_	_
+7	erejomimpe	mim	VERB	v	Int=Yes|Number[subj]=Sing|Person[obj]=3|Person[subj]=2	1	conj	_	Duvida=feats|SpaceAfter=No
+8	?	?	PUNCT	punct	_	1	punct	_	_
+
+# frase = 32 de 50
+# revisao = ?
+# sent_id = araujo.l7c01.023
+# text = Ereroɨrõpe neaŋajpawera, imoasɨaβo, serojeβɨpotareʔɨma?
+# text_antes = E reroɨrõpe neaŋajpawera, imoasɨaβo, serojeβɨpotareʔɨma?
+# text_orig = Ereroirõpe nde angai pagoéra, ymoaciabo, ceroyebîpotareîma?
+# leitura = Você detesta os seus pecados, arrependendo-se deles, não querendo voltar a eles?
+# duvida = palavra 4 (imoasɨaβo), lemma: asɨ com Voice=Cau, ou moasɨ "arrepender-se"?
+# duvida = palavra 6 (serojeβɨpotareʔɨma), lemma: jeβɨpotar, erojeβɨpotar ou jeβɨr? São 12 casos
+1	Ereroɨrõpe	eroɨrõ	VERB	v	Int=Yes|Number[subj]=Sing|Person[obj]=3|Person[subj]=2	0	root	_	_
+2	neaŋajpawera	aŋajpaβ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Tense=Past	1	obj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	1	punct	_	_
+4	imoasɨaβo	asɨ	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	1	advcl	_	Duvida=lemma|SpaceAfter=No
+5	,	,	PUNCT	punct	_	1	punct	_	_
+6	serojeβɨpotareʔɨma	jeβɨpotar	VERB	v	Polarity=Neg|Priv=Yes|Rel=NCont|VerbForm=Ger|Voice=SCau	1	advcl	_	Duvida=lemma|SpaceAfter=No
+7	?	?	PUNCT	punct	_	1	punct	_	_
+
+# frase = 33 de 50
+# revisao = ?
+# sent_id = araujo.l7c05.1.009
+# text = Ajpo Tupã rawsuβa pupe βe omenarɨβaʔe Tupã rawsuβi, Tupã oawsuβa poepɨka:
+# text_orig = Aipô Tupã rauçuba pupebè omendaribaè Tûpã rauçubi, Tupã oauçûba poêpîca:
+# leitura = Com esse amor de Deus, os que se casam amam a Deus, retribuindo o amor de Deus por eles:
+# duvida = palavra 12 (poepɨka), upos: gerúndio (VERB) ou nome em -a (NOUN)?
+1	Ajpo	ajpo	DET	dem	_	3	det	_	_
+2	Tupã	Tupã	PROPN	propn	_	3	nmod	_	_
+3	rawsuβa	awsuβ	NOUN	n	Case=Ref|Rel=Cont	8	obl	_	_
+4	pupe	pupe	ADP	posp	Rel=Cont	3	case	_	_
+5	βe	βe	ADV	adv	_	3	advmod	_	_
+6	omenarɨβaʔe	menar	NOUN	n	Nomzr=Rel|Person=3	8	nsubj	_	_
+7	Tupã	Tupã	PROPN	propn	_	8	obj	_	_
+8	rawsuβi	awsuβ	NOUN	n	NonFoc=Yes|Rel=Cont	0	root	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	8	punct	_	_
+10	Tupã	Tupã	PROPN	propn	_	11	nmod	_	_
+11	oawsuβa	awsuβ	NOUN	n	Case=Ref|Reflex=Yes	12	obj	_	_
+12	poepɨka	poepɨk	VERB	v	VerbForm=Ger	8	advcl	_	Duvida=upos|SpaceAfter=No
+13	:	:	PUNCT	punct	_	8	punct	_	_
+
+# frase = 34 de 50
+# revisao = ?
+# sent_id = araujo.l8c00.006
+# text = Orɨpape Tupã aseβe tekoβe opaβaʔerameʔɨma meʔeŋa, isɨkaβa.
+# text_orig = 4. Ogorî pâpe Tupã acêbe recôbe opabaêra-meima meenga, yxicâba.
+# leitura = Seu fim é Deus dar à gente, no lugar da alegria, a vida que não vai acabar.
+# duvida = palavra 1 (Orɨpape), feats: o impresso traz Ogorîpâpe: falta o reflexivo o- na forma e em Reflex=Yes?
+# duvida = palavra 6 (meʔeŋa), upos: meʔeŋa como sujeito: nome em -a (NOUN, Case=Ref)?
+1	Orɨpape	orɨβ	NOUN	n	Case=Loc|Nomzr=Circ	6	obl	_	Duvida=feats
+2	Tupã	Tupã	PROPN	propn	_	6	nsubj	_	_
+3	aseβe	ase	PRON	pron	Case=Dat|PronType=Prs	6	obl	_	_
+4	tekoβe	tekoβe	NOUN	n	_	6	obj	_	_
+5	opaβaʔerameʔɨma	pa	NOUN	n	Case=Ref|Nomzr=Rel|Person=3|Polarity=Neg|Priv=Yes|Tense=Fut	4	acl	_	_
+6	meʔeŋa	meʔeŋ	NOUN	n	Case=Ref	8	nsubj	_	Duvida=upos|SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	isɨkaβa	sɨk	NOUN	n	Case=Ref|Nomzr=Circ|Rel=NCont	0	root	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	8	punct	_	_
+
+# frase = 35 de 50
+# revisao = ?
+# sent_id = araujo.l8c01.2.003
+# text = Awje, iaŋajpaβaʔe ʔaŋuera awjejẽ Ajaŋa pope imeʔeŋa, tatape sejtɨka.
+# text_antes = Awje, iaŋajpaβaʔe ʔaŋuera awjejẽ Ajaŋa pope imeʔeŋa, tatape seʔɨj tisa.
+# text_orig = auye, yangaipabaê angoêra aunhénhé Anhangapope ymeenga, tatápe cei tica.
+# leitura = Pronto, entregando para sempre as almas dos maus nas mãos do diabo, lançando-as no fogo.
+# duvida = palavra 4 (ʔaŋuera), deprel: obj ou dislocated, já que imeʔeŋa tem o i-?
+# duvida = palavra 7 (pope), lemma: po "mão", e não por?
+# duvida = palavra 11 (sejtɨka), form: cei tica = sejtɨka
+1	Awje	awje	ADV	adv	_	8	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	8	punct	_	_
+3	iaŋajpaβaʔe	aŋajpaβ	NOUN	n	Nomzr=Rel|Rel=NCont	4	nmod	_	_
+4	ʔaŋuera	ʔaŋ	NOUN	n	Case=Ref|Tense=Past	8	obj	_	Duvida=deprel
+5	awjejẽ	awje	ADV	adv	_	8	advmod	_	_
+6	Ajaŋa	ajaŋ	NOUN	n	Case=Ref	7	nmod	_	_
+7	pope	po	NOUN	n	Case=Loc	8	obl	_	Duvida=lemma
+8	imeʔeŋa	meʔeŋ	VERB	v	Rel=NCont|VerbForm=Ger	0	root	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	8	punct	_	_
+10	tatape	tata	NOUN	n	Case=Loc	11	obl	_	_
+11	sejtɨka	ejtɨk	VERB	v	Rel=NCont|VerbForm=Ger	8	advcl	_	Duvida=form|SpaceAfter=No
+12	.	.	PUNCT	punct	_	8	punct	_	_
+
+# frase = 36 de 50
+# revisao = ?
+# sent_id = araujo.l8c03.033
+# text = Ɨβɨ apɨterɨpe Ajaŋa rataamõrore reko reroβjasareʔɨma rameʔĩ: iporara potasara rameʔĩ:
+# text_antes = Ɨβɨ apɨterɨpe Ajaŋa rataamõrore reko reroβja ka reʔɨma rameʔĩ: ipo rara potasara rameʔĩ:
+# text_orig = igbí apiteripe Anhanga rata amôrorè recó rerobia careima rameim: yporâra potaçara rameim:
+# leitura = Como quem não acredita que o fogo enorme do diabo está no meio da terra: como quem quer sofrê-lo:
+# duvida = palavra 6 (reroβjasareʔɨma), form: rerobia careima = reroβjasareʔɨma, com o agentivo -sar?
+# duvida = palavra 7 (rameʔĩ), lemma: rameʔĩ "como", advérbio como na treebank? As regras davam ame com Degree=Dim
+1	Ɨβɨ	ɨβɨ	NOUN	n	_	2	nmod	_	_
+2	apɨterɨpe	apɨter	NOUN	n	Case=Loc	5	obl	_	_
+3	Ajaŋa	ajaŋ	NOUN	n	Case=Ref	4	nmod	_	_
+4	rataamõrore	ataamõrore	NOUN	n	Rel=Cont	5	nmod	_	_
+5	reko	eko	NOUN	n	Rel=Cont	6	nmod	_	_
+6	reroβjasareʔɨma	eroβjar	NOUN	n	Case=Ref|Nomzr=Ag|Polarity=Neg|Priv=Yes|Rel=Cont	0	root	_	Duvida=form
+7	rameʔĩ	rameʔĩ	ADV	adv	_	6	advmod	_	Duvida=lemma|SpaceAfter=No
+8	:	:	PUNCT	punct	_	6	punct	_	_
+9	iporara	poraraβ	NOUN	n	Rel=NCont	10	nmod	_	_
+10	potasara	potar	NOUN	n	Case=Ref|Nomzr=Ag	6	parataxis	_	_
+11	rameʔĩ	rameʔĩ	ADV	adv	_	10	advmod	_	SpaceAfter=No
+12	:	:	PUNCT	punct	_	6	punct	_	_
+
+# frase = 37 de 50
+# revisao = ?
+# sent_id = poemas.04.s10
+# text = Nerepʲaka pota jẽ, jaju kʷepe swi.
+# source_ref = p. 96
+# leitura = Querendo ver você, viemos de longe.
+# duvida = palavra 1 (Nerepʲaka), deprel: nerepʲaka com pota: xcomp ou obj?
+1	Nerepʲaka	epʲak	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	2	xcomp	_	Duvida=deprel
+2	pota	potar	VERB	v	VerbForm=Ger	5	advcl	_	_
+3	jẽ	jẽ	PART	prcl	_	2	discourse	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	jaju	ur	VERB	v	Clusivity=In|Number=Plur|Person=1	0	root	_	_
+6	kʷepe	kʷepe	ADV	adv	_	5	obl	_	_
+7	swi	swi	ADP	posp	Rel=Cont	6	case	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	5	punct	_	_
+
+# frase = 38 de 50
+# revisao = ?
+# sent_id = poemas.05.s09
+# text = Pitaŋĩ repʲakaʔupa, ajur ʃeroka swi.
+# source_ref = p. 102
+# leitura = Para ver o menininho, venho da minha casa.
+# duvida = palavra 2 (repʲakaʔupa), lemma: epʲakaʔuβ, como na treebank?
+# duvida = palavra 5 (ʃeroka), lemma: ok. As regras davam oka
+1	Pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	2	obj	_	_
+2	repʲakaʔupa	epʲakaʔuβ	VERB	v	Rel=Cont|VerbForm=Ger	4	advcl	_	Duvida=lemma|SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	ajur	ur	VERB	v	Number=Sing|Person=1	0	root	_	_
+5	ʃeroka	ok	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1|Rel=Cont	4	obl	_	Duvida=lemma
+6	swi	swi	ADP	posp	Rel=Cont	5	case	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	4	punct	_	_
+
+# frase = 39 de 50
+# revisao = ?
+# sent_id = poemas.05.s12
+# text = ʃeaβe, sawsukatwape, tarur ʃepɨʔa pupe.
+# source_ref = p. 102
+# leitura = Que eu também o traga, com muito amor, dentro do meu coração.
+# duvida = palavra 1 (ʃeaβe), lemma: ʃe + aβe numa palavra só, com o lema ise?
+# duvida = palavra 6 (ʃepɨʔa), lemma: pɨʔa, sem Case=Ref. As regras davam pɨʔ em 17 casos
+1	ʃeaβe	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	5	nsubj	_	Duvida=lemma|SpaceAfter=No
+2	,	,	PUNCT	punct	_	5	punct	_	_
+3	sawsukatwape	awsuβ	NOUN	n	Case=Loc|Intens=Yes|Nomzr=Circ|Rel=NCont	5	obl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	tarur	ur	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=SCau	0	root	_	_
+6	ʃepɨʔa	pɨʔa	NOUN	n	Number[psor]=Sing|Person[psor]=1	5	obl	_	Duvida=lemma
+7	pupe	pupe	ADP	posp	Rel=Cont	6	case	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	5	punct	_	_
+
+# frase = 40 de 50
+# revisao = ?
+# sent_id = poemas.06.s14
+# text = Pejo paβẽ jẽ, Jesu momoraŋa, sawsuβa raʔaŋa, ʃeirũnamo βe.
+# source_ref = p. 108
+# leitura = Venham todos festejar Jesus, procurando amá-lo, junto comigo.
+# duvida = palavra 9 (raʔaŋa), lemma: aʔaŋ "tentar, imitar" serve aqui?
+# duvida = palavra 11 (ʃeirũnamo), lemma: irũnamo como posposição inteira, ou irũ com Case=Tra?
+1	Pejo	ur	VERB	v	Mood=Imp|Number=Plur|Person=2	0	root	_	_
+2	paβẽ	paβẽ	PRON	pron	PronType=Tot	1	nsubj	_	_
+3	jẽ	jẽ	PART	prcl	_	2	discourse	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	1	punct	_	_
+5	Jesu	Jesu	PROPN	propn	_	6	obj	_	_
+6	momoraŋa	momoraŋ	VERB	v	VerbForm=Ger	1	advcl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	1	punct	_	_
+8	sawsuβa	awsuβ	NOUN	n	Case=Ref|Rel=NCont	9	obj	_	_
+9	raʔaŋa	aʔaŋ	VERB	v	Rel=Cont|VerbForm=Ger	1	advcl	_	Duvida=lemma|SpaceAfter=No
+10	,	,	PUNCT	punct	_	1	punct	_	_
+11	ʃeirũnamo	irũnamo	ADP	posp	Number[psor]=Sing|Person[psor]=1|Rel=Cont	1	obl	_	Duvida=lemma
+12	βe	βe	ADV	adv	_	11	advmod	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	1	punct	_	_
+
+# frase = 41 de 50
+# revisao = ?
+# sent_id = poemas.09.s21
+# text = Jori ajaŋa monɨja, taʃemomoʃɨ umẽ.
+# source_ref = p. 132
+# leitura = Venha espantar o diabo, para que ele não me estrague.
+# duvida = palavra 3 (monɨja), lemma: monɨj "espantar"?
+# duvida = palavra 5 (taʃemomoʃɨ), lemma: poʃɨ com Voice=Cau, ou momoʃɨ?
+1	Jori	ur	VERB	v	Mood=Imp|Number=Sing|Person=2	0	root	_	_
+2	ajaŋa	ajaŋ	NOUN	n	Case=Ref	3	obj	_	_
+3	monɨja	monɨj	VERB	v	VerbForm=Ger	1	advcl	_	Duvida=lemma|SpaceAfter=No
+4	,	,	PUNCT	punct	_	1	punct	_	_
+5	taʃemomoʃɨ	poʃɨ	VERB	v	Mood=Per|Number[obj]=Sing|Person[obj]=1|Person[subj]=3|Voice=Cau	1	parataxis	_	Duvida=lemma
+6	umẽ	umẽ	PART	prcl	Mood=Imp|Polarity=Neg	5	advmod	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	1	punct	_	_
+
+# frase = 42 de 50
+# revisao = ?
+# sent_id = poemas.12.s18
+# text = ʃe Waraparĩ swi, rainha repʲaka aju.
+# source_ref = p. 154
+# leitura = Eu venho de Guaraparim para ver a rainha.
+# duvida = palavra 6 (repʲaka), deprel: gerúndio de finalidade: advcl?
+1	ʃe	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	7	nsubj	_	_
+2	Waraparĩ	Waraparĩ	PROPN	propn	_	7	obl	_	_
+3	swi	swi	ADP	posp	Rel=Cont	2	case	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	7	punct	_	_
+5	rainha	rainha	NOUN	n	_	6	obj	_	_
+6	repʲaka	epʲak	VERB	v	Rel=Cont|VerbForm=Ger	7	advcl	_	Duvida=deprel
+7	aju	ur	VERB	v	Number=Sing|Person=1	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	7	punct	_	_
+
+# frase = 43 de 50
+# revisao = ?
+# sent_id = poemas.13.s25
+# text = Tomaʔẽ janerese Pitaŋĩmorawsuβara, janeruβa, janejara.
+# source_ref = p. 164
+# leitura = Que o Amor do Menino olhe por nós, nosso pai, nosso senhor.
+# duvida = palavra 1 (Tomaʔẽ), lemma: maʔẽ ou maʔe?
+# duvida = palavra 3 (Pitaŋĩmorawsuβara), lemma: o composto inteiro como nome próprio de lema único?
+1	Tomaʔẽ	maʔe	VERB	v	Mood=Per|Person=3	0	root	_	Duvida=lemma
+2	janerese	ese	ADP	posp	Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	1	obl	_	_
+3	Pitaŋĩmorawsuβara	pitaŋĩmorawsuβar	NOUN	n	Case=Ref	1	nsubj	_	Duvida=lemma|SpaceAfter=No
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	3	appos	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	3	punct	_	_
+7	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	3	appos	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	1	punct	_	_
+
+# frase = 44 de 50
+# revisao = ?
+# sent_id = poemas.15.s32
+# text = Asawsukatupota ʃejarĩ paʔi Jesu timaʔenuakatu ʃerese, ʃerawsuβa.
+# source_ref = p. 184
+# leitura = Quero amar muito o meu senhorzinho, o padre Jesus; que ele se lembre bem de mim, me amando.
+# duvida = palavra 1 (Asawsukatupota), lemma: awsupotar, com o desiderativo no lema?
+# duvida = palavra 5 (timaʔenuakatu), upos: predicado possessivo como NOUN (ti-maʔenuar)?
+# duvida = palavra 8 (ʃerawsuβa), lemma: awsuβ. As regras davam awsuβar "ter compaixão"
+1	Asawsukatupota	awsupotar	VERB	v	Intens=Yes|Number[subj]=Sing|Person[obj]=3|Person[subj]=1	0	root	_	Duvida=lemma
+2	ʃejarĩ	jar	NOUN	n	Degree=Dim|Number[psor]=Sing|Person[psor]=1	1	obj	_	_
+3	paʔi	paʔi	NOUN	n	_	4	compound	_	_
+4	Jesu	Jesu	PROPN	propn	_	2	appos	_	_
+5	timaʔenuakatu	maʔenuar	NOUN	n	Intens=Yes|Mood=Per|Rel=NCont	1	parataxis	_	Duvida=upos
+6	ʃerese	ese	ADP	posp	Number[psor]=Sing|Person[psor]=1|Rel=Cont	5	obl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	5	punct	_	_
+8	ʃerawsuβa	awsuβ	VERB	v	Person[psor]=1|Rel=Cont|VerbForm=Ger	5	advcl	_	Duvida=lemma|SpaceAfter=No
+9	.	.	PUNCT	punct	_	1	punct	_	_
+
+# frase = 45 de 50
+# revisao = ?
+# sent_id = teatro-0124
+# text = Sekote ipoʃɨete , seko aʔe niporaŋi
+# source_ref = p. 30
+# text_por = A vida deles é muito má, e também não é bonito o que fazem.
+# text_eng = Their lives are very bad, their deeds also are not nice
+# duvida = palavra 1 (Sekote), lemma: estava iko; na teatro-0159, sekow tem eko
+# duvida = palavra 4 (seko), feats: estava sem traços; pus Rel=NCont
+# duvida = palavra 5 (aʔe), lemma: estava ʔ
+1	Sekote	eko	NOUN	n	Rel=NCont	2	nsubj	_	Duvida=lemma
+2	ipoʃɨete	poʃɨ	NOUN	n	Intens=Yes|Rel=NCont	0	root	_	_
+3	,	,	PUNCT	punct	_	2	punct	_	_
+4	seko	eko	NOUN	n	Rel=NCont	6	nsubj	_	Auto=xpos|Duvida=feats
+5	aʔe	aʔe	PART	prcl	_	6	discourse	_	Duvida=lemma
+6	niporaŋi	poraŋ	NOUN	n	Polarity=Neg|Rel=NCont	2	parataxis	_	_
+
+# frase = 46 de 50
+# revisao = ?
+# sent_id = teatro-0134
+# text = wabiru ruãpe iko konipo sarigweinema ?
+# source_ref = p. 32
+# duvida = palavra 2 (ruãpe), lemma: estava ko, sem Polarity=Neg
+# duvida = palavra 3 (iko), upos: iko como demonstrativo (DET)?
+1	wabiru	wabiru	NOUN	n	_	0	root	_	_
+2	ruãpe	ruã	PART	prcl	Int=Yes|Polarity=Neg	1	discourse	_	Auto=xpos|Duvida=lemma
+3	iko	ko	DET	dem	_	1	det	_	Duvida=upos
+4	konipo	konipo	CCONJ	cconj	_	5	cc	_	_
+5-6	sarigweinema	_	_	_	_	_	_	_	_
+5	sarigwe	sarigwe	NOUN	n	_	1	conj	_	_
+6	nema	nem	NOUN	n	_	5	nmod	_	_
+7	?	?	PUNCT	punct	_	1	punct	_	_
+
+# frase = 47 de 50
+# revisao = ?
+# sent_id = teatro-0143
+# text = Tajɨβõne ! Ejepeʔa ! Ekʷa ke swi raa !
+# duvida = palavra 7 (swi), head: swi estava ligado a Ekʷa; liguei a ke
+# duvida = palavra 3 (Ejepeʔa), lemma: estava Ejepeʔ, com XPOS n
+1	Tajɨβõne	ɨβõ	VERB	v	Mood=Per|Person[obj]=3|Person[subj]=1|Tense=Fut	0	root	_	_
+2	!	!	PUNCT	punct	_	1	punct	_	_
+3	Ejepeʔa	peʔa	VERB	v	Mood=Imp|Number=Sing|Person=2|Reflex=Yes	1	parataxis	_	Duvida=lemma
+4	!	!	PUNCT	punct	_	3	punct	_	_
+5	Ekʷa	kʷa	VERB	v	Mood=Imp|Number=Sing|Person=2	1	parataxis	_	_
+6	ke	ke	ADV	adv	_	5	obl	_	Auto=xpos
+7	swi	swi	ADP	posp	Rel=Cont	6	case	_	Duvida=head
+8	raa	raa	PART	prcl	_	5	discourse	_	Auto=xpos
+9	!	!	PUNCT	punct	_	5	punct	_	_
+
+# frase = 48 de 50
+# revisao = ?
+# sent_id = teatro-0149
+# text = Ajẽ , pekʷa esapɨʔa ! ʃemoaje ko ʃeβoja , jei ʃerepʲakaʔupa .
+# source_ref = p. 34
+# duvida = palavra 6 (ʃemoaje), upos: ʃemoaje: predicado nominal (NOUN) ou verbo com objeto de 1ª pessoa?
+1	Ajẽ	ajẽ	PART	prcl	_	3	discourse	_	_
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	pekʷa	so	VERB	v	Mood=Imp|Number=Plur|Person=2	0	root	_	_
+4	esapɨʔa	esapɨʔa	ADV	adv	_	3	advmod	_	Auto=xpos
+5	!	!	PUNCT	punct	_	3	punct	_	_
+6	ʃemoaje	moaje	NOUN	n	Number=Sing|Person=1	3	parataxis	_	Auto=xpos|Duvida=upos
+7	ko	ko	DET	dem	_	8	det	_	_
+8	ʃeβoja	βoja	NOUN	n	Number=Sing|Person=1	6	nsubj	_	_
+9	,	,	PUNCT	punct	_	6	punct	_	_
+10	jei	jei	ADV	adv	_	11	advmod	_	_
+11	ʃerepʲakaʔupa	epiakaʔuβ	VERB	v	Number=Sing|Person=1|Rel=Cont|VerbForm=Ger	6	advcl	_	_
+12	.	.	PUNCT	punct	_	11	punct	_	_
+
+# frase = 49 de 50
+# revisao = ?
+# sent_id = teatro-0180
+# text = eʔi tejẽ nereroβja ; erejpɨsɨrõ jepene , nepo swi anosene .
+# source_ref = p. 42
+# duvida = palavra 3 (nereroβja), upos: nereroβja como VERB, sem traços: faltam Person e Number de 2ª pessoa?
+# duvida = palavra 5 (erejpɨsɨrõ), feats: estava Person[subj]=3; ere- é 2ª pessoa do singular
+1	eʔi	ʔi	VERB	v	_	3	dep	_	Auto=xpos
+2	tejẽ	tejẽ	PART	prcl	_	1	discourse	_	_
+3	nereroβja	eroβjar	VERB	v	_	0	root	_	Auto=xpos|Duvida=upos
+4	;	;	PUNCT	punct	_	3	punct	_	_
+5	erejpɨsɨrõ	pɨsɨrõ	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=2	10	advcl	_	Duvida=feats
+6	jepene	jepe	SCONJ	sconj	Tense=Fut	5	mark	_	_
+7	,	,	PUNCT	punct	_	10	punct	_	_
+8	nepo	po	NOUN	n	Number=Sing|Person[psor]=2	10	obl	_	Auto=xpos
+9	swi	swi	ADP	posp	Rel=Cont	8	case	_	_
+10	anosene	anose	VERB	v	Number=Sing|Person[subj]=1|Tense=Fut|Voice=SCau	3	parataxis	_	_
+11	.	.	PUNCT	punct	_	10	punct	_	_
+
+# frase = 50 de 50
+# revisao = ?
+# sent_id = teatro-0248
+# text = iaβaete muru supe São Seβastião ruʔuβa , São Lourenço pɨri βe .
+# source_ref = p. 54
+# duvida = palavra 4 (São), upos: São estava NOUN; no catecismo os títulos de santo são PROPN
+1	iaβaete	aβaete	NOUN	n	Rel=NCont	0	root	_	_
+2	muru	muru	NOUN	n	_	1	obl	_	_
+3	supe	supe	ADP	posp	Rel=Cont	2	case	_	_
+4	São	são	PROPN	propn	_	6	nmod	_	Auto=xpos|Duvida=upos
+5	Seβastião	Seβastião	PROPN	propn	_	4	compound	_	_
+6	ruʔuβa	uʔuβ	NOUN	n	Case=Ref|Rel=Cont	1	nsubj	_	_
+7	,	,	PUNCT	punct	_	1	punct	_	_
+8	São	são	PROPN	propn	_	1	obl	_	Auto=xpos
+9	Lourenço	Lourenço	PROPN	propn	_	8	compound	_	_
+10	pɨri	pɨri	ADP	posp	_	8	case	_	_
+11	βe	βe	ADV	adv	_	1	advmod	_	_
+12	.	.	PUNCT	punct	_	1	punct	_	_
+
