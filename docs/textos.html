@@ -79,7 +79,7 @@ function show() {
     ${s.pages ? `<div class="poem">${s.units.map(verse).join('')}</div>` : s.units.map(unit).join('')}
     <div class="pager">${i ? `<a href="#${FLAT[i - 1].id}">← ${esc(FLAT[i - 1].title)}</a>` : '<span></span>'}${i < FLAT.length - 1 ? `<a href="#${FLAT[i + 1].id}">${esc(FLAT[i + 1].title)} →</a>` : ''}</div>`;
   document.body.classList.remove('no-tb');
-  Palavra.fecha();
+  Palavra.troca();
   clickable(s);
   const tb = $('#tb');
   if (tb) tb.onchange = () => document.body.classList.toggle('no-tb', !tb.checked);
