@@ -10,6 +10,10 @@ UNITS = CATECHISM / 'units.tsv'
 SECTIONS = CATECHISM / 'sections.tsv'
 TREEBANK = ROOT / 'treebank' / 'tupinamba.conllu'
 CATECHISM_TREES = ROOT / 'treebank' / 'catecismo.conllu'      # o catecismo inteiro, pré-anotado
+POEMS = ROOT / 'corpus' / 'poemas-anchieta'
+VERSES = POEMS / 'verses.tsv'
+POEM_LINKS = POEMS / 'treebank-links.tsv'
+POEM_TREES = ROOT / 'treebank' / 'poemas.conllu'               # os poemas inteiros, pré-anotados
 
 UNIT_FIELDS = ['id', 'section', 'n', 'speaker', 'text_source', 'text_book', 'status',
                'text_por', 'text_eng', 'ref', 'dup_of', 'note', 'source_id', 'source_line']

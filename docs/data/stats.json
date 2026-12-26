@@ -84,10 +84,10 @@
   "no_punct": 3451,
   "lemmas": 1265,
   "linked": 205,
-  "por": 374,
+  "por": 360,
   "por_unreviewed": 260,
   "eng": 269,
-  "any_translation": 374,
+  "any_translation": 360,
   "by_source": [
    {
     "id": "araujo",
@@ -137,6 +137,11 @@
    "X": 4
   }
  },
+ "poems": {
+  "poems": 17,
+  "verses": 1091,
+  "words": 2452
+ },
  "catechism_trees": {
   "sentences": 2809,
   "words": 30642,
@@ -151,6 +156,20 @@
    "baixa": 2693
   }
  },
+ "poem_trees": {
+  "sentences": 444,
+  "words": 3573,
+  "annotation": {
+   "automatico": 432,
+   "treebank": 12,
+   "revisado": 0
+  },
+  "confidence": {
+   "alta": 1582,
+   "media": 766,
+   "baixa": 0
+  }
+ },
  "issues": {
   "corpus/caractere-suspeito": 10,
   "treebank/acento-na-forma": 11,
@@ -160,7 +179,7 @@
   "treebank/nota-do-anotador": 7,
   "treebank/prontype-ausente": 116,
   "treebank/sem-traducao-eng": 312,
-  "treebank/sem-traducao-por": 207,
+  "treebank/sem-traducao-por": 221,
   "treebank/traducao-por-nao-revisada": 260,
   "treebank/valor-automatico": 109,
   "treebank/xpos-ausente": 4

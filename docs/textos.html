@@ -48,6 +48,10 @@ function unit(u) {
     ${u.dup ? `<div class="ed">Repetição de <a href="#${esc(u.dup)}">${esc(u.dup)}</a>; não entra nas contagens.</div>` : ''}${u.note ? `<div class="ed">${esc(u.note.replace(/^conferir:/, 'A conferir:'))}</div>` : ''}
     ${bits.length ? `<div class="meta">${bits.join(' · ')}</div>` : ''}</div>${n}</div>`;
 }
+function verse(u) {
+  return `${u.h ? `<h2 class="part">${esc(u.h)}</h2>` : ''}<div class="v${u.z ? ' z' : ''}" id="${esc(u.id)}"><a class="no" href="#${esc(u.id)}" title="Endereço deste verso: ${esc(u.id)}">${u.v}</a>
+    <div class="t" lang="${u.lang === 'por' ? 'pt' : 'tpn'}">${esc(u.b)}</div>${u.s ? `<a class="meta" href="arvores.html#${esc(u.s)}">árvore</a>` : ''}${u.note ? `<div class="ed">${esc(u.note.replace(/^conferir:/, 'A conferir:'))}</div>` : ''}</div>`;
+}
 function show() {
   const h = decodeURIComponent(location.hash.slice(1));
   let i = FLAT.findIndex(s => s.id === h);
@@ -57,10 +61,10 @@ function show() {
   const pending = s.units.filter(u => u.st === 'fonte').length, all = pending === s.units.length;
   const state = !pending ? 'Todas na ortografia do livro, por conversão automática.' : all ? badge('fonte') : `${num(s.units.length - pending)} na ortografia do livro, por conversão automática; as outras ainda na grafia da fonte.`;
   $('#doc').innerHTML = `<p class="muted">${esc(s.book || s.text)}${s.chapter ? `, capítulo ${s.chapter}` : ''}</p><h1>${esc(s.title)}</h1>
-    <p class="small muted">${num(s.units.length)} unidades. ${SPELL[s.spelling]} ${state}</p>${s.note ? `<p class="note">${esc(s.note)}</p>` : ''}
+    <p class="small muted">${s.pages ? `${num(s.units.length)} versos, p. ${esc(s.pages)} da edição de 1997. A passagem para a ortografia do livro e as árvores são automáticas e ainda não foram revistas.` : `${num(s.units.length)} unidades. ${SPELL[s.spelling]} ${state}`}</p>${s.note ? `<p class="note">${esc(s.note)}</p>` : ''}
     ${s.units.some(u => /[{⟨]/.test(u.b || '')) ? `<p class="small muted">Conversão não revisada, com erros. ${tupi('{aʔe|ae}')}: duas leituras possíveis. ${tupi('⟨poai⟩')}: palavra sem forma documentada, na grafia da fonte. O texto da transcrição acompanha cada linha, em verde.</p>` : ''}
     ${s.units.some(u => u.t && u.ud) ? '<p class="row"><label><input type="checkbox" id="tb" checked> mostrar treebank e tradução</label></p>' : ''}
-    ${s.units.map(unit).join('')}
+    ${s.pages ? `<div class="poem">${s.units.map(verse).join('')}</div>` : s.units.map(unit).join('')}
     <div class="pager">${i ? `<a href="#${FLAT[i - 1].id}">← ${esc(FLAT[i - 1].title)}</a>` : '<span></span>'}${i < FLAT.length - 1 ? `<a href="#${FLAT[i + 1].id}">${esc(FLAT[i + 1].title)} →</a>` : ''}</div>`;
   document.body.classList.remove('no-tb');
   const tb = $('#tb');
@@ -78,7 +82,7 @@ Promise.all([load('texts'), load('trees')]).then(([texts, trees]) => {
   TREES = new Map(trees.map(s => [s.id, s]));
   const groups = [];
   for (const t of texts) for (const s of t.sections) {
-    const g = t.id === 'araujo' ? `Araújo · ${BOOK(s.book)}` : 'Treebank · outros textos';
+    const g = t.id === 'araujo' ? `Araújo · ${BOOK(s.book)}` : t.id === 'poemas' ? 'Anchieta · Poemas' : 'Treebank · outros textos';
     if (groups.at(-1)?.name !== g) groups.push({name: g, items: []});
     const flat = {...s, text: t.title, book: t.id === 'araujo' ? BOOK(s.book) : ''};
     groups.at(-1).items.push(flat);

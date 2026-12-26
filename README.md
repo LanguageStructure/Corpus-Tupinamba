@@ -12,7 +12,7 @@ Site: https://languagestructure.github.io/Corpus-Tupinamba/
 | Pasta | Conteúdo |
 |---|---|
 | [`corpus/`](corpus/README.md) | Os textos, uma unidade por linha. **Arquivos canônicos: editar aqui.** |
-| [`treebank/`](treebank/README.md) | A treebank em CoNLL-U e o catecismo inteiro pré-anotado. **Arquivos canônicos: editar aqui.** |
+| [`treebank/`](treebank/README.md) | A treebank em CoNLL-U e o catecismo e os poemas de Anchieta pré-anotados. **Arquivos canônicos: editar aqui.** |
 | [`orthography/`](orthography/README.md) | A ortografia do corpus e as regras de conversão. |
 | [`sources/`](sources/README.md) | As fontes como foram recebidas. Não editar. |
 | `validation/` | Problemas encontrados pela validação e registro da importação. |
@@ -35,7 +35,7 @@ Os scripts só precisam do Python 3.10 ou mais recente, sem outras bibliotecas.
 ```sh
 python scripts/validate.py          # confere os dados e atualiza validation/
 python scripts/align_treebank.py    # refaz a correspondência entre treebank e catecismo
-python scripts/preannotate.py       # refaz a pré-anotação do catecismo, menos o que já foi revisado
+python scripts/preannotate.py       # refaz a pré-anotação do catecismo e dos poemas, menos o que já foi revisado
 python scripts/build_site.py        # regenera docs/data e docs/downloads
 python -m http.server -d docs       # mostra o site em http://localhost:8000
 ```

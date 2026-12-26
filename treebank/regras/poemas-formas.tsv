@@ -1,0 +1,431 @@
+form	lemma	upos	xpos	feats	kind	trans	sents
+ʃesɨramoŋatu	sɨ	NOUN	n	Case=Tra|Intens=Yes|Number[psor]=Sing|Person[psor]=1	obl		
+oʔiaβo	ʔi	VERB	v	Person=3|VerbForm=Ger	ger		
+wiʔiaβo	ʔi	VERB	v	Number=Sing|Person=1|VerbForm=Ger	ger		
+imoiŋoeβo	iko	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	ger	vt	
+moeβuruswaβo	eβurusu	VERB	v	VerbForm=Ger|Voice=Cau	ger	vt	
+tari	ar	NOUN	n	NonFoc=Yes|Rel=NCont	nfoc	vt	
+ipukeʔɨ̃me	puk	NOUN	n	Mood=Sub|Polarity=Neg|Priv=Yes|Rel=NCont	sub		
+janeporeawsuβoka	poreawsuβok	VERB	v	Clusivity=In|Number[psor]=Plur|Person[psor]=1|VerbForm=Ger	ger	vt	
+pitaŋamoŋatu	pitaŋ	NOUN	n	Case=Tra|Intens=Yes	obl		
+morojtɨkara	itɨk	NOUN	n	Case=Ref|Nomzr=Ag	n		
+isɨkɨsɨjesaβa	sɨkɨje	NOUN	n	Aspect=Iter|Case=Ref|Nomzr=Circ|Rel=NCont	n		
+janeaβajtesaβa	aβajte	NOUN	n	Case=Ref|Clusivity=In|Nomzr=Circ|Number[psor]=Plur|Person[psor]=1	n		
+janemoiŋoara	iko	NOUN	n	Case=Ref|Clusivity=In|Nomzr=Ag|Number[psor]=Plur|Person[psor]=1|Voice=Cau	n		
+janerejɨja	ejɨj	VERB	v	Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont|VerbForm=Ger	ger	vt	
+rejɨja	ejɨj	VERB	v	Rel=Cont|VerbForm=Ger	ger	vt	
+ʃerejɨja	ejɨj	VERB	v	Number[psor]=Sing|Person[psor]=1|Rel=Cont|VerbForm=Ger	ger	vt	
+janerejɨj	ejɨj	NOUN	n	Clusivity=In|NonFoc=Yes|Number[psor]=Plur|Person[psor]=1|Rel=Cont	nfoc	vt	
+janerekɨj	ekɨj	NOUN	n	Clusivity=In|NonFoc=Yes|Number[psor]=Plur|Person[psor]=1|Rel=Cont	nfoc	vt	
+ojmomoreawsukatu	poreawsuβ	VERB	v	Intens=Yes|Person[obj]=3|Person[subj]=3|Voice=Cau	fin	vt	
+morapitjara	apiti	NOUN	n	Case=Ref|Nomzr=Ag	n		
+moiŋokatwaβo	iko	VERB	v	Intens=Yes|VerbForm=Ger|Voice=Cau	ger	vt	
+ʃemoiŋokatwaβo	iko	VERB	v	Intens=Yes|Number[psor]=Sing|Person[psor]=1|VerbForm=Ger|Voice=Cau	ger	vt	
+rawsupeʔaβo	awsupeʔa	VERB	v	Rel=Cont|VerbForm=Ger	ger	vt	
+nemoetekatwaβo	ete	VERB	v	Intens=Yes|Number[psor]=Sing|Person[psor]=2|VerbForm=Ger|Voice=Cau	ger	vt	
+moetekatwaβo	ete	VERB	v	Intens=Yes|VerbForm=Ger|Voice=Cau	ger	vt	
+toroawsune	awsuβ	VERB	v	Mood=Per|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=2|Person[subj]=1|Tense=Fut	fin	vt	
+toroawsu	awsuβ	VERB	v	Mood=Per|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=2|Person[subj]=1	fin	vt	
+toroawsukatu	awsuβ	VERB	v	Intens=Yes|Mood=Per|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=2|Person[subj]=1	fin	vt	
+oroawsukatu	awsuβ	VERB	v	Intens=Yes|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=2|Person[subj]=1	fin	vt	
+oroawsupotakatu	awsuβ	VERB	v	Clusivity=Ex|Intens=Yes|Number[obj]=Sing|Number[subj]=Plur|Person[obj]=2|Person[subj]=1	fin	vt	
+oroamotakatu	amotar	VERB	v	Intens=Yes|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=2|Person[subj]=1	fin	vt	
+toroporaka	porakar	VERB	v	Mood=Per|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=2|Person[subj]=1	fin	vt	
+toroakɨpʷereka	akɨpʷerekar	VERB	v	Mood=Per|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=2|Person[subj]=1	fin	vt	
+oroweroβjakatu	eroβjar	VERB	v	Intens=Yes|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=2|Person[subj]=1	fin	vt	
+neporãŋatu	poraŋ	NOUN	n	Intens=Yes|Number[psor]=Sing|Person[psor]=2	n		
+iporãŋatu	poraŋ	NOUN	n	Intens=Yes|Rel=NCont	pred		
+ʃekeranama	keranam	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	n		
+momaka	pak	VERB	v	VerbForm=Ger|Voice=Cau	ger	vt	
+ʃemomaʔẽmo	maʔẽ	VERB	v	Number[psor]=Sing|Person[psor]=1|VerbForm=Ger|Voice=Cau	ger	vt	
+ʃemooβaɨβaka	oβaɨβak	VERB	v	Number[psor]=Sing|Person[psor]=1|VerbForm=Ger|Voice=Cau	ger	vt	
+ʔaraŋaturamete	ʔaraŋaturam	NOUN	n	Intens=Yes	n		
+peneʔĩ	neʔĩ	INTJ	intj	_	intj		
+neĩ	neʔĩ	INTJ	intj	_	intj		
+peʔĩ	neʔĩ	INTJ	intj	_	intj		
+taperorɨ	orɨβ	NOUN	n	Mood=Per|Number[psor]=Plur|Person[psor]=2|Rel=Cont	pred		
+serosɨpɨra	sɨk	NOUN	n	Case=Ref|Nomzr=Pas|Rel=NCont|Voice=SCau	n		
+iapɨsɨkatuete	apɨsɨk	NOUN	n	Intens=Yes|Rel=NCont	pred		
+nerejar	ejar	VERB	v	Number[obj]=Sing|Person[obj]=2|Person[subj]=3	fin	vt	
+kʷepe	kʷepe	ADV	adv	_	adv		
+erejaseo	jaseʔo	VERB	v	Number=Sing|Person=2	fin		
+nererojeupi	jeupir	VERB	v	Number[obj]=Sing|Person[obj]=2|Person[subj]=3|Voice=SCau	fin	vt	
+ogorɨpape	orɨpaβ	NOUN	n	Case=Loc|Reflex=Yes	obl		
+ogorɨβamo	orɨβ	NOUN	n	Case=Tra|Reflex=Yes	obl		
+oguβa	uβ	NOUN	n	Case=Ref|Reflex=Yes	n		
+oguwɨ	uwɨ	NOUN	n	Reflex=Yes	n		
+ogoβawasu	oβa	NOUN	n	Degree=Aug|Reflex=Yes	n		
+neroβaporaŋepʲaka	oβaporaŋepʲak	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	n		
+ʃeʔaŋekɨja	ʔaŋekɨj	VERB	v	Number[psor]=Sing|Person[psor]=1|VerbForm=Ger	ger	vt	
+neropesɨka	opesɨk	VERB	v	Number[psor]=Sing|Person[psor]=2|Rel=Cont|VerbForm=Ger	ger	vt	
+sapɨʔa	esapɨʔa	ADV	adv	_	adv		
+ʃejemorɨrɨja	morɨrɨj	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1|Reflex=Yes	n		
+taʃemono	so	VERB	v	Mood=Per|Number[obj]=Sing|Person[obj]=1|Voice=Cau	fin	vt	
+nerawsukatwaβo	awsuβ	VERB	v	Intens=Yes|Number[psor]=Sing|Person[psor]=2|Rel=Cont|VerbForm=Ger	ger	vt	
+raʔaŋa	aʔaŋ	VERB	v	Rel=Cont|VerbForm=Ger	ger	vt	
+ʃeraʔaŋa	aʔaŋ	VERB	v	Number[psor]=Sing|Person[psor]=1|Rel=Cont|VerbForm=Ger	ger	vt	
+oreraʔaŋa	aʔaŋ	VERB	v	Clusivity=Ex|Number[psor]=Plur|Person[psor]=1|Rel=Cont|VerbForm=Ger	ger	vt	
+repʲaporaŋa	epʲakporaŋ	NOUN	n	Case=Ref|Rel=Cont	n		
+tiapɨsɨkatu	apɨsɨk	NOUN	n	Intens=Yes|Mood=Per|Rel=NCont	pred		
+Orerawsuβa	awsuβar	VERB	v	Clusivity=Ex|Number[obj]=Plur|Number[subj]=Sing|Person[obj]=1|Person[subj]=2	fin	vt	
+orerawsuβa	awsuβar	VERB	v	Clusivity=Ex|Number[psor]=Plur|Person[psor]=1|Rel=Cont|VerbForm=Ger	ger	vt	
+ʃerawsuβa	awsuβar	VERB	v	Number[psor]=Sing|Person[psor]=1|Rel=Cont|VerbForm=Ger	ger	vt	
+rawsuβa	awsuβar	VERB	v	Rel=Cont|VerbForm=Ger	ger	vt	
+janerawsuβa	awsuβar	VERB	v	Clusivity=In|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	fin	vt	
+janerawsuβakatu	awsuβar	VERB	v	Clusivity=In|Intens=Yes|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	fin	vt	
+janerawsuβarete	awsuβar	VERB	v	Clusivity=In|Intens=Yes|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	fin	vt	
+sawsuβa	awsuβar	VERB	v	Rel=NCont|VerbForm=Ger	ger	vt	poemas.14.s06
+torojkopaβẽŋatu	iko	VERB	v	Clusivity=Ex|Intens=Yes|Mood=Per|Number=Plur|Person=1	fin		
+witekoβo	iko	VERB	v	Number=Sing|Person=1|VerbForm=Ger	ger		
+eĩŋatu	in	VERB	v	Intens=Yes|Mood=Imp|Number=Sing|Person=2	fin		
+moŋaturõmo	katurõ	VERB	v	VerbForm=Ger|Voice=Cau	ger	vt	
+omoŋaturõ	katurõ	VERB	v	Person[obj]=3|Person[subj]=3|Voice=Cau	fin	vt	
+nemouri	ur	NOUN	n	NonFoc=Yes|Number[psor]=Sing|Person[psor]=2|Voice=Cau	nfoc	vt	
+ʃemouri	ur	NOUN	n	NonFoc=Yes|Number[psor]=Sing|Person[psor]=1|Voice=Cau	nfoc	vt	
+ʃemou	ur	VERB	v	Number[obj]=Sing|Person[obj]=1|Person[subj]=3|Voice=Cau	fin	vt	
+repʲakaʔupa	epʲakaʔuβ	VERB	v	Rel=Cont|VerbForm=Ger	ger	vt	
+nerepʲakaʔupa	epʲakaʔuβ	VERB	v	Number[psor]=Sing|Person[psor]=2|Rel=Cont|VerbForm=Ger	ger	vt	
+serupa	uβ	VERB	v	Rel=NCont|VerbForm=Ger|Voice=SCau	ger	vt	
+rerupa	uβ	VERB	v	Rel=Cont|VerbForm=Ger|Voice=SCau	ger	vt	
+ʃeaβe	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	pron		
+neaβe	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	pron		
+sawsukatwape	awsuβ	NOUN	n	Case=Loc|Intens=Yes|Nomzr=Circ|Rel=NCont	obl		
+tarur	ur	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=SCau	fin	vt	
+arureta	ur	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=SCau	fin	vt	
+naruri	ur	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Polarity=Neg|Voice=SCau	fin	vt	
+arurĩ	ur	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=SCau	fin	vt	
+moawjeβo	moawje	VERB	v	VerbForm=Ger	ger	vt	
+imoawjeβo	moawje	VERB	v	Rel=NCont|VerbForm=Ger	ger	vt	
+toremoawje	moawje	VERB	v	Clusivity=Ex|Mood=Per|Number[obj]=Plur|Person[obj]=1	fin	vt	
+oremoawje	moawje	NOUN	n	Clusivity=Ex|Number[psor]=Plur|Person[psor]=1	n		
+ejmoiŋe	ike	VERB	v	Mood=Imp|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=Cau	fin	vt	
+erejosuβ	suβ	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=2	fin	vt	
+erejosu	suβ	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=2	fin	vt	
+ojosupota	suβ	VERB	v	Person[obj]=3|Person[subj]=3	fin	vt	
+ojopɨk	pɨk	VERB	v	Person[obj]=3|Person[subj]=3	fin	vt	
+ojopʲa	pʲa	VERB	v	Person[obj]=3|Person[subj]=3	fin	vt	
+erejopʷã	pʷã	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=2	fin	vt	
+ʃepeʔa	peʔa	VERB	v	Number[obj]=Sing|Number[subj]=Sing|Person[obj]=1|Person[subj]=2	fin	vt	
+ʃejekɨjme	jekɨj	NOUN	n	Mood=Sub|Number[psor]=Sing|Person[psor]=1	sub		
+ojeroβja	jeroβjar	VERB	v	Person=3	fin		
+orojeroβja	jeroβjar	VERB	v	Clusivity=Ex|Number=Plur|Person=1	fin		
+akʷejme	akʷejme	ADV	adv	_	adv		
+ojuka	juka	VERB	v	Person[obj]=3|Person[subj]=3	fin	vt	
+irũmomo	irũnamo	ADP	posp	Rel=Cont	adp		
+irũmo	irũnamo	ADP	posp	Rel=Cont	adp		
+neirũmo	irũnamo	ADP	posp	Number[psor]=Sing|Person[psor]=2	pp		
+moteni	ten	NOUN	n	NonFoc=Yes|Voice=Cau	nfoc	vt	
+Janemoiŋoβe	ikoβe	VERB	v	Clusivity=In|Number[obj]=Plur|Person[obj]=1|Person[subj]=3|Voice=Cau	fin	vt	
+Oremoiŋoβe	ikoβe	VERB	v	Clusivity=Ex|Number[obj]=Plur|Number[subj]=Sing|Person[obj]=1|Person[subj]=2|Voice=Cau	fin	vt	
+poraraβo	porarar	VERB	v	VerbForm=Ger	ger	vt	
+pejo	ur	VERB	v	Mood=Imp|Number=Plur|Person=2	fin		
+ʃeɨβɨ̃ja	ɨβɨ̃j	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	n		
+neɨβɨ̃ja	ɨβɨ̃j	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2	n		
+aroβɨkatupeka	βɨk	VERB	v	Intens=Yes|Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=SCau	fin	vt	
+iporaŋepʲakatwaβo	poraŋepʲak	VERB	v	Intens=Yes|Rel=NCont|VerbForm=Ger	ger	vt	
+ma	paβ	ADV	adv	_	adv		
+pa	paβ	ADV	adv	_	adv		
+apa	paβ	ADV	adv	_	adv		
+nerawsu	awsuβ	VERB	v	Number[obj]=Sing|Person[obj]=2|Person[subj]=3	fin	vt	
+taβaaŋaturãŋatu	taβaŋaturam	NOUN	n	Intens=Yes	n		
+momo	momo	VERB	v	VerbForm=Ger	ger	vt	
+repʲakarama	epʲak	NOUN	n	Case=Ref|Rel=Cont|Tense=Fut	n		
+aseja	ejar	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1	fin	vt	
+iʔaŋajpaparapara	aŋajpaβ	NOUN	n	Aspect=Iter|Rel=NCont	pred		
+ojemorɨrɨrɨrɨja	morɨrɨj	VERB	v	Aspect=Iter|Person=3|Reflex=Yes|VerbForm=Ger	ger		
+jajemorɨrɨja	morɨrɨj	VERB	v	Clusivity=In|Number=Plur|Person=1|Reflex=Yes|VerbForm=Ger	ger		
+wijemorɨrɨja	morɨrɨj	VERB	v	Number=Sing|Person=1|Reflex=Yes|VerbForm=Ger	ger		
+maranatãwãme	maran	NOUN	n	Case=Loc|Intens=Yes	obl		
+ojooβaupa	oβauβ	VERB	v	Person=3|VerbForm=Ger|Voice=Rcp	ger		
+aβɨarĩ	βɨar	VERB	v	Degree=Dim|Number=Sing|Person=1	fin		
+irũnɨβa	irũ	NOUN	n	Case=Ref	n		
+ʃemomaetekatu	momaʔete	VERB	v	Intens=Yes|Number[obj]=Sing|Person[obj]=1|Person[subj]=3	fin	vt	
+nemomaete	momaʔete	VERB	v	Number[obj]=Sing|Person[obj]=2|Person[subj]=3	fin	vt	
+tekoɨpɨramo	ekoɨpɨ	NOUN	n	Case=Tra|Rel=Hum	obl		
+orojemoʔeβo	moʔe	VERB	v	Clusivity=Ex|Number=Plur|Person=1|Reflex=Yes|VerbForm=Ger	ger		
+wijerureβo	jerure	VERB	v	Number=Sing|Person=1|VerbForm=Ger	ger		
+jajerureβo	jerure	VERB	v	Clusivity=In|Number=Plur|Person=1|VerbForm=Ger	ger		
+orojerureβo	jerure	VERB	v	Clusivity=Ex|Number=Plur|Person=1|VerbForm=Ger	ger		
+omemɨporaŋete	memɨrporaŋ	NOUN	n	Intens=Yes|Reflex=Yes	n		
+nerepʲapota	epʲak	VERB	v	Number[psor]=Sing|Person[psor]=2|Rel=Cont|VerbForm=Ger	ger	vt	
+teʔikatu	eʔikatu	VERB	v	Mood=Per|Person=3	fin		
+Ó	ó	INTJ	intj	_	intj		
+nerɨge	ɨge	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	n		
+tɨgepe	ɨge	NOUN	n	Case=Loc|Rel=NCont	obl		
+sɨgepe	ɨge	NOUN	n	Case=Loc|Rel=NCont	obl		
+rɨge	ɨge	NOUN	n	Rel=Cont	n		
+rɨgepe	ɨge	NOUN	n	Case=Loc|Rel=Cont	obl		
+sɨgeporaŋa	ɨgeporaŋ	NOUN	n	Case=Ref|Rel=NCont	n		
+oporoporĩ	por	VERB	v	Aspect=Iter|Degree=Dim|Person=3	fin		
+eresupi	upir	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=2	fin	vt	
+osupi	upir	VERB	v	Person[obj]=3|Person[subj]=3	fin	vt	
+nerupiri	upir	NOUN	n	NonFoc=Yes|Number[psor]=Sing|Person[psor]=2|Rel=Cont	nfoc	vt	
+ipojamirĩ	poj	VERB	v	Degree=Dim|Rel=NCont|VerbForm=Ger	ger	vt	
+masemape	βasem	NOUN	n	Case=Loc|Nomzr=Circ	obl		
+oenape	in	NOUN	n	Case=Loc|Nomzr=Circ|Reflex=Yes	obl		
+sɨajetekatu	ɨaj	NOUN	n	Intens=Yes|Rel=NCont	pred		
+reja	reja	NOUN	n	_	n		
+Reia	reja	NOUN	n	_	n		
+rejamo	reja	NOUN	n	Case=Tra	obl		
+rejaajẽ	reja	NOUN	n	_	n		
+nereja	ejar	VERB	v	Number[psor]=Sing|Person[psor]=2|Rel=Cont|VerbForm=Ger	ger	vt	poemas.08.s35
+nereja	reja	NOUN	n	Number[psor]=Sing|Person[psor]=2	n		poemas.12.s53
+reja	ej	VERB	v	Rel=Cont|VerbForm=Ger	ger	vt	poemas.13.s50 poemas.14.s02
+osɨrɨka	sɨrɨk	VERB	v	Person=3|VerbForm=Ger	ger		
+mitɨma	mitɨm	NOUN	n	Case=Ref	n		
+japopʷaratã	popʷar	VERB	v	Clusivity=In|Intens=Yes|Number[subj]=Plur|Person[obj]=3|Person[subj]=1	fin	vt	
+momukapa	momukaβ	VERB	v	VerbForm=Ger	ger	vt	
+juwasu	ju	NOUN	n	Degree=Aug	n		
+imomuka	puk	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	ger	vt	
+porese	ese	ADP	posp	_	pp		
+oatɨβa	atɨβ	NOUN	n	Case=Ref|Reflex=Yes	n		
+neatɨβa	atɨβ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2	n		
+krusa	krusa	NOUN	n	_	n		
+jajpoasasa	poasaβ	VERB	v	Aspect=Iter|Clusivity=In|Number[subj]=Plur|Person[obj]=3|Person[subj]=1	fin	vt	
+otɨmɨrojre	tɨm	NOUN	n	Mood=Sub|Reflex=Yes	sub		
+niβe	niβe	ADP	posp	Rel=Cont	adp		
+nerokɨpe	ok	NOUN	n	Case=Loc|Number[psor]=Sing|Person[psor]=2|Rel=Cont	obl		
+imoŋwapa	kʷaβ	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	ger	vt	
+mojojapa	jojaβ	VERB	v	VerbForm=Ger|Voice=Cau	ger	vt	
+ereime	ime	VERB	v	Number=Sing|Person=2	fin		
+ɨβakɨpenuara	ɨβak	NOUN	n	Case=Ref|Nomzr=CCirc	n		
+omirĩ	ok	NOUN	n	Degree=Dim	n		
+nerusaβa	ur	NOUN	n	Case=Ref|Nomzr=Circ|Number[psor]=Sing|Person[psor]=2|Rel=Cont	n		
+ejupa	uβ	VERB	v	Number=Sing|Person=2|VerbForm=Ger	ger		
+orojupa	uβ	VERB	v	Clusivity=Ex|Number=Plur|Person=1|VerbForm=Ger	ger		
+ɨβɨtu	ɨβɨtu	NOUN	n	_	n		
+tapiʔirusu	tapiʔir	NOUN	n	Degree=Aug	n		
+sarwape	aru	NOUN	n	Case=Loc|Nomzr=Circ|Rel=NCont	obl		
+kapiĩ	kapiʔĩ	NOUN	n	_	n		
+kapiʔĩ	kapiʔĩ	NOUN	n	_	n		
+tasorɨβete	orɨβ	NOUN	n	Intens=Yes|Mood=Per|Rel=NCont	pred		
+tasorɨ	orɨβ	NOUN	n	Mood=Per|Rel=NCont	pred		
+purwaβo	puru	VERB	v	VerbForm=Ger	ger	vt	
+kotɨ	kotɨ	NOUN	n	_	n		poemas.09.s13
+moĩŋatwaβo	in	VERB	v	Intens=Yes|VerbForm=Ger|Voice=Cau	ger	vt	
+oremokajemete	mokajem	VERB	v	Clusivity=Ex|Intens=Yes|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	fin	vt	
+erejemosusunĩ	jemosusun	VERB	v	Degree=Dim|Number=Sing|Person=2	fin		
+ʃemoaju	moaju	VERB	v	Number[obj]=Sing|Person[obj]=1|Person[subj]=3	fin	vt	
+ʃerawsukatu	awsuβ	VERB	v	Intens=Yes|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=1|Person[subj]=2	fin	vt	
+taʃemomotarete	momotar	VERB	v	Intens=Yes|Mood=Per|Number[obj]=Sing|Person[obj]=1|Person[subj]=3	fin	vt	
+taʃemomotar	momotar	VERB	v	Mood=Per|Number[obj]=Sing|Person[obj]=1|Person[subj]=3	fin	vt	
+neroβaporãŋatu	oβaporaŋ	NOUN	n	Intens=Yes|Number[psor]=Sing|Person[psor]=2|Rel=Cont	n		
+peroβaporãŋatu	oβaporaŋ	NOUN	n	Intens=Yes|Number[psor]=Plur|Person[psor]=2|Rel=Cont	n		
+nemoaŋaturamete	aŋaturam	VERB	v	Intens=Yes|Number[obj]=Sing|Person[obj]=2|Person[subj]=3|Voice=Cau	fin	vt	
+taʃemomoʃɨ	momoʃɨ	VERB	v	Mood=Per|Number[obj]=Sing|Person[obj]=1|Person[subj]=3	fin	vt	
+taʃemokajem	mokajem	VERB	v	Mood=Per|Number[obj]=Sing|Person[obj]=1|Person[subj]=3	fin	vt	
+ajaŋarɨrɨja	ajaŋrɨrɨj	NOUN	n	Case=Ref	n		
+osoapa	so	VERB	v	Aspect=Compl|Person=3	fin		
+tarekone	ereko	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Tense=Fut	fin	vt	
+mokamwaβo	kamu	VERB	v	VerbForm=Ger|Voice=Cau	ger	vt	
+kamwaβo	kamu	VERB	v	VerbForm=Ger	ger	vt	
+ʃepojkatwaβo	poj	VERB	v	Intens=Yes|Number[psor]=Sing|Person[psor]=1|VerbForm=Ger	ger	vt	
+pepojkatwaβo	poj	VERB	v	Intens=Yes|Number[psor]=Plur|Person[psor]=2|VerbForm=Ger	ger	vt	
+orojajuβãjuβã	ajuβan	VERB	v	Aspect=Iter|Clusivity=Ex|Number[subj]=Plur|Person[obj]=3|Person[subj]=1	fin	vt	
+pejajuβã	ajuβan	VERB	v	Mood=Imp|Number[subj]=Plur|Person[obj]=3|Person[subj]=2	fin	vt	
+renawama	in	NOUN	n	Case=Ref|Nomzr=Circ|Rel=Cont|Tense=Fut	n		
+tojeratã	jeratã	VERB	v	Mood=Per|Person=3	fin		
+seruβu	seruβu	NOUN	n	_	n		
+tuβisakatu	uβisaβ	NOUN	n	Intens=Yes|Rel=Hum	n		
+imeʔẽŋatuw	meʔeŋ	NOUN	n	Intens=Yes|NonFoc=Yes|Rel=NCont	nfoc	vt	
+nerawsukatuape	awsuβ	NOUN	n	Case=Loc|Intens=Yes|Nomzr=Circ|Number[psor]=Sing|Person[psor]=2|Rel=Cont	obl		
+emaʔenãŋatu	maʔenan	VERB	v	Intens=Yes|Mood=Imp|Number=Sing|Person=2	fin		
+nereramomorãŋatu	eramomoraŋ	VERB	v	Intens=Yes|Number[psor]=Sing|Person[psor]=2|Rel=Cont|VerbForm=Ger	ger	vt	
+repʲapowsupa	epʲapowsuβ	VERB	v	Rel=Cont|VerbForm=Ger	ger	vt	
+nemomuru	muru	VERB	v	Number[obj]=Sing|Person[obj]=2|Person[subj]=3|Voice=Cau	fin	vt	
+nerawsuβete	awsuβ	VERB	v	Intens=Yes|Number[obj]=Sing|Person[obj]=2|Person[subj]=3	fin	vt	
+nereroβɨj	eroβɨ	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Polarity=Neg	fin	vt	
+nemoaβajte	aβajte	VERB	v	Number[obj]=Sing|Person[obj]=2|Person[subj]=3|Voice=Cau	fin	vt	
+neaβaete	aβaete	NOUN	n	Number[psor]=Sing|Person[psor]=2	n		
+iaβaete	aβaete	NOUN	n	Rel=NCont	pred		
+iaβajte	aβajte	NOUN	n	Rel=NCont	pred		
+aβajte	aβajte	NOUN	n	_	pred		
+taʃeaβajte	aβajte	NOUN	n	Mood=Per|Number[psor]=Sing|Person[psor]=1	pred		
+ʃemopɨatã	pɨatã	VERB	v	Number[obj]=Sing|Number[subj]=Sing|Person[obj]=1|Person[subj]=2|Voice=Cau	fin	vt	
+nemoaɨsoete	aɨso	VERB	v	Intens=Yes|Number[obj]=Sing|Person[obj]=2|Person[subj]=3|Voice=Cau	fin	vt	
+nepɨsɨrõte	pɨsɨrõ	VERB	v	Foc=Yes|Number[obj]=Sing|Person[obj]=2|Person[subj]=3	fin	vt	
+ʃemoiŋokatu	iko	VERB	v	Intens=Yes|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=1|Person[subj]=2|Voice=Cau	fin	vt	
+ʃerarõŋatu	arõ	VERB	v	Intens=Yes|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=1|Person[subj]=2	fin	vt	
+tapʷam	puʔam	VERB	v	Mood=Per|Number=Sing|Person=1	fin		
+topʷam	puʔam	VERB	v	Mood=Per|Person=3	fin		
+tijɨrõ	jɨrõ	NOUN	n	Mood=Per|Rel=NCont	pred		
+tijɨrõŋatu	jɨrõ	NOUN	n	Intens=Yes|Mood=Per|Rel=NCont	pred		
+ijɨrõŋatupota	jɨrõ	NOUN	n	Intens=Yes|Rel=NCont	pred		
+orepokoka	pokok	VERB	v	Clusivity=Ex|Number[psor]=Plur|Person[psor]=1|VerbForm=Ger	ger	vt	
+opaβi	opaβ	PRON	pron	PronType=Tot	pron		
+nereβurusu	eβurusu	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	n		
+ʃoʔene	ʃwe	PART	prcl	Polarity=Neg|Tense=Fut	part		
+ʃone	ʃwe	PART	prcl	Polarity=Neg|Tense=Fut	part		
+norojkoteβẽβej	ikoteβẽ	VERB	v	Clusivity=Ex|Number=Plur|Person=1|Polarity=Neg	fin		
+nerokaŋaturamwama	okaŋaturam	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont|Tense=Fut	n		
+toremonɨki	monɨk	VERB	v	Clusivity=Ex|Mood=Per|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	fin	vt	
+wɨrɨβo	wɨrɨβo	ADP	posp	Rel=Cont	adp		
+wɨrɨpe	wɨrɨpe	ADP	posp	Rel=Cont	adp		
+ʔareteaŋaturama	ʔareteaŋaturam	NOUN	n	Case=Ref	n		
+pʷamaʔuβi	puʔam	NOUN	n	NonFoc=Yes	nfoc		
+ʃepojukate	poj	VERB	v	Foc=Yes|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=1|Person[subj]=2|Voice=Cau	fin	vt	
+anosẽ	sem	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=SCau	fin	vt	
+winojana	jan	VERB	v	Number=Sing|Person=1|VerbForm=Ger|Voice=SCau	ger	vt	
+eteumẽ	teumẽ	PART	prcl	Mood=Imp|Polarity=Neg	part		
+ete	teumẽ	PART	prcl	Mood=Imp|Polarity=Neg	part		poemas.12.s46
+imoesãjwama	esãj	NOUN	n	Case=Ref|Rel=NCont|Tense=Fut|Voice=Cau	n		
+ʃepɨsa	pɨsa	NOUN	n	Number[psor]=Sing|Person[psor]=1	n		
+nereʔujʃuʔemo	ʔu	VERB	v	Mood=Cnd|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Polarity=Neg	fin	vt	
+iaŋajβaratã	aŋaiβar	NOUN	n	Intens=Yes|Rel=NCont	pred		
+ʃeretãmwera	etam	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1|Rel=Cont|Tense=Past	n		
+raɨrwera	aʔɨr	NOUN	n	Case=Ref|Rel=Cont|Tense=Past	n		
+raɨra	aʔɨr	NOUN	n	Case=Ref|Rel=Cont	n		
+asekɨjmaraŋatu	ekɨj	VERB	v	Intens=Yes|Number[subj]=Sing|Person[obj]=3|Person[subj]=1	fin	vt	
+pira	pira	NOUN	n	_	n		
+kuʔuka	kuʔuka	NOUN	n	_	n		
+warapuku	warapuku	NOUN	n	_	n		
+kamuri	kamuri	NOUN	n	_	n		
+watukupa	watukupa	NOUN	n	_	n		
+kunapu	kunapu	NOUN	n	_	n		
+waraoβajanete	waraoβajana	NOUN	n	Intens=Yes	n		
+ʃepinaporaŋete	pinaporaŋ	NOUN	n	Intens=Yes|Number[psor]=Sing|Person[psor]=1	n		
+topinajtɨkɨne	pinaitɨk	VERB	v	Mood=Per|Person=3|Tense=Fut	fin		
+ɨβɨtɨrapʷape	ɨβɨtɨrapʷã	NOUN	n	Case=Loc	obl		
+ʃeaβaajβĩ	aβaaiβ	NOUN	n	Degree=Dim|Number[psor]=Sing|Person[psor]=1	pred		
+Iporeseʔõ	Iporeseʔõ	PROPN	propn	_	propn		
+ʃeremjara	emiar	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1|Rel=Cont	n		
+ʃeremjasaβa	emiar	NOUN	n	Case=Ref|Nomzr=Circ|Number[psor]=Sing|Person[psor]=1|Rel=Cont	n		
+owemjaramo	emiar	NOUN	n	Case=Tra|Reflex=Yes	obl		
+awjeβete	awje	ADV	adv	_	adv		
+siri	siri	NOUN	n	_	n		
+jarɨβoβõ	jarɨβoβõ	NOUN	n	_	n		
+omoŋuj	kuj	VERB	v	Person[obj]=3|Person[subj]=3|Voice=Cau	fin	vt	
+aʔere	aʔerire	ADV	adv	_	adv		
+wĩ	wĩ	ADV	adv	_	adv		
+serapʷã	erapʷan	NOUN	n	Rel=NCont	pred		
+serapʷan	erapʷan	NOUN	n	Rel=NCont	pred		
+ʃerenoĩnaβa	enõj	NOUN	n	Case=Ref|Nomzr=Circ|Number[psor]=Sing|Person[psor]=1|Rel=Cont	n		
+iwara	ʔu	NOUN	n	Case=Ref|Nomzr=Ag|Rel=NCont	n		
+jeporakaaβa	jeporakar	NOUN	n	Case=Ref|Nomzr=Circ	n		
+sauja	sauja	NOUN	n	_	n		
+koromõ	koromõ	ADV	adv	_	adv		
+ejepotane	jepotar	VERB	v	Number=Sing|Person=2|Tense=Fut|VerbForm=Ger	ger		
+ʃejusanɨme	jusan	NOUN	n	Case=Loc|Number[psor]=Sing|Person[psor]=1	obl		
+imeʔeŋaβone	meʔeŋ	VERB	v	Rel=NCont|Tense=Fut|VerbForm=Ger	ger	vt	
+rerurerupa	ur	VERB	v	Rel=Cont|VerbForm=Ger|Voice=SCau	ger	vt	
+ʃeru	ur	NOUN	n	Number[psor]=Sing|Person[psor]=1|Rel=Cont	n		
+ʃeapʷãnamo	apʷan	NOUN	n	Case=Tra|Number[psor]=Sing|Person[psor]=1	obl		
+Ɨβɨtɨrape	Ɨβɨtɨrape	PROPN	propn	_	propn		
+apʷã	apʷã	NOUN	n	_	n		
+tape	taβ	NOUN	n	Case=Loc	obl		
+senõjmɨra	enõj	NOUN	n	Case=Ref|Nomzr=Pas|Rel=NCont	n		
+rainhamo	rainha	NOUN	n	Case=Tra	obl		
+Grácia	Grácia	PROPN	propn	_	propn		
+teʔi	ʔi	VERB	v	Mood=Per|Person=3	fin		
+neremimwajeta	emimwaj	NOUN	n	Number=Plur|Number[psor]=Sing|Person[psor]=2|Rel=Cont	n		
+enojẽ	nojẽ	VERB	v	Mood=Imp|Number=Sing|Person=2	fin		
+jui	jui	NOUN	n	_	n		
+tapereraso	so	VERB	v	Mood=Per|Number[obj]=Plur|Person[obj]=2|Person[subj]=3|Voice=SCau	fin	vt	
+pejkoete	iko	VERB	v	Intens=Yes|Mood=Imp|Number=Plur|Person=2	fin		
+Pitaŋĩmorawsuβara	pitaŋĩmorawsuβar	NOUN	n	Case=Ref	n		
+ow	ur	VERB	v	Person=3	fin		
+naβaβɨkaβa	aβaβɨk	NOUN	n	Case=Ref|Nomzr=Circ|Polarity=Neg	n		
+isɨporaŋa	sɨporaŋ	NOUN	n	Case=Ref|Rel=NCont	n		
+ojemomirĩ	mirĩ	VERB	v	Person=3|Reflex=Yes|Voice=Cau	fin		
+sɨari	ʔar	NOUN	n	NonFoc=Yes	nfoc		
+imojasewasewaβo	jaseʔo	VERB	v	Aspect=Iter|Rel=NCont|VerbForm=Ger|Voice=Cau	ger	vt	
+iasoʔikatwaβo	asoʔi	VERB	v	Intens=Yes|Rel=NCont|VerbForm=Ger	ger	vt	
+ikamusej	kamusej	NOUN	n	Rel=NCont	pred		
+iporeawsumirĩ	poreawsuβ	NOUN	n	Degree=Dim|Rel=NCont	n		
+Janepojpota	poj	VERB	v	Clusivity=In|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	fin	vt	
+ruj	uβ	NOUN	n	NonFoc=Yes|Rel=Cont	nfoc		
+tuj	uβ	NOUN	n	NonFoc=Yes|Rel=NCont	nfoc		
+karuape	karu	NOUN	n	Case=Loc|Nomzr=Circ	obl		
+okerĩ	ker	VERB	v	Degree=Dim|Person=3	fin		
+sɨwasume	sɨwasume	NOUN	n	_	n		
+kaβara	kaβara	NOUN	n	_	n		
+tjaja	ar	VERB	v	Clusivity=In|Mood=Per|Number[subj]=Plur|Person[obj]=3|Person[subj]=1	fin	vt	
+tjanerarõ	arõ	VERB	v	Clusivity=In|Mood=Per|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	fin	vt	
+tjaʔe	ʔi	VERB	v	Clusivity=In|Mood=Per|Number=Plur|Person=1	fin		
+tou	ur	VERB	v	Mood=Per|Person=3	fin		
+tjanepeʔa	peʔa	VERB	v	Clusivity=In|Mood=Per|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	fin	vt	
+tasekoateʔɨm	ekoateʔɨm	NOUN	n	Mood=Per|Rel=NCont	pred		
+waβo	ʔu	VERB	v	VerbForm=Ger	ger	vt	
+resaeta	esaeta	NOUN	n	Rel=Cont	n		
+imomɨtaβo	pɨta	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	ger	vt	
+ʃeresapeβo	esape	VERB	v	Number[psor]=Sing|Person[psor]=1|Rel=Cont|VerbForm=Ger	ger	vt	
+oreresapeβo	esape	VERB	v	Clusivity=Ex|Number[psor]=Plur|Person[psor]=1|Rel=Cont|VerbForm=Ger	ger	vt	
+tajtɨ	itɨk	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=1	fin	vt	
+tajtɨk	itɨk	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=1	fin	vt	
+tojtɨk	itɨk	VERB	v	Mood=Per|Person[obj]=3|Person[subj]=3	fin	vt	
+torojtɨk	itɨk	VERB	v	Clusivity=Ex|Mood=Per|Number[subj]=Plur|Person[obj]=3|Person[subj]=1	fin	vt	
+orera	ar	VERB	v	Clusivity=Ex|Number[psor]=Plur|Person[psor]=1|Rel=Cont|VerbForm=Ger	ger	vt	
+ra	ar	VERB	v	Rel=Cont|VerbForm=Ger	ger	vt	
+oremoŋoka	moŋok	VERB	v	Clusivity=Ex|Number[psor]=Plur|Person[psor]=1|VerbForm=Ger	ger	vt	
+niapori	apor	NOUN	n	Polarity=Neg|Rel=NCont	pred		
+jepijẽ	jepi	ADV	adv	_	adv		
+imoporaraaʔaŋa	porarar	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	ger	vt	
+ejmoiŋopukukatu	iko	VERB	v	Intens=Yes|Mood=Imp|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=Cau	fin	vt	
+ɨβɨtɨrɨwara	ɨβɨtɨrɨwar	NOUN	n	Case=Ref	n		
+paraʔiβɨwara	paraʔiβɨwar	NOUN	n	Case=Ref	n		
+eru	ur	VERB	v	Mood=Imp|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=SCau	fin	vt	
+irumõmo	irumõ	VERB	v	VerbForm=Ger	ger	vt	
+taseta	eta	NOUN	n	Mood=Per|Rel=NCont	pred		
+janesɨɨpɨ	sɨɨpɨ	NOUN	n	Clusivity=In|Number[psor]=Plur|Person[psor]=1	n		
+ɨβaporaŋa	ɨβaporaŋ	NOUN	n	Case=Ref	n		
+iɨkɨeβo	ɨkɨ	VERB	v	Rel=NCont|VerbForm=Ger	ger	vt	
+ʔɨβaʔuukaraʔuβi	ʔɨβaʔu	NOUN	n	NonFoc=Yes|Voice=Cau	nfoc	vt	
+noʔupowsuβi	ʔupowsuβ	VERB	v	Person[obj]=3|Person[subj]=3|Polarity=Neg	fin	vt	
+imoatãeʔɨ̃ŋatwaβo	atã	VERB	v	Intens=Yes|Polarity=Neg|Priv=Yes|Rel=NCont|VerbForm=Ger|Voice=Cau	ger	vt	
+janejaramoŋatu	jar	NOUN	n	Case=Tra|Clusivity=In|Intens=Yes|Number[psor]=Plur|Person[psor]=1	obl		
+tireko	ereko	VERB	v	Clusivity=In|Mood=Per|Number[subj]=Plur|Person[obj]=3|Person[subj]=1	fin	vt	
+timomuru	muru	VERB	v	Clusivity=In|Mood=Per|Number[subj]=Plur|Person[obj]=3|Person[subj]=1|Voice=Cau	fin	vt	
+nimaranaŋaj	maran	NOUN	n	Polarity=Neg|Rel=NCont	pred		
+janerapekopekoβo	apeko	VERB	v	Aspect=Iter|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont|VerbForm=Ger	ger	vt	
+janeʔaŋɨme	ʔaŋ	NOUN	n	Case=Loc|Clusivity=In|Number[psor]=Plur|Person[psor]=1	obl		
+ijeʔẽporaŋenupa	jeʔeŋporaŋenuβ	VERB	v	Rel=NCont|VerbForm=Ger	ger	vt	
+nojanuj	anuβ	VERB	v	Person[obj]=3|Person[subj]=3|Polarity=Neg	fin	vt	
+opuruaramo	puruʔa	NOUN	n	Case=Tra|Reflex=Yes	obl		
+pitaŋĩporaŋete	pitaŋĩporaŋ	NOUN	n	Intens=Yes	n		
+tirwã	tetiruã	ADV	adv	_	adv		
+iakuʔi	akuʔi	NOUN	n	Rel=NCont	pred		
+janepɨsɨrõ	pɨsɨrõ	VERB	v	Clusivity=In|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	fin	vt	
+asawsukatupota	awsuβ	VERB	v	Intens=Yes|Number[subj]=Sing|Person[obj]=3|Person[subj]=1	fin	vt	
+timaʔenuakatu	maʔenuar	NOUN	n	Intens=Yes|Mood=Per|Rel=NCont	pred		
+janerokesɨ̃	okesɨ̃	VERB	v	Clusivity=In|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	fin	vt	
+janesenõja	enõj	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	n		
+ʔereme	ʔi	NOUN	n	Mood=Sub	sub		
+ojanaʔupa	jan	VERB	v	Person=3|VerbForm=Ger	ger		
+oβeβe	βeβe	VERB	v	Person=3	fin		
+tjamorɨ	orɨβ	VERB	v	Clusivity=In|Mood=Per|Number[subj]=Plur|Person[obj]=3|Person[subj]=1|Voice=Cau	fin	vt	
+Janemomurumuru	muru	VERB	v	Aspect=Iter|Clusivity=In|Number[obj]=Plur|Person[obj]=1|Person[subj]=3|Voice=Cau	fin	vt	
+ja	ja	ADP	posp	Rel=Cont	adp		
+janerakɨpʷemou	akɨpʷemou	VERB	v	Clusivity=In|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	fin	vt	
+erenupa	erenuβ	VERB	v	VerbForm=Ger	ger	vt	
+janerepejãpejã	epejan	VERB	v	Aspect=Iter|Clusivity=In|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	fin	vt	
+janemomoʃɨmoʔaŋa	momoʃɨmoʔaŋ	VERB	v	Clusivity=In|Number[psor]=Plur|Person[psor]=1|VerbForm=Ger	ger	vt	
+osenopʷãpʷã	enopʷan	VERB	v	Aspect=Iter|Person[obj]=3|Person[subj]=3	fin	vt	
+ojrarõ	irarõ	VERB	v	Person[obj]=3|Person[subj]=3	fin	vt	
+ojekotɨrũtɨruŋ	kotɨruŋ	VERB	v	Aspect=Iter|Person=3|Reflex=Yes	fin		
+opurũpuruŋ	puruŋ	VERB	v	Aspect=Iter|Person=3	fin		
+osunuŋ	sunuŋ	VERB	v	Person=3	fin		
+ʔa	ʔar	NOUN	n	_	n		
+seroβjakatwaβo	eroβjar	VERB	v	Intens=Yes|Rel=NCont|VerbForm=Ger	ger	vt	
+rerui	ur	NOUN	n	NonFoc=Yes|Rel=Cont|Voice=SCau	nfoc	vt	
+rekopʷeraʔaŋa	ekopʷeraʔaŋ	VERB	v	Rel=Cont|VerbForm=Ger	ger	vt	
+ajemoesãiŋatu	esãj	VERB	v	Intens=Yes|Number=Sing|Person=1|Reflex=Yes|Voice=Cau	fin		
+moaβajteβo	aβajte	VERB	v	VerbForm=Ger|Voice=Cau	ger	vt	
+eʔimemwãmemwã	ʔi	VERB	v	Aspect=Iter|Person=3	fin		
+miawsuβamwerĩ	miawsuβ	NOUN	n	Degree=Dim|Tense=Past	n		
+tate	tate	INTJ	intj	_	intj		
+ijemoɨrõnua	jemoɨrõnuar	NOUN	n	Rel=NCont	n		
+werekoaʔiβa	erekoaʔiβ	NOUN	n	Case=Ref|Reflex=Yes	n		
+tjajemoi	jemoi	VERB	v	Clusivity=In|Mood=Per|Number=Plur|Person=1	fin		
+pina	pina	NOUN	n	_	n		
+nanenupãj	nupã	VERB	v	Number[obj]=Sing|Person[obj]=2|Person[subj]=3|Polarity=Neg	fin	vt	
+naʃererekokatuj	ereko	VERB	v	Intens=Yes|Number[obj]=Sing|Person[obj]=1|Person[subj]=3|Polarity=Neg	fin	vt	
+naʃereroɨrõj	eroɨrõ	VERB	v	Number[obj]=Sing|Number[subj]=Sing|Person[obj]=1|Person[subj]=2|Polarity=Neg	fin	vt	
+tekoaʔiβa	ekoaʔiβ	NOUN	n	Case=Ref|Rel=Hum	n		
+tekoaŋajpaβa	ekoaŋajpaβ	NOUN	n	Case=Ref|Rel=Hum	n		
+jepe	jepe	PRON	pron	Number=Sing|Person=2|PronType=Prs	pron		
+jepe	jepe	PART	prcl	_	part		poemas.12.s05
+mokajema	mokajem	VERB	v	VerbForm=Ger	ger	vt	
+mosema	sem	VERB	v	VerbForm=Ger|Voice=Cau	ger	vt	
+jakatu	jakatu	ADP	posp	Rel=Cont	adp		
+Virgemramo	virgem	NOUN	n	Case=Tra	obl		
+toroʔekatu	ʔi	VERB	v	Clusivity=Ex|Intens=Yes|Mood=Per|Number=Plur|Person=1	fin		

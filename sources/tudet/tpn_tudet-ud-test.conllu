@@ -6135,7 +6135,7 @@
 # sent_id = 0099.01
 # text = Tupã sɨporaŋete , oropaβ oromanõmo .
 # text_eng = (Poemas, 82)
-# text_por = Mãe de Deus muito bela, morrendo, chegamos ao fim.
+# text_por = 
 1	Tupã	Tupã	PROPN	propn	_	2	nmod	_	_
 2-3	sɨporaŋete	_	_	_	_	_	_	_	_
 2	sɨ	sɨ	NOUN	n	_	0	root	_	_
@@ -6148,7 +6148,7 @@
 # sent_id = 0099.02
 # text = Oremoiŋoβe iepe , nememɨra mojɨrõmo , inõŋatwaβo , orerarõmo , oreʔaŋa pɨsɨrõmo .
 # text_eng = (Poemas, 82)
-# text_por = Faze-nos tu viver, aplacando teu filho, fazendo-o manso, guardando-nos, salvando nossa alma.
+# text_por = 
 1	Oremoiŋoβe	remoiŋoβe	VERB	v	Number=Sing|Person=2|Voice=Cau	0	root	_	_
 2	iepe	iepe	PRON	pron	_	1	obl	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
@@ -6166,7 +6166,7 @@
 # sent_id = 0099.03
 # text = Ejori orerese nememɨra moŋetaβo , toroʔekatu tawje Ajaŋa rawsu peʔaβo , imomosema , imomoʃɨaβo , iʔaŋajpaβa momurwaβo .
 # text_eng = (Poemas, 82)
-# text_por = Vem conversar com teu filho sobre nos, que possamos logo afastar o amor ao diabo, enxotando-o, tornando-o detestavel, amaldiçoando sua maldade.
+# text_por = 
 1	Ejori	ur	VERB	vi	Mood=Imp|Number=Sing|Person=2	0	root	_	_
 2	orerese	ese	ADP	posp	Clusivity=In|Number=Plur|Person=1|Rel=Cont	4	obl	_	_
 3	nememɨra	memɨr	NOUN	n	Case=Ref|Number=Sing|Person=2	4	obj	_	_
@@ -6189,7 +6189,7 @@
 # sent_id = 0099.04
 # text = neporãŋatu rawsupa , tekoaʔiβa oromopo . nerese memẽ oroiko , neroβa repiakaʔupa , nerapekoβo , nesunesupa , oreɨβɨjme nererupa .
 # text_eng = (Poemas, 84)
-# text_por = Amando tua grande beleza, a vida ruim atiramos fora. Contigo sempre estamos, tendo saudades de tua face, freqüentando-te, ficando a visitar-te, fazendo-te estar em nosso interior.
+# text_por = 
 1	neporãŋatu	poraŋ	NOUN	n	Intens=Yes|Number=Sing|Person=2	2	obj	_	_
 2	rawsupa	awsuβ	VERB	v	Rel=Cont|VerbForm=Ger	6	advcl	_	_
 3	,	,	PUNCT	punct	_	6	punct	_	_
@@ -6216,7 +6216,7 @@
 # sent_id = 0099.05
 # text = Morawsuβerekosara , oroʔe paβẽ eneβo .
 # text_eng = (Poemas, 84)
-# text_por = Compadecedora, dizemos todos a ti.
+# text_por = 
 1	Morawsuβerekosara	Morawsuβerekosar	NOUN	n	Case=Ref	3	dislocated	_	_
 2	,	,	PUNCT	punct	_	3	punct	_	_
 3	oroʔe	ʔi	VERB	v	Clusivity=Ex|Number=Sing|Person=1	0	root	_	_
@@ -6227,7 +6227,7 @@
 # sent_id = 0099.06
 # text = Neporãŋatu rawsupa , tekoaʔiβa oromomo . nerese memẽ oroiko , neroβa repjakaʔupa , nerapekoβo , nesunesupa , oreɨβɨjme nererupa .
 # text_eng = (Poemas, 84)
-# text_por = Amando tua grande beleza, a vida ruim atiramos fora. Contigo sempre estamos, tendo saudades de tua face, freqüentando-te, ficando a visitar-te, fazendo-te estar em nosso interior.
+# text_por = 
 1	Neporãŋatu	poraŋ	NOUN	n	Intens=Yes|Number=Sing|Person=2	2	obj	_	_
 2	rawsupa	awsuβ	VERB	v	Rel=Cont|VerbForm=Ger	6	advcl	_	_
 3	,	,	PUNCT	punct	_	2	punct	_	_
@@ -6254,7 +6254,7 @@
 # sent_id = 0099.07
 # text = Morawsuβerekosara , oroʔe paβẽ eneβo .
 # text_eng = (Poemas, 84)
-# text_por = Compadecedora, dizemos todos a ti.
+# text_por = 
 1	Morawsuβerekosara	Morawsuβerekosar	NOUN	n	Case=Ref	3	vocative	_	_
 2	,	,	PUNCT	punct	_	3	punct	_	_
 3	oroʔe	ʔi	VERB	v	Clusivity=Ex|Number=Plur|Person=1	0	root	_	_
@@ -6265,7 +6265,7 @@
 # sent_id = 0099.08
 # text = jori , neporawsuβara mojaʔoiaʔoka oreβo , orerawsupa , oremoʔeβo , oreʔaŋa resapeβo .
 # text_eng = (Peomas, 84)
-# text_por = Vem para  ficar repartindo conosco tua misericordia, amando-nos, ensinando-nos, iluminando nossa alma.
+# text_por = 
 1	jori	ur	VERB	vi	Mood=Imp|Number=Sing|Person=2	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	neporawsuβara	neporawsuβar	NOUN	n	Case=Ref|Hum=Yes|Nomzr=Ag|Number=Sing|Person=2	4	obj	_	_
@@ -6283,7 +6283,7 @@
 # sent_id = 0099.09
 # text = Emoierekuaβ oreβo Jesu , nememɨporaŋa . Teʔikatu oreʔaŋa seroβja , sawsuβeteβo , imomewaβo , ʔareareβo , iniβe nemoeteβo .
 # text_eng = (Poemas, 84)
-# text_por = Faze perdoar a nos Jesus, teu filho belo. Que possa nossa alma crer nele, amando-o muito, anunciando-o, todos os Bias, com ele honrando-te.
+# text_por = 
 1	Emoierekuaβ	ierekuaβ	VERB	vt	Mood=Imp|Person[subj]=2|Reflex=Yes|Voice=Cau	0	root	_	_
 2	oreβo	ore	PRON	pron	Case=Dat|Clusivity=Ex|Number=Plur|Person=1	1	advcl	_	_
 3	Jesu	Jesu	NOUN	n	_	1	obl	_	_
@@ -6309,7 +6309,7 @@
 # sent_id = 0099.10
 # text = janekajemire , janerawsupa , Tupã amõ kujãŋatu mojaŋi .
 # text_eng = (Poemas, 86)
-# text_por = Apos nossa perdição, amando-nos, Deus fez uma certa mulher [bondosa.
+# text_por = 
 1-2	janekajemire	_	_	_	_	_	_	_	_
 1	janekajem	kajem	NOUN	n	Clusivity=In|Number=Sing|Person=1	9	obl	_	_
 2	ire	ire	ADP	propn	_	1	case	_	_
@@ -6325,7 +6325,7 @@
 # sent_id = 0099.234
 # text = Tupã sɨaŋaturama , ajeroβja nerese
 # text_eng = (Poemas, 166)
-# text_por = Mãe de Deus bondosa, confio em ti.
+# text_por = 
 1	Tupã	Tupã	PROPN	propn	_	2	nmod	_	_
 2-3	sɨaŋaturama	_	_	_	_	_	_	_	_
 2	sɨ	sɨ	NOUN	n	_	5	vocative	_	_
@@ -6337,7 +6337,7 @@
 # sent_id = 0099.235
 # text = Ejpotamirĩumẽ , tatape ʃesoawama .
 # text_eng = (Poemas, 166)
-# text_por = Não queiras nem um pouquinho minha futura ida para o fogo.
+# text_por = 
 1-2	Ejpotamirĩumẽ	_	_	_	_	_	_	_	_
 1	Ejpota	potar	VERB	v	Mood=Imp|Number=Sing|Person=2	0	root	_	_
 2	mirĩumẽ	mirĩ	ADV	adv	Polarity=Neg	1	advmod	_	_
@@ -6349,7 +6349,7 @@
 # sent_id = 0099.236
 # text = Ejmojewasem Ajaŋa ; tojepeʔa ʃeswi .
 # text_eng = (Poemas, 168)
-# text_por = Faze fugir o diabo , que se afaste ele de mim.
+# text_por = 
 1	Ejmojewasem	Ejmojewasem	VERB	v	Mood=Imp|Number=Sing|Person=2|Voice=Cau	0	root	_	_
 2	Ajaŋa	Ajaŋa	PROPN	propn	_	1	obj	_	_
 3	;	;	PUNCT	punct	_	1	punct	_	_
@@ -6360,7 +6360,7 @@
 # sent_id = 0099.237
 # text = Ejmoiŋokatu ʃeʔaŋa , paʔi Tupã reko rupi .
 # text_eng (Poemas, 168)
-# text_por = Faze estar bem a minh'alma, segundo a lei do Senhor Deus.
+# text_por = 
 1	Ejmoiŋokatu	iko	NOUN	n	Case=Loc|Intens=Yes|Number=Sing|Person=2|Voice=Cau	0	root	_	_
 2	ʃeʔaŋa	ʔaŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	1	obj	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_

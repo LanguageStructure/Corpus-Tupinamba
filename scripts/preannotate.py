@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Pré-anota o catecismo inteiro em CoNLL-U, com as regras da gramática de Ferraz Gerardi (2023).
+"""Pré-anota o catecismo e os poemas em CoNLL-U, com as regras da gramática de Ferraz Gerardi (2023).
 
-    python scripts/preannotate.py            regrava treebank/catecismo.conllu
+    python scripts/preannotate.py            regrava treebank/catecismo.conllu e treebank/poemas.conllu
     python scripts/preannotate.py --eval     mede as regras contra a treebank anotada à mão
-    python scripts/preannotate.py --check    falha se o arquivo estiver desatualizado
+    python scripts/preannotate.py --check    falha se algum dos dois arquivos estiver desatualizado
 
 O texto vem de `corpus/`. Sentenças com `# annotation = revisado` nunca são regravadas. As unidades
 que têm par exato na treebank recebem a árvore feita à mão (`# annotation = treebank`). O resto é
@@ -468,8 +468,10 @@ def argument(t, h, words, commas, main):
             attach(t, h, 'obj' if 'obj' not in taken else 'nsubj' if 'nsubj' not in taken else 'obl')
 
 
-def parse(toks):
-    """Anota uma lista de palavras; os trechos depois do primeiro ligam-se à raiz por `parataxis`."""
+def parse(toks, rework=None):
+    """Anota uma lista de palavras; os trechos depois do primeiro ligam-se à raiz por `parataxis`.
+
+    `rework` pode corrigir os núcleos antes de a pontuação ser ligada (é o que os poemas usam)."""
     choose(toks)
     for i, t in enumerate(toks):
         t.i, t.head, t.rel = i, None, '_'
@@ -498,6 +500,9 @@ def parse(toks):
     lift(toks)
     projective(toks)
     one_each(toks)
+    if rework:
+        rework(toks)
+        root = next(t for t in toks if t.head == 0)
     punctuate(toks, root)
     return toks
 
@@ -522,6 +527,7 @@ def projective(toks):
         t = min(bad, key=lambda t: abs(t.i - t.head.i))
         t.head = t.head.head
 
+
 def one_each(toks):
     """No UD, cada predicado tem um só sujeito e um só objeto, e o `conj` segue o primeiro termo."""
     seen = set()
@@ -536,7 +542,7 @@ def one_each(toks):
 
 def chain(t):
     out = []
-    while isinstance(t, Tok):
+    while isinstance(t, Tok) and not any(t is x for x in out):
         out.append(t)
         t = t.head
     return out
@@ -654,6 +660,100 @@ def build():
     return out
 
 
+def known_forms():
+    """`poemas-formas.tsv`: leituras dadas caso a caso, para o verso, que não valem para o catecismo."""
+    table = defaultdict(dict)
+    for r in C.read_tsv(M.RULES / 'poemas-formas.tsv'):
+        reading = M.A(.7, r['upos'], r['xpos'], r['lemma'], M.feats_dict(r['feats']), r['kind'], r['trans'] == 'vt',
+                      'Nomzr' in r['feats'], '-', False)
+        for sid in r['sents'].split() or ['']:
+            table[r['form']][sid] = reading
+    return table
+
+
+def with_forms(sid, toks, table):
+    """Troca as leituras das palavras que estão na tabela; a forma exata vale mais que a minúscula."""
+    for t in toks:
+        for form in (t.form, t.form.lower()):
+            reading = table[form].get(sid) or table[form].get('') if form in table else None
+            if reading:
+                t.cands = [reading]
+                t.misc.pop('Join', None)
+                break
+    return toks
+
+
+def apposition(toks):
+    """No verso, os nomes que se seguem sem posposição são quase sempre vocativos ou apostos do anterior."""
+    names, last = [t for t in toks if t.an.kind in ('n', 'propn')], {}
+    for t in names:
+        h = t.head
+        if not isinstance(h, Tok) or getattr(t, 'pp', None):
+            continue
+        if t.rel == 'nsubj' and h.feats.get('Mood') == 'Imp':
+            t.rel = 'vocative'
+        elif t.rel in ('obl', 'conj', 'vocative') and not (t.rel == 'conj' and any(x.kind == 'cc' for x in toks)):
+            before_it = last.get(id(h)) or (h if h.an.kind in ('n', 'propn') and h.i < t.i else None)
+            if before_it is not None:
+                attach(t, before_it, 'appos')
+                continue
+        last[id(h)] = t
+
+
+def adjuster(sid, table, used):
+    """Aplica as correções de `poemas-ajustes.tsv`; a forma tem de conferir com a palavra."""
+    def rework(toks):
+        apposition(toks)
+        for t in toks:
+            for a in table.get((sid, str(t.i + 1)), ()):
+                if a['form'] != t.form:
+                    sys.exit(f'poemas-ajustes.tsv: {sid} {t.i + 1} é {t.form}, não {a["form"]}')
+                attach(t, toks[int(a['head']) - 1] if a['head'] != '0' else 0, a['deprel'])
+                used.add((sid, a['token']))
+        if sum(t.head == 0 for t in toks) != 1 or any(chain(t)[-1].head != 0 for t in toks if t.kind != 'punct'):
+            sys.exit(f'poemas-ajustes.tsv: a árvore de {sid} ficou sem raiz única ou com um ciclo')
+    return rework
+
+
+def build_poems():
+    """Uma sentença por período. As que a treebank já tem recebem a árvore feita à mão."""
+    links = {r['sentence']: r['treebank_ids'].split() for r in C.read_tsv(C.POEM_LINKS)}
+    gold = {s.get('sent_id'): book_text.sentence(s) for s in C.read_conllu(C.TREEBANK)}
+    old = C.read_conllu(C.POEM_TREES) if C.POEM_TREES.exists() else []
+    kept = {s.get('sent_id'): s for s in old if s.get('annotation') == 'revisado'}
+    table, used, periods, out = defaultdict(list), set(), defaultdict(list), []
+    forms = known_forms()
+    for a in C.read_tsv(M.RULES / 'poemas-ajustes.tsv'):
+        table[a['sent_id'], a['token']].append(a)
+    for v in C.read_tsv(C.VERSES):
+        if v['sentence']:
+            periods[v['sentence']].append(v)
+    for sid, verses in periods.items():
+        if sid in kept:
+            out.append(kept[sid])
+            continue
+        text = ' '.join(v['text_book'] for v in verses)
+        first, last = verses[0]['verse'], verses[-1]['verse']
+        meta = [('sent_id', sid)]
+        extra = [('verses', first if first == last else f'{first}-{last}'), ('source_ref', f'p. {verses[0]["page"]}')]
+        status = 'revisado' if all(v['status'] == 'revisado' for v in verses) else 'automatico'
+        if sid in links:
+            s = gold[links[sid][0]]
+            meta += [('text', s.get('text')), *extra, ('text_verses', text), ('treebank_id', ' '.join(links[sid])),
+                     ('text_status', status), ('annotation', 'treebank')]
+            out.append(C.Sentence(meta, s.rows))
+            continue
+        toks = parse(with_forms(sid, tokenize(text), forms), adjuster(sid, table, used))
+        for t in toks:
+            t.form = unicodedata.normalize('NFC', t.form)
+        meta += [('text', surface(toks)), *extra, ('text_status', status), ('annotation', 'automatico')]
+        out.append(C.Sentence(meta, rows(toks)))
+    stale = [k for k in table if k not in used and k[0] not in kept]
+    if stale:
+        sys.exit(f'poemas-ajustes.tsv: palavras que não existem: {stale[:5]}')
+    return out
+
+
 # --- avaliação ----------------------------------------------------------------------------------------------
 
 def evaluate(source=None, show=0):
@@ -706,14 +806,15 @@ def main():
             res, _, _ = evaluate(source)
             print(source or 'todas', ' '.join(f'{k} {v:.1%}' if isinstance(v, float) else f'{k} {v}' for k, v in res.items()))
         return
-    text = '\n'.join(map(str, build())) + '\n'
-    if '--check' in sys.argv:
-        if not OUT.exists() or OUT.read_text(encoding='utf-8') != text:
-            sys.exit('treebank/catecismo.conllu desatualizado: rode scripts/preannotate.py')
-        print('treebank/catecismo.conllu em dia.')
-        return
-    OUT.write_text(text, encoding='utf-8')
-    print(Counter(s.get('annotation') for s in C.read_conllu(OUT)))
+    for path, builder in ((OUT, build), (C.POEM_TREES, build_poems)):
+        text, name = '\n'.join(map(str, builder())) + '\n', path.relative_to(C.ROOT)
+        if '--check' in sys.argv:
+            if not path.exists() or path.read_text(encoding='utf-8') != text:
+                sys.exit(f'{name} desatualizado: rode scripts/preannotate.py')
+            print(f'{name} em dia.')
+            continue
+        path.write_text(text, encoding='utf-8')
+        print(name, Counter(s.get('annotation') for s in C.read_conllu(path)))
 
 
 if __name__ == '__main__':

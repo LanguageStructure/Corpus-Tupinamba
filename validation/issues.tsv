@@ -935,29 +935,43 @@ treebank	teatro-0254		sem-traducao-por
 treebank	teatro-0254		sem-traducao-eng	
 treebank	teatro-0255		sem-traducao-por	
 treebank	teatro-0255		sem-traducao-eng	
+treebank	poemas-0001		sem-traducao-por	
 treebank	poemas-0001		sem-traducao-eng	
+treebank	poemas-0002		sem-traducao-por	
 treebank	poemas-0002		sem-traducao-eng	
 treebank	poemas-0002	2	prontype-ausente	iepe PRON
+treebank	poemas-0003		sem-traducao-por	
 treebank	poemas-0003		sem-traducao-eng	
 treebank	poemas-0003	6	lema-ausente	toroʔekatu
+treebank	poemas-0004		sem-traducao-por	
 treebank	poemas-0004		sem-traducao-eng	
 treebank	poemas-0004	17	lema-ausente	nesunesupa
 treebank	poemas-0004	20	valor-automatico	nererupa Auto=lemma
+treebank	poemas-0005		sem-traducao-por	
 treebank	poemas-0005		sem-traducao-eng	
 treebank	poemas-0005	4	valor-automatico	paβẽ Auto=xpos
+treebank	poemas-0006		sem-traducao-por	
 treebank	poemas-0006		sem-traducao-eng	
 treebank	poemas-0006	20	valor-automatico	nererupa Auto=lemma
+treebank	poemas-0007		sem-traducao-por	
 treebank	poemas-0007		sem-traducao-eng	
 treebank	poemas-0007	4	valor-automatico	paβẽ Auto=xpos
+treebank	poemas-0008		sem-traducao-por	
 treebank	poemas-0008		sem-traducao-eng	
 treebank	poemas-0008	5	prontype-ausente	oreβo PRON
+treebank	poemas-0009		sem-traducao-por	
 treebank	poemas-0009		sem-traducao-eng	
 treebank	poemas-0009	2	prontype-ausente	oreβo PRON
+treebank	poemas-0010		sem-traducao-por	
 treebank	poemas-0010		sem-traducao-eng	
 treebank	poemas-0010	2	valor-automatico	ire Auto=xpos
+treebank	poemas-0011		sem-traducao-por	
 treebank	poemas-0011		sem-traducao-eng	
+treebank	poemas-0012		sem-traducao-por	
 treebank	poemas-0012		sem-traducao-eng	
+treebank	poemas-0013		sem-traducao-por	
 treebank	poemas-0013		sem-traducao-eng	
+treebank	poemas-0014		sem-traducao-por	
 treebank	poemas-0014		sem-traducao-eng	
 treebank	camaroes-0001		sem-traducao-eng	
 treebank	camaroes-0003		sem-traducao-eng	
