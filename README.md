@@ -3,7 +3,7 @@
 Corpus digital de textos em tupinambá (ISO 639-3: `tpn`) dos séculos XVI e XVII, com uma treebank em
 Universal Dependencies. O modelo é o [CorBo, Corpus da Língua Bororo](https://github.com/LanguageStructure/Bororo-Corpus).
 
-Site: https://languagestructure.github.io/Corpus-Tupinamb-/
+Site: https://languagestructure.github.io/Corpus-Tupinamba/
 
 ## Organização
 
