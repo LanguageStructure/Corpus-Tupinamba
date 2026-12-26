@@ -510,7 +510,6 @@ araujo-0127			text_por		Não por minha vontade o farei matar» dizendo; «não s
 araujo-0127			text_eng	Não por minha vontade o farei matar» dizendo; «não sobre mim sua morte caira» dizendo.		tradução portuguesa no campo do inglês	
 araujo-0203			text_por		Sua mãe, muitos companheiros seus tambem pranteando estando.	tradução portuguesa no campo do inglês	
 araujo-0203			text_eng	Sua mãe, muitos companheiros seus tambem pranteando estando.		tradução portuguesa no campo do inglês	
-araujo-0026	3	jaβiʔõ	deprel	nmod	det	sugestão	recusada
 araujo-0026	3	jaβiʔõ	deprel	nmod	dislocated	revisão do autor	
 araujo-0112	3	aʔe	deprel	nmod	det	revisão do autor	
 araujo-0113	9	aʔe	deprel	nmod	det	revisão do autor	
@@ -652,3 +651,4 @@ camaroes-0039	15	Perenosema	lemma	_	sem	automático, por conferir: sugestão das
 camaroes-0052	6	oreswi	xpos	n	posp	automático, por conferir: sugestão das regras	
 camaroes-0053	2	ore	xpos	v	pron	automático, por conferir: sugestão das regras	
 camaroes-0061	11	ke	xpos	n	prcl	automático, por conferir: sugestão das regras	
+araujo-0026	3	jaβiʔõ	deprel	dislocated	det	revisão do autor	
