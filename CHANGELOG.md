@@ -1,5 +1,11 @@
 # Registro de mudanças
 
+## Não publicado
+
+- Conversão automática de mais 2.494 unidades do catecismo para a ortografia do livro, sem revisão.
+  O site marca as leituras alternativas e as palavras sem forma documentada, e a busca encontra
+  todas as leituras.
+
 ## 0.1.0 (26/12/2026)
 
 - Importação do *Catecismo* de Araújo (1618): 2.844 unidades em 151 seções, com identificadores

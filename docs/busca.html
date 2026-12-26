@@ -26,31 +26,47 @@ function rows(texts, trees) {
   // A frase da treebank que já serve de texto da unidade não aparece uma segunda vez.
   for (const t of texts) for (const s of t.sections) for (const u of s.units) if (u.by === 'treebank') shown.add(u.ud[0][0]);
   for (const t of texts) if (t.id === 'araujo') for (const s of t.sections) for (const u of s.units) if (!u.dup)
-    out.push({text: u.b || u.t, alt: u.b && u.b !== u.t ? u.t : '', tr: [u.p, u.e, ...(u.ud || []).flatMap(([id]) => [BY[id].p, BY[id].e])].filter(Boolean).join(' / '), where: `Araújo · ${s.title}`, href: `textos.html#${u.id}`, kind: u.b ? '' : 'grafia da fonte'});
+    out.push({text: u.b || u.t, alt: u.b && u.b !== u.t ? u.t : '', tr: [u.p, u.e, ...(u.ud || []).flatMap(([id]) => [BY[id].p, BY[id].e])].filter(Boolean).join(' / '), where: `Araújo · ${s.title}`, href: `textos.html#${u.id}`, kind: !u.b ? 'grafia da fonte' : u.st === 'automatico' ? 'conversão automática' : ''});
   const NAME = Object.fromEntries(texts.map(t => [t.id.replace('tb-', ''), t.title.split(' · ')[0].split(' (')[0]]));
   for (const s of trees) if (!shown.has(s.id)) out.push({text: s.text, alt: '', tr: [s.p, s.e].filter(Boolean).join(' / '), where: `${NAME[s.src] || s.src}${s.ref ? ', ' + s.ref : ''}`, href: `arvores.html#${s.id}`, kind: 'treebank'});
   return out;
 }
-const split = text => [...text.matchAll(WORD)].map(m => ({i: m.index, w: m[0]}));
-/* Posições [início, fim] das ocorrências da sequência buscada. */
+/* Palavras de um texto, cada uma com todas as suas leituras. `p` e `r` localizam a leitura no texto. */
+function split(text) {
+  const out = [];
+  parts(text).forEach((part, p) => {
+    if (part.kind === 'alt') { out.push(part.read.map((w, r) => ({w, p, r, i: 0}))); return; }
+    for (const m of part.read[0].matchAll(WORD)) out.push([{w: m[0], p, r: 0, i: m.index}]);
+  });
+  return out;
+}
+/* Ocorrências da sequência buscada; cada uma é a lista das palavras que a formam. */
 function matches(text, query, exact, whole) {
   const norm = exact ? w => w.toLowerCase().normalize('NFC') : skeleton;
-  const words = split(text), q = split(query).map(x => norm(x.w)).filter(Boolean);
+  const q = [...query.matchAll(WORD)].map(x => norm(x[0])).filter(Boolean);
   if (!q.length) return [];
   const same = (a, b, k) => whole ? a === b : q.length === 1 ? a.includes(b) : k === 0 ? a.endsWith(b) : k === q.length - 1 ? a.startsWith(b) : a === b;
-  const keys = words.map(x => norm(x.w)), out = [];
-  for (let i = 0; i + q.length <= keys.length; i++)
-    if (q.every((b, k) => same(keys[i + k], b, k))) out.push([words[i].i, words[i + q.length - 1].i + words[i + q.length - 1].w.length]);
+  const words = split(text).map(ws => ws.map(x => ({...x, key: norm(x.w)}))), out = [];
+  for (let i = 0; i + q.length <= words.length; i++) {
+    const hit = q.map((b, k) => words[i + k].filter(x => same(x.key, b, k)));
+    if (hit.every(h => h.length)) out.push(hit.flat());
+  }
   return out;
 }
 function mark(text, spans) {
-  let out = '', at = 0;
-  for (const [a, b] of spans) { if (a < at) continue; out += esc(text.slice(at, a)) + `<mark>${esc(text.slice(a, b))}</mark>`; at = b; }
-  return out + esc(text.slice(at));
+  const hits = spans.flat();
+  return parts(text).map((part, p) => wrap(part.kind, part.read.map((s, r) => {
+    let out = '', at = 0;
+    for (const x of hits.filter(h => h.p === p && h.r === r).sort((a, b) => a.i - b.i)) {
+      if (x.i < at) continue;
+      out += esc(s.slice(at, x.i)) + `<mark>${esc(x.w)}</mark>`; at = x.i + x.w.length;
+    }
+    return out + esc(s.slice(at));
+  }).join('<i>/</i>'))).join('');
 }
 function more() {
   $('#hits').insertAdjacentHTML('beforeend', found.slice(shown, shown + 50).map(({r, spans, alt, tr}) =>
-    `<li><div class="f" lang="tpn">${tr ? esc(r.text) : mark(r.text, spans)}</div>${r.alt ? `<div class="alt" lang="tpn">${mark(r.alt, alt)}</div>` : ''}${r.tr ? `<div>${tr ? mark(r.tr, spans) : esc(r.tr)}</div>` : ''}<div class="small muted"><a href="${r.href}">${esc(r.where)}</a>${r.kind ? ' · ' + r.kind : ''}</div></li>`).join(''));
+    `<li><div class="f" lang="tpn">${mark(r.text, tr ? [] : spans)}</div>${r.alt ? `<div class="alt" lang="tpn">${mark(r.alt, alt)}</div>` : ''}${r.tr ? `<div>${tr ? mark(r.tr, spans) : esc(r.tr)}</div>` : ''}<div class="small muted"><a href="${r.href}">${esc(r.where)}</a>${r.kind ? ' · ' + r.kind : ''}</div></li>`).join(''));
   shown += 50;
   $('#more').hidden = shown >= found.length;
 }
