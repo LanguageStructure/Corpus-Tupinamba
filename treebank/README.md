@@ -5,6 +5,7 @@
 | `tupinamba.conllu` | A treebank anotada à mão |
 | `catecismo.conllu` | O catecismo inteiro, pré-anotado por regras. Veja [`regras/README.md`](regras/README.md) |
 | `poemas.conllu` | Os poemas em tupi de Anchieta inteiros, pré-anotados pelas mesmas regras |
+| `gramatica.conllu` | Os exemplos glosados da gramática de Ferraz Gerardi (2023), com árvores tiradas da glosa. Não foram conferidas pelo autor |
 | `glossario.tsv` | A glosa em português de cada lema, mostrada ao clicar numa palavra no site |
 | `mudancas.tsv` | Cada valor mudado na `tupinamba.conllu` depois da importação, com o anterior |
 | `sugestoes.tsv` | Casos que dependem de análise, com a proposta das regras. Agora vazio |
@@ -49,6 +50,35 @@ objetos. Para recusar uma dessas mudanças, volte o valor na treebank e escreva 
 Enquanto `status` for `fonte`, o site e `docs/downloads/tupinamba.conllu` mostram as formas e os lemas
 convertidos por regra. As outras intervenções da importação, como traduções em campo trocado, estão em
 [`validation/import_log.tsv`](../validation/import_log.tsv).
+
+## `gramatica.conllu`
+
+São 756 exemplos do livro, 176 deles de uma palavra só. `scripts/grammar_examples.py` gera o arquivo a partir de
+`corpus/gramatica-gerardi/examples.tsv`: a classe, o lema e os traços vêm da glosa, e os núcleos e as relações, das regras
+da pré-anotação. Um programa leu as árvores uma a uma com a tradução e corrigiu as erradas em
+`regras/gramatica-ajustes.tsv` (234 exemplos). Todas têm `annotation = automatico`.
+
+Para corrigir uma árvore, edite as linhas dela em `gramatica.conllu` e troque `automatico` por `revisado`: ela não será
+mais refeita. Um erro na segmentação ou na glosa se corrige em `examples.tsv`, seguido de `python scripts/grammar_examples.py`.
+
+`overlap` traz as sentenças da `tupinamba.conllu` que repetem o exemplo, ou três palavras seguidas dele. São 80 exemplos.
+**Deixe-os fora do treino quando essas sentenças estiverem no teste**, porque o livro cita os mesmos textos.
+
+### Servem para treinar?
+
+Teste com o UDPipe 1 (`ufal.udpipe`, 10 iterações), em validação cruzada de 10 partes sobre a `tupinamba.conllu`, sem contar a
+pontuação e sem os 80 exemplos repetidos. Classe, lema e árvore são todos previstos:
+
+| Treino | UPOS | Lema | UAS | LAS |
+|---|---|---|---|---|
+| Só os exemplos da gramática | 67,7% | 52,8% | 45,2% | 29,2% |
+| Metade da treebank | 71,6% | 58,3% | 47,1% | 30,8% |
+| Treebank | 76,6% | 63,0% | 53,0% | 37,6% |
+| Treebank e exemplos | 78,9% | 64,6% | 55,1% | 38,7% |
+
+O ganho em classe (+2,4 pontos, intervalo de 95% de 1,2 a 3,5) e em lema (+1,6, de 0,5 a 2,7) é seguro. O de UAS (+2,2, de −0,1 a
+4,6) e o de LAS (+1,1, de −0,9 a 3,2) ainda pode ser acaso. A outra metade da treebank, com menos palavras (cerca de 1.550, contra 1.908),
+acrescenta 6,8 pontos de LAS: frases inteiras de textos ensinam mais que exemplos curtos.
 
 ## `glossario.tsv`
 
