@@ -58,7 +58,8 @@ de `head`, `deprel`, `upos`, `xpos`, `lemma` e `feats`. Uma célula vazia deixa 
 
 - Predicados inativos e possessivos são NOUN (5.5), assim como as formas não focais em *-i* e *-w*, com
   `NonFoc=Yes` (9.6), e as formas em *-reme*, com `Mood=Sub` (6.5.1.3).
-- O gerúndio é VERB com `VerbForm=Ger` e depende por `advcl` (10.2.3).
+- O gerúndio é VERB com `VerbForm=Ger` e depende por `advcl` (10.2.3). Numa série de gerúndios transitivos
+  cujo primeiro é a raiz, os outros são `conj` (*missa raʔaŋa, sacramento meʔeŋa*).
 - `Rel=Cont` é o relacional *r-*, `Rel=NCont`, *s-* ou *i-*, e `Rel=Hum`, *t-*. O reflexivo *o-* recebe
   `Reflex=Yes` (4.3).
 - `Case=Ref` só aparece onde o *-a* se vê, isto é, depois de consoante.
@@ -66,8 +67,10 @@ de `head`, `deprel`, `upos`, `xpos`, `lemma` e `feats`. Uma célula vazia deixa 
 - *Potar* "querer" junto de outro verbo se separa sempre, por decisão do autor: *ojkopota* é um token múltiplo com *ojko*
   (`iko`, `xcomp`) e *pota* (`potar`), que é o núcleo e fica com os dependentes. Não há traço de desiderativo. As regras
   dão o lema composto (`ikopotar`) e `scripts/potar.py` separa.
-- *βerameʔĩ* "parecer" é VERB e `xcomp` do verbo anterior, *jepʲakukar* tem o lema `epʲakukar`, *-eta* se escreve junto do
+- *βerameʔĩ* "parecer" é VERB e `xcomp` depois de verbo, e ADV e `advmod` depois de nome (*miape βerameʔĩ*), *jepʲakukar* tem o lema `epʲakukar`, *-eta* se escreve junto do
   nome, com `Number=Plur`, e *taʃe-* com verbo transitivo é VERB com objeto de 1ª pessoa. Vêm da revisão do lote 1.
+- *eʔɨmeβe* "antes de" se escreve separado. Depois de verbo é SCONJ (`mark`) e depois de nome, ADV (`case`). *Opakatu* "todo"
+  antes ou depois do nome é DET com `nmod`. *Marãpe* é ADV. Também do lote 1.
 - `nsubj` e `obj` de sintagmas soltos seguem a ordem SOV e a animacidade (5.6). É a parte menos segura.
 
 ## Os poemas
@@ -89,8 +92,8 @@ palavras e sem contar a pontuação:
 
 | | Sentenças de Araújo | Todas |
 |---|---|---|
-| Palavras | 1.300 | 3.437 |
-| Classe (UPOS) | 87,7% | 82,9% |
+| Palavras | 1.300 | 3.438 |
+| Classe (UPOS) | 87,7% | 82,8% |
 | Lema | 80,9% | 72,1% |
 | Traços (F1) | 68,2% | 62,5% |
 | Núcleo certo (UAS) | 64,1% | 61,5% |
