@@ -13,8 +13,8 @@
   },
   "status": {
    "fonte": 68,
-   "automatico": 2734,
-   "revisado": 7
+   "automatico": 2720,
+   "revisado": 21
   },
   "spelling": {
    "fonologica": 17,
@@ -144,16 +144,16 @@
  },
  "catechism_trees": {
   "sentences": 2809,
-  "words": 30644,
+  "words": 30639,
   "annotation": {
-   "automatico": 2623,
+   "automatico": 2606,
    "treebank": 173,
-   "revisado": 13
+   "revisado": 30
   },
   "confidence": {
-   "alta": 17648,
-   "media": 3423,
-   "baixa": 2668
+   "alta": 17520,
+   "media": 3425,
+   "baixa": 2655
   }
  },
  "poem_trees": {
@@ -165,8 +165,8 @@
    "revisado": 0
   },
   "confidence": {
-   "alta": 1605,
-   "media": 762,
+   "alta": 1604,
+   "media": 763,
    "baixa": 1
   }
  },

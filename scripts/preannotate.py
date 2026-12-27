@@ -188,6 +188,8 @@ def pair(a, b):
     left = a.kind if a else None
     nominal = left in NOMINAL or left in ('pred', 'nfoc') and a.upos == 'NOUN'
     c = 0.
+    if b.lemma == 'eʔɨmeβe':                                       # vem depois de nome ou de verbo
+        return 0.
     if b.kind == 'adp':
         return -.3 if nominal else .2 if left in ('ger', 'fin') else .8
     if b.feats.get('Rel') == 'Cont' and 'Person[psor]' not in b.feats and b.kind != 'pp':
@@ -384,7 +386,9 @@ def segment(seg):
             continue
         if t.kind == 'ger':                                        # cossubordinação (10.2.3)
             left = [h for h in strong if before(h, t)]
-            attach(t, left[-1] if left and not below(left[-1], t) else nearest(t, strong), 'advcl')
+            h = left[-1] if left and not below(left[-1], t) else nearest(t, strong)
+            series = h.kind == t.kind and h.an.trans and t.an.trans and before(h, t) and 'ʔi' not in (h.an.lemma, t.an.lemma)
+            attach(t, h, 'conj' if series else 'advcl')            # missa raʔaŋa, sacramento meʔeŋa: gerúndios em série
         elif t.kind == 'sub' or t.pp == 'advcl':                   # -reme, rire, janone (10.2.2)
             attach(t, nearest(t, strong, after=True), 'advcl')
         else:
@@ -406,7 +410,10 @@ def segment(seg):
             argument(t, nearest(t, heads, after=True), words, commas, main)
         elif t.an.lemma == 'βerameʔĩ':                             # oβeβeβo βerameʔĩ, como que voando
             p = next((x for x in reversed(words) if x.i < t.i and x.kind not in ('part', 'adp', 'adv')), None)
-            attach(t, p if p is not None and not below(p, t) else nearest(t, heads), 'xcomp')
+            p = p if p is not None and not below(p, t) else nearest(t, heads)
+            if p.an.upos != 'VERB':                                # miape βerameʔĩ, como pão
+                t.an = t.an._replace(upos='ADV', xpos='adv')
+            attach(t, p, 'xcomp' if p.an.upos == 'VERB' else 'advmod')
         elif k == 'adv':
             if t.an.lemma in ('βe', 'aβe', 'jõ', 'ete') and t.i and words[0] is not t:
                 p = next(x for x in reversed(words) if x.i < t.i)
@@ -509,8 +516,21 @@ def parse(toks, rework=None):
     if rework:
         rework(toks)
         root = next(t for t in toks if t.head == 0)
+    reviewed(toks)
     punctuate(toks, root)
     return toks
+
+
+def reviewed(toks):
+    """Classes que dependem do núcleo, como o autor as anotou no lote 1."""
+    for t in toks:
+        if not isinstance(t.head, Tok):
+            continue
+        noun = t.head.an.upos in ('NOUN', 'PROPN')
+        if t.an.lemma == 'opaβ' and t.an.upos == 'PRON' and t.feats.get('Intens') and t.rel == 'nmod' and noun:
+            t.an = t.an._replace(upos='DET', xpos='det')           # opakatu maʔe, todas as coisas
+        elif t.an.lemma == 'eʔɨmeβe' and t.rel == 'case':          # depois de nome; depois de verbo é SCONJ
+            t.an = t.an._replace(upos='ADV', xpos='adv', feats={**t.feats, 'Polarity': 'Neg', 'Priv': 'Yes'})
 
 
 def lift(toks):

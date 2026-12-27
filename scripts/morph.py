@@ -546,6 +546,8 @@ def closed(w):
         kind = 'n'
     if w == 'βerameʔĩ':                                            # parecer: xcomp do verbo anterior
         kind = 'adv'
+    if w == 'eʔɨmeβe':                                             # antes de: liga-se como posposição
+        kind = 'adp'
     if feats.get('Case') == 'Dat':
         kind = 'pp'
     return [A(-.4, r['upos'], r['xpos'], r['lemma'], feats, kind, False, 'Nomzr' in feats, '', False)]

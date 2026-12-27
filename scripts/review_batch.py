@@ -71,7 +71,7 @@ def clean(old, new):
     for r in new.rows:
         o = before.get(r[0])
         r[9] = misc(r[9], 'Duvida')
-        if o and r[3] != o[3] and r[4] == o[4]:
+        if o and o[1] == r[1] and r[3] != o[3] and r[4] == o[4]:
             r[4] = XPOS.get(r[3], r[4])
 
 
