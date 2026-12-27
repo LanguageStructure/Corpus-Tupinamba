@@ -76,6 +76,10 @@ def fixes(s, book):
             if c:
                 feats = {**M.feats_dict(r[5]), 'PronType': c.feats['PronType']}
                 yield r, 'feats', M.feats_text(feats), 'PronType da classe fechada', c.cost < .5
+        if 'Aspect=Iter' in r[5] and 'Red=' not in r[5] and upos in ('NOUN', 'VERB') and M.reduplication(form):
+            # iakakapa: o radical akakaβ não é reduplicado
+            feats = {**M.feats_dict(r[5]), 'Red': M.reduplication(form)}
+            yield r, 'feats', M.feats_text(feats), 'reduplicação (6.5.3.1)', r[2] != 'akakap'
         # relações
         if head is not None and r[7] == 'nmod' and head[3] in ('NOUN', 'PROPN'):
             if upos == 'NUM':

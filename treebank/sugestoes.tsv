@@ -1,1 +1,3 @@
 sent_id	token	form	field	before	after	rule
+teatro-0133	7	ojemoŋetaŋetaβo	lemma	_	moŋeta	lema pelas regras
+teatro-0155	9	iakakapa	feats	Aspect=Iter|Rel=NCont|VerbForm=Ger	Aspect=Iter|Red=Mo|Rel=NCont|VerbForm=Ger	reduplicação (6.5.3.1)

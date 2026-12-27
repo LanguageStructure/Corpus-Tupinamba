@@ -69,6 +69,8 @@ de `head`, `deprel`, `upos`, `xpos`, `lemma` e `feats`. Uma célula vazia deixa 
   dão o lema composto (`ikopotar`) e `scripts/potar.py` separa.
 - *βerameʔĩ* "parecer" é VERB e `xcomp` depois de verbo, e ADV e `advmod` depois de nome (*miape βerameʔĩ*), *jepʲakukar* tem o lema `epʲakukar`, *-eta* se escreve junto do
   nome, com `Number=Plur`, e *taʃe-* com verbo transitivo é VERB com objeto de 1ª pessoa. Vêm da revisão do lote 1.
+- A reduplicação é traço (6.5.3.1): `Red=Mo` se a palavra repete uma sílaba e `Red=Di` se repete duas, junto de
+  `Aspect=Iter`. O lema é o do radical simples.
 - *eʔɨmeβe* "antes de" se escreve separado. Depois de verbo é SCONJ (`mark`) e depois de nome, ADV (`case`). *Opakatu* "todo"
   antes ou depois do nome é DET com `nmod`. *Marãpe* é ADV. Também do lote 1.
 - `nsubj` e `obj` de sintagmas soltos seguem a ordem SOV e a animacidade (5.6). É a parte menos segura.
@@ -93,10 +95,10 @@ palavras e sem contar a pontuação:
 | | Sentenças de Araújo | Todas |
 |---|---|---|
 | Palavras | 1.300 | 3.438 |
-| Classe (UPOS) | 87,7% | 82,8% |
-| Lema | 80,9% | 72,1% |
-| Traços (F1) | 68,2% | 62,5% |
-| Núcleo certo (UAS) | 64,1% | 61,5% |
+| Classe (UPOS) | 87,6% | 82,8% |
+| Lema | 81,0% | 72,2% |
+| Traços (F1) | 68,3% | 62,7% |
+| Núcleo certo (UAS) | 64,1% | 61,4% |
 | Núcleo e relação certos (LAS) | 48,2% | 45,3% |
 
 Os números são um pouco otimistas para o resto do catecismo: parte dos radicais foi tirada dessas mesmas

@@ -1613,7 +1613,7 @@
 4	katupe	katupe	NOUN	n	Rel=NCont	6	nmod	_	_
 5	jẽ	jẽ	PART	prcl	_	4	discourse	_	_
 6	imoiŋoβo	moiŋo	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	1	advcl	_	_
-7	inupãnupã	nupã	NOUN	n	Aspect=Iter|Rel=NCont	1	obl	_	_
+7	inupãnupã	nupã	NOUN	n	Aspect=Iter|Red=Di|Rel=NCont	1	obl	_	_
 8	janone	janone	ADP	posp	_	7	case	_	_
 9	?	?	PUNCT	punct	_	1	punct	_	_
 
@@ -1738,7 +1738,7 @@
 3	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number=Plur|Person=1|Rel=Cont	4	nmod	_	_
 4	rerekow	ereko	NOUN	n	NonFoc=Yes|Rel=Cont	0	root	_	_
 5	,	,	PUNCT	punct	_	4	punct	_	_
-6	inupãnupã	nupã	NOUN	n	Aspect=Iter|Rel=NCont	4	obl	_	_
+6	inupãnupã	nupã	NOUN	n	Aspect=Iter|Red=Di|Rel=NCont	4	obl	_	_
 7	re	re	PART	prcl	_	6	case	_	_
 8	?	?	PUNCT	punct	_	4	punct	_	_
 
@@ -1819,9 +1819,9 @@
 2	emoapɨja	emoapɨja	NOUN	n	_	0	root	_	_
 3	,	,	PUNCT	punct	_	2	punct	_	_
 4	iakaŋ	akaŋ	NOUN	n	_	5	obj	_	_
-5	kutukutuka	kutuk	VERB	vt	Aspect=Iter|VerbForm=Ger	2	advcl	_	_
+5	kutukutuka	kutuk	VERB	vt	Aspect=Iter|Red=Di|VerbForm=Ger	2	advcl	_	_
 6	,	,	PUNCT	punct	_	5	punct	_	_
-7	sasapa	asaβ	VERB	v	Aspect=Iter|VerbForm=Ger	5	conj	_	_
+7	sasapa	asaβ	VERB	v	Aspect=Iter|Red=Mo|VerbForm=Ger	5	conj	_	_
 
 # sent_id = araujo-0108
 # text = Suwɨsɨrɨk serã soβa rupi , iatukupe rupi βe ?
@@ -1916,7 +1916,7 @@
 2	soβa	oβa	NOUN	n	Rel=NCont	1	obl	_	_
 3	rese	ese	ADP	posp	Rel=Cont	2	case	_	_
 4	,	,	PUNCT	punct	_	1	punct	_	_
-5	ipetepeteka	petek	NOUN	n	Aspect=Iter|Rel=Cont|VerbForm=Ger	1	advcl	_	_
+5	ipetepeteka	petek	NOUN	n	Aspect=Iter|Red=Di|Rel=Cont|VerbForm=Ger	1	advcl	_	_
 6	,	,	PUNCT	punct	_	5	punct	_	_
 7	iakaŋa	akaŋ	NOUN	n	Case=Ref|Rel=NCont	11	obl	_	_
 8	rese	ese	ADP	posp	Rel=Cont	7	case	_	_
@@ -2058,7 +2058,7 @@
 # source_ref = livro 3, cap. 8
 # tudet_id = 2351
 # status = fonte
-1	Oposẽposem	posem	VERB	v	Aspect=Iter|Person=3	0	root	_	_
+1	Oposẽposem	posem	VERB	v	Aspect=Iter|Person=3|Red=Di	0	root	_	_
 2	paβẽ	paβẽ	PRON	pron	PronType=Tot	1	obl	_	Auto=xpos
 3	jẽ	jẽ	PART	prcl	_	1	discourse	_	_
 4	sese	ese	ADP	posp	Rel=NCont	1	obl	_	_
@@ -2275,7 +2275,7 @@
 1	Turusukatu	(eb)urusu	NOUN	n	Intens=Yes|Rel=NCont	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	nʔeʔiteʔe	nʔeʔiteʔe	ADV	adv	_	1	parataxis	_	Auto=xpos|gloss_eŋ=Neg-say-for.no.reason
-4	seroʔaroʔa	ʔar	NOUN	n	Aspect=Iter|Rel=NCont	3	advcl	_	_
+4	seroʔaroʔa	ʔar	NOUN	n	Aspect=Iter|Red=Di|Rel=NCont	3	advcl	_	_
 5	serasoβo	so	VERB	v	Rel=NCont|VerbForm=Ger	4	dep	_	_
 6	iposɨja	posɨj	NOUN	n	Rel=NCont	5	obj	_	_
 7	swi	swi	ADP	posp	Rel=Cont	6	case	_	_
@@ -2745,7 +2745,7 @@
 3	pupe	pupe	ADP	posp	Rel=Cont	2	case	_	_
 4	iapɨtĩw	apɨtĩ	NOUN	n	NonFoc=Yes|Rel=NCont	0	root	_	_
 5	,	,	PUNCT	punct	_	4	punct	_	_
-6	sekɨjsekɨjeteβo	ekɨj	VERB	v	Aspect=Iter|Rel=NCont|VerbForm=Ger	4	advcl	_	_
+6	sekɨjsekɨjeteβo	ekɨj	VERB	v	Aspect=Iter|Red=Di|Rel=NCont|VerbForm=Ger	4	advcl	_	_
 7	,	,	PUNCT	punct	_	6	punct	_	_
 8	ikaŋa	kaŋ	NOUN	n	Case=Ref|Rel=NCont	9	nmod	_	_
 9	jepotasaβa	jepotasaβa	NOUN	n	Case=Ref	10	obj	_	_
@@ -4552,7 +4552,7 @@
 4	,	,	PUNCT	punct	_	5	punct	_	_
 5	iaŋajpa	aŋajpaβ	NOUN	n	Rel=NCont	0	root	_	_
 6	,	,	PUNCT	punct	_	5	punct	_	_
-7	ojemopajepajeβo	mopaje	VERB	v	Aspect=Iter|Person=3|Reflex=Yes|VerbForm=Ger|Voice=Cau	5	advcl	_	_
+7	ojemopajepajeβo	mopaje	VERB	v	Aspect=Iter|Person=3|Red=Di|Reflex=Yes|VerbForm=Ger|Voice=Cau	5	advcl	_	_
 8	,	,	PUNCT	punct	_	7	punct	_	_
 9	apɨaβa	apɨaβ	NOUN	n	Case=Ref	10	iobj	_	_
 10	moʔemoʔebo	_	VERB	v	_	7	parataxis	_	_
@@ -6073,7 +6073,7 @@
 4	opɨʔa	pɨʔa	NOUN	n	Corf=Yes|Person=3	7	obl	_	_
 5	pupe	pupe	ADP	posp	_	4	nmod	_	_
 6	,	,	PUNCT	punct	_	4	punct	_	_
-7	ojemoŋetaŋetaβo	_	VERB	v	Aspect=Iter|Person=3|Reflex=Yes|VerbForm=Ger	1	advcl	_	_
+7	ojemoŋetaŋetaβo	_	VERB	v	Aspect=Iter|Person=3|Red=Di|Reflex=Yes|VerbForm=Ger	1	advcl	_	_
 8	,	,	PUNCT	punct	_	7	punct	_	_
 9	Tupã	Tupã	PROPN	propn	_	10	obj	_	_
 10	momurukatuaβo	muru	VERB	v	Intens=Yes|VerbForm=Ger|Voice=Cau	7	conj	_	Auto=lemma
@@ -6282,7 +6282,7 @@
 3	ikereʔɨmi	ker	NOUN	n	NonFoc=Yes|Priv=Yes|Rel=NCont	0	root	_	_
 4	,	,	PUNCT	punct	_	3	punct	_	_
 5	apɨaβa	apɨaβ	NOUN	n	Case=Ref	6	obj	_	_
-6	poβupoβu	poβupoβu	VERB	v	Aspect=Iter	3	advcl	_	_
+6	poβupoβu	poβupoβu	VERB	v	Aspect=Iter|Red=Di	3	advcl	_	_
 7	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = teatro-0146
@@ -6440,7 +6440,7 @@
 9	saβeɨpora	saβeɨpor	NOUN	n	Case=Ref	12	obl	_	_
 10	swi	swi	ADP	posp	_	9	case	_	_
 11	βe	βe	ADV	adv	_	12	advmod	_	_
-12	ojoapisapisapa	joapisapisaβ	VERB	vi	Aspect=Iter|Person[subj]=3|Reflex=Yes|VerbForm=Ger	1	advcl	_	_
+12	ojoapisapisapa	joapisapisaβ	VERB	vi	Aspect=Iter|Person[subj]=3|Red=Di|Reflex=Yes|VerbForm=Ger	1	advcl	_	_
 13	.	.	PUNCT	punct	_	12	punct	_	_
 
 # sent_id = teatro-0155
@@ -6607,7 +6607,7 @@
 # source_ref = p. 38
 # tudet_id = 0044.106
 # status = fonte
-1	Oioaʔoaʔo	ioaʔo	VERB	v	Aspect=Iter|Person=3|Recip=Yes|VerbForm=Ger	0	root	_	_
+1	Oioaʔoaʔo	ioaʔo	VERB	v	Aspect=Iter|Person=3|Recip=Yes|Red=Di|VerbForm=Ger	0	root	_	_
 2	wajβĩ	wajβĩ	NOUN	n	_	1	nsubj	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
 4	ojoamotareʔɨ̃	potar	VERB	v	Hum=Yes|Priv=Yes|Recip=Yes|VerbForm=Ger	1	parataxis	_	_
@@ -6638,12 +6638,12 @@
 7	mojaŋa	mojaŋ	VERB	n	VerbForm=Ger	5	advcl	_	_
 8	,	,	PUNCT	punct	_	5	punct	_	_
 9	mosaŋa	posaŋ	NOUN	n	Case=Ref	10	obj	_	_
-10	raʔãraʔaŋa	aʔãŋ	VERB	n	Aspect=Iter|Rel=Cont|VerbForm=Ger	5	advcl	_	_
+10	raʔãraʔaŋa	aʔãŋ	VERB	n	Aspect=Iter|Red=Di|Rel=Cont|VerbForm=Ger	5	advcl	_	_
 11	,	,	PUNCT	punct	_	5	punct	_	_
 12	oawsuβa	awsuβ	NOUN	n	_	13	obj	_	_
 13	ojpotarĩ	potar	NOUN	n	Aspect=Lus|Corf=Yes|VerbForm=Ger	5	parataxis	_	_
 14	,	,	PUNCT	punct	_	13	punct	_	_
-15	ojemomorãmoraŋa	momoraŋ	NOUN	n	Aspect=Iter|Person=3|Reflex=Yes|VerbForm=Ger|Voice=Cau	13	advcl	_	_
+15	ojemomorãmoraŋa	momoraŋ	NOUN	n	Aspect=Iter|Person=3|Red=Di|Reflex=Yes|VerbForm=Ger|Voice=Cau	13	advcl	_	_
 16	.	.	PUNCT	punct	_	13	punct	_	_
 
 # sent_id = teatro-0165
@@ -6657,7 +6657,7 @@
 1	aʔepe	aʔe	PART	prcl	_	4	dislocated	_	_
 2	kunumĩwasu	kunumĩ	NOUN	n	Degree=Aug	4	nsubj	_	_
 3	kujã	kujã	NOUN	n	_	4	obj	_	_
-4	ojmomosemaʔe	mosemaʔe	VERB	v	Aspect=Iter|Person[obj]=3|Person[subj]=3|Voice=Cau	0	root	_	_
+4	ojmomosemaʔe	mosemaʔe	VERB	v	Aspect=Iter|Person[obj]=3|Person[subj]=3|Red=Mo|Voice=Cau	0	root	_	_
 5	,	,	PUNCT	punct	_	4	punct	_	_
 6	miawsuβa	miawsuβ	NOUN	n	Case=Ref	7	obj	_	_
 7	pota	potar	VERB	v	VerbForm=Ger	4	advcl	_	_
@@ -7050,7 +7050,7 @@
 7	,	,	PUNCT	punct	_	4	punct	_	_
 8	ko	ko	DET	dem	_	9	det	_	_
 9	taβa	taβ	NOUN	n	Case=Ref	10	obj	_	_
-10	poβupoβu	poβupoβu	VERB	n	Aspect=Iter|VerbForm=Ger	4	advcl	_	_
+10	poβupoβu	poβupoβu	VERB	n	Aspect=Iter|Red=Di|VerbForm=Ger	4	advcl	_	_
 11	.	.	PUNCT	punct	_	10	punct	_	_
 12	perapɨ	apɨk	NOUN	n	Number=Plur|Person=2|Rel=Cont	4	parataxis	_	_
 13	tataenɨne	ata	NOUN	v	Tense=Fut	12	nsubj	_	_
@@ -7875,7 +7875,7 @@
 10	,	,	PUNCT	punct	_	9	punct	_	_
 11	ʃerapɨaβo	apɨ	VERB	v	Number=Sing|Person=1|Rel=Cont|VerbForm=Ger	9	advcl	_	_
 12	,	,	PUNCT	punct	_	11	punct	_	_
-13	ʃeapɨpɨka	apɨk	NOUN	n	Aspect=Iter|Number=Sing|Person=1|Rel=Cont|VerbForm=Ger	9	advcl	_	_
+13	ʃeapɨpɨka	apɨk	NOUN	n	Aspect=Iter|Number=Sing|Person=1|Red=Mo|Rel=Cont|VerbForm=Ger	9	advcl	_	_
 14	.	.	PUNCT	punct	_	13	punct	_	_
 
 # sent_id = teatro-0236
@@ -8368,7 +8368,7 @@
 9	rawsu	awsuβ	NOUN	n	Rel=Cont	10	obj	_	_
 10	peʔaβo	awsuβ	NOUN	n	Rel=Cont	6	advcl	_	_
 11	,	,	PUNCT	punct	_	10	punct	_	_
-12	imomosema	mosem	VERB	v	Aspect=Iter|Rel=NCont|VerbForm=Ger|Voice=Cau	6	advcl	_	_
+12	imomosema	mosem	VERB	v	Aspect=Iter|Red=Mo|Rel=NCont|VerbForm=Ger|Voice=Cau	6	advcl	_	_
 13	,	,	PUNCT	punct	_	12	punct	_	_
 14	imomoʃɨaβo	imomoʃɨ	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	12	conj	_	_
 15	,	,	PUNCT	punct	_	14	punct	_	_
@@ -8401,7 +8401,7 @@
 14	,	,	PUNCT	punct	_	10	punct	_	_
 15	nerapekoβo	apeko	VERB	v	Number=Sing|Person=2|Rel=Cont|VerbForm=Ger	10	advcl	_	_
 16	,	,	PUNCT	punct	_	10	punct	_	_
-17	nesunesupa	suβ	VERB	v	Aspect=Iter|Number=Sing|Person=2|VerbForm=Ger	10	advcl	_	_
+17	nesunesupa	suβ	VERB	v	Aspect=Iter|Number=Sing|Person=2|Red=Di|VerbForm=Ger	10	advcl	_	_
 18	,	,	PUNCT	punct	_	10	punct	_	_
 19	oreɨβɨjme	ɨβɨjme	NOUN	n	Case=Loc	20	nmod	_	_
 20	nererupa	juβ	NOUN	n	Number=Sing|Person=2|VerbForm=Ger|Voice=SCau	10	obl	_	Auto=lemma

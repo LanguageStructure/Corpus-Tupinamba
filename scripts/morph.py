@@ -39,6 +39,17 @@ def allowed(feats, upos):
     return {k: v for k, v in feats.items() if v in ALLOWED.get((k, upos), ())}
 
 
+def syllables(s):
+    return sum(c in 'aeiouɨãẽĩõũ' for c in s)
+
+
+def reduplication(form):
+    """`Di` ou `Mo`, pelo número de sílabas do trecho que a forma repete (6.5.3.1), ou '' se nada se repete."""
+    w = form.lower().translate(str.maketrans('ãẽĩõũ', 'aeiou')).replace('\u0303', '').replace('ʷ', '')
+    copy = max((m[1] for k in range(len(w)) if (m := re.match(r'(\w{2,})\1', w[k:]))), key=len, default='')
+    return {0: '', 1: 'Mo'}.get(syllables(copy), 'Di')
+
+
 def is_v(ch):
     return bool(ch) and ch in VOWEL
 
@@ -198,10 +209,15 @@ def stem(u, depth=0):
                           {'emi': 'r', 'ero': 'r', 'eno': 'r', 'era': 'r'}.get(p, '0'), s.lemma, m))
     for k in range(2, len(u) - 1):                                 # reduplicação (6.5.3.1)
         a, b = u[:k], u[k:]
-        if b.startswith(a) and len(b) - len(a) <= 1:
+        if b.startswith(a) and len(b) - len(a) <= 1 and syllables(a) == syllables(b):
             for s in stem(b, depth + 1):
                 add(S(s.cost + (.2 if k > 2 else .8), s.cat, s.rel, s.lemma,
-                      {**s.feats, 'Aspect': 'Iter', 'Red': 'Di' if len(b) > 3 else 'Mo'}))
+                      {**s.feats, 'Aspect': 'Iter', 'Red': 'Di' if syllables(b) > 1 else 'Mo'}))
+        for i in range(1, k - 2):                                  # só o fim do radical: sapukaj → sapukapukaj
+            a, b = u[i:k], u[k:]
+            if u[:i] + b in ROOTS and b.startswith(a) and len(b) - len(a) <= 1 and syllables(a) == syllables(b) == 2:
+                for cat, rel, lemma, *_ in ROOTS[u[:i] + b]:
+                    add(S(1.2, cat, rel, lemma, {'Aspect': 'Iter', 'Red': 'Di'}))
     # composição nome + modificador (8.4): o segundo elemento modifica o primeiro
     if depth == 0:
         for k in range(3, len(u) - 2):

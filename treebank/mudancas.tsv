@@ -674,3 +674,23 @@ teatro-0152	3	taʃereroβja	feats	Mood=Per|Number=Sing|Person[psor]=1	Mood=Per|N
 teatro-0184	9	São	upos	PUNCT	PROPN	erro: estava como pontuação; igual a São Seβastião na mesma frase	
 teatro-0184	9	São	xpos	punct	propn	erro: estava como pontuação; igual a São Seβastião na mesma frase	
 teatro-0184	9	São	deprel	punct	compound	erro: estava como pontuação; igual a São Seβastião na mesma frase	
+araujo-0094	7	inupãnupã	feats	Aspect=Iter|Rel=NCont	Aspect=Iter|Red=Di|Rel=NCont	reduplicação (6.5.3.1)	
+araujo-0102	6	inupãnupã	feats	Aspect=Iter|Rel=NCont	Aspect=Iter|Red=Di|Rel=NCont	reduplicação (6.5.3.1)	
+araujo-0107	5	kutukutuka	feats	Aspect=Iter|VerbForm=Ger	Aspect=Iter|Red=Di|VerbForm=Ger	reduplicação (6.5.3.1)	
+araujo-0107	7	sasapa	feats	Aspect=Iter|VerbForm=Ger	Aspect=Iter|Red=Mo|VerbForm=Ger	reduplicação (6.5.3.1)	
+araujo-0113	5	ipetepeteka	feats	Aspect=Iter|Rel=Cont|VerbForm=Ger	Aspect=Iter|Red=Di|Rel=Cont|VerbForm=Ger	reduplicação (6.5.3.1)	
+araujo-0121	1	Oposẽposem	feats	Aspect=Iter|Person=3	Aspect=Iter|Person=3|Red=Di	reduplicação (6.5.3.1)	
+araujo-0133	4	seroʔaroʔa	feats	Aspect=Iter|Rel=NCont	Aspect=Iter|Red=Di|Rel=NCont	reduplicação (6.5.3.1)	
+araujo-0161	6	sekɨjsekɨjeteβo	feats	Aspect=Iter|Rel=NCont|VerbForm=Ger	Aspect=Iter|Red=Di|Rel=NCont|VerbForm=Ger	reduplicação (6.5.3.1)	
+teatro-0042	7	ojemopajepajeβo	feats	Aspect=Iter|Person=3|Reflex=Yes|VerbForm=Ger|Voice=Cau	Aspect=Iter|Person=3|Red=Di|Reflex=Yes|VerbForm=Ger|Voice=Cau	reduplicação (6.5.3.1)	
+teatro-0133	7	ojemoŋetaŋetaβo	feats	Aspect=Iter|Person=3|Reflex=Yes|VerbForm=Ger	Aspect=Iter|Person=3|Red=Di|Reflex=Yes|VerbForm=Ger	reduplicação (6.5.3.1)	
+teatro-0145	6	poβupoβu	feats	Aspect=Iter	Aspect=Iter|Red=Di	reduplicação (6.5.3.1)	
+teatro-0154	12	ojoapisapisapa	feats	Aspect=Iter|Person[subj]=3|Reflex=Yes|VerbForm=Ger	Aspect=Iter|Person[subj]=3|Red=Di|Reflex=Yes|VerbForm=Ger	reduplicação (6.5.3.1)	
+teatro-0163	1	Oioaʔoaʔo	feats	Aspect=Iter|Person=3|Recip=Yes|VerbForm=Ger	Aspect=Iter|Person=3|Recip=Yes|Red=Di|VerbForm=Ger	reduplicação (6.5.3.1)	
+teatro-0164	10	raʔãraʔaŋa	feats	Aspect=Iter|Rel=Cont|VerbForm=Ger	Aspect=Iter|Red=Di|Rel=Cont|VerbForm=Ger	reduplicação (6.5.3.1)	
+teatro-0164	15	ojemomorãmoraŋa	feats	Aspect=Iter|Person=3|Reflex=Yes|VerbForm=Ger|Voice=Cau	Aspect=Iter|Person=3|Red=Di|Reflex=Yes|VerbForm=Ger|Voice=Cau	reduplicação (6.5.3.1)	
+teatro-0165	4	ojmomosemaʔe	feats	Aspect=Iter|Person[obj]=3|Person[subj]=3|Voice=Cau	Aspect=Iter|Person[obj]=3|Person[subj]=3|Red=Mo|Voice=Cau	reduplicação (6.5.3.1)	
+teatro-0186	10	poβupoβu	feats	Aspect=Iter|VerbForm=Ger	Aspect=Iter|Red=Di|VerbForm=Ger	reduplicação (6.5.3.1)	
+teatro-0235	13	ʃeapɨpɨka	feats	Aspect=Iter|Number=Sing|Person=1|Rel=Cont|VerbForm=Ger	Aspect=Iter|Number=Sing|Person=1|Red=Mo|Rel=Cont|VerbForm=Ger	reduplicação (6.5.3.1)	
+poemas-0003	12	imomosema	feats	Aspect=Iter|Rel=NCont|VerbForm=Ger|Voice=Cau	Aspect=Iter|Red=Mo|Rel=NCont|VerbForm=Ger|Voice=Cau	reduplicação (6.5.3.1)	
+poemas-0006	17	nesunesupa	feats	Aspect=Iter|Number=Sing|Person=2|VerbForm=Ger	Aspect=Iter|Number=Sing|Person=2|Red=Di|VerbForm=Ger	reduplicação (6.5.3.1)	
