@@ -247,6 +247,24 @@ def check_poems(add, sent_ids):
             add('poemas', sid, '', 'sentenca-sem-arvore' if not seen[sid] else 'id-repetido', '')
 
 
+def check_grammar(add, sent_ids):
+    """Os exemplos da gramática: uma árvore por exemplo, na ordem do arquivo."""
+    examples = Counter(e['id'] for e in C.read_tsv(C.GRAMMAR / 'examples.tsv'))
+    seen = Counter()
+    for s in C.read_conllu(C.GRAMMAR_TREES):
+        sid = s.get('sent_id')
+        seen[sid.removeprefix('gramatica-')] += 1
+
+        def bad(kind, detail='', row=None):
+            add('gramatica', sid, row[0] if row else '', kind, detail)
+        check_structure(s, bad)
+        if any(x not in sent_ids for x in s.get('overlap').split()):
+            bad('relacao-quebrada', s.get('overlap'))
+    for x in examples | seen:
+        if examples[x] != 1 or seen[x] != 1:
+            add('gramatica', x, '', 'exemplo-sem-arvore' if not seen[x] else 'id-repetido', '')
+
+
 def main():
     issues = []
 
@@ -258,6 +276,7 @@ def main():
     check_links(add, unit_ids, sent_ids)
     check_catechism_trees(add)
     check_poems(add, sent_ids)
+    check_grammar(add, sent_ids)
     summary = dict(sorted(Counter(f'{i["layer"]}/{i["kind"]}' for i in issues).items()))
     C.write_tsv(OUT / 'issues.tsv', ['layer', 'item', 'token', 'kind', 'detail'], issues)
     text = json.dumps(summary, ensure_ascii=False, indent=1) + '\n'

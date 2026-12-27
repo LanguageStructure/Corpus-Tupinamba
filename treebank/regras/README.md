@@ -48,6 +48,12 @@ Na coluna MISC:
 - `Orth=1618` marca uma palavra que continua na grafia do impresso.
 - `Join=` traz a palavra inteira quando a conversão a deixou partida. O resto dela é `goeswith`.
 
+## Os exemplos da gramática
+
+`gramatica.conllu` vem de `scripts/grammar_examples.py`, que lê a glosa do livro em vez de analisar a forma. `gramatica-ajustes.tsv`
+tem uma linha por palavra corrigida: `id` do exemplo, `token` (contado antes de separar *potar*), `form`, e os valores novos
+de `head`, `deprel`, `upos`, `xpos`, `lemma` e `feats`. Uma célula vazia deixa o valor das regras.
+
 ## Convenções
 
 - Predicados inativos e possessivos são NOUN (5.5), assim como as formas não focais em *-i* e *-w*, com

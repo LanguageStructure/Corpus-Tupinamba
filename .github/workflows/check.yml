@@ -22,5 +22,7 @@ jobs:
         run: git diff --exit-code validation/
       - name: Catecismo e poemas pré-anotados em dia
         run: python scripts/preannotate.py --check
+      - name: Exemplos da gramática em dia
+        run: python scripts/grammar_examples.py --check
       - name: Site em dia
         run: python scripts/build_site.py --check

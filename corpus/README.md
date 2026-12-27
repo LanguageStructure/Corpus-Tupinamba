@@ -71,3 +71,20 @@ do poema 8, `ʔara` recebeu a glotal sem nota. As elisões ficaram como no verso
 
 O teatro de Anchieta, as cartas dos Camarões e os exemplos das gramáticas estão, por ora,
 só na [treebank](../treebank/README.md), e o site os lê de lá.
+
+## `gramatica-gerardi/`
+
+Os exemplos glosados de Fabrício Ferraz Gerardi, *A Role and Reference Grammar description of Tupinambá* (2023).
+`examples.tsv` tem um exemplo por linha: 756, com 2.226 palavras.
+
+| Coluna | Conteúdo |
+|---|---|
+| `id`, `page` | Número do exemplo e página do livro |
+| `text` | O texto, na ortografia do livro, sem acento gráfico |
+| `seg`, `gloss` | A segmentação e a glosa, palavra por palavra e morfema por morfema |
+| `trans`, `ref` | A tradução do livro para o inglês e a fonte que ele cita |
+| `also` | Outros exemplos com o mesmo texto, que não se repetem aqui |
+| `fixed` | `yes` se a segmentação ou a glosa foi acertada para ter o mesmo número de morfemas e de palavras que o texto |
+
+Ficaram de fora os exemplos de outras línguas, os agramaticais e os que o livro dá como não atestados. As árvores estão em
+`treebank/gramatica.conllu`.

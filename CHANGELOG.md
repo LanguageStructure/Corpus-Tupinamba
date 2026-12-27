@@ -2,6 +2,8 @@
 
 ## Não publicado
 
+- Os exemplos glosados da gramática de Ferraz Gerardi (2023) em `corpus/gramatica-gerardi/` e em CoNLL-U, em
+  `treebank/gramatica.conllu`: 756 sentenças, 2.226 palavras. As árvores vêm da glosa, por programa, e não foram conferidas pelo autor.
 - Página de estatísticas no site: palavras por texto, formas e sequências mais frequentes, diversidade lexical, classes,
   relações e traços. A análise feita à mão e a automática são contadas à parte.
 - Os 17 poemas em tupi de Anchieta (1.091 versos), na ortografia do livro e sem tradução, em

@@ -14,6 +14,8 @@ POEMS = ROOT / 'corpus' / 'poemas-anchieta'
 VERSES = POEMS / 'verses.tsv'
 POEM_LINKS = POEMS / 'treebank-links.tsv'
 POEM_TREES = ROOT / 'treebank' / 'poemas.conllu'               # os poemas inteiros, pré-anotados
+GRAMMAR = ROOT / 'corpus' / 'gramatica-gerardi'
+GRAMMAR_TREES = ROOT / 'treebank' / 'gramatica.conllu'          # os exemplos glosados da gramática
 
 GLOSSARY = ROOT / 'treebank' / 'glossario.tsv'                 # glosa de cada lema, em português
 
