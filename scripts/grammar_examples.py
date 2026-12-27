@@ -241,7 +241,7 @@ def analyse(form, seg, gloss, question):
             feats['Number'] = 'Plur'
         elif g == 'RED':
             feats['Aspect'] = 'Iter'
-            feats['Red'] = 'Di' if len(m) > 3 else 'Mo'
+            feats['Red'] = M.reduplication(''.join(p[0] for p in ps))
     # radicais que são sufixo na anotação: -wasu, -katu, -ete, -eta
     keep = []
     for i in roots:

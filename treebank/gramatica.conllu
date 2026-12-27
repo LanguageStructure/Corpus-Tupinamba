@@ -2222,7 +2222,7 @@
 # source = gerardi-2023
 # source_ref = p. 165, ex. 211b (VLB, I, 142)
 # annotation = automatico
-1	Aiakaŋekɨekɨj	ekɨj	VERB	v	Aspect=Iter|Incorp=Yes|Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Red=Mo	0	root	_	_
+1	Aiakaŋekɨekɨj	ekɨj	VERB	v	Aspect=Iter|Incorp=Yes|Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Red=Di	0	root	_	_
 
 # sent_id = gramatica-211c
 # text = Atuparuŋ aβati
@@ -2627,7 +2627,7 @@
 # source = gerardi-2023
 # source_ref = p. 177, ex. 233b (VLB, II, 32)
 # annotation = automatico
-1	Orojoapiapi	api	VERB	v	Aspect=Iter|Clusivity=Ex|Number=Plur|Person=1|Red=Mo|Voice=Rcp	0	root	_	_
+1	Orojoapiapi	api	VERB	v	Aspect=Iter|Clusivity=Ex|Number=Plur|Person=1|Red=Di|Voice=Rcp	0	root	_	_
 
 # sent_id = gramatica-234a
 # text = Atupãmoŋeta ʃejoese
@@ -8239,7 +8239,7 @@
 # source = gerardi-2023
 # source_ref = p. 343, ex. 495c (VLB, II, 129)
 # annotation = automatico
-1	Anosesem	sem	VERB	v	Aspect=Iter|Number=Sing|Person=1|Red=Di	0	root	_	_
+1	Anosesem	sem	VERB	v	Aspect=Iter|Number=Sing|Person=1|Red=Mo	0	root	_	_
 
 # sent_id = gramatica-496a
 # text = Oropaβ oromanõmo

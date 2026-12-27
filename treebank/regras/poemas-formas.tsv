@@ -131,8 +131,8 @@ taβaaŋaturãŋatu	taβaŋaturam	NOUN	n	Intens=Yes	n
 momo	momo	VERB	v	VerbForm=Ger	ger	vt	
 repʲakarama	epʲak	NOUN	n	Case=Ref|Rel=Cont|Tense=Fut	n		
 aseja	ejar	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1	fin	vt	
-iʔaŋajpaparapara	aŋajpaβ	NOUN	n	Aspect=Iter|Rel=NCont	pred		
-ojemorɨrɨrɨrɨja	morɨrɨj	VERB	v	Aspect=Iter|Person=3|Reflex=Yes|VerbForm=Ger	ger		
+iʔaŋajpaparapara	aŋajpaβ	NOUN	n	Aspect=Iter|Red=Di|Rel=NCont	pred		
+ojemorɨrɨrɨrɨja	morɨrɨj	VERB	v	Aspect=Iter|Person=3|Red=Di|Reflex=Yes|VerbForm=Ger	ger		
 jajemorɨrɨja	morɨrɨj	VERB	v	Clusivity=In|Number=Plur|Person=1|Reflex=Yes|VerbForm=Ger	ger		
 wijemorɨrɨja	morɨrɨj	VERB	v	Number=Sing|Person=1|Reflex=Yes|VerbForm=Ger	ger		
 maranatãwãme	maran	NOUN	n	Case=Loc|Intens=Yes	obl		
@@ -156,7 +156,7 @@ sɨgepe	ɨge	NOUN	n	Case=Loc|Rel=NCont	obl
 rɨge	ɨge	NOUN	n	Rel=Cont	n		
 rɨgepe	ɨge	NOUN	n	Case=Loc|Rel=Cont	obl		
 sɨgeporaŋa	ɨgeporaŋ	NOUN	n	Case=Ref|Rel=NCont	n		
-oporoporĩ	por	VERB	v	Aspect=Iter|Degree=Dim|Person=3	fin		
+oporoporĩ	por	VERB	v	Aspect=Iter|Degree=Dim|Person=3|Red=Di	fin		
 eresupi	upir	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=2	fin	vt	
 osupi	upir	VERB	v	Person[obj]=3|Person[subj]=3	fin	vt	
 nerupiri	upir	NOUN	n	NonFoc=Yes|Number[psor]=Sing|Person[psor]=2|Rel=Cont	nfoc	vt	
@@ -181,7 +181,7 @@ porese	ese	ADP	posp	_	pp
 oatɨβa	atɨβ	NOUN	n	Case=Ref|Reflex=Yes	n		
 neatɨβa	atɨβ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2	n		
 krusa	krusa	NOUN	n	_	n		
-jajpoasasa	poasaβ	VERB	v	Aspect=Iter|Clusivity=In|Number[subj]=Plur|Person[obj]=3|Person[subj]=1	fin	vt	
+jajpoasasa	poasaβ	VERB	v	Aspect=Iter|Clusivity=In|Number[subj]=Plur|Person[obj]=3|Person[subj]=1|Red=Mo	fin	vt	
 otɨmɨrojre	tɨm	NOUN	n	Mood=Sub|Reflex=Yes	sub		
 niβe	niβe	ADP	posp	Rel=Cont	adp		
 nerokɨpe	ok	NOUN	n	Case=Loc|Number[psor]=Sing|Person[psor]=2|Rel=Cont	obl		
@@ -221,7 +221,7 @@ mokamwaβo	kamu	VERB	v	VerbForm=Ger|Voice=Cau	ger	vt
 kamwaβo	kamu	VERB	v	VerbForm=Ger	ger	vt	
 ʃepojkatwaβo	poj	VERB	v	Intens=Yes|Number[psor]=Sing|Person[psor]=1|VerbForm=Ger	ger	vt	
 pepojkatwaβo	poj	VERB	v	Intens=Yes|Number[psor]=Plur|Person[psor]=2|VerbForm=Ger	ger	vt	
-orojajuβãjuβã	ajuβan	VERB	v	Aspect=Iter|Clusivity=Ex|Number[subj]=Plur|Person[obj]=3|Person[subj]=1	fin	vt	
+orojajuβãjuβã	ajuβan	VERB	v	Aspect=Iter|Clusivity=Ex|Number[subj]=Plur|Person[obj]=3|Person[subj]=1|Red=Di	fin	vt	
 pejajuβã	ajuβan	VERB	v	Mood=Imp|Number[subj]=Plur|Person[obj]=3|Person[subj]=2	fin	vt	
 renawama	in	NOUN	n	Case=Ref|Nomzr=Circ|Rel=Cont|Tense=Fut	n		
 tojeratã	jeratã	VERB	v	Mood=Per|Person=3	fin		
@@ -328,7 +328,7 @@ naβaβɨkaβa	aβaβɨk	NOUN	n	Case=Ref|Nomzr=Circ|Polarity=Neg	n
 isɨporaŋa	sɨporaŋ	NOUN	n	Case=Ref|Rel=NCont	n		
 ojemomirĩ	mirĩ	VERB	v	Person=3|Reflex=Yes|Voice=Cau	fin		
 sɨari	ʔar	NOUN	n	NonFoc=Yes	nfoc		
-imojasewasewaβo	jaseʔo	VERB	v	Aspect=Iter|Rel=NCont|VerbForm=Ger|Voice=Cau	ger	vt	
+imojasewasewaβo	jaseʔo	VERB	v	Aspect=Iter|Red=Di|Rel=NCont|VerbForm=Ger|Voice=Cau	ger	vt	
 iasoʔikatwaβo	asoʔi	VERB	v	Intens=Yes|Rel=NCont|VerbForm=Ger	ger	vt	
 ikamusej	kamusej	NOUN	n	Rel=NCont	pred		
 iporeawsumirĩ	poreawsuβ	NOUN	n	Degree=Dim|Rel=NCont	n		
@@ -376,7 +376,7 @@ janejaramoŋatu	jar	NOUN	n	Case=Tra|Clusivity=In|Intens=Yes|Number[psor]=Plur|Pe
 tireko	ereko	VERB	v	Clusivity=In|Mood=Per|Number[subj]=Plur|Person[obj]=3|Person[subj]=1	fin	vt	
 timomuru	muru	VERB	v	Clusivity=In|Mood=Per|Number[subj]=Plur|Person[obj]=3|Person[subj]=1|Voice=Cau	fin	vt	
 nimaranaŋaj	maran	NOUN	n	Polarity=Neg|Rel=NCont	pred		
-janerapekopekoβo	apeko	VERB	v	Aspect=Iter|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont|VerbForm=Ger	ger	vt	
+janerapekopekoβo	apeko	VERB	v	Aspect=Iter|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Red=Di|Rel=Cont|VerbForm=Ger	ger	vt	
 janeʔaŋɨme	ʔaŋ	NOUN	n	Case=Loc|Clusivity=In|Number[psor]=Plur|Person[psor]=1	obl		
 ijeʔẽporaŋenupa	jeʔeŋporaŋenuβ	VERB	v	Rel=NCont|VerbForm=Ger	ger	vt	
 nojanuj	anuβ	VERB	v	Person[obj]=3|Person[subj]=3|Polarity=Neg	fin	vt	
@@ -393,16 +393,16 @@ janesenõja	enõj	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	
 ojanaʔupa	jan	VERB	v	Person=3|VerbForm=Ger	ger		
 oβeβe	βeβe	VERB	v	Person=3	fin		
 tjamorɨ	orɨβ	VERB	v	Clusivity=In|Mood=Per|Number[subj]=Plur|Person[obj]=3|Person[subj]=1|Voice=Cau	fin	vt	
-Janemomurumuru	muru	VERB	v	Aspect=Iter|Clusivity=In|Number[obj]=Plur|Person[obj]=1|Person[subj]=3|Voice=Cau	fin	vt	
+Janemomurumuru	muru	VERB	v	Aspect=Iter|Clusivity=In|Number[obj]=Plur|Person[obj]=1|Person[subj]=3|Red=Di|Voice=Cau	fin	vt	
 ja	ja	ADP	posp	Rel=Cont	adp		
 janerakɨpʷemou	akɨpʷemou	VERB	v	Clusivity=In|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	fin	vt	
 erenupa	erenuβ	VERB	v	VerbForm=Ger	ger	vt	
-janerepejãpejã	epejan	VERB	v	Aspect=Iter|Clusivity=In|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	fin	vt	
+janerepejãpejã	epejan	VERB	v	Aspect=Iter|Clusivity=In|Number[obj]=Plur|Person[obj]=1|Person[subj]=3|Red=Di	fin	vt	
 janemomoʃɨmoʔaŋa	momoʃɨmoʔaŋ	VERB	v	Clusivity=In|Number[psor]=Plur|Person[psor]=1|VerbForm=Ger	ger	vt	
-osenopʷãpʷã	enopʷan	VERB	v	Aspect=Iter|Person[obj]=3|Person[subj]=3	fin	vt	
+osenopʷãpʷã	enopʷan	VERB	v	Aspect=Iter|Person[obj]=3|Person[subj]=3|Red=Mo	fin	vt	
 ojrarõ	irarõ	VERB	v	Person[obj]=3|Person[subj]=3	fin	vt	
-ojekotɨrũtɨruŋ	kotɨruŋ	VERB	v	Aspect=Iter|Person=3|Reflex=Yes	fin		
-opurũpuruŋ	puruŋ	VERB	v	Aspect=Iter|Person=3	fin		
+ojekotɨrũtɨruŋ	kotɨruŋ	VERB	v	Aspect=Iter|Person=3|Red=Di|Reflex=Yes	fin		
+opurũpuruŋ	puruŋ	VERB	v	Aspect=Iter|Person=3|Red=Di	fin		
 osunuŋ	sunuŋ	VERB	v	Person=3	fin		
 ʔa	ʔar	NOUN	n	_	n		
 seroβjakatwaβo	eroβjar	VERB	v	Intens=Yes|Rel=NCont|VerbForm=Ger	ger	vt	
@@ -410,7 +410,7 @@ rerui	ur	NOUN	n	NonFoc=Yes|Rel=Cont|Voice=SCau	nfoc	vt
 rekopʷeraʔaŋa	ekopʷeraʔaŋ	VERB	v	Rel=Cont|VerbForm=Ger	ger	vt	
 ajemoesãiŋatu	esãj	VERB	v	Intens=Yes|Number=Sing|Person=1|Reflex=Yes|Voice=Cau	fin		
 moaβajteβo	aβajte	VERB	v	VerbForm=Ger|Voice=Cau	ger	vt	
-eʔimemwãmemwã	ʔi	VERB	v	Aspect=Iter|Person=3	fin		
+eʔimemwãmemwã	ʔi	VERB	v	Aspect=Iter|Person=3|Red=Di	fin		
 miawsuβamwerĩ	miawsuβ	NOUN	n	Degree=Dim|Tense=Past	n		
 tate	tate	INTJ	intj	_	intj		
 ijemoɨrõnua	jemoɨrõnuar	NOUN	n	Rel=NCont	n		
