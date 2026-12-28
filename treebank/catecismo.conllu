@@ -24386,7 +24386,7 @@
 4	Tupã	Tupã	PROPN	propn	_	5	nmod	_	_
 5	renõjnara	enõj	NOUN	n	Case=Ref|Nomzr=Ag|Rel=Cont	0	root	_	SpaceAfter=No
 6	,	,	PUNCT	punct	_	5	punct	_	_
-7	najmopopotaruwan	mopor	NOUN	n	Polarity=Neg|Rel=NCont|Tense=Fut	5	parataxis	_	SpaceAfter=No
+7	najmopopotaruwan	potar	NOUN	n	Aspect=Iter|Polarity=Neg|Red=Mo|Rel=NCont|Tense=Fut|Voice=Cau	5	parataxis	_	SpaceAfter=No
 8	,	,	PUNCT	punct	_	5	punct	_	_
 9	marãpe	marã	ADV	adv	Int=Yes	5	advmod	_	SpaceAfter=No
 10	?	?	PUNCT	punct	_	5	punct	_	_
