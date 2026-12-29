@@ -3246,7 +3246,7 @@
 # source_ref = p. 201, ex. 259c (DC, II, 6)
 # annotation = automatico
 1-2	Nererojeβɨriβepotaripe	_	_	_	_	_	_	_	_
-1	Nererojeβɨriβe	jeβɨr	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=SCau	2	xcomp	_	_
+1	Nererojeβɨriβe	erojeβɨr	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=SCau	2	xcomp	_	_
 2	potaripe	potar	VERB	v	Int=Yes|Polarity=Neg	0	root	_	_
 3	nerekopʷera	eko	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont|Tense=Past	2	obj	_	SpaceAfter=No
 4	?	?	PUNCT	punct	_	2	punct	_	_

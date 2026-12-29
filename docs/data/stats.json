@@ -13,8 +13,8 @@
   },
   "status": {
    "fonte": 68,
-   "automatico": 2720,
-   "revisado": 21
+   "automatico": 2717,
+   "revisado": 24
   },
   "spelling": {
    "fonologica": 17,
@@ -82,7 +82,7 @@
   "sentences": 579,
   "words": 4485,
   "no_punct": 3438,
-  "lemmas": 1261,
+  "lemmas": 1259,
   "linked": 205,
   "por": 360,
   "por_unreviewed": 260,
@@ -140,33 +140,33 @@
  "poems": {
   "poems": 17,
   "verses": 1091,
-  "words": 2452
+  "words": 2466
  },
  "catechism_trees": {
   "sentences": 2809,
-  "words": 30639,
+  "words": 30627,
   "annotation": {
-   "automatico": 2606,
+   "automatico": 2600,
    "treebank": 173,
-   "revisado": 30
+   "revisado": 36
   },
   "confidence": {
-   "alta": 17519,
-   "media": 3427,
-   "baixa": 2654
+   "alta": 17520,
+   "media": 3380,
+   "baixa": 2640
   }
  },
  "poem_trees": {
   "sentences": 444,
-  "words": 3593,
+  "words": 3607,
   "annotation": {
-   "automatico": 432,
+   "automatico": 425,
    "treebank": 12,
-   "revisado": 0
+   "revisado": 7
   },
   "confidence": {
-   "alta": 1604,
-   "media": 763,
+   "alta": 1605,
+   "media": 734,
    "baixa": 1
   }
  },

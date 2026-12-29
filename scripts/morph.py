@@ -206,7 +206,8 @@ def stem(u, depth=0):
                 if m is not None:
                     keep = 'n' if 'Nomzr' in s.feats else cat
                     add(S(s.cost + cost + extra, keep, s.rel if p == 'emi' and 0 else
-                          {'emi': 'r', 'ero': 'r', 'eno': 'r', 'era': 'r'}.get(p, '0'), s.lemma, m))
+                          {'emi': 'r', 'ero': 'r', 'eno': 'r', 'era': 'r'}.get(p, '0'),
+                          'erojeβɨr' if s.lemma == 'jeβɨr' and 'SCau' in feats.values() else s.lemma, m))
     for k in range(2, len(u) - 1):                                 # reduplicação (6.5.3.1)
         a, b = u[:k], u[k:]
         if b.startswith(a) and len(b) - len(a) <= 1 and syllables(a) == syllables(b):
@@ -342,7 +343,8 @@ def core(w):
         if 'Priv' in m:
             m['Polarity'] = 'Neg'
         xpos = {'NOUN': 'n', 'VERB': 'v'}[upos]
-        out.append(A(cost + s.cost, upos, xpos, s.lemma, m, kind, s.cat == 'vt', 'Nomzr' in m, s.rel,
+        lemma = 'po' if s.lemma == 'por' and m.get('Case') == 'Loc' and w.endswith('pope') else s.lemma    # na mão
+        out.append(A(cost + s.cost, upos, xpos, lemma, m, kind, s.cat == 'vt', 'Nomzr' in m, s.rel,
                      not any(k in m for k in ('Rel', 'Reflex', 'Person', 'Person[psor]'))))
 
     ends = finals(w)
@@ -372,13 +374,16 @@ def core(w):
                     if p in ('ogu', 'ow') and r[:1] != 'e':
                         continue
                     base = ec + (.3 if hort == 't' and p == 'a' else .1 if hort else 0) + (.1 if neg else 0)
-                    for obj in ('i', 'j', 's', ''):
+                    for obj in ('i', 'j', 's', 'jo', ''):
                         if obj and not r.startswith(obj):
                             continue
                         for s in stem(r[len(obj):]):
                             if s.cat == 'n' and not (s.feats.get('Voice')):
                                 continue
                             if obj and s.cat != 'vt' or 'Nomzr' in s.feats:
+                                continue
+                            # objeto jo- só antes de radical de uma sílaba: ojomim, erejoka
+                            if obj == 'jo' and (s.feats or syllables(s.lemma) > 1 or s.lemma[0] in 'ʔaeiouɨ'):
                                 continue
                             c = base + (0 if s.cat in ('vi', 'vt') else .8)
                             if s.cat == 'vt' and not obj:          # objeto incorporado, je-, ou i- perdido
@@ -560,7 +565,7 @@ def closed(w):
         kind = 'ger'
     if w in ('jaβa', 'ʔjaβa'):
         kind = 'n'
-    if w == 'βerameʔĩ':                                            # parecer: xcomp do verbo anterior
+    if w in ('βerameʔĩ', 'rameʔĩ'):                                            # parecer: xcomp do verbo anterior
         kind = 'adv'
     if w == 'eʔɨmeβe':                                             # antes de: liga-se como posposição
         kind = 'adp'

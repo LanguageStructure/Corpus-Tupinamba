@@ -847,7 +847,7 @@
 7	okaruape	karuaβ	NOUN	n	Case=Loc|Reflex=Yes	1	obl	_	Conf=media|SpaceAfter=No
 8	,	,	PUNCT	punct	_	1	punct	_	_
 9	miape	miape	NOUN	n	_	17	nsubj	_	_
-10	opope	por	NOUN	n	Case=Loc|Reflex=Yes	17	obl	_	_
+10	opope	po	NOUN	n	Case=Loc|Reflex=Yes	17	obl	_	_
 11	wemijara	jar	NOUN	n	Case=Ref|Nomzr=DevPass|Reflex=Yes	17	obl	_	_
 12	imojeβɨuʔ	_	NOUN	n	_	17	obl	_	Conf=baixa|SpaceAfter=No
 13	+	+	PUNCT	punct	_	17	punct	_	_
@@ -2253,7 +2253,7 @@
 20	kupepe	kupe	NOUN	n	Case=Loc	24	obl	_	_
 21	soʔo	oʔo	NOUN	n	Rel=NCont	22	nmod	_	_
 22	mimaβa	mim	NOUN	n	Case=Ref|Nomzr=Circ	23	nmod	_	_
-23	roka	oka	NOUN	n	Rel=Cont	24	nsubj	_	Conf=media
+23	roka	ok	NOUN	n	Case=Ref|Rel=Cont	24	nsubj	_	_
 24	owar	war	NOUN	n	Reflex=Yes	3	parataxis	_	_
 25	wpaβamo	paβ	NOUN	n	Case=Tra|Reflex=Yes	24	obl	_	Conf=media|SpaceAfter=No
 26	.	.	PUNCT	punct	_	3	punct	_	_
@@ -2703,7 +2703,7 @@
 30	piar	piar	NOUN	n	_	17	parataxis	_	Conf=media|SpaceAfter=No
 31	,	,	PUNCT	punct	_	30	punct	_	_
 32	serã	serã	PART	prcl	Int=Yes	30	discourse	_	_
-33	pɨʔa	pɨʔ	NOUN	n	Case=Ref	34	nmod	_	Conf=media
+33	pɨʔa	pɨʔa	NOUN	n	_	34	nmod	_	_
 34	rejmawera	ejmaβ	NOUN	n	Case=Ref|Rel=Cont|Tense=Past	35	nmod	_	_
 35	repɨramo	epɨ	NOUN	n	Case=Tra|Rel=Cont	38	obl	_	_
 36	ise	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	38	nsubj	_	_
@@ -3536,8 +3536,8 @@
 # text_status = automatico
 # annotation = automatico
 1	Salve	salve	NOUN	n	_	0	root	_	_
-2	raija	_	NOUN	n	_	1	appos	_	Conf=baixa
-3	morawsuβara	_	NOUN	n	_	4	nmod	_	Conf=baixa
+2	raija	_	NOUN	n	_	3	nmod	_	Conf=baixa
+3	morawsuβara	morawsuβar	NOUN	n	Case=Ref	4	nmod	_	_
 4	sɨ	sɨ	NOUN	n	_	1	appos	_	_
 5	tekoβe	tekoβe	NOUN	n	_	1	appos	_	Conf=media
 6	seʔẽβaʔe	_	NOUN	n	Nomzr=Rel	5	acl	_	Conf=baixa|SpaceAfter=No
@@ -4137,7 +4137,7 @@
 7	ase	ase	PRON	pron	PronType=Prs	8	nmod	_	_
 8	maʔe	maʔe	NOUN	n	_	9	obj	_	_
 9	moja	mojar	VERB	v	VerbForm=Ger	6	advcl	_	Conf=media
-10	oka	oka	NOUN	n	_	9	nsubj	_	Conf=media|SpaceAfter=No
+10	oka	ok	NOUN	n	Case=Ref	9	nsubj	_	Conf=media|SpaceAfter=No
 11	:	:	PUNCT	punct	_	6	punct	_	_
 12	oemitɨmwerɨpɨ	_	NOUN	n	_	14	obl	_	Conf=baixa
 13	pupe	pupe	ADP	posp	Rel=Cont	12	case	_	_
@@ -4472,7 +4472,7 @@
 # annotation = automatico
 1	Tekokatuete	ekokatu	NOUN	n	Intens=Yes|Rel=Hum	2	nmod	_	_
 2	rerekoara	erekoar	NOUN	n	Case=Ref|Rel=Cont	3	nmod	_	_
-3	pɨʔa	pɨʔ	NOUN	n	Case=Ref	4	nmod	_	Conf=media
+3	pɨʔa	pɨʔa	NOUN	n	_	4	nmod	_	_
 4	memuã	memuã	NOUN	n	_	5	nsubj	_	_
 5	eʔi	ʔi	VERB	v	Person=3	9	parataxis	_	_
 6	maʔe	maʔe	NOUN	n	_	5	obl	_	_
@@ -4543,7 +4543,7 @@
 30	.	.	PUNCT	punct	_	1	punct	_	_
 31	6	6	NUM	num	NumType=Card	1	parataxis	_	SpaceAfter=No
 32	.	.	PUNCT	punct	_	1	punct	_	_
-33	morawsuβara	_	NOUN	n	_	1	parataxis	_	Conf=baixa
+33	morawsuβara	morawsuβar	NOUN	n	Case=Ref	1	parataxis	_	_
 34	7	7	NUM	num	NumType=Card	33	nummod	_	SpaceAfter=No
 35	.	.	PUNCT	punct	_	1	punct	_	_
 36	Tupã	Tupã	PROPN	propn	_	37	nmod	_	_
@@ -5235,7 +5235,7 @@
 # treebank_id = araujo-0028
 # text_status = automatico
 # annotation = automatico
-1	Oka	oka	NOUN	n	_	3	obl	_	Conf=media
+1	Oka	ok	NOUN	n	Case=Ref	3	obl	_	Conf=media
 2	swi	swi	ADP	posp	Rel=Cont	1	case	_	_
 3	osem	sem	VERB	v	Person=3	0	root	_	_
 4	aβe	aβe	ADV	adv	_	3	advmod	_	_
@@ -6375,7 +6375,7 @@
 3	rekow	eko	NOUN	n	NonFoc=Yes|Rel=Cont	5	parataxis	_	_
 4	ipupe	pupe	ADP	posp	Rel=NCont	3	obl	_	_
 5	oisɨ	sɨβ	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
-6	pɨʔa	pɨʔ	NOUN	n	Case=Ref	5	obj	_	Conf=media|SpaceAfter=No
+6	pɨʔa	pɨʔa	NOUN	n	_	5	obj	_	SpaceAfter=No
 7	?	?	PUNCT	punct	_	5	punct	_	_
 
 # sent_id = araujo.l1c04.d3.050
@@ -6839,7 +6839,7 @@
 1	Marã	marã	ADV	adv	_	2	advmod	_	_
 2	eʔipe	ʔi	VERB	v	Int=Yes|Person=3	0	root	_	_
 3	ak	_	NOUN	n	_	2	nsubj	_	Conf=baixa
-4	opɨʔape	pɨʔa	NOUN	n	Case=Loc|Reflex=Yes	2	obl	_	Conf=media
+4	opɨʔape	pɨʔa	NOUN	n	Case=Loc|Reflex=Yes	2	obl	_	_
 5	Tupã	Tupã	PROPN	propn	_	2	obl	_	_
 6	supe	supe	ADP	posp	Rel=Cont	5	case	_	SpaceAfter=No
 7	,	,	PUNCT	punct	_	2	punct	_	_
@@ -6938,7 +6938,7 @@
 2	eʔi	ʔi	VERB	v	Person=3	0	root	_	_
 3	βepe	βe	ADV	adv	Int=Yes	2	advmod	_	_
 4	ase	ase	PRON	pron	PronType=Prs	2	nsubj	_	_
-5	opɨʔape	pɨʔa	NOUN	n	Case=Loc|Reflex=Yes	2	obl	_	Conf=media|SpaceAfter=No
+5	opɨʔape	pɨʔa	NOUN	n	Case=Loc|Reflex=Yes	2	obl	_	SpaceAfter=No
 6	,	,	PUNCT	punct	_	2	punct	_	_
 7	oreruβ	uβ	NOUN	n	Clusivity=Ex|Number[psor]=Plur|Person[psor]=1|Rel=Cont	2	parataxis	_	_
 8	ojaβo	ʔi	VERB	v	Person=3|VerbForm=Ger	7	advcl	_	SpaceAfter=No
@@ -7102,7 +7102,7 @@
 3	supe	supe	ADP	posp	Rel=Cont	2	case	_	SpaceAfter=No
 4	,	,	PUNCT	punct	_	8	punct	_	_
 5	jẽ	jẽ	PART	prcl	_	8	discourse	_	_
-6	pɨʔa	pɨʔ	NOUN	n	Case=Ref	7	nmod	_	Conf=media
+6	pɨʔa	pɨʔa	NOUN	n	_	7	nmod	_	_
 7	kuʔuka	kuʔuk	NOUN	n	Case=Ref	8	nsubj	_	_
 8	potareme	potar	NOUN	n	Mood=Sub	0	root	_	SpaceAfter=No
 9	.	.	PUNCT	punct	_	8	punct	_	_
@@ -7151,7 +7151,7 @@
 1	Marã	marã	ADV	adv	_	2	advmod	_	_
 2	eʔipe	ʔi	VERB	v	Int=Yes|Person=3	7	parataxis	_	_
 3	ase	ase	PRON	pron	PronType=Prs	2	nsubj	_	_
-4	opɨʔape	pɨʔa	NOUN	n	Case=Loc|Reflex=Yes	2	obl	_	Conf=media
+4	opɨʔape	pɨʔa	NOUN	n	Case=Loc|Reflex=Yes	2	obl	_	_
 5	ɨβaka	ɨβak	NOUN	n	Case=Ref	7	obl	_	_
 6	rese	ese	ADP	posp	Rel=Cont	5	case	_	_
 7	omaʔemone	moneβ	VERB	v	Person=3	0	root	_	Conf=media|SpaceAfter=No
@@ -7259,7 +7259,7 @@
 # text_status = automatico
 # annotation = automatico
 1	Mã	mã	PART	prcl	_	3	discourse	_	_
-2	rameʔĩpe	ame	NOUN	n	Case=Loc|Degree=Dim|Rel=Cont	3	obl	_	Conf=media
+2	rameʔĩpe	rameʔĩ	ADV	adv	Int=Yes	3	advmod	_	_
 3	ɨpɨ	ɨpɨ	NOUN	n	_	0	root	_	Alt=ipɨ|Conf=media|SpaceAfter=No
 4	?	?	PUNCT	punct	_	3	punct	_	_
 
@@ -8252,7 +8252,7 @@
 11	ojasewaβo	_	VERB	v	_	0	root	_	Conf=baixa|SpaceAfter=No
 12	,	,	PUNCT	punct	_	11	punct	_	_
 13-14	serojeβɨpotareʔɨma	_	_	_	_	_	_	_	SpaceAfter=No
-13	serojeβɨ	jeβɨr	VERB	v	Rel=NCont|Voice=SCau	14	xcomp	_	_
+13	serojeβɨ	erojeβɨr	VERB	v	Rel=NCont|Voice=SCau	14	xcomp	_	_
 14	potareʔɨma	potar	VERB	v	Polarity=Neg|Priv=Yes|VerbForm=Ger	11	advcl	_	Conf=media
 15	.	.	PUNCT	punct	_	11	punct	_	_
 
@@ -8265,7 +8265,7 @@
 1	Marã	marã	ADV	adv	_	2	advmod	_	_
 2	eʔipe	ʔi	VERB	v	Int=Yes|Person=3	0	root	_	_
 3	ase	ase	PRON	pron	PronType=Prs	2	nsubj	_	_
-4	opɨʔape	pɨʔa	NOUN	n	Case=Loc|Reflex=Yes	5	obl	_	Conf=media
+4	opɨʔape	pɨʔa	NOUN	n	Case=Loc|Reflex=Yes	5	obl	_	_
 5	imoasɨaβo	asɨ	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	2	advcl	_	SpaceAfter=No
 6	?	?	PUNCT	punct	_	2	punct	_	_
 
@@ -8573,7 +8573,7 @@
 7	ase	ase	PRON	pron	PronType=Prs	8	nmod	_	_
 8	roʔo	oʔo	NOUN	n	Rel=Cont	3	nsubj	_	_
 9	ase	ase	PRON	pron	PronType=Prs	10	nmod	_	_
-10	momoʃɨ	momoʃɨ	NOUN	n	_	11	nmod	_	_
+10	momoʃɨ	poʃɨ	NOUN	n	Voice=Cau	11	nmod	_	Conf=media
 11	potara	potar	NOUN	n	Case=Ref	3	obl	_	_
 12	supe	supe	ADP	posp	Rel=Cont	11	case	_	_
 13	βe	βe	ADV	adv	_	3	advmod	_	SpaceAfter=No
@@ -8614,8 +8614,8 @@
 15	.	.	PUNCT	punct	_	11	punct	_	_
 
 # sent_id = araujo.l1c05.d4.6.007
-# text = ojpotarɨpe ame Tupã ajpoβaʔe ase ipo rara?
-# text_marked = {ojpotarɨpe|ojpotarĩpe} ame Tupã ajpoβaʔe ase ipo rara?
+# text = ojpotarɨpe ame Tupã ajpoβaʔe ase iporara?
+# text_marked = {ojpotarɨpe|ojpotarĩpe} ame Tupã ajpoβaʔe ase iporara?
 # speaker = M
 # text_orig = Oipotaripe ame Tupa aipobaeacê y porara?
 # text_status = automatico
@@ -8624,10 +8624,9 @@
 2	ame	ame	NOUN	n	_	1	obj	_	_
 3	Tupã	Tupã	PROPN	propn	_	1	nsubj	_	_
 4	ajpoβaʔe	ajpo	PRON	pron	PronType=Dem	3	acl	_	_
-5	ase	ase	PRON	pron	PronType=Prs	1	obl	_	_
-6	ipo	po	NOUN	n	Rel=NCont	7	nmod	_	Conf=media
-7	rara	ara	NOUN	n	Rel=Cont	1	obl	_	Conf=media|SpaceAfter=No
-8	?	?	PUNCT	punct	_	1	punct	_	_
+5	ase	ase	PRON	pron	PronType=Prs	6	nsubj	_	_
+6	iporara	porar	VERB	v	Rel=NCont|VerbForm=Ger	1	advcl	_	Conf=media|SpaceAfter=No
+7	?	?	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = araujo.l1c05.d4.6.008
 # text = Ojpotarĩ.
@@ -9020,7 +9019,7 @@
 8	ao	_	NOUN	n	_	2	obl	_	Conf=baixa|SpaceAfter=No
 9	,	,	PUNCT	punct	_	2	punct	_	_
 10	Ajaŋa	ajaŋ	NOUN	n	Case=Ref	11	nmod	_	_
-11	pope	por	NOUN	n	Case=Loc	13	obl	_	_
+11	pope	po	NOUN	n	Case=Loc	13	obl	_	_
 12	ase	ase	PRON	pron	PronType=Prs	13	obj	_	_
 13	meʔeŋa	meʔeŋ	VERB	v	VerbForm=Ger	2	advcl	_	Conf=media|SpaceAfter=No
 14	.	.	PUNCT	punct	_	2	punct	_	_
@@ -9621,13 +9620,13 @@
 2	remiawsukaturamo	_	NOUN	n	Case=Tra	3	obl	_	Conf=baixa
 3	sekow	eko	NOUN	n	NonFoc=Yes|Rel=NCont	0	root	_	SpaceAfter=No
 4	,	,	PUNCT	punct	_	3	punct	_	_
-5	Tupã	Tupã	PROPN	propn	_	3	obl	_	_
-6	oawsuβa	awsuβ	NOUN	n	Case=Ref|Reflex=Yes	7	nmod	_	Conf=media
-7	poepɨka	poepɨk	NOUN	n	Case=Ref	3	obl	_	SpaceAfter=No
-8	,	,	PUNCT	punct	_	3	punct	_	_
-9	sawsup	_	NOUN	n	_	3	obl	_	Conf=baixa
+5	Tupã	Tupã	PROPN	propn	_	7	nsubj	_	_
+6	oawsuβa	awsuβ	NOUN	n	Case=Ref|Reflex=Yes	7	obj	_	Conf=media
+7	poepɨka	poepɨk	VERB	v	VerbForm=Ger	3	advcl	_	Conf=media|SpaceAfter=No
+8	,	,	PUNCT	punct	_	7	punct	_	_
+9	sawsup	_	NOUN	n	_	7	obl	_	Conf=baixa
 10	aŋ	aŋ	DET	dem	_	9	det	_	Alt=ʔaŋ|Conf=media
-11	o	o	PRON	pron	PronType=Prs|Reflex=Yes	3	obl	_	SpaceAfter=No
+11	o	o	PRON	pron	PronType=Prs|Reflex=Yes	7	obl	_	SpaceAfter=No
 12	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = araujo.l1c06.d5.1.007
@@ -9797,7 +9796,7 @@
 1	Marã	marã	ADV	adv	_	2	advmod	_	_
 2	eʔipe	ʔi	VERB	v	Int=Yes|Person=3	0	root	_	_
 3	ase	ase	PRON	pron	PronType=Prs	2	nsubj	_	_
-4	opɨʔape	pɨʔa	NOUN	n	Case=Loc|Reflex=Yes	2	obl	_	Conf=media|SpaceAfter=No
+4	opɨʔape	pɨʔa	NOUN	n	Case=Loc|Reflex=Yes	2	obl	_	SpaceAfter=No
 5	?	?	PUNCT	punct	_	2	punct	_	_
 6	ajpo	ajpo	DET	dem	_	7	nsubj	_	_
 7	ojaβo	ʔi	VERB	v	Person=3|VerbForm=Ger	2	parataxis	_	_
@@ -10226,7 +10225,7 @@
 1	Marã	marã	ADV	adv	_	2	advmod	_	_
 2	eʔipe	ʔi	VERB	v	Int=Yes|Person=3	7	parataxis	_	_
 3	ase	ase	PRON	pron	PronType=Prs	2	nsubj	_	_
-4	opɨʔape	pɨʔa	NOUN	n	Case=Loc|Reflex=Yes	2	obl	_	Conf=media
+4	opɨʔape	pɨʔa	NOUN	n	Case=Loc|Reflex=Yes	2	obl	_	_
 5	Imobeucatu	Imobeucatu	PROPN	propn	_	6	nmod	_	Conf=baixa|Orth=1618
 6	pɨʔiramo	pɨʔi	NOUN	n	Case=Tra	7	obl	_	Alt=piramo|Conf=media
 7	erejko	iko	VERB	v	Number=Sing|Person=2	0	root	_	SpaceAfter=No
@@ -10886,8 +10885,8 @@
 1	Marãŋatupe	marãŋatu	ADV	adv	Int=Yes	3	advmod	_	_
 2	ase	ase	PRON	pron	PronType=Prs	3	nsubj	_	_
 3	rekow	eko	NOUN	n	NonFoc=Yes|Rel=Cont	0	root	_	_
-4	seko	eko	NOUN	n	Rel=NCont	5	nmod	_	_
-5	poepɨka	poepɨk	NOUN	n	Case=Ref	3	obl	_	SpaceAfter=No
+4	seko	eko	NOUN	n	Rel=NCont	5	obj	_	_
+5	poepɨka	poepɨk	VERB	v	VerbForm=Ger	3	advcl	_	Conf=media|SpaceAfter=No
 6	?	?	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = araujo.l1c06.d5.5.023
@@ -11827,13 +11826,13 @@
 8	?	?	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = araujo.l2c02.d2.006
-# text = Na βaʔe ruã.
+# text = Na maʔe ruã.
 # speaker = D
 # text_orig = Nà baêrua.
 # text_status = automatico
 # annotation = automatico
 1	Na	na	PART	prcl	Polarity=Neg	2	advmod	_	_
-2	βaʔe	_	NOUN	n	Nomzr=Rel	0	root	_	Conf=baixa
+2	maʔe	maʔe	NOUN	n	_	0	root	_	_
 3	ruã	ruã	PART	prcl	Polarity=Neg	2	advmod	_	SpaceAfter=No
 4	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -13326,10 +13325,10 @@
 2	ʔu	ʔu	NOUN	n	_	1	nsubj	_	_
 3	jaβiʔõ	jaβiʔõ	DET	det	_	2	det	_	_
 4	janemoɨβɨmo	ɨβɨr	VERB	v	Clusivity=In|Mood=Cnd|Person[psor]=1|VerbForm=Ger|Voice=Cau	1	advcl	_	Conf=media
-5	oka	oka	NOUN	n	_	6	nmod	_	Conf=media
+5	oka	ok	NOUN	n	Case=Ref	6	nmod	_	Conf=media
 6	kʷaβamo	kʷaβ	NOUN	n	Case=Tra	4	obl	_	_
-7	jepɨtasokʷera	_	NOUN	n	_	8	nsubj	_	Conf=baixa
-8	erojeβɨ	erojeβɨr	NOUN	n	_	1	parataxis	_	Conf=media|SpaceAfter=No
+7	jepɨtasokʷera	_	NOUN	n	_	8	obj	_	Conf=baixa
+8	erojeβɨ	erojeβɨr	VERB	v	VerbForm=Ger|Voice=SCau	1	advcl	_	Conf=media|SpaceAfter=No
 9	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = araujo.l2c04.d4.1.001
@@ -15771,7 +15770,7 @@
 6	,	,	PUNCT	punct	_	7	punct	_	_
 7	kaʔa	kaʔaβ	NOUN	n	_	1	parataxis	_	Conf=media|SpaceAfter=No
 8	,	,	PUNCT	punct	_	7	punct	_	_
-9	oka	oka	NOUN	n	_	7	obl	_	Conf=media|SpaceAfter=No
+9	oka	ok	NOUN	n	Case=Ref	7	obl	_	Conf=media|SpaceAfter=No
 10	,	,	PUNCT	punct	_	9	punct	_	_
 11	kojpo	kojpo	CCONJ	cconj	ConjType=Disj	12	cc	_	_
 12	maʔe	maʔe	NOUN	n	_	9	conj	_	_
@@ -16506,7 +16505,7 @@
 2	Tupã	Tupã	PROPN	propn	_	5	nsubj	_	_
 3	omojaŋara	mojaŋ	NOUN	n	Case=Ref|Nomzr=Ag|Reflex=Yes	5	obl	_	_
 4	re	rire	ADP	posp	_	3	case	_	_
-5	pɨʔa	pɨʔ	NOUN	n	Case=Ref	0	root	_	Conf=media
+5	pɨʔa	pɨʔa	NOUN	n	_	0	root	_	_
 6	seʔɨmawama	eʔɨm	NOUN	n	Case=Ref|Nomzr=Circ|Rel=NCont|Tense=Fut	5	appos	_	Conf=media|SpaceAfter=No
 7	.	.	PUNCT	punct	_	5	punct	_	_
 
@@ -17392,7 +17391,7 @@
 # text_orig = Onhotimpe acè Tupa oc-ipe?
 # text_status = automatico
 # annotation = automatico
-1	Ojotɨmɨpe	tɨm	VERB	v	Int=Yes|Person=3|Voice=Rcp	0	root	_	Conf=media
+1	Ojotɨmɨpe	tɨm	VERB	v	Int=Yes|Person[obj]=3|Person[subj]=3	0	root	_	_
 2	ase	ase	PRON	pron	PronType=Prs	1	nsubj	_	_
 3	tupãokɨp	tupãok	NOUN	n	Case=Loc|Typo=Yes	1	obl	_	Conf=media|Join=tupãokɨpe
 4	e	_	X	_	_	3	goeswith	_	SpaceAfter=No
@@ -17404,7 +17403,7 @@
 # text_orig = Nonho timi.
 # text_status = automatico
 # annotation = automatico
-1	Nojotɨmi	tɨm	VERB	v	Person=3|Polarity=Neg|Voice=Rcp	0	root	_	SpaceAfter=No
+1	Nojotɨmi	tɨm	VERB	v	Person[obj]=3|Person[subj]=3|Polarity=Neg	0	root	_	SpaceAfter=No
 2	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = araujo.l2c10.d10.021
@@ -19212,7 +19211,7 @@
 4	eʔi	ʔi	VERB	v	Person=3	0	root	_	SpaceAfter=No
 5	,	,	PUNCT	punct	_	4	punct	_	_
 6	nerejpotarĩ	_	NOUN	n	_	7	nmod	_	Conf=baixa
-7	pɨʔa	pɨʔ	NOUN	n	Case=Ref	4	nsubj	_	Conf=media
+7	pɨʔa	pɨʔa	NOUN	n	_	4	nsubj	_	_
 8	ʃeruβa	uβ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1|Rel=Cont	9	nmod	_	_
 9	remimotara	emimotar	NOUN	n	Case=Ref|Rel=Cont	4	obl	_	_
 10	rupi	upi	ADP	posp	Rel=Cont	9	case	_	_
@@ -19886,7 +19885,7 @@
 14	aobi	_	X	_	_	32	dep	_	Conf=baixa|Orth=1618
 15	pupe	puβ	NOUN	n	Case=Loc	32	obl	_	Conf=media
 16	soβa	oβa	NOUN	n	Rel=NCont	17	nmod	_	_
-17	pɨʔa	pɨʔ	NOUN	n	Case=Ref	32	obl	_	Conf=media|SpaceAfter=No
+17	pɨʔa	pɨʔa	NOUN	n	_	32	obl	_	SpaceAfter=No
 18	,	,	PUNCT	punct	_	32	punct	_	_
 19	soβa	oβa	NOUN	n	Rel=NCont	21	nsubj	_	_
 20	peẽtepe	peẽ	PRON	pron	Foc=Yes|Int=Yes|Number=Plur|Person=2|PronType=Prs	21	obl	_	_
@@ -20462,7 +20461,7 @@
 4	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	5	obj	_	_
 5	rerasow	so	NOUN	n	NonFoc=Yes|Rel=Cont|Voice=SCau	0	root	_	_
 6	Caifás	Caifás	PROPN	propn	_	7	nmod	_	_
-7	roka	oka	NOUN	n	Rel=Cont	5	obl	_	Conf=media
+7	roka	ok	NOUN	n	Case=Ref|Rel=Cont	5	obl	_	_
 8	swi	swi	ADP	posp	Rel=Cont	7	case	_	_
 9	koʔem	koʔem	NOUN	n	_	5	parataxis	_	_
 10	ʔire	rire	ADP	posp	_	9	case	_	SpaceAfter=No
@@ -20629,9 +20628,9 @@
 5	oje	er	NOUN	n	Reflex=Yes	1	parataxis	_	Conf=baixa
 6	moʔa	ʔar	VERB	v	VerbForm=Ger|Voice=Cau	5	advcl	_	Conf=media
 7	iwaβo	ʔu	VERB	v	Rel=NCont|VerbForm=Ger	5	advcl	_	Alt=iʔwaβo|Conf=media|SpaceAfter=No
-8	,	,	PUNCT	punct	_	7	punct	_	_
-9	ijeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref|Rel=NCont	10	nmod	_	_
-10	poepɨka	poepɨk	NOUN	n	Case=Ref	7	obj	_	_
+8	,	,	PUNCT	punct	_	5	punct	_	_
+9	ijeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref|Rel=NCont	10	obj	_	_
+10	poepɨka	poepɨk	VERB	v	VerbForm=Ger	5	advcl	_	Conf=media
 11	jẽ	jẽ	PART	prcl	_	10	discourse	_	SpaceAfter=No
 12	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -23461,16 +23460,15 @@
 4	?	?	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = araujo.l4c01.d1.010
-# text = Ajaŋa ratape seʔɨj tisɨne.
+# text = Ajaŋa ratape sejtɨkɨne.
 # speaker = D
 # text_orig = Anhangaratâpe ceitic-ine.
 # text_status = automatico
 # annotation = automatico
 1	Ajaŋa	ajaŋ	NOUN	n	Case=Ref	2	nmod	_	_
 2	ratape	ata	NOUN	n	Case=Loc|Rel=Cont	3	obl	_	_
-3	seʔɨj	eʔɨj	NOUN	n	Rel=NCont	0	root	_	_
-4	tisɨne	_	NOUN	n	_	3	nsubj	_	Conf=baixa|SpaceAfter=No
-5	.	.	PUNCT	punct	_	3	punct	_	_
+3	sejtɨkɨne	_	NOUN	n	_	0	root	_	Conf=baixa|SpaceAfter=No
+4	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = araujo.l4c01.d1.011
 # text = Moβɨpe aʔe ase rekomojaŋaβa?
@@ -23668,7 +23666,7 @@
 1	Marã	marã	ADV	adv	_	2	advmod	_	_
 2	eʔipe	ʔi	VERB	v	Int=Yes|Person=3	0	root	_	_
 3	ak	_	NOUN	n	_	2	nsubj	_	Conf=baixa
-4	opɨʔape	pɨʔa	NOUN	n	Case=Loc|Reflex=Yes	2	obl	_	Conf=media
+4	opɨʔape	pɨʔa	NOUN	n	Case=Loc|Reflex=Yes	2	obl	_	_
 5	Tupã	Tupã	PROPN	propn	_	6	obj	_	_
 6	rawsupa	awsuβ	VERB	v	Rel=Cont|VerbForm=Ger	2	advcl	_	_
 7	imoeteβo	ete	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	2	advcl	_	SpaceAfter=No
@@ -24329,7 +24327,7 @@
 14	?	?	PUNCT	punct	_	13	punct	_	_
 
 # sent_id = araujo.l4c03.d3.014
-# text = Imaraŋatu supi e imomeʔupɨra rekoreme e, βaʔe katuramo sekoreme.
+# text = Imaraŋatu supi e imomeʔupɨra rekoreme e, maʔe katuramo sekoreme.
 # speaker = D
 # text_orig = y ma rangatu çupiê ymõbeû pira recoreme è, bae caturamo cecoreme ê.
 # text_status = automatico
@@ -24341,27 +24339,27 @@
 5	rekoreme	eko	NOUN	n	Mood=Sub|Rel=Cont	1	advcl	_	_
 6	e	e	PART	prcl	_	5	discourse	_	SpaceAfter=No
 7	,	,	PUNCT	punct	_	1	punct	_	_
-8	βaʔe	_	NOUN	n	Nomzr=Rel	9	nmod	_	Conf=baixa
+8	maʔe	maʔe	NOUN	n	_	9	nmod	_	_
 9	katuramo	katu	NOUN	n	Case=Tra	10	obl	_	_
 10	sekoreme	eko	NOUN	n	Mood=Sub|Rel=NCont	1	advcl	_	SpaceAfter=No
 11	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = araujo.l4c03.d3.015
-# text = Ojaβɨ βepe aβa βaʔekatu Tupã rese oemienoingoêra mo poreʔɨma?
-# text_marked = Ojaβɨ βepe aβa βaʔekatu Tupã rese ⟨oemienoingoêra⟩ mo poreʔɨma?
+# text = Ojaβɨ βepe aβa maʔekatu Tupã rese oemienoingoêra mo poreʔɨma?
+# text_marked = Ojaβɨ βepe aβa maʔekatu Tupã rese ⟨oemienoingoêra⟩ mo poreʔɨma?
 # speaker = M
 # text_orig = Oyabibepe abá baécátu Tupa recê oemienoingoêra moporeima?
 # text_status = automatico
 # annotation = automatico
 1	Ojaβɨ	aβɨ	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
 2	βepe	βe	ADV	adv	Int=Yes	1	advmod	_	_
-3	aβa	aβa	NOUN	n	_	1	nsubj	_	_
-4	βaʔekatu	_	NOUN	n	_	1	obj	_	Conf=baixa
+3	aβa	aβa	NOUN	n	_	4	nmod	_	_
+4	maʔekatu	maʔe	NOUN	n	Intens=Yes	1	obj	_	_
 5	Tupã	Tupã	PROPN	propn	_	1	obl	_	_
 6	rese	ese	ADP	posp	Rel=Cont	5	case	_	_
 7	oemienoingoêra	_	X	_	_	1	dep	_	Conf=baixa|Orth=1618
 8	mo	mo	PART	prcl	Mood=Cnd	1	discourse	_	_
-9	poreʔɨma	por	NOUN	n	Case=Ref|Polarity=Neg|Priv=Yes	1	obl	_	SpaceAfter=No
+9	poreʔɨma	por	NOUN	n	Case=Ref|Polarity=Neg|Priv=Yes	1	nsubj	_	SpaceAfter=No
 10	?	?	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = araujo.l4c03.d3.016
@@ -24682,7 +24680,7 @@
 6	moeteβo	ete	VERB	v	VerbForm=Ger|Voice=Cau	13	advcl	_	SpaceAfter=No
 7	,	,	PUNCT	punct	_	6	punct	_	_
 8	ijeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref|Rel=NCont	9	nmod	_	_
-9	pɨʔa	pɨʔ	NOUN	n	Case=Ref	6	obl	_	Conf=media|SpaceAfter=No
+9	pɨʔa	pɨʔa	NOUN	n	_	6	obl	_	SpaceAfter=No
 10	,	,	PUNCT	punct	_	13	punct	_	_
 11	sekoteβesaβa	ikoteβẽ	NOUN	n	Case=Ref|Nomzr=Circ|Rel=NCont	13	nsubj	_	Conf=media
 12	rɨm	_	NOUN	n	_	13	obl	_	Conf=baixa
@@ -24777,7 +24775,7 @@
 1	Kujã	kujã	NOUN	n	_	0	root	_	_
 2	omena	men	NOUN	n	Case=Ref|Reflex=Yes	1	appos	_	Conf=media
 3	ojeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref|Reflex=Yes	4	nmod	_	Conf=media
-4	pɨʔa	pɨʔ	NOUN	n	Case=Ref	1	appos	_	Conf=media|SpaceAfter=No
+4	pɨʔa	pɨʔa	NOUN	n	_	1	appos	_	SpaceAfter=No
 5	,	,	PUNCT	punct	_	1	punct	_	_
 6	o	o	PRON	pron	PronType=Prs|Reflex=Yes	7	nmod	_	_
 7	uʔuβa	uʔuβ	NOUN	n	Case=Ref	1	conj	_	Alt=uβa,ʔuβa|Conf=media|SpaceAfter=No
@@ -25048,7 +25046,7 @@
 7	aβe	aβe	ADV	adv	_	6	advmod	_	_
 8	ja	ajuβan	VERB	v	Rel=NCont|Typo=Yes|VerbForm=Ger	3	advcl	_	Conf=media|Join=jajuβana
 9	juβana	_	X	_	_	8	goeswith	_	_
-10	opɨʔa	pɨʔ	NOUN	n	Case=Ref|Reflex=Yes	11	nmod	_	Alt=opʲa|Conf=media
+10	opɨʔa	pɨʔa	NOUN	n	Reflex=Yes	11	nmod	_	Alt=opʲa|Conf=media
 11	poʃɨramo	poʃɨ	NOUN	n	Case=Tra	13	obl	_	_
 12	sese	ese	ADP	posp	Rel=NCont	13	obl	_	_
 13	jukaj	jukaiβ	VERB	v	Typo=Yes|VerbForm=Ger	3	advcl	_	Conf=media|Join=jukajpa
@@ -25403,7 +25401,7 @@
 5	onhemõbegoape	_	X	_	_	2	dep	_	Conf=baixa|Orth=1618|SpaceAfter=No
 6	,	,	PUNCT	punct	_	2	punct	_	_
 7	ʔu	ʔu	NOUN	n	_	8	nmod	_	_
-8	emimomoʃɨpʷera	momoʃɨ	NOUN	n	Case=Ref|Nomzr=DevPass|Tense=Past	11	nsubj	_	Conf=media
+8	emimomoʃɨpʷera	poʃɨ	NOUN	n	Case=Ref|Nomzr=DevPass|Tense=Past|Voice=Cau	11	nsubj	_	Conf=baixa
 9	omijeteramo	_	NOUN	n	Case=Tra	11	obl	_	Conf=baixa
 10	seko	eko	NOUN	n	Rel=NCont	11	obj	_	_
 11	kʷakupa	kʷakuβ	VERB	v	VerbForm=Ger	2	advcl	_	SpaceAfter=No
@@ -25702,19 +25700,19 @@
 4	?	?	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = araujo.l4c08.d8.004
-# text = Aβa βaʔe rese omonarõβaʔe, aβa βaʔe omɨjɨβaʔe.
+# text = Aβa maʔe rese omonarõβaʔe, aβa maʔe omɨjɨβaʔe.
 # speaker = D
 # text_orig = Abâ baê recê omodaronbaê, aba baê omibae.
 # text_status = automatico
 # annotation = automatico
-1	Aβa	aβa	NOUN	n	Nomzr=Rel|Typo=Yes	4	obl	_	Conf=media|Join=Aβaβaʔe
-2	βaʔe	_	X	_	_	1	goeswith	_	_
-3	rese	ese	ADP	posp	Rel=Cont	1	case	_	_
+1	Aβa	aβa	NOUN	n	_	2	nmod	_	_
+2	maʔe	maʔe	NOUN	n	_	4	obl	_	_
+3	rese	ese	ADP	posp	Rel=Cont	2	case	_	_
 4	omonarõβaʔe	monarõ	NOUN	n	Nomzr=Rel|Person=3	0	root	_	SpaceAfter=No
 5	,	,	PUNCT	punct	_	4	punct	_	_
-6	aβa	aβa	NOUN	n	Nomzr=Rel|Typo=Yes	4	conj	_	Conf=media|Join=aβaβaʔe
-7	βaʔe	_	X	_	_	6	goeswith	_	_
-8	omɨjɨβaʔe	_	NOUN	n	Nomzr=Rel	6	acl	_	Conf=baixa|SpaceAfter=No
+6	aβa	aβa	NOUN	n	_	7	nmod	_	_
+7	maʔe	maʔe	NOUN	n	_	4	conj	_	_
+8	omɨjɨβaʔe	_	NOUN	n	Nomzr=Rel	7	acl	_	Conf=baixa|SpaceAfter=No
 9	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = araujo.l4c08.d8.005
@@ -25750,16 +25748,16 @@
 2	?	?	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = araujo.l4c08.d8.008
-# text = Otmomonarõβaʔe aβe aβa βaʔe rese aβa monarõ osepʲa simaʔe
+# text = Otmomonarõβaʔe aβe aβa maʔe rese aβa monarõ osepʲa simaʔe
 # speaker = D
 # text_orig = Oimomondarõbaê abê abâ baerecê abâ mondarõ ocepiac-imbae
 # text_status = automatico
 # annotation = automatico
 1	Otmomonarõβaʔe	_	NOUN	n	Nomzr=Rel	8	nsubj	_	Conf=baixa
 2	aβe	aβe	ADV	adv	_	1	advmod	_	_
-3	aβa	aβa	NOUN	n	Nomzr=Rel|Typo=Yes	8	obl	_	Conf=media|Join=aβaβaʔe
-4	βaʔe	_	X	_	_	3	goeswith	_	_
-5	rese	ese	ADP	posp	Rel=Cont	3	case	_	_
+3	aβa	aβa	NOUN	n	_	4	nmod	_	_
+4	maʔe	maʔe	NOUN	n	_	8	obl	_	_
+5	rese	ese	ADP	posp	Rel=Cont	4	case	_	_
 6	aβa	aβa	NOUN	n	_	7	nmod	_	_
 7	monarõ	monarõ	NOUN	n	_	8	obj	_	_
 8	osepʲa	epʲak	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	Conf=media
@@ -25837,14 +25835,14 @@
 4	?	?	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = araujo.l4c08.d8.014
-# text = Aβa βaʔe momukapa; mond rõ rese aβa pɨtɨβõmo;
-# text_marked = Aβa βaʔe momukapa; ⟨mond⟩ rõ rese aβa pɨtɨβõmo;
+# text = Aβa maʔe momukapa; mond rõ rese aβa pɨtɨβõmo;
+# text_marked = Aβa maʔe momukapa; ⟨mond⟩ rõ rese aβa pɨtɨβõmo;
 # speaker = D
 # text_orig = Abâ baè mombucâpa; mond rô recê aba pitibomo;
 # text_status = automatico
 # annotation = automatico
-1	Aβa	aβa	NOUN	n	Nomzr=Rel|Typo=Yes	3	nsubj	_	Conf=media|Join=Aβaβaʔe
-2	βaʔe	_	X	_	_	1	goeswith	_	_
+1	Aβa	aβa	NOUN	n	_	2	nmod	_	_
+2	maʔe	maʔe	NOUN	n	_	3	nsubj	_	_
 3	momukapa	momuk	NOUN	n	Aspect=Compl|Nomzr=Circ	0	root	_	Conf=baixa|SpaceAfter=No
 4	;	;	PUNCT	punct	_	3	punct	_	_
 5	mond	_	X	_	_	9	dep	_	Conf=baixa|Orth=1618
@@ -25908,7 +25906,7 @@
 # text_status = automatico
 # annotation = automatico
 1	ou	ur	VERB	v	Person=3	0	root	_	Alt=oʔu|Conf=media
-2	erojeβɨ	erojeβɨr	NOUN	n	_	1	parataxis	_	Conf=media|SpaceAfter=No
+2	erojeβɨ	erojeβɨr	VERB	v	Mood=Imp|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=SCau	1	parataxis	_	Conf=media|SpaceAfter=No
 3	,	,	PUNCT	punct	_	1	punct	_	_
 4	kojpo	kojpo	CCONJ	cconj	ConjType=Disj	5	cc	_	_
 5	ojmoepɨ	epɨ	VERB	v	Person[obj]=3|Person[subj]=3|Voice=Cau	1	conj	_	_
@@ -25916,8 +25914,8 @@
 7	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = araujo.l4c08.d8.019
-# text = Ogabi βepe aβa Tupã jeʔeŋa aβa βaʔe rese ojemomota anhomintemo inbaê katu mã, ojaβo
-# text_marked = ⟨Ogabi⟩ βepe aβa Tupã jeʔeŋa aβa βaʔe rese ojemomota ⟨anhomintemo⟩ ⟨inbaê⟩ katu mã, ojaβo
+# text = Ogabi βepe aβa Tupã jeʔeŋa aβa maʔe rese ojemomota anhomintemo inbaê katu mã, ojaβo
+# text_marked = ⟨Ogabi⟩ βepe aβa Tupã jeʔeŋa aβa maʔe rese ojemomota ⟨anhomintemo⟩ ⟨inbaê⟩ katu mã, ojaβo
 # speaker = M
 # text_orig = Ogabi bepé abâ Tupa nheenga Abà bae recé onhemomotâ anhomintemo inbaê catuma, oyabo
 # text_status = automatico
@@ -25927,9 +25925,9 @@
 3	aβa	aβa	NOUN	n	_	9	obl	_	_
 4	Tupã	Tupã	PROPN	propn	_	5	nmod	_	_
 5	jeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref	9	obl	_	_
-6	aβa	aβa	NOUN	n	Nomzr=Rel|Typo=Yes	5	acl	_	Conf=media|Join=aβaβaʔe
-7	βaʔe	_	X	_	_	6	goeswith	_	_
-8	rese	ese	ADP	posp	Rel=Cont	5	case	_	_
+6	aβa	aβa	NOUN	n	_	7	nmod	_	_
+7	maʔe	maʔe	NOUN	n	_	9	obl	_	_
+8	rese	ese	ADP	posp	Rel=Cont	7	case	_	_
 9	ojemomota	jemomotar	VERB	v	Person=3	0	root	_	_
 10	anhomintemo	_	X	_	_	9	dep	_	Conf=baixa|Orth=1618
 11	inbaê	_	X	_	_	9	dep	_	Conf=baixa|Orth=1618
@@ -25960,14 +25958,14 @@
 4	?	?	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = araujo.l4c08.d8.022
-# text = Aβa βaʔekatu rereko moasɨaβo ni maʔekatuj suetemo ahemmã, ojaβo.
-# text_marked = Aβa βaʔekatu rereko moasɨaβo ni maʔekatuj suetemo ⟨ahemmã⟩, ojaβo.
+# text = Aβa maʔekatu rereko moasɨaβo ni maʔekatuj suetemo ahemmã, ojaβo.
+# text_marked = Aβa maʔekatu rereko moasɨaβo ni maʔekatuj suetemo ⟨ahemmã⟩, ojaβo.
 # speaker = D
 # text_orig = Abá baêcatu rereco moaciabo nitaè catuixoetemo ahemmã, oyabo.
 # text_status = automatico
 # annotation = automatico
-1	Aβa	aβa	NOUN	n	_	4	nsubj	_	_
-2	βaʔekatu	_	NOUN	n	_	3	nmod	_	Conf=baixa
+1	Aβa	aβa	NOUN	n	_	2	nmod	_	_
+2	maʔekatu	maʔe	NOUN	n	Intens=Yes	3	nmod	_	_
 3	rereko	ereko	NOUN	n	Rel=Cont	4	obj	_	_
 4	moasɨaβo	asɨ	VERB	v	VerbForm=Ger|Voice=Cau	5	advcl	_	_
 5	ni	maʔe	NOUN	n	Intens=Yes|Polarity=Neg|Rel=NCont|Typo=Yes	10	ccomp	_	Conf=media|Join=nimaʔekatuj
@@ -26320,10 +26318,10 @@
 # text_status = automatico
 # annotation = automatico
 1	Aβa	aβa	PRON	pron	PronType=Int	2	nmod	_	_
-2	jeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref	3	nmod	_	_
-3	poepɨka	poepɨk	NOUN	n	Case=Ref	8	nsubj	_	_
-4	tiruãpe	tetiruã	DET	det	Int=Yes	3	det	_	_
-5	ase	ase	PRON	pron	PronType=Prs	8	obl	_	_
+2	jeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref	3	obj	_	_
+3	poepɨka	poepɨk	VERB	v	VerbForm=Ger	8	advcl	_	Conf=media
+4	tiruãpe	tetiruã	DET	det	Int=Yes	3	nsubj	_	_
+5	ase	ase	PRON	pron	PronType=Prs	3	obl	_	_
 6	Tupã	Tupã	PROPN	propn	_	7	nmod	_	_
 7	jeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref	8	obj	_	_
 8	aβɨw	aβɨ	NOUN	n	NonFoc=Yes	0	root	_	SpaceAfter=No
@@ -26335,9 +26333,9 @@
 # text_orig = Y poepica tiruã.
 # text_status = automatico
 # annotation = automatico
-1	Ipoepɨka	poepɨk	NOUN	n	Case=Ref|Rel=NCont	0	root	_	_
-2	tiruã	tetiruã	DET	det	_	1	det	_	SpaceAfter=No
-3	.	.	PUNCT	punct	_	1	punct	_	_
+1	Ipoepɨka	poepɨk	VERB	v	Rel=NCont|VerbForm=Ger	2	advcl	_	Conf=media
+2	tiruã	tetiruã	DET	det	_	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = araujo.l4c09.d9.023
 # text = Marã ojkoβo βepe?
@@ -27407,7 +27405,7 @@
 # annotation = automatico
 1	Marã	marã	ADV	adv	_	2	advmod	_	_
 2	eʔipe	ʔi	VERB	v	Int=Yes|Person=3	0	root	_	_
-3	opɨʔape	pɨʔa	NOUN	n	Case=Loc|Reflex=Yes	2	obl	_	Conf=media
+3	opɨʔape	pɨʔa	NOUN	n	Case=Loc|Reflex=Yes	2	obl	_	_
 4	ojaseʔõerekoβo	jaseʔõereko	NOUN	n	Case=Per|Reflex=Yes	2	obl	_	Conf=media
 5	oçupara	_	X	_	_	2	dep	_	Conf=baixa|Orth=1618
 6	rapirõmo	apirõ	VERB	v	Rel=Cont|VerbForm=Ger	2	advcl	_	SpaceAfter=No
@@ -27535,8 +27533,8 @@
 5	?	?	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = araujo.l4c11.d11.4.008
-# text = Kunum̃i, kujataj, tujaβaʔeeʔɨma na, wajβ̃iʔɨma na, muruʔapora, ymenbicanbûbaè, βaʔe asɨ βora, soara pukuj moraβɨkjara, atar aβe.
-# text_marked = Kunum̃i, {kujataj|kujataʔi}, tujaβaʔeeʔɨma na, wajβ̃iʔɨma na, {muruʔapora|muruapora}, ⟨ymenbicanbûbaè⟩, βaʔe asɨ βora, soara pukuj moraβɨkjara, {ataar|atar} aβe.
+# text = Kunum̃i, kujataj, tujaβaʔeeʔɨma na, wajβ̃iʔɨma na, muruʔapora, ymenbicanbûbaè, maʔe asɨ βora, soara pukuj moraβɨkjara, atar aβe.
+# text_marked = Kunum̃i, {kujataj|kujataʔi}, tujaβaʔeeʔɨma na, wajβ̃iʔɨma na, {muruʔapora|muruapora}, ⟨ymenbicanbûbaè⟩, maʔe asɨ βora, soara pukuj moraβɨkjara, {ataar|atar} aβe.
 # text_orig = Cunumi, cunhãtai, tunhabae imana, goaibi imana, murua pôra, ymenbicanbûbaè, baè aci bôra, coara pucui morabic-yara, atarabê.
 # text_status = automatico
 # annotation = automatico
@@ -27554,7 +27552,7 @@
 12	,	,	PUNCT	punct	_	16	punct	_	_
 13	ymenbicanbûbaè	_	X	_	_	16	dep	_	Conf=baixa|Orth=1618|SpaceAfter=No
 14	,	,	PUNCT	punct	_	16	punct	_	_
-15	βaʔe	_	NOUN	n	Nomzr=Rel	16	obl	_	Conf=baixa
+15	maʔe	maʔe	NOUN	n	_	16	obl	_	_
 16	asɨ	sɨβ	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1	0	root	_	_
 17	βora	_	NOUN	n	_	16	obl	_	Conf=baixa|SpaceAfter=No
 18	,	,	PUNCT	punct	_	16	punct	_	_
@@ -27850,7 +27848,7 @@
 9	?	?	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = araujo.l4c11.d11.5.002
-# text = Opakomo jaβiʔõ Tupã supe, ojepe ase βaʔe moja oka, eʔi.
+# text = Opakomo jaβiʔõ Tupã supe, ojepe ase maʔe moja oka, eʔi.
 # text_orig = Opâ combo yàbion Tupa çupê, oyepê ace baê moyaóca, ey.
 # text_status = automatico
 # annotation = automatico
@@ -27859,11 +27857,11 @@
 3	Tupã	Tupã	PROPN	propn	_	1	obl	_	_
 4	supe	supe	ADP	posp	Rel=Cont	3	case	_	SpaceAfter=No
 5	,	,	PUNCT	punct	_	1	punct	_	_
-6	ojepe	ojepe	NUM	num	NumType=Card	7	nummod	_	_
-7	ase	ase	NOUN	n	Nomzr=Rel|Typo=Yes	9	obj	_	Conf=media|Join=aseβaʔe
-8	βaʔe	_	X	_	_	7	goeswith	_	_
+6	ojepe	ojepe	NUM	num	NumType=Card	9	nsubj	_	_
+7	ase	ase	PRON	pron	PronType=Prs	8	nmod	_	_
+8	maʔe	maʔe	NOUN	n	_	9	obj	_	_
 9	moja	mojar	VERB	v	VerbForm=Ger	1	advcl	_	Conf=media
-10	oka	oka	NOUN	n	_	9	nsubj	_	Conf=media|SpaceAfter=No
+10	oka	ok	NOUN	n	Case=Ref	9	obl	_	Conf=media|SpaceAfter=No
 11	,	,	PUNCT	punct	_	12	punct	_	_
 12	eʔi	ʔi	VERB	v	Person=3	0	root	_	SpaceAfter=No
 13	.	.	PUNCT	punct	_	12	punct	_	_
@@ -28269,7 +28267,7 @@
 6	seroɨrõmo	eroɨrõ	VERB	v	Rel=NCont|VerbForm=Ger	2	advcl	_	SpaceAfter=No
 7	,	,	PUNCT	punct	_	2	punct	_	_
 8-9	serojeβɨpotareʔɨma	_	_	_	_	_	_	_	SpaceAfter=No
-8	serojeβɨ	jeβɨr	VERB	v	Rel=NCont|Voice=SCau	9	xcomp	_	_
+8	serojeβɨ	erojeβɨr	VERB	v	Rel=NCont|Voice=SCau	9	xcomp	_	_
 9	potareʔɨma	potar	VERB	v	Polarity=Neg|Priv=Yes|VerbForm=Ger	2	advcl	_	Conf=media
 10	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -28931,7 +28929,7 @@
 2	aŋajpa	aŋajpaβ	NOUN	n	_	4	parataxis	_	_
 3	neβo	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	2	obl	_	_
 4	era	raβ	VERB	v	Mood=Imp|Number[subj]=Sing|Person[obj]=3|Person[subj]=2	0	root	_	_
-5	oka	oka	NOUN	n	_	4	obj	_	Conf=media
+5	oka	ok	NOUN	n	Case=Ref	4	obj	_	Conf=media
 6	ase	ase	PRON	pron	PronType=Prs	4	obl	_	_
 7	swi	swi	ADP	posp	Rel=Cont	6	case	_	_
 8	ase	ase	PRON	pron	PronType=Prs	9	nmod	_	_
@@ -29078,7 +29076,7 @@
 1	Maʔepe	maʔe	NOUN	n	Case=Loc	2	obl	_	_
 2	ojmeʔeŋ	meʔeŋ	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
 3	ase	ase	PRON	pron	PronType=Prs	4	nmod	_	_
-4	pope	por	NOUN	n	Case=Loc	2	obl	_	SpaceAfter=No
+4	pope	po	NOUN	n	Case=Loc	2	obl	_	SpaceAfter=No
 5	?	?	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = araujo.l5c02.d2.056
@@ -29483,8 +29481,8 @@
 6	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = araujo.l5c03.d3.009
-# text = Maʔe tama reseβepe? tojporara pouçubume marã reko, βaʔe asɨ, teʔõ tiruã oʔemi eroβja ra momewaβo, ojaβo.
-# text_marked = Maʔe tama reseβepe? tojporara ⟨pouçubume⟩ marã reko, βaʔe asɨ, teʔõ tiruã oʔemi eroβja ra momewaβo, ojaβo.
+# text = Maʔe tama reseβepe? tojporara pouçubume marã reko, maʔe asɨ, teʔõ tiruã oʔemi eroβja ra momewaβo, ojaβo.
+# text_marked = Maʔe tama reseβepe? tojporara ⟨pouçubume⟩ marã reko, maʔe asɨ, teʔõ tiruã oʔemi eroβja ra momewaβo, ojaβo.
 # speaker = M
 # text_orig = Baêtama recêbepe? Toiporara pouçubume marã recô, baê aci, teõ tiruã oemierobiara mombegoâbo, oyâbo.
 # text_status = automatico
@@ -29498,7 +29496,7 @@
 7	marã	marã	NOUN	n	_	8	nmod	_	Conf=media
 8	reko	eko	NOUN	n	Rel=Cont	5	obj	_	SpaceAfter=No
 9	,	,	PUNCT	punct	_	5	punct	_	_
-10	βaʔe	_	NOUN	n	Nomzr=Rel	11	obj	_	Conf=baixa
+10	maʔe	maʔe	NOUN	n	_	11	obj	_	_
 11	asɨ	sɨβ	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1	16	ccomp	_	SpaceAfter=No
 12	,	,	PUNCT	punct	_	16	punct	_	_
 13	teʔõ	eʔõ	NOUN	n	_	16	obj	_	_
@@ -30101,7 +30099,7 @@
 # annotation = automatico
 1	Janeβe	jane	PRON	pron	Case=Dat|Clusivity=In|Number=Plur|Person=1|PronType=Prs	3	obl	_	_
 2	tekokatu	ekokatu	NOUN	n	Rel=Hum	3	nmod	_	_
-3	rerojeβɨsaβamo	jeβɨr	NOUN	n	Case=Tra|Nomzr=Circ|Rel=Cont|Voice=SCau	0	root	_	Conf=media|SpaceAfter=No
+3	rerojeβɨsaβamo	erojeβɨr	NOUN	n	Case=Tra|Nomzr=Circ|Rel=Cont|Voice=SCau	0	root	_	Conf=media|SpaceAfter=No
 4	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = araujo.l5c04.007
@@ -30130,11 +30128,11 @@
 18	wemimoʔe	moʔe	NOUN	n	Nomzr=DevPass|Reflex=Yes	19	nmod	_	Conf=media
 19	eta	eta	NOUN	n	_	14	obl	_	Conf=media
 20	pɨri	pɨri	ADP	posp	Rel=Cont	19	case	_	_
-21	oka	oka	NOUN	n	_	22	nmod	_	Conf=media
+21	oka	ok	NOUN	n	Case=Ref	22	nmod	_	Conf=media
 22	ruʔãβo	uʔã	NOUN	n	Case=Per|Rel=Cont	14	obl	_	Alt=ruãβo|Conf=media
 23	miape	miape	NOUN	n	_	14	nsubj	_	_
 24	rari	_	NOUN	n	_	14	obl	_	Conf=baixa
-25	opope	por	NOUN	n	Case=Loc|Reflex=Yes	14	obl	_	_
+25	opope	po	NOUN	n	Case=Loc|Reflex=Yes	14	obl	_	_
 26	yarido	_	X	_	_	11	dep	_	Conf=baixa|Orth=1618
 27	ojeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref|Reflex=Yes	28	nmod	_	Conf=media
 28	raʔaŋa	aʔaŋ	NOUN	n	Case=Ref|Rel=Cont	31	obj	_	Conf=media|SpaceAfter=No
@@ -30231,7 +30229,7 @@
 23	pupe	pupe	ADP	posp	Rel=Cont	22	case	_	_
 24	miape	miape	NOUN	n	_	27	nsubj	_	_
 25	rari	_	NOUN	n	_	27	obj	_	Conf=baixa
-26	opope	por	NOUN	n	Case=Loc|Reflex=Yes	27	obl	_	_
+26	opope	po	NOUN	n	Case=Loc|Reflex=Yes	27	obl	_	_
 27	soβasapa	oβasaβ	VERB	v	Rel=NCont|VerbForm=Ger	29	advcl	_	SpaceAfter=No
 28	,	,	PUNCT	punct	_	29	punct	_	_
 29	jar	jar	NOUN	n	_	43	parataxis	_	Conf=media
@@ -30303,7 +30301,7 @@
 24	pupe	pupe	ADP	posp	Rel=Cont	23	case	_	_
 25	jẽ	jẽ	PART	prcl	_	23	discourse	_	_
 26	aβare	aβare	NOUN	n	_	27	nmod	_	_
-27	pope	por	NOUN	n	Case=Loc	29	obl	_	_
+27	pope	po	NOUN	n	Case=Loc	29	obl	_	_
 28	reʔa	reʔa	PART	prcl	Speech=Man	29	discourse	_	_
 29	ojaβo	ʔi	VERB	v	Person=3|VerbForm=Ger	15	advcl	_	SpaceAfter=No
 30	.	.	PUNCT	punct	_	3	punct	_	_
@@ -30874,8 +30872,8 @@
 4	pɨsɨrõana	_	NOUN	n	_	1	obj	_	Conf=baixa|SpaceAfter=No
 5	,	,	PUNCT	punct	_	1	punct	_	_
 6	pe	pe	PART	prcl	Int=Yes	1	discourse	_	_
-7	sawsuβa	awsuβ	VERB	v	Rel=NCont|VerbForm=Ger	1	advcl	_	Conf=media
-8	poepɨka	poepɨk	NOUN	n	Case=Ref	7	obj	_	SpaceAfter=No
+7	sawsuβa	awsuβ	NOUN	n	Case=Ref|Rel=NCont	8	obj	_	Conf=media
+8	poepɨka	poepɨk	VERB	v	VerbForm=Ger	1	advcl	_	Conf=media|SpaceAfter=No
 9	,	,	PUNCT	punct	_	1	punct	_	_
 10	isupe	supe	ADP	posp	Rel=NCont	11	obl	_	_
 11	pejemeʔeŋa	meʔeŋ	VERB	v	Number=Plur|Person=2|Reflex=Yes|VerbForm=Ger	1	advcl	_	SpaceAfter=No
@@ -31106,7 +31104,7 @@
 15	jõte	jõ	ADV	adv	_	16	advmod	_	_
 16	ʃejar	jar	NOUN	n	Number[psor]=Sing|Person[psor]=1	7	parataxis	_	SpaceAfter=No
 17	,	,	PUNCT	punct	_	7	punct	_	_
-18	nepope	por	NOUN	n	Case=Loc|Number[psor]=Sing|Person[psor]=2	20	obl	_	_
+18	nepope	po	NOUN	n	Case=Loc|Number[psor]=Sing|Person[psor]=2	20	obl	_	_
 19	ʃeʔaŋa	ʔaŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	20	obj	_	_
 20	ajmeʔeŋ	meʔeŋ	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1	7	parataxis	_	_
 21	ʃejar	jar	NOUN	n	Number[psor]=Sing|Person[psor]=1	7	parataxis	_	_
@@ -31500,15 +31498,15 @@
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = araujo.l5c05.030
-# text = Eʔikatu jepipo aβa βaʔe amõ ʔu rire ta?
+# text = Eʔikatu jepipo aβa maʔe amõ ʔu rire ta?
 # speaker = M
 # text_orig = Eycatunhêpipô abâ baéamo u riré tâ?
 # text_status = automatico
 # annotation = automatico
 1	Eʔikatu	eʔikatu	VERB	v	Person=3	0	root	_	_
 2	jepipo	_	NOUN	n	_	1	nsubj	_	Conf=baixa
-3	aβa	aβa	NOUN	n	Nomzr=Rel|Typo=Yes	2	acl	_	Conf=media|Join=aβaβaʔe
-4	βaʔe	_	X	_	_	3	goeswith	_	_
+3	aβa	aβa	NOUN	n	_	4	nmod	_	_
+4	maʔe	maʔe	NOUN	n	_	1	obl	_	_
 5	amõ	amõ	PRON	pron	PronType=Ind	6	nmod	_	_
 6	ʔu	ʔu	NOUN	n	_	1	obl	_	_
 7	rire	rire	ADP	posp	_	6	case	_	_
@@ -31602,8 +31600,8 @@
 7	rereme	er	NOUN	n	Mood=Sub|Rel=Cont	5	advcl	_	Conf=media
 
 # sent_id = araujo.l5c06.001
-# text = Aβamo, ʃeraʔɨreta, βaʔekatu ʔuawera noicoabixoê, sepʲaka ʔuβeʔɨma? se katuawera rese we karajamo:
-# text_marked = Aβamo, ʃeraʔɨreta, βaʔekatu ʔuawera ⟨noicoabixoê⟩, sepʲaka ʔuβeʔɨma? {se|ʔʔse} katuawera rese we karajamo:
+# text = Aβamo, ʃeraʔɨreta, maʔekatu ʔuawera noicoabixoê, sepʲaka ʔuβeʔɨma? se katuawera rese we karajamo:
+# text_marked = Aβamo, ʃeraʔɨreta, maʔekatu ʔuawera ⟨noicoabixoê⟩, sepʲaka ʔuβeʔɨma? {se|ʔʔse} katuawera rese we karajamo:
 # text_orig = Abámo, Xeraîretá, baécâtû uagoera noicoabixoê, ce piacaûbeima? Ce câtû agoêra recé goêcâ rayâmo:
 # text_status = automatico
 # annotation = automatico
@@ -31611,7 +31609,7 @@
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	ʃeraʔɨreta	aʔɨret	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1|Rel=Cont	1	conj	_	SpaceAfter=No
 4	,	,	PUNCT	punct	_	1	punct	_	_
-5	βaʔekatu	_	NOUN	n	_	6	nmod	_	Conf=baixa
+5	maʔekatu	maʔe	NOUN	n	Intens=Yes	6	nmod	_	_
 6	ʔuawera	ʔu	NOUN	n	Case=Ref|Nomzr=Circ|Tense=Past	1	nsubj	_	Conf=media
 7	noicoabixoê	_	X	_	_	1	dep	_	Conf=baixa|Orth=1618|SpaceAfter=No
 8	,	,	PUNCT	punct	_	1	punct	_	_
@@ -31794,17 +31792,17 @@
 30	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = araujo.l5c06.008
-# text = Ni areko jẽ rako βaʔekatu βaʔe poʃɨ irũnamo jareko e rako maʔekatu ipoʃɨβaʔe swi imourueβo.
-# text_marked = Ni areko jẽ rako βaʔekatu βaʔe poʃɨ {irũnamo|iirũnamo} jareko e rako maʔekatu ipoʃɨβaʔe swi imourueβo.
+# text = Ni areko jẽ rako maʔekatu maʔe poʃɨ irũnamo jareko e rako maʔekatu ipoʃɨβaʔe swi imourueβo.
+# text_marked = Ni areko jẽ rako maʔekatu maʔe poʃɨ {irũnamo|iirũnamo} jareko e rako maʔekatu ipoʃɨβaʔe swi imourueβo.
 # text_orig = Ni arecòinheracò baè cât ubae poxî irûnamo yarecô ê racò baè catû y poxibaè çuî ymoûruèbo.
 # text_status = automatico
 # annotation = automatico
 1	Ni	_	NOUN	n	_	15	nsubj	_	Conf=baixa
 2	areko	_	NOUN	n	_	15	obl	_	Conf=baixa
 3	jẽ	jẽ	PART	prcl	_	2	discourse	_	_
-4	rako	ako	NOUN	n	Intens=Yes|Nomzr=Rel|Rel=Cont|Typo=Yes	15	obl	_	Conf=media|Join=rakoβaʔekatu
-5	βaʔekatu	_	X	_	_	4	goeswith	_	_
-6	βaʔe	_	NOUN	n	Nomzr=Rel	7	nmod	_	Conf=baixa
+4	rako	rako	PART	prcl	Evident=Fh	15	discourse	_	_
+5	maʔekatu	maʔe	NOUN	n	Intens=Yes	6	nmod	_	_
+6	maʔe	maʔe	NOUN	n	_	7	nmod	_	_
 7	poʃɨ	poʃɨ	NOUN	n	_	15	obl	_	_
 8	irũnamo	irũnamo	ADP	posp	Rel=Cont	7	case	_	Alt=iirũnamo|Conf=media
 9	jareko	jareko	NOUN	n	_	15	obl	_	Conf=media
@@ -31993,13 +31991,13 @@
 7	,	,	PUNCT	punct	_	5	punct	_	_
 8	oçaucûbagoêra	_	X	_	_	5	dep	_	Conf=baixa|Orth=1618|SpaceAfter=No
 9	,	,	PUNCT	punct	_	5	punct	_	_
-10	omorɨβawera	morɨβ	NOUN	n	Case=Ref|Nomzr=Circ|Reflex=Yes|Tense=Past	11	nmod	_	Conf=media
-11	poepɨka	poepɨk	NOUN	n	Case=Ref	5	obl	_	SpaceAfter=No
-12	,	,	PUNCT	punct	_	5	punct	_	_
+10	omorɨβawera	morɨβ	NOUN	n	Case=Ref|Nomzr=Circ|Reflex=Yes|Tense=Past	11	obj	_	Conf=media
+11	poepɨka	poepɨk	VERB	v	VerbForm=Ger	5	advcl	_	Conf=media|SpaceAfter=No
+12	,	,	PUNCT	punct	_	11	punct	_	_
 13	tape	ape	NOUN	n	Rel=Hum	14	nmod	_	Conf=media
-14	reraso	so	NOUN	n	Rel=Cont|Voice=SCau	5	obl	_	_
-15	ɨβakɨpe	ɨβak	NOUN	n	Case=Loc	5	obl	_	_
-16	orɨpape	orɨpaβ	NOUN	n	Case=Loc	5	obl	_	Conf=media|SpaceAfter=No
+14	reraso	so	NOUN	n	Rel=Cont|Voice=SCau	11	nsubj	_	_
+15	ɨβakɨpe	ɨβak	NOUN	n	Case=Loc	11	obl	_	_
+16	orɨpape	orɨpaβ	NOUN	n	Case=Loc	11	obl	_	Conf=media|SpaceAfter=No
 17	.	.	PUNCT	punct	_	5	punct	_	_
 
 # sent_id = araujo.l5c07.d5.001
@@ -32128,7 +32126,7 @@
 1	Ojmoasɨkatu	asɨ	VERB	v	Intens=Yes|Person[obj]=3|Person[subj]=3|Voice=Cau	0	root	_	_
 2	oaŋajpaβa	aŋajpaβ	NOUN	n	Case=Ref|Reflex=Yes	4	obj	_	_
 3-4	serojeβɨpotareʔɨma	_	_	_	_	_	_	_	SpaceAfter=No
-3	serojeβɨ	jeβɨr	VERB	v	Rel=NCont|Voice=SCau	4	xcomp	_	_
+3	serojeβɨ	erojeβɨr	VERB	v	Rel=NCont|Voice=SCau	4	xcomp	_	_
 4	potareʔɨma	potar	VERB	v	Polarity=Neg|Priv=Yes|VerbForm=Ger	1	advcl	_	Conf=media
 5	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -32193,7 +32191,7 @@
 2	ase	ase	PRON	pron	PronType=Prs	3	obl	_	_
 3	oaŋajpawer	aŋajpaβ	NOUN	n	Reflex=Yes|Tense=Past	4	parataxis	_	Conf=media
 4	aʔar	ʔar	VERB	v	Number=Sing|Person=1	0	root	_	_
-5	erojeβɨ	erojeβɨr	NOUN	n	_	4	parataxis	_	Conf=media
+5	erojeβɨ	erojeβɨr	VERB	v	Mood=Imp|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=SCau	4	parataxis	_	Conf=media
 6	potareme	potar	NOUN	n	Mood=Sub	5	advcl	_	SpaceAfter=No
 7	?	?	PUNCT	punct	_	4	punct	_	_
 
@@ -32931,7 +32929,7 @@
 9	jɨrõŋatureme	jɨrõ	NOUN	n	Intens=Yes|Mood=Sub	1	advcl	_	SpaceAfter=No
 10	,	,	PUNCT	punct	_	1	punct	_	_
 11-12	serojeβɨpotareʔɨma	_	_	_	_	_	_	_	SpaceAfter=No
-11	serojeβɨ	jeβɨr	VERB	v	Rel=NCont|Voice=SCau	12	xcomp	_	_
+11	serojeβɨ	erojeβɨr	VERB	v	Rel=NCont|Voice=SCau	12	xcomp	_	_
 12	potareʔɨma	potar	VERB	v	Polarity=Neg|Priv=Yes|VerbForm=Ger	1	advcl	_	Conf=media
 13	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -33241,7 +33239,7 @@
 2	resepe	ese	ADP	posp	Int=Yes|Rel=Cont	1	case	_	_
 3	inoŋi	noŋ	NOUN	n	NonFoc=Yes|Rel=NCont	0	root	_	_
 4	ase	ase	PRON	pron	PronType=Prs	5	nmod	_	_
-5	pope	por	NOUN	n	Case=Loc	3	obl	_	SpaceAfter=No
+5	pope	po	NOUN	n	Case=Loc	3	obl	_	SpaceAfter=No
 6	,	,	PUNCT	punct	_	3	punct	_	_
 7	ase	ase	PRON	pron	PronType=Prs	8	nmod	_	_
 8	pɨpe	pɨr	NOUN	n	Case=Loc	3	obl	_	Conf=media|SpaceAfter=No
@@ -33254,7 +33252,7 @@
 # text_orig = Opôpe, opîpe acè Tûpa nheengabiageêra poçangamo.
 # text_status = automatico
 # annotation = automatico
-1	Opope	por	NOUN	n	Case=Loc|Reflex=Yes	6	obl	_	SpaceAfter=No
+1	Opope	po	NOUN	n	Case=Loc|Reflex=Yes	6	obl	_	SpaceAfter=No
 2	,	,	PUNCT	punct	_	6	punct	_	_
 3	opîpe	_	X	_	_	6	dep	_	Conf=baixa|Orth=1618
 4	ase	ase	PRON	pron	PronType=Prs	6	nsubj	_	_
@@ -35168,7 +35166,7 @@
 9	oporatibus	_	X	_	_	3	dep	_	Conf=baixa|Orth=1618
 10	pupe	puβ	NOUN	n	Case=Loc	3	obl	_	Conf=media|SpaceAfter=No
 11	,	,	PUNCT	punct	_	3	punct	_	_
-12	momoʃɨ	momoʃɨ	NOUN	n	_	16	obl	_	_
+12	momoʃɨ	poʃɨ	NOUN	n	Voice=Cau	16	obl	_	Conf=media
 13	rojre	rire	ADP	posp	_	12	case	_	_
 14	oaŋajpawera	aŋajpaβ	NOUN	n	Case=Ref|Reflex=Yes|Tense=Past	16	obl	_	_
 15	rese	ese	ADP	posp	Rel=Cont	14	case	_	_
@@ -35216,7 +35214,7 @@
 16	,	,	PUNCT	punct	_	19	punct	_	_
 17	awjeramajẽ	awjeramajẽ	ADV	adv	AdvType=Temp	19	advmod	_	_
 18-19	serojeβɨpotareʔɨma	_	_	_	_	_	_	_	SpaceAfter=No
-18	serojeβɨ	jeβɨr	VERB	v	Rel=NCont|Voice=SCau	19	xcomp	_	_
+18	serojeβɨ	erojeβɨr	VERB	v	Rel=NCont|Voice=SCau	19	xcomp	_	_
 19	potareʔɨma	potar	VERB	v	Polarity=Neg|Priv=Yes|VerbForm=Ger	1	advcl	_	Conf=media
 20	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -35226,37 +35224,37 @@
 # text_orig = Ninhiroiniã Tûpa abàçupê onhemõbegoâpe abà oangaipâba cuâcûme, coipo ymoacî catûeime, coipo ceroyebî potareme, emonam oicobomo abâ oimomoxi onhemobeûmo, çûpî catùniâ acè nhemombeû goeco yacatû ceroirõbâpa oyepè tiruã reyareîma.
 # text_status = automatico
 # annotation = automatico
-1	Ni	roʔɨ	NOUN	n	Polarity=Neg|Rel=NCont|Typo=Yes	24	nsubj	_	Conf=media|Join=Niroʔɨ
+1	Ni	roʔɨ	NOUN	n	Polarity=Neg|Rel=NCont|Typo=Yes	17	obj	_	Conf=media|Join=Niroʔɨ
 2	roʔɨ	_	X	_	_	1	goeswith	_	_
-3	niã	niã	PART	prcl	_	24	discourse	_	_
-4	Tupã	Tupã	PROPN	propn	_	24	obl	_	_
-5	aβa	aβa	NOUN	n	_	24	obl	_	_
+3	niã	niã	PART	prcl	_	17	discourse	_	_
+4	Tupã	Tupã	PROPN	propn	_	17	vocative	_	_
+5	aβa	aβa	NOUN	n	_	17	obl	_	_
 6	supe	supe	ADP	posp	Rel=Cont	5	case	_	_
-7	onhemõbegoâpe	_	X	_	_	24	dep	_	Conf=baixa|Orth=1618
-8	aβa	aβa	NOUN	n	_	24	obl	_	_
-9	oaŋajpaβa	aŋajpaβ	NOUN	n	Case=Ref|Reflex=Yes	24	obl	_	_
-10	cuâcûme	_	X	_	_	24	dep	_	Conf=baixa|Orth=1618|SpaceAfter=No
-11	,	,	PUNCT	punct	_	24	punct	_	_
+7	onhemõbegoâpe	_	X	_	_	17	dep	_	Conf=baixa|Orth=1618
+8	aβa	aβa	NOUN	n	_	17	obl	_	_
+9	oaŋajpaβa	aŋajpaβ	NOUN	n	Case=Ref|Reflex=Yes	17	obl	_	_
+10	cuâcûme	_	X	_	_	17	dep	_	Conf=baixa|Orth=1618|SpaceAfter=No
+11	,	,	PUNCT	punct	_	17	punct	_	_
 12	kojpo	kojpo	CCONJ	cconj	ConjType=Disj	13	cc	_	_
 13	imoasɨkatu	asɨ	NOUN	n	Intens=Yes|Rel=NCont|Voice=Cau	17	parataxis	_	Conf=media
 14	ʔejɨme	_	NOUN	n	_	17	obl	_	Conf=baixa|SpaceAfter=No
 15	,	,	PUNCT	punct	_	17	punct	_	_
 16	kojpo	kojpo	CCONJ	cconj	ConjType=Disj	17	cc	_	_
-17	erojeβɨ	erojeβɨr	NOUN	n	_	24	parataxis	_	Conf=media
+17	erojeβɨ	erojeβɨr	VERB	v	Mood=Imp|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=SCau	0	root	_	Conf=media
 18	potareme	potar	NOUN	n	Mood=Sub	17	advcl	_	SpaceAfter=No
 19	,	,	PUNCT	punct	_	17	punct	_	_
 20	emonã	emonã	ADV	adv	_	21	advmod	_	_
 21	ojkoβo	iko	VERB	v	Person=3|VerbForm=Ger	17	advcl	_	_
 22	mo	mo	PART	prcl	Mood=Cnd	24	discourse	_	_
-23	aβa	aβa	NOUN	n	_	24	obl	_	_
-24	ojmomoʃɨ	momoʃɨ	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
-25	onhemobeûmo	_	X	_	_	24	dep	_	Conf=baixa|Orth=1618|SpaceAfter=No
-26	,	,	PUNCT	punct	_	24	punct	_	_
-27	supikatu	supi	NOUN	n	Intens=Yes	24	obj	_	_
-28	niã	niã	PART	prcl	_	24	discourse	_	_
+23	aβa	aβa	NOUN	n	_	24	nsubj	_	_
+24	ojmomoʃɨ	poʃɨ	VERB	v	Person[obj]=3|Person[subj]=3|Voice=Cau	17	parataxis	_	Conf=media
+25	onhemobeûmo	_	X	_	_	17	dep	_	Conf=baixa|Orth=1618|SpaceAfter=No
+26	,	,	PUNCT	punct	_	17	punct	_	_
+27	supikatu	supi	NOUN	n	Intens=Yes	17	obl	_	_
+28	niã	niã	PART	prcl	_	17	discourse	_	_
 29	ase	ase	PRON	pron	PronType=Prs	30	nmod	_	_
-30	jemomeʔu	jemomeʔu	NOUN	n	_	24	obl	_	_
-31	we	we	PART	prcl	Case=Voc	24	discourse	_	_
+30	jemomeʔu	jemomeʔu	NOUN	n	_	17	nsubj	_	_
+31	we	we	PART	prcl	Case=Voc	17	discourse	_	_
 32	ko	ko	DET	dem	_	40	obl	_	_
 33	jakatu	jakatu	ADV	adv	Intens=Yes	40	advmod	_	_
 34	ʃeroʔɨ	roʔɨ	NOUN	n	Number[psor]=Sing|Person[psor]=1	35	nmod	_	_
@@ -35265,8 +35263,8 @@
 37	ojepe	ojepe	NUM	num	NumType=Card	36	nummod	_	_
 38	tiruã	tetiruã	DET	det	_	40	obl	_	_
 39	reja	rej	NOUN	n	Case=Ref	40	obj	_	Alt=rejɨja|Conf=media
-40	reʔɨma	eʔɨm	VERB	v	Rel=Cont|VerbForm=Ger	24	advcl	_	Conf=media|SpaceAfter=No
-41	.	.	PUNCT	punct	_	24	punct	_	_
+40	reʔɨma	eʔɨm	VERB	v	Rel=Cont|VerbForm=Ger	17	advcl	_	Conf=media|SpaceAfter=No
+41	.	.	PUNCT	punct	_	17	punct	_	_
 
 # sent_id = araujo.l6c01.2.001
 # text = Neremirekope, 1, ne mempe?
@@ -36903,7 +36901,7 @@
 7	,	,	PUNCT	punct	_	10	punct	_	_
 8	kojpo	kojpo	CCONJ	cconj	ConjType=Disj	10	cc	_	_
 9	ipo	ipo	ADV	adv	_	10	advmod	_	_
-10	pɨʔa	pɨʔ	NOUN	n	Case=Ref	1	parataxis	_	Conf=media
+10	pɨʔa	pɨʔa	NOUN	n	_	1	parataxis	_	_
 11	taβape	taβ	NOUN	n	Case=Ref|Int=Yes	10	appos	_	SpaceAfter=No
 12	?	?	PUNCT	punct	_	1	punct	_	_
 
@@ -36933,7 +36931,7 @@
 4	janone	janone	ADP	posp	_	3	case	_	SpaceAfter=No
 5	,	,	PUNCT	punct	_	1	punct	_	_
 6	kojpo	kojpo	CCONJ	cconj	ConjType=Disj	7	cc	_	_
-7	imomoʃɨ	momoʃɨ	NOUN	n	Rel=NCont	8	obj	_	_
+7	imomoʃɨ	poʃɨ	NOUN	n	Rel=NCont|Voice=Cau	8	obj	_	Conf=media
 8	pota	potar	VERB	v	VerbForm=Ger	1	advcl	_	SpaceAfter=No
 9	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -37084,7 +37082,7 @@
 7	ã	ã	PART	prcl	_	9	discourse	_	Alt=ʔa|Conf=media
 8	ʔeŋ	_	NOUN	n	_	9	obl	_	Conf=baixa
 9	er	er	NOUN	n	_	0	root	_	Conf=media
-10	emimomoʃɨpʷeramo	momoʃɨ	NOUN	n	Case=Tra|Nomzr=DevPass|Tense=Past	9	obl	_	Conf=media|SpaceAfter=No
+10	emimomoʃɨpʷeramo	poʃɨ	NOUN	n	Case=Tra|Nomzr=DevPass|Tense=Past|Voice=Cau	9	obl	_	Conf=baixa|SpaceAfter=No
 11	?	?	PUNCT	punct	_	9	punct	_	_
 12	kojpo	kojpo	CCONJ	cconj	ConjType=Disj	13	cc	_	_
 13	neremimotar	emimotar	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	9	parataxis	_	_
@@ -37695,7 +37693,7 @@
 8	?	?	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = araujo.l6c07.3.008
-# text = Erepo epe nerapisara rapupe rese βaʔe poʃɨ reseneβaʔe ʔenwaramo.
+# text = Erepo epe nerapisara rapupe rese maʔe poʃɨ reseneβaʔe ʔenwaramo.
 # speaker = P
 # text_orig = Erepoépe nde rapixâra rapupe recê baê poxi rece nde baé duâramo.
 # text_status = automatico
@@ -37705,7 +37703,7 @@
 3	nerapisara	apisar	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	4	nmod	_	_
 4	rapupe	apupe	NOUN	n	Rel=Cont	1	obl	_	_
 5	rese	ese	ADP	posp	Rel=Cont	4	case	_	_
-6	βaʔe	_	NOUN	n	Nomzr=Rel	7	nmod	_	Conf=baixa
+6	maʔe	maʔe	NOUN	n	_	7	nmod	_	_
 7	poʃɨ	poʃɨ	NOUN	n	_	1	obl	_	_
 8	reseneβaʔe	_	NOUN	n	Nomzr=Rel	7	acl	_	Conf=baixa
 9	ʔenwaramo	_	NOUN	n	Case=Tra	1	obl	_	Conf=baixa|SpaceAfter=No
@@ -38157,7 +38155,7 @@
 21	kujã	kujã	NOUN	n	_	25	nsubj	_	_
 22	aβe	aβe	ADV	adv	_	21	advmod	_	_
 23	inoru	_	NOUN	n	_	24	nmod	_	Conf=baixa
-24	pope	por	NOUN	n	Case=Loc	25	obl	_	_
+24	pope	po	NOUN	n	Case=Loc	25	obl	_	_
 25	imokajemi	mokajem	NOUN	n	NonFoc=Yes|Rel=NCont	15	parataxis	_	Conf=media|SpaceAfter=No
 26	,	,	PUNCT	punct	_	25	punct	_	_
 27	Ajaŋa	ajaŋ	NOUN	n	Case=Ref	28	nmod	_	_
@@ -38251,20 +38249,19 @@
 15	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = araujo.l6c08.001
-# text = Nemonape βaʔe amõ rese, kojpo erejomim pe?
+# text = Nemonape maʔe amõ rese, kojpo erejomimpe?
 # speaker = P
 # text_orig = Nde mondape baè amô recè, coipo erenhomimpe?
-# text_status = automatico
-# annotation = automatico
-1	Nemonape	mona	NOUN	n	Case=Loc|Number[psor]=Sing|Person[psor]=2	7	obl	_	Conf=media
-2	βaʔe	_	NOUN	n	Nomzr=Rel	7	obl	_	Conf=baixa
+# text_status = revisado
+# annotation = revisado
+1	Nemonape	mona	NOUN	n	Int=Yes|Number[psor]=Sing|Person[psor]=2	0	root	_	_
+2	maʔe	maʔe	NOUN	n	_	1	obl	_	_
 3	amõ	amõ	PRON	pron	PronType=Ind	2	nmod	_	_
 4	rese	ese	ADP	posp	Rel=Cont	2	case	_	SpaceAfter=No
-5	,	,	PUNCT	punct	_	7	punct	_	_
+5	,	,	PUNCT	punct	_	1	punct	_	_
 6	kojpo	kojpo	CCONJ	cconj	ConjType=Disj	7	cc	_	_
-7	erejomim	mim	VERB	v	Number=Sing|Person=2|Voice=Rcp	0	root	_	_
-8	pe	pe	PART	prcl	Int=Yes	7	discourse	_	SpaceAfter=No
-9	?	?	PUNCT	punct	_	7	punct	_	_
+7	erejomimpe	mim	VERB	v	Int=Yes|Number[subj]=Sing|Person[obj]=3|Person[subj]=2	1	conj	_	SpaceAfter=No
+8	?	?	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = araujo.l6c08.002
 # text = Ʃemona ipo sesene erepe nerapisaraβaʔe repʲaka, kojpo serã po ʔaŋa renupa?
@@ -38496,7 +38493,7 @@
 # text_status = automatico
 # annotation = automatico
 1	Er	er	NOUN	n	_	4	parataxis	_	Conf=media
-2	erojeβɨpe	erojeβɨr	NOUN	n	Case=Loc	1	obl	_	SpaceAfter=No
+2	erojeβɨpe	erojeβɨr	VERB	v	Int=Yes|VerbForm=Ger|Voice=SCau	1	advcl	_	Conf=media|SpaceAfter=No
 3	,	,	PUNCT	punct	_	4	punct	_	_
 4	eresep	_	VERB	v	_	0	root	_	Conf=baixa
 5	omen	men	NOUN	n	Reflex=Yes	4	parataxis	_	_
@@ -39059,7 +39056,7 @@
 13	,	,	PUNCT	punct	_	10	punct	_	_
 14	memetipo	memetipo	ADV	adv	_	10	advmod	_	_
 15	menara	menar	NOUN	n	Case=Ref	16	nmod	_	_
-16	momoʃɨsara	momoʃɨ	NOUN	n	Case=Ref|Nomzr=Ag	20	nsubj	_	SpaceAfter=No
+16	momoʃɨsara	poʃɨ	NOUN	n	Case=Ref|Nomzr=Ag|Voice=Cau	20	nsubj	_	Conf=media|SpaceAfter=No
 17	,	,	PUNCT	punct	_	20	punct	_	_
 18	kojpo	kojpo	CCONJ	cconj	ConjType=Disj	19	cc	_	_
 19	sese	ese	ADP	posp	Rel=NCont	20	obl	_	_
@@ -40107,7 +40104,7 @@
 # text_status = automatico
 # annotation = automatico
 1	Nejuru	juru	NOUN	n	Number[psor]=Sing|Person[psor]=2	2	nmod	_	_
-2	pope	por	NOUN	n	Case=Loc	6	obl	_	_
+2	pope	po	NOUN	n	Case=Loc	6	obl	_	_
 3	jõte	jõ	ADV	adv	_	2	advmod	_	_
 4	serã	serã	PART	prcl	Int=Yes	6	discourse	_	SpaceAfter=No
 5	,	,	PUNCT	punct	_	6	punct	_	_
@@ -40436,7 +40433,7 @@
 9	,	,	PUNCT	punct	_	19	punct	_	_
 10	awjeramajẽ	awjeramajẽ	ADV	adv	AdvType=Temp	12	advmod	_	_
 11-12	serojeβɨpotareʔɨma	_	_	_	_	_	_	_	SpaceAfter=No
-11	serojeβɨ	jeβɨr	VERB	v	Rel=NCont|Voice=SCau	12	xcomp	_	_
+11	serojeβɨ	erojeβɨr	VERB	v	Rel=NCont|Voice=SCau	12	xcomp	_	_
 12	potareʔɨma	potar	VERB	v	Polarity=Neg|Priv=Yes|VerbForm=Ger	19	advcl	_	Conf=media
 13	,	,	PUNCT	punct	_	19	punct	_	_
 14	emonã	emonã	ADV	adv	_	15	advmod	_	_
@@ -40462,7 +40459,7 @@
 5	ire	rire	ADP	posp	_	4	case	_	_
 6	aβa	aβa	NOUN	n	_	4	nsubj	_	SpaceAfter=No
 7	,	,	PUNCT	punct	_	8	punct	_	_
-8	nowerojeβɨri	jeβɨr	VERB	v	Person[obj]=3|Person[subj]=3|Polarity=Neg|Voice=SCau	0	root	_	Conf=media|SpaceAfter=No
+8	nowerojeβɨri	erojeβɨr	VERB	v	Person[obj]=3|Person[subj]=3|Polarity=Neg|Voice=SCau	0	root	_	Conf=media|SpaceAfter=No
 9	,	,	PUNCT	punct	_	8	punct	_	_
 10	okotɨpe	kotɨ	NOUN	n	Case=Loc|Reflex=Yes	11	obl	_	_
 11	imosãja	mosãj	VERB	v	Rel=NCont|VerbForm=Ger	8	advcl	_	Conf=media
@@ -40689,7 +40686,7 @@
 5	swi	swi	ADP	posp	Rel=Cont	4	case	_	_
 6	oʔa	ʔa	NOUN	n	Reflex=Yes	9	obl	_	Conf=media
 7	rire	rire	ADP	posp	_	6	case	_	_
-8	oka	oka	NOUN	n	_	9	nsubj	_	Conf=media
+8	oka	ok	NOUN	n	Case=Ref	9	nsubj	_	Conf=media
 9-10	kʷaβire	_	_	_	_	_	_	_	_
 9	kʷaβ	kʷaβ	NOUN	n	_	13	parataxis	_	Conf=media
 10	ire	rire	ADP	posp	_	9	case	_	_
@@ -40883,7 +40880,7 @@
 8	imoasɨaβo	asɨ	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	1	advcl	_	SpaceAfter=No
 9	,	,	PUNCT	punct	_	1	punct	_	_
 10-11	serojeβɨpotareʔɨma	_	_	_	_	_	_	_	SpaceAfter=No
-10	serojeβɨ	jeβɨr	VERB	v	Rel=NCont|Voice=SCau	11	xcomp	_	_
+10	serojeβɨ	erojeβɨr	VERB	v	Rel=NCont|Voice=SCau	11	xcomp	_	_
 11	potareʔɨma	potar	VERB	v	Polarity=Neg|Priv=Yes|VerbForm=Ger	1	advcl	_	Conf=media
 12	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -40914,21 +40911,20 @@
 18	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = araujo.l7c01.023
-# text = E reroɨrõpe neaŋajpawera, imoasɨaβo, serojeβɨpotareʔɨma?
+# text = Ereroɨrõpe neaŋajpawera, imoasɨaβo, serojeβɨpotareʔɨma?
 # speaker = P
 # text_orig = Ereroirõpe nde angai pagoéra, ymoaciabo, ceroyebîpotareîma?
-# text_status = automatico
-# annotation = automatico
-1	E	e	PART	prcl	_	3	discourse	_	_
-2	reroɨrõpe	eroɨrõ	NOUN	n	Case=Loc|Rel=Cont	3	obl	_	_
-3	neaŋajpawera	aŋajpaβ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Tense=Past	0	root	_	SpaceAfter=No
-4	,	,	PUNCT	punct	_	3	punct	_	_
-5	imoasɨaβo	asɨ	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	3	advcl	_	SpaceAfter=No
-6	,	,	PUNCT	punct	_	3	punct	_	_
-7-8	serojeβɨpotareʔɨma	_	_	_	_	_	_	_	SpaceAfter=No
-7	serojeβɨ	jeβɨr	VERB	v	Rel=NCont|Voice=SCau	8	xcomp	_	_
-8	potareʔɨma	potar	VERB	v	Polarity=Neg|Priv=Yes|VerbForm=Ger	3	advcl	_	Conf=media
-9	?	?	PUNCT	punct	_	3	punct	_	_
+# text_status = revisado
+# annotation = revisado
+1	Ereroɨrõpe	eroɨrõ	VERB	v	Int=Yes|Number[subj]=Sing|Person[obj]=3|Person[subj]=2	0	root	_	_
+2	neaŋajpawera	aŋajpaβ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Tense=Past	1	obj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	1	punct	_	_
+4	imoasɨaβo	asɨ	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	1	advcl	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	1	punct	_	_
+6-7	serojeβɨpotareʔɨma	_	_	_	_	_	_	_	SpaceAfter=No
+6	serojeβɨ	erojeβɨr	VERB	v	Rel=NCont|Voice=SCau	7	xcomp	_	_
+7	potareʔɨma	potar	VERB	v	Polarity=Neg|Priv=Yes|VerbForm=Ger	1	advcl	_	_
+8	?	?	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = araujo.l7c01.024
 # text = Aroɨrõ.
@@ -41427,7 +41423,7 @@
 7	para	paraβ	NOUN	n	_	35	parataxis	_	Conf=media
 8	irajtɨtataenɨ	iraitɨtataenɨ	NOUN	n	_	9	obj	_	_
 9	meʔeŋine	meʔeŋ	NOUN	n	NonFoc=Yes|Tense=Fut	35	parataxis	_	Alt=meʔeŋɨne|Conf=media
-10	pope	por	NOUN	n	Case=Loc	9	obl	_	_
+10	pope	po	NOUN	n	Case=Loc	9	obl	_	_
 11	Tupã	Tupã	PROPN	propn	_	12	nmod	_	_
 12	reroβjara	eroβjar	NOUN	n	Case=Ref|Rel=Cont	13	nmod	_	Conf=media
 13	tataenɨ	tataenɨ	NOUN	n	_	14	nmod	_	_
@@ -41668,7 +41664,7 @@
 # text_orig = taimomo xibenheûmê peca ey, opoxi potareîma:
 # text_status = automatico
 # annotation = automatico
-1	Tajmomoʃɨ	momoʃɨ	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=1	5	ccomp	_	_
+1	Tajmomoʃɨ	poʃɨ	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	5	ccomp	_	Conf=media
 2	βejẽ	βejẽ	ADV	adv	_	1	advmod	_	_
 3	umẽ	umẽ	PART	prcl	Mood=Imp|Polarity=Neg	4	advmod	_	_
 4	pesa	ape	NOUN	n	Nomzr=Circ	5	parataxis	_	Conf=media
@@ -41691,7 +41687,7 @@
 5	roʔɨ	roʔɨ	NOUN	n	_	8	obl	_	_
 6	rõawera	_	NOUN	n	_	8	obj	_	Conf=baixa
 7-8	rerojeβɨpotareʔɨma	_	_	_	_	_	_	_	SpaceAfter=No
-7	rerojeβɨ	jeβɨr	VERB	v	Rel=Cont|Voice=SCau	8	xcomp	_	_
+7	rerojeβɨ	erojeβɨr	VERB	v	Rel=Cont|Voice=SCau	8	xcomp	_	_
 8	potareʔɨma	potar	VERB	v	Polarity=Neg|Priv=Yes|VerbForm=Ger	13	advcl	_	Conf=media
 9	,	,	PUNCT	punct	_	13	punct	_	_
 10	seroɨrõmo	eroɨrõ	VERB	v	Rel=NCont|VerbForm=Ger	13	advcl	_	_
@@ -42699,26 +42695,26 @@
 # annotation = automatico
 1	Tupã	Tupã	PROPN	propn	_	3	nsubj	_	_
 2	rimaʔe	erimaʔe	ADV	adv	AdvType=Temp	3	advmod	_	_
-3	ojmoja	mojar	VERB	v	Person[obj]=3|Person[subj]=3	14	ccomp	_	_
-4	nepɨʔane	pɨʔ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Tense=Fut	5	nmod	_	Conf=media
+3	ojmoja	mojar	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
+4	nepɨʔane	pɨʔa	NOUN	n	Number[psor]=Sing|Person[psor]=2|Tense=Fut	3	ccomp	_	_
 5	ruβɨpɨ	uβɨpɨ	NOUN	n	Rel=Cont	6	obj	_	Conf=media
-6	momena	men	VERB	v	VerbForm=Ger|Voice=Cau	3	advcl	_	Conf=media
+6	momena	men	VERB	v	VerbForm=Ger|Voice=Cau	4	advcl	_	Conf=media
 7	janesɨɨpɨ	_	NOUN	n	_	6	obl	_	Conf=baixa
 8	rese	ese	ADP	posp	Rel=Cont	7	case	_	_
-9	neʔi	neʔi	INTJ	intj	_	14	discourse	_	_
+9	neʔi	neʔi	INTJ	intj	_	3	discourse	_	_
 10	teʔe	teʔe	ADV	adv	_	14	advmod	_	_
 11	isupe	supe	ADP	posp	Rel=NCont	14	obl	_	_
 12	βe	βe	ADV	adv	_	11	advmod	_	_
 13	sacramento	sacramento	NOUN	n	_	14	obl	_	_
-14	jajaβo	ʔi	VERB	v	Clusivity=In|Number=Plur|Person=1|VerbForm=Ger	0	root	_	_
+14	jajaβo	ʔi	VERB	v	Clusivity=In|Number=Plur|Person=1|VerbForm=Ger	18	advcl	_	_
 15	ɨwãsara	_	NOUN	n	_	16	nmod	_	Conf=baixa
 16	ʔaŋa	ʔaŋ	NOUN	n	Case=Ref	17	nmod	_	_
 17	mona	mona	NOUN	n	_	18	nsubj	_	Conf=media
-18	raʔɨji	aʔɨj	NOUN	n	NonFoc=Yes|Rel=Cont	14	parataxis	_	Conf=media
+18	raʔɨji	aʔɨj	NOUN	n	NonFoc=Yes|Rel=Cont	3	parataxis	_	Conf=media
 19	paramo	pa	NOUN	n	Case=Tra	18	obl	_	_
 20	sekoreme	eko	NOUN	n	Mood=Sub|Rel=NCont	18	advcl	_	_
 21	jẽ	jẽ	PART	prcl	_	20	discourse	_	SpaceAfter=No
-22	:	:	PUNCT	punct	_	14	punct	_	_
+22	:	:	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = araujo.l7c05.1.003
 # text = Neʔi teʔe aβa omena janone ojemo βewaβo oaŋajpawera Tupã jeʔeŋaβɨawera rese, imoasɨaβo, seroɨrõmo serojeβɨpotareʔɨma, ojemona raʔɨji potasaβa rãbuê potareʔɨma.
@@ -42742,7 +42738,7 @@
 14	,	,	PUNCT	punct	_	20	punct	_	_
 15	seroɨrõmo	eroɨrõ	VERB	v	Rel=NCont|VerbForm=Ger	20	advcl	_	_
 16-17	serojeβɨpotareʔɨma	_	_	_	_	_	_	_	SpaceAfter=No
-16	serojeβɨ	jeβɨr	VERB	v	Rel=NCont|Voice=SCau	17	xcomp	_	_
+16	serojeβɨ	erojeβɨr	VERB	v	Rel=NCont|Voice=SCau	17	xcomp	_	_
 17	potareʔɨma	potar	VERB	v	Polarity=Neg|Priv=Yes|VerbForm=Ger	20	advcl	_	Conf=media
 18	,	,	PUNCT	punct	_	20	punct	_	_
 19	ojemona	jemon	NOUN	n	Case=Ref|Reflex=Yes	20	nsubj	_	_
@@ -42895,19 +42891,19 @@
 # text = Ajpo Tupã rawsuβa pupe βe omenarɨβaʔe Tupã rawsuβi, Tupã oawsuβa poepɨka:
 # text_orig = Aipô Tupã rauçuba pupebè omendaribaè Tûpã rauçubi, Tupã oauçûba poêpîca:
 # text_status = automatico
-# annotation = automatico
-1	Ajpo	ajpo	DET	dem	_	2	det	_	_
+# annotation = revisado
+1	Ajpo	ajpo	DET	dem	_	3	det	_	_
 2	Tupã	Tupã	PROPN	propn	_	3	nmod	_	_
-3	rawsuβa	awsuβ	NOUN	n	Case=Ref|Rel=Cont	8	obl	_	Conf=media
+3	rawsuβa	awsuβ	NOUN	n	Case=Ref|Rel=Cont	8	obl	_	_
 4	pupe	pupe	ADP	posp	Rel=Cont	3	case	_	_
-5	βe	βe	ADV	adv	_	8	advmod	_	_
+5	βe	βe	ADV	adv	_	3	advmod	_	_
 6	omenarɨβaʔe	menar	NOUN	n	Nomzr=Rel|Person=3	8	nsubj	_	_
 7	Tupã	Tupã	PROPN	propn	_	8	obj	_	_
 8	rawsuβi	awsuβ	NOUN	n	NonFoc=Yes|Rel=Cont	0	root	_	SpaceAfter=No
 9	,	,	PUNCT	punct	_	8	punct	_	_
-10	Tupã	Tupã	PROPN	propn	_	8	obl	_	_
-11	oawsuβa	awsuβ	NOUN	n	Case=Ref|Reflex=Yes	12	nmod	_	Conf=media
-12	poepɨka	poepɨk	NOUN	n	Case=Ref	8	obl	_	SpaceAfter=No
+10	Tupã	Tupã	PROPN	propn	_	11	nmod	_	_
+11	oawsuβa	awsuβ	NOUN	n	Case=Ref|Reflex=Yes	12	obj	_	_
+12	poepɨka	poepɨk	VERB	v	VerbForm=Ger	8	advcl	_	SpaceAfter=No
 13	:	:	PUNCT	punct	_	8	punct	_	_
 
 # sent_id = araujo.l7c05.1.010
@@ -43459,7 +43455,7 @@
 42	,	,	PUNCT	punct	_	23	punct	_	_
 43	awjeramajẽ	awjeramajẽ	ADV	adv	AdvType=Temp	45	advmod	_	_
 44-45	serojeβɨpotareʔɨma	_	_	_	_	_	_	_	SpaceAfter=No
-44	serojeβɨ	jeβɨr	VERB	v	Rel=NCont|Voice=SCau	45	xcomp	_	_
+44	serojeβɨ	erojeβɨr	VERB	v	Rel=NCont|Voice=SCau	45	xcomp	_	_
 45	potareʔɨma	potar	VERB	v	Polarity=Neg|Priv=Yes|VerbForm=Ger	23	advcl	_	Conf=media
 46	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -43656,7 +43652,7 @@
 9	jane	jane	PRON	pron	Clusivity=In|Number=Plur|Person=1|PronType=Prs	14	nsubj	_	SpaceAfter=No
 10	,	,	PUNCT	punct	_	14	punct	_	_
 11	teʔõ	eʔõ	NOUN	n	_	12	nmod	_	_
-12	pope	por	NOUN	n	Case=Loc	14	obl	_	_
+12	pope	po	NOUN	n	Case=Loc	14	obl	_	_
 13	paβe	paβẽ	PRON	pron	PronType=Tot	14	obl	_	_
 14	iakakʷaβ	kakʷaβ	VERB	v	Clusivity=In|Number=Plur|Person=1	0	root	_	_
 15	opa	opaβ	PRON	pron	PronType=Tot	16	nmod	_	_
@@ -44188,14 +44184,14 @@
 18	.	.	PUNCT	punct	_	9	punct	_	_
 
 # sent_id = araujo.l7c07.4.001
-# text = Janɨkarajβa pupe βaʔe asɨ βora pɨ Tupã aβare soreme irũnamo osoβaʔe puwera Tupã ojmojɨrõ ojoupe seta jẽ sejsutata tekoaŋajpaβa repɨmonɨkape, Tupã nheenramboerûca Tupã supe, oaŋajpawera moasɨkatu aβ oe. emonãnamo ajpo tekorama rese, pejpotakatu aβare irũnamo peso jepi.
-# text_marked = Janɨkarajβa pupe βaʔe asɨ βora pɨ Tupã aβare soreme {irũnamo|iirũnamo} osoβaʔe puwera Tupã ojmojɨrõ ojoupe seta jẽ sejsutata tekoaŋajpaβa repɨmonɨkape, Tupã ⟨nheenramboerûca⟩ Tupã supe, oaŋajpawera moasɨkatu aβ oe. emonãnamo ajpo tekorama rese, pejpotakatu aβare {irũnamo|iirũnamo} peso jepi.
+# text = Janɨkarajβa pupe maʔe asɨ βora pɨ Tupã aβare soreme irũnamo osoβaʔe puwera Tupã ojmojɨrõ ojoupe seta jẽ sejsutata tekoaŋajpaβa repɨmonɨkape, Tupã nheenramboerûca Tupã supe, oaŋajpawera moasɨkatu aβ oe. emonãnamo ajpo tekorama rese, pejpotakatu aβare irũnamo peso jepi.
+# text_marked = Janɨkarajβa pupe maʔe asɨ βora pɨ Tupã aβare soreme {irũnamo|iirũnamo} osoβaʔe puwera Tupã ojmojɨrõ ojoupe seta jẽ sejsutata tekoaŋajpaβa repɨmonɨkape, Tupã ⟨nheenramboerûca⟩ Tupã supe, oaŋajpawera moasɨkatu aβ oe. emonãnamo ajpo tekorama rese, pejpotakatu aβare {irũnamo|iirũnamo} peso jepi.
 # text_orig = Yandî caraiba pupe baè acîbôra pitupa Abare çoreme yrunamo oçobaè puêra Tùpã oimonhîrõ o youpe cetanhè ceixu tatâ tecô angai paba rêpimondìcape, Tûpã nheenramboerûca Tupâ çupe, oãgai pagoêra moaci catuabo ê. Emonanamo aypo tecôrama-recê, peipotâ catu Abare yrunamo pecò yepi.
 # text_status = automatico
 # annotation = automatico
 1	Janɨkarajβa	janɨkaraiβ	NOUN	n	Case=Ref	4	obl	_	_
 2	pupe	pupe	ADP	posp	Rel=Cont	1	case	_	_
-3	βaʔe	_	NOUN	n	Nomzr=Rel	4	obj	_	Conf=baixa
+3	maʔe	maʔe	NOUN	n	_	4	obj	_	_
 4	asɨ	sɨβ	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1	0	root	_	_
 5	βora	_	NOUN	n	_	6	nmod	_	Conf=baixa
 6	pɨ	pɨ	NOUN	n	_	4	obl	_	_
@@ -44327,16 +44323,16 @@
 # text = Orɨpape Tupã aseβe tekoβe opaβaʔerameʔɨma meʔeŋa, isɨkaβa.
 # text_orig = 4. Ogorî pâpe Tupã acêbe recôbe opabaêra-meima meenga, yxicâba.
 # text_status = automatico
-# annotation = automatico
-1	Orɨpape	orɨpaβ	NOUN	n	Case=Loc	4	obl	_	Conf=media
-2	Tupã	Tupã	PROPN	propn	_	4	nsubj	_	_
-3	aseβe	ase	PRON	pron	Case=Dat|PronType=Prs	4	obl	_	_
-4	tekoβe	tekoβe	NOUN	n	_	0	root	_	Conf=media
-5	opaβaʔerameʔɨma	pa	NOUN	n	Case=Ref|Nomzr=Rel|Person=3|Polarity=Neg|Priv=Yes|Tense=Fut	6	obj	_	Conf=media
-6	meʔeŋa	meʔeŋ	VERB	v	VerbForm=Ger	4	advcl	_	Conf=media|SpaceAfter=No
-7	,	,	PUNCT	punct	_	6	punct	_	_
-8	isɨkaβa	sɨk	NOUN	n	Case=Ref|Nomzr=Circ|Rel=NCont	6	nsubj	_	SpaceAfter=No
-9	.	.	PUNCT	punct	_	4	punct	_	_
+# annotation = revisado
+1	Orɨpape	orɨβ	NOUN	n	Case=Loc|Nomzr=Circ	6	obl	_	_
+2	Tupã	Tupã	PROPN	propn	_	6	nsubj	_	_
+3	aseβe	ase	PRON	pron	Case=Dat|PronType=Prs	6	obl	_	_
+4	tekoβe	tekoβe	NOUN	n	_	6	obj	_	_
+5	opaβaʔerameʔɨma	pa	NOUN	n	Case=Ref|Nomzr=Rel|Person=3|Polarity=Neg|Priv=Yes|Tense=Fut	4	acl	_	_
+6	meʔeŋa	meʔeŋ	NOUN	n	Case=Ref	8	nsubj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	isɨkaβa	sɨk	NOUN	n	Case=Ref|Nomzr=Circ|Rel=NCont	0	root	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	8	punct	_	_
 
 # sent_id = araujo.l8c00.007
 # text = Tekoβe janeβe Tupã remimeʔeŋa sɨka βe, teʔõ janemoawje o, ase jukaβo, ase mokajema janeʔaŋa janerete swi yxemebê Tupã seko mojaŋi, kojpo Ajaŋa ratape tekokatu aβɨ repɨramo imonoβo awjeramajẽ;
@@ -44513,9 +44509,9 @@
 14	ojemoaŋajpaβ	aŋajpaβ	VERB	v	Person=3|Reflex=Yes|Voice=Cau	18	advcl	_	_
 15	ʔire	rire	ADP	posp	_	14	mark	_	SpaceAfter=No
 16	,	,	PUNCT	punct	_	14	punct	_	_
-17	janemomoʃɨaβo	momoʃɨ	VERB	v	Clusivity=In|Person[psor]=1|VerbForm=Ger	14	advcl	_	_
+17	janemomoʃɨaβo	poʃɨ	VERB	v	Clusivity=In|Person[psor]=1|VerbForm=Ger|Voice=Cau	14	advcl	_	Conf=media
 18	oje	er	NOUN	n	Reflex=Yes	6	parataxis	_	Conf=baixa
-19	momoʃɨ	momoʃɨ	NOUN	n	_	18	obl	_	_
+19	momoʃɨ	poʃɨ	NOUN	n	Voice=Cau	18	obl	_	Conf=media
 20	rojre	rire	ADP	posp	_	19	case	_	SpaceAfter=No
 21	,	,	PUNCT	punct	_	6	punct	_	_
 22	janerese	ese	ADP	posp	Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	23	obl	_	_
@@ -44554,16 +44550,16 @@
 20	.	.	PUNCT	punct	_	14	punct	_	_
 
 # sent_id = araujo.l8c01.1.004
-# text = Ojemoapɨsɨkatu rako aβa βaʔe iko ʔara para rese sese memẽ our ʔɨβamo, ako omanõβaʔerameʔɨma βerameʔĩ, oweko βe pukuj, oweko βe jakatu Tupã jeʔeŋaβɨ rese jõŋatu ojkoβo.
+# text = Ojemoapɨsɨkatu rako aβa maʔe iko ʔara para rese sese memẽ our ʔɨβamo, ako omanõβaʔerameʔɨma βerameʔĩ, oweko βe pukuj, oweko βe jakatu Tupã jeʔeŋaβɨ rese jõŋatu ojkoβo.
 # text_orig = Onhemoâ pîcîcatu racò abà baè icô ara pô ra recè cecè meme ogorîbamo, acô omanõ-baerameim abérameim, ogoecobè pucui, ogoecõbe yacatù Tupã nheengabi recenhôgatu oicôbo.
 # text_status = automatico
 # annotation = automatico
 1	Ojemoapɨsɨkatu	_	VERB	v	_	0	root	_	Conf=baixa
 2	rako	rako	PART	prcl	Evident=Fh	1	discourse	_	_
-3	aβa	aβa	NOUN	n	Nomzr=Rel|Typo=Yes	1	nsubj	_	Conf=media|Join=aβaβaʔe
-4	βaʔe	_	X	_	_	3	goeswith	_	_
+3	aβa	aβa	NOUN	n	_	4	nmod	_	_
+4	maʔe	maʔe	NOUN	n	_	7	nsubj	_	_
 5	iko	ko	DET	dem	_	6	det	_	_
-6	ʔara	ʔar	NOUN	n	Case=Ref	7	nsubj	_	_
+6	ʔara	ʔar	NOUN	n	Case=Ref	7	obl	_	_
 7	para	paraβ	NOUN	n	_	1	parataxis	_	Conf=media
 8	rese	ese	ADP	posp	Rel=Cont	7	case	_	_
 9	sese	ese	ADP	posp	Rel=NCont	7	obl	_	_
@@ -45317,7 +45313,7 @@
 6	seroɨrõmo	eroɨrõ	VERB	v	Rel=NCont|VerbForm=Ger	1	advcl	_	SpaceAfter=No
 7	,	,	PUNCT	punct	_	1	punct	_	_
 8-9	serojeβɨpotareʔɨma	_	_	_	_	_	_	_	SpaceAfter=No
-8	serojeβɨ	jeβɨr	VERB	v	Rel=NCont|Voice=SCau	9	xcomp	_	_
+8	serojeβɨ	erojeβɨr	VERB	v	Rel=NCont|Voice=SCau	9	xcomp	_	_
 9	potareʔɨma	potar	VERB	v	Polarity=Neg|Priv=Yes|VerbForm=Ger	1	advcl	_	Conf=media
 10	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -45698,7 +45694,7 @@
 6	jarõ	jarõ	NOUN	n	_	7	nsubj	_	_
 7	er	er	NOUN	n	_	4	parataxis	_	Conf=media
 8	apaβi	_	NOUN	n	_	9	nmod	_	Conf=baixa
-9	oka	oka	NOUN	n	_	10	nsubj	_	Conf=media
+9	oka	ok	NOUN	n	Case=Ref	10	nsubj	_	Conf=media
 10	kʷaβ	kʷaβ	NOUN	n	_	4	parataxis	_	Conf=media
 11	eʔɨmeβe	eʔɨmeβe	ADV	adv	Polarity=Neg	10	case	_	Conf=media|SpaceAfter=No
 12	:	:	PUNCT	punct	_	4	punct	_	_
@@ -46334,23 +46330,22 @@
 39	:	:	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = araujo.l8c01.2.003
-# text = Awje, iaŋajpaβaʔe ʔaŋwera awjejẽ Ajaŋa pope imeʔeŋa, tatape seʔɨj tisa.
+# text = Awje, iaŋajpaβaʔe ʔaŋwera awjejẽ Ajaŋa pope imeʔeŋa, tatape sejtɨka.
 # text_orig = auye, yangaipabaê angoêra aunhénhé Anhangapope ymeenga, tatápe cei tica.
 # text_status = automatico
-# annotation = automatico
+# annotation = revisado
 1	Awje	awje	ADV	adv	_	8	advmod	_	SpaceAfter=No
 2	,	,	PUNCT	punct	_	8	punct	_	_
 3	iaŋajpaβaʔe	aŋajpaβ	NOUN	n	Nomzr=Rel|Rel=NCont	4	nmod	_	_
-4	ʔaŋwera	ʔaŋ	NOUN	n	Case=Ref|Tense=Past	8	obj	_	Conf=media
+4	ʔaŋwera	ʔaŋ	NOUN	n	Case=Ref|Tense=Past	8	obj	_	_
 5	awjejẽ	awje	ADV	adv	_	8	advmod	_	_
 6	Ajaŋa	ajaŋ	NOUN	n	Case=Ref	7	nmod	_	_
-7	pope	por	NOUN	n	Case=Loc	8	obl	_	_
-8	imeʔeŋa	meʔeŋ	VERB	v	Rel=NCont|VerbForm=Ger	11	advcl	_	Conf=media|SpaceAfter=No
-9	,	,	PUNCT	punct	_	11	punct	_	_
-10	tatape	tata	NOUN	n	Case=Loc	11	obl	_	Conf=media
-11	seʔɨj	eʔɨj	NOUN	n	Rel=NCont	0	root	_	_
-12	tisa	tisaβ	NOUN	n	_	11	parataxis	_	Conf=media|SpaceAfter=No
-13	.	.	PUNCT	punct	_	11	punct	_	_
+7	pope	po	NOUN	n	Case=Loc	8	obl	_	_
+8	imeʔeŋa	meʔeŋ	VERB	v	Rel=NCont|VerbForm=Ger	0	root	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	8	punct	_	_
+10	tatape	tata	NOUN	n	Case=Loc	11	obl	_	_
+11	sejtɨka	ejtɨk	VERB	v	Rel=NCont|VerbForm=Ger	8	advcl	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	8	punct	_	_
 
 # sent_id = araujo.l8c01.2.004
 # text = Neʔire moʃɨ sese our ʔɨβamo sekɨj sekɨja serasoβo sese ojomoajuaβo ʃereβijj ʔara e iko, ojaβo, ise aʔe serã soaramo tajkone, oja βoj jaseʔoreme, marãpe Ajaŋa serekow, imoapɨsɨka?
@@ -46399,7 +46394,7 @@
 # text_status = automatico
 # annotation = automatico
 1	Pejuu	ur	NOUN	n	NonFoc=Yes|Number[psor]=Plur|Person[psor]=2	0	root	_	Conf=media
-2	ipope	por	NOUN	n	Case=Loc|Rel=NCont	1	obl	_	Alt=ʔipope|Conf=media
+2	ipope	po	NOUN	n	Case=Loc|Rel=NCont	1	obl	_	Alt=ʔipope|Conf=media
 3	jõpe	jõ	ADV	adv	Int=Yes	2	advmod	_	SpaceAfter=No
 4	.	.	PUNCT	punct	_	1	punct	_	_
 5	ja	jaβ	VERB	v	Clusivity=In|Number=Plur|Person=1|Typo=Yes	20	ccomp	_	Conf=media|Join=jaja
@@ -46489,7 +46484,7 @@
 13	tekoβe	tekoβe	NOUN	n	_	19	obl	_	Conf=media
 14	opaβaʔerameʔɨma	pa	NOUN	n	Case=Ref|Nomzr=Rel|Person=3|Polarity=Neg|Priv=Yes|Tense=Fut	15	nmod	_	Conf=media
 15	jara	jar	NOUN	n	Case=Ref	16	nmod	_	_
-16	pope	por	NOUN	n	Case=Loc	19	obl	_	_
+16	pope	po	NOUN	n	Case=Loc	19	obl	_	_
 17	aβa	aβa	NOUN	n	_	18	nmod	_	_
 18	ʔara	ʔar	NOUN	n	Case=Ref	19	obl	_	_
 19	ojaβo	ʔi	VERB	v	Person=3|VerbForm=Ger	6	advcl	_	SpaceAfter=No
@@ -46785,7 +46780,7 @@
 28	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = araujo.l8c01.2.018
-# text = Awjete Tupã rawsupara, Tupã raʔɨji potasaβa, opotasareʔɨma, omoete ka reʔɨma, amõ ajukaukane, amoae owereko memuã ne, our uwan erimaʔe, Jesu Cristo ʃejara ʃepɨsɨrõmo jara ejukaβo:
+# text = Awjete Tupã rawsupara, Tupã raʔɨji potasaβa, opotasareʔɨma, omoetesareʔɨma, amõ ajukaukane, amoae owereko memuã ne, our uwan erimaʔe, Jesu Cristo ʃejara ʃepɨsɨrõmo jara ejukaβo:
 # text_orig = Auyeétè Túpã rauçupara, Tupã raipotaçaba, opotaçareima, omoétecareima, amò ayucâ vcâne, amoaè ogoerécò memoâne, ourugoan erimbaè, IESV Christo xejara xepiciromo yaraé iucabo:
 # text_status = automatico
 # annotation = automatico
@@ -46794,34 +46789,32 @@
 3	rawsupara	awsuβ	NOUN	n	Case=Ref|Nomzr=Ag|Rel=Cont	6	obl	_	SpaceAfter=No
 4	,	,	PUNCT	punct	_	6	punct	_	_
 5	Tupã	Tupã	PROPN	propn	_	6	nsubj	_	_
-6	raʔɨji	aʔɨj	NOUN	n	NonFoc=Yes|Rel=Cont	11	parataxis	_	Conf=media
+6	raʔɨji	aʔɨj	NOUN	n	NonFoc=Yes|Rel=Cont	17	parataxis	_	Conf=media
 7	potasaβa	potar	NOUN	n	Case=Ref|Nomzr=Circ	6	obl	_	Conf=media|SpaceAfter=No
-8	,	,	PUNCT	punct	_	11	punct	_	_
-9	opotasareʔɨma	potar	NOUN	n	Case=Ref|Nomzr=Ag|Polarity=Neg|Priv=Yes|Reflex=Yes	11	nsubj	_	Conf=media|SpaceAfter=No
-10	,	,	PUNCT	punct	_	11	punct	_	_
-11	omoete	ete	VERB	v	Person[obj]=3|Person[subj]=3|Voice=Cau	0	root	_	_
-12	ka	ka	PART	prcl	Speech=Man	11	discourse	_	_
-13	reʔɨma	eʔɨm	VERB	v	Rel=Cont|VerbForm=Ger	11	advcl	_	Conf=media|SpaceAfter=No
-14	,	,	PUNCT	punct	_	11	punct	_	_
-15	amõ	amõ	PRON	pron	PronType=Ind	16	nsubj	_	_
-16	ajukaukane	ajuka	VERB	v	Tense=Fut|VerbForm=Ger|Voice=Cau	11	advcl	_	Conf=media|SpaceAfter=No
-17	,	,	PUNCT	punct	_	11	punct	_	_
-18	amoae	amoae	PRON	pron	PronType=Ind	19	nsubj	_	_
-19	owereko	ereko	VERB	v	Person[obj]=3|Person[subj]=3	11	parataxis	_	_
-20	memuã	memuã	NOUN	n	_	19	obj	_	_
-21	ne	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	19	obl	_	SpaceAfter=No
-22	,	,	PUNCT	punct	_	11	punct	_	_
-23	our	ur	VERB	v	Person=3	11	parataxis	_	_
-24	uwan	umã	ADV	adv	_	23	advmod	_	_
-25	erimaʔe	erimaʔe	ADV	adv	AdvType=Temp	23	advmod	_	SpaceAfter=No
-26	,	,	PUNCT	punct	_	23	punct	_	_
-27	Jesu	Jesu	PROPN	propn	_	30	nsubj	_	_
-28	Cristo	Cristo	PROPN	propn	_	27	flat	_	_
-29	ʃejara	jar	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	30	obj	_	_
-30	ʃepɨsɨrõmo	pɨsɨrõ	VERB	v	Person[psor]=1|VerbForm=Ger	23	advcl	_	_
-31	jara	jar	NOUN	n	Case=Ref	32	nsubj	_	_
-32	ejukaβo	_	VERB	v	VerbForm=Ger	23	advcl	_	Conf=baixa|SpaceAfter=No
-33	:	:	PUNCT	punct	_	11	punct	_	_
+8	,	,	PUNCT	punct	_	6	punct	_	_
+9	opotasareʔɨma	potar	NOUN	n	Case=Ref|Nomzr=Ag|Polarity=Neg|Priv=Yes|Reflex=Yes	6	obl	_	Conf=media|SpaceAfter=No
+10	,	,	PUNCT	punct	_	6	punct	_	_
+11	omoetesareʔɨma	ete	NOUN	n	Case=Ref|Nomzr=Ag|Polarity=Neg|Priv=Yes|Reflex=Yes|Voice=Cau	14	nsubj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	14	punct	_	_
+13	amõ	amõ	PRON	pron	PronType=Ind	14	obj	_	_
+14	ajukaukane	ajuka	VERB	v	Tense=Fut|VerbForm=Ger|Voice=Cau	6	advcl	_	Conf=media|SpaceAfter=No
+15	,	,	PUNCT	punct	_	17	punct	_	_
+16	amoae	amoae	PRON	pron	PronType=Ind	17	nsubj	_	_
+17	owereko	ereko	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
+18	memuã	memuã	NOUN	n	_	17	obj	_	_
+19	ne	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	17	obl	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	17	punct	_	_
+21	our	ur	VERB	v	Person=3	17	parataxis	_	_
+22	uwan	umã	ADV	adv	_	21	advmod	_	_
+23	erimaʔe	erimaʔe	ADV	adv	AdvType=Temp	21	advmod	_	SpaceAfter=No
+24	,	,	PUNCT	punct	_	21	punct	_	_
+25	Jesu	Jesu	PROPN	propn	_	28	nsubj	_	_
+26	Cristo	Cristo	PROPN	propn	_	25	flat	_	_
+27	ʃejara	jar	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	28	obj	_	_
+28	ʃepɨsɨrõmo	pɨsɨrõ	VERB	v	Person[psor]=1|VerbForm=Ger	21	advcl	_	_
+29	jara	jar	NOUN	n	Case=Ref	30	nsubj	_	_
+30	ejukaβo	_	VERB	v	VerbForm=Ger	21	advcl	_	Conf=baixa|SpaceAfter=No
+31	:	:	PUNCT	punct	_	17	punct	_	_
 
 # sent_id = araujo.l8c01.2.019
 # text = Ineʔi teʔe erimaʔe janejara oweʔõ janone aʔerama momewaβo, our irã ante Cristo jaβane, ojaβo: emonãnamo peteumẽ irã seroβja: Nolite credere, ojaβo:
@@ -47308,8 +47301,8 @@
 21	.	.	PUNCT	punct	_	20	punct	_	_
 
 # sent_id = araujo.l8c01.2.033
-# text = Teko aiβete irã jasepʲa sine, xerairetaim we aʔereme Tupã aβa pɨʔape ka opa ikatupe jẽ seko katuawera, seko memuã awera aβe mo iŋa ikʷaβɨpɨra paβe na mone, βaʔe miri tiruã aβa reko aʔu erim ojenosem aʔepene.
-# text_marked = Teko aiβete {irã|ʔɨra} jasepʲa sine, ⟨xerairetaim⟩ we aʔereme Tupã aβa pɨʔape ka opa ikatupe jẽ seko katuawera, seko memuã awera aβe mo {inã|iŋa} ikʷaβɨpɨra paβe na mone, βaʔe miri tiruã aβa reko aʔu erim ojenosem aʔepene.
+# text = Teko aiβete irã jasepʲa sine, xerairetaim we aʔereme Tupã aβa pɨʔape ka opa ikatupe jẽ seko katuawera, seko memuã awera aβe mo iŋa ikʷaβɨpɨra paβe na mone, maʔe miri tiruã aβa reko aʔu erim ojenosem aʔepene.
+# text_marked = Teko aiβete {irã|ʔɨra} jasepʲa sine, ⟨xerairetaim⟩ we aʔereme Tupã aβa pɨʔape ka opa ikatupe jẽ seko katuawera, seko memuã awera aβe mo {inã|iŋa} ikʷaβɨpɨra paβe na mone, maʔe miri tiruã aβa reko aʔu erim ojenosem aʔepene.
 # text_orig = Tècô aibetè yram yacepiac-ine, xerairetaim goè aèreme Tupa Aba pià pecaôpa y catûpenhe cecò catuâgoêra, cecô memoam agoera abè moina y cuabi pîra pabênamone, baè mirim tiruã abà recò agoerim oyenocem aè pene.
 # text_status = automatico
 # annotation = automatico
@@ -47343,7 +47336,7 @@
 28	na	na	PART	prcl	Polarity=Neg	36	advmod	_	_
 29	mone	mone	PART	prcl	_	36	discourse	_	Conf=media|SpaceAfter=No
 30	,	,	PUNCT	punct	_	36	punct	_	_
-31	βaʔe	_	NOUN	n	Nomzr=Rel	32	nmod	_	Conf=baixa
+31	maʔe	maʔe	NOUN	n	_	32	nmod	_	_
 32	miri	miri	NOUN	n	_	36	obl	_	_
 33	tiruã	tetiruã	DET	det	_	32	det	_	_
 34	aβa	aβa	NOUN	n	_	35	nmod	_	_
@@ -47488,7 +47481,7 @@
 23	Maria	Maria	PROPN	propn	_	22	flat	_	_
 24	tiruã	tetiruã	DET	det	_	21	obl	_	_
 25	koʔɨr	koʔɨr	ADV	adv	AdvType=Temp	21	advmod	_	_
-26	morawsuβara	_	NOUN	n	_	27	nmod	_	Conf=baixa
+26	morawsuβara	morawsuβar	NOUN	n	Case=Ref	27	nmod	_	_
 27	sɨramo	sɨ	NOUN	n	Case=Tra	21	obl	_	_
 28	oeko	eko	NOUN	n	Reflex=Yes	21	obl	_	Conf=media
 29	rojre	rire	ADP	posp	_	28	case	_	_
@@ -47611,8 +47604,8 @@
 34	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = araujo.l8c01.2.041
-# text = Pe aêniam ʃerawsuβa rese jẽ amɨasɨβora peʔĩ opoʔi ojaβo, usejβora pejmou, ikatupe ndoâra pejmoaoβ, βaʔe asɨ βora pesepʲaki moapɨsɨka, ojaβo, munepe imojŋopɨra supa peso jepi, ojaβo, ʃerese pema ʔenwa samõ, ʃerawsuβa rese jẽ ojaβo:
-# text_marked = Pe ⟨aêniam⟩ ʃerawsuβa rese jẽ amɨasɨβora peʔĩ opoʔi ojaβo, {usejβora|ʔuseiβora} pejmou, ikatupe ⟨ndoâra⟩ pejmoaoβ, βaʔe asɨ βora pesepʲaki moapɨsɨka, ojaβo, munepe imojŋopɨra supa peso jepi, ojaβo, ʃerese pema ʔenwa samõ, ʃerawsuβa rese jẽ ojaβo:
+# text = Pe aêniam ʃerawsuβa rese jẽ amɨasɨβora peʔĩ opoʔi ojaβo, usejβora pejmou, ikatupe ndoâra pejmoaoβ, maʔe asɨ βora pesepʲaki moapɨsɨka, ojaβo, munepe imojŋopɨra supa peso jepi, ojaβo, ʃerese pema ʔenwa samõ, ʃerawsuβa rese jẽ ojaβo:
+# text_marked = Pe ⟨aêniam⟩ ʃerawsuβa rese jẽ amɨasɨβora peʔĩ opoʔi ojaβo, {usejβora|ʔuseiβora} pejmou, ikatupe ⟨ndoâra⟩ pejmoaoβ, maʔe asɨ βora pesepʲaki moapɨsɨka, ojaβo, munepe imojŋopɨra supa peso jepi, ojaβo, ʃerese pema ʔenwa samõ, ʃerawsuβa rese jẽ ojaβo:
 # text_orig = Peem aêniam xerauçûba recênhé ambiaci bóra peyopoy oyâbo, vcei bóra peimooû, ycatupe ndoâra peimoaob, baê acibôra pecepiac ymoâ picica, oyâbo, mundepe ymoingopira çupa peçô yepi, oyàbo, xerece pemaenduâ xamo, xerauçuba recênhe oyâbo:
 # text_status = automatico
 # annotation = automatico
@@ -47633,7 +47626,7 @@
 15	ndoâra	_	X	_	_	8	dep	_	Conf=baixa|Orth=1618
 16	pejmoaoβ	aoβ	VERB	v	Number[subj]=Plur|Person[obj]=3|Person[subj]=2|Voice=Cau	8	parataxis	_	SpaceAfter=No
 17	,	,	PUNCT	punct	_	8	punct	_	_
-18	βaʔe	_	NOUN	n	Nomzr=Rel	19	obj	_	Conf=baixa
+18	maʔe	maʔe	NOUN	n	_	19	obj	_	_
 19	asɨ	sɨβ	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1	8	parataxis	_	_
 20	βora	_	NOUN	n	_	19	obl	_	Conf=baixa
 21	pesepʲaki	_	NOUN	n	_	22	obj	_	Conf=baixa
@@ -47769,7 +47762,7 @@
 11	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = araujo.l8c03.002
-# text = Ajaŋa rata poramo koʔɨr ojkoβaʔe, aʔepe ojko taʔe rama aβe awjeramajẽ ipo raraw ne, ojaβo S. joão ajpo iʔew.
+# text = Ajaŋa rata poramo koʔɨr ojkoβaʔe, aʔepe ojko taʔe rama aβe awjeramajẽ iporarawne, ojaβo S. joão ajpo iʔew.
 # text_orig = Anhangaratâ pôramo coir oycobaè, aépe oicotaerama abè auyeramanhê ypora-raûne, oyabo S. Ioao aypôieû.
 # text_status = automatico
 # annotation = automatico
@@ -47784,17 +47777,15 @@
 9	taʔe	_	NOUN	n	_	10	nmod	_	Conf=baixa
 10	rama	ram	NOUN	n	Case=Ref	8	obl	_	_
 11	aβe	aβe	ADV	adv	_	10	advmod	_	_
-12	awjeramajẽ	awjeramajẽ	ADV	adv	AdvType=Temp	14	advmod	_	_
-13	ipo	po	NOUN	n	Rel=NCont	14	nsubj	_	Conf=media
-14	raraw	ara	NOUN	n	NonFoc=Yes|Rel=Cont	17	ccomp	_	Conf=media
-15	ne	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	14	obl	_	SpaceAfter=No
-16	,	,	PUNCT	punct	_	17	punct	_	_
-17	ojaβo	ʔi	VERB	v	Person=3|VerbForm=Ger	21	advcl	_	_
-18	S.	S.	PROPN	propn	_	17	nsubj	_	_
-19	joão	_	NOUN	n	_	21	nsubj	_	Conf=baixa
-20	ajpo	ajpo	DET	dem	_	19	det	_	_
-21	iʔew	ʔi	NOUN	n	NonFoc=Yes|Rel=NCont	8	parataxis	_	SpaceAfter=No
-22	.	.	PUNCT	punct	_	8	punct	_	_
+12	awjeramajẽ	awjeramajẽ	ADV	adv	AdvType=Temp	13	advmod	_	_
+13	iporarawne	porara	NOUN	n	NonFoc=Yes|Rel=NCont|Tense=Fut	15	ccomp	_	Conf=baixa|SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	ojaβo	ʔi	VERB	v	Person=3|VerbForm=Ger	19	advcl	_	_
+16	S.	S.	PROPN	propn	_	15	nsubj	_	_
+17	joão	_	NOUN	n	_	19	nsubj	_	Conf=baixa
+18	ajpo	ajpo	DET	dem	_	17	det	_	_
+19	iʔew	ʔi	NOUN	n	NonFoc=Yes|Rel=NCont	8	parataxis	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	8	punct	_	_
 
 # sent_id = araujo.l8c03.003
 # text = Terobe yebírirè Tupã janerekomojaŋ ʔire mokõj ni oteko rema, mokõj ni oaβa rekoaβane: koniã ɨβaka Tupã rawsupara rekoaβamo koniã Ajaŋa rata iaŋajpaβaʔe rekoaβamono. neʔikatuj aβa juru Ajaŋa ratape tekoasɨete momewaβo.
@@ -48151,7 +48142,7 @@
 1	Sasɨete	asɨ	NOUN	n	Intens=Yes|Rel=NCont	12	nsubj	_	_
 2	teʔa	_	NOUN	n	_	12	obl	_	Alt=tea|Conf=baixa
 3	ase	ase	PRON	pron	PronType=Prs	4	nmod	_	_
-4	pɨʔa	pɨʔ	NOUN	n	Case=Ref	12	obl	_	Conf=media|SpaceAfter=No
+4	pɨʔa	pɨʔa	NOUN	n	_	12	obl	_	SpaceAfter=No
 5	,	,	PUNCT	punct	_	12	punct	_	_
 6	ase	ase	PRON	pron	PronType=Prs	12	obl	_	_
 7	ɨβɨa	ɨβɨa	PART	prcl	_	12	discourse	_	_
@@ -48984,30 +48975,27 @@
 23	pupe	pupe	ADP	posp	Rel=Cont	22	case	_	SpaceAfter=No
 24	,	,	PUNCT	punct	_	19	punct	_	_
 25	teʔõ	eʔõ	NOUN	n	_	26	nmod	_	_
-26	repʲakareʔɨma	epʲak	NOUN	n	Case=Ref|Nomzr=Ag|Polarity=Neg|Priv=Yes|Rel=Cont	27	nmod	_	Conf=media
-27	rameʔĩ	ame	NOUN	n	Degree=Dim|Rel=Cont	19	obl	_	Conf=media|SpaceAfter=No
+26	repʲakareʔɨma	epʲak	NOUN	n	Case=Ref|Nomzr=Ag|Polarity=Neg|Priv=Yes|Rel=Cont	19	obl	_	Conf=media
+27	rameʔĩ	rameʔĩ	ADV	adv	_	26	advmod	_	SpaceAfter=No
 28	:	:	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = araujo.l8c03.033
-# text = Ɨβɨ apɨterɨpe Ajaŋa rataamõrore reko reroβja ka reʔɨma rameʔĩ: ipo rara potasara rameʔĩ:
+# text = Ɨβɨ apɨterɨpe Ajaŋa rataamõrore reko reroβjasareʔɨma rameʔĩ: iporara potasara rameʔĩ:
 # text_orig = igbí apiteripe Anhanga rata amôrorè recó rerobia careima rameim: yporâra potaçara rameim:
-# text_status = automatico
-# annotation = automatico
+# text_status = revisado
+# annotation = revisado
 1	Ɨβɨ	ɨβɨ	NOUN	n	_	2	nmod	_	_
-2	apɨterɨpe	apɨter	NOUN	n	Case=Loc	6	obl	_	_
+2	apɨterɨpe	apɨter	NOUN	n	Case=Loc	5	nmod	_	_
 3	Ajaŋa	ajaŋ	NOUN	n	Case=Ref	4	nmod	_	_
-4	rataamõrore	ataamõrore	NOUN	n	Rel=Cont	5	nmod	_	Conf=media
-5	reko	eko	NOUN	n	Rel=Cont	6	obj	_	_
-6	reroβja	eroβjar	VERB	v	Rel=Cont|VerbForm=Ger	9	advcl	_	_
-7	ka	ka	PART	prcl	Speech=Man	9	discourse	_	_
-8	reʔɨma	eʔɨm	NOUN	n	Case=Ref|Rel=Cont	9	nmod	_	Conf=media
-9	rameʔĩ	ame	NOUN	n	Degree=Dim|Rel=Cont	0	root	_	Conf=media|SpaceAfter=No
-10	:	:	PUNCT	punct	_	9	punct	_	_
-11	ipo	po	NOUN	n	Rel=NCont	12	nmod	_	Conf=media
-12	rara	ara	NOUN	n	Rel=Cont	13	nmod	_	Conf=media
-13	potasara	potar	NOUN	n	Case=Ref|Nomzr=Ag	14	nmod	_	_
-14	rameʔĩ	ame	NOUN	n	Degree=Dim|Rel=Cont	9	parataxis	_	Conf=media|SpaceAfter=No
-15	:	:	PUNCT	punct	_	9	punct	_	_
+4	rataamõrore	ataamõrore	NOUN	n	Rel=Cont	5	nmod	_	_
+5	reko	eko	NOUN	n	Rel=Cont	6	nmod	_	_
+6	reroβjasareʔɨma	eroβjar	NOUN	n	Case=Ref|Nomzr=Ag|Polarity=Neg|Priv=Yes|Rel=Cont	0	root	_	_
+7	rameʔĩ	rameʔĩ	ADV	adv	_	6	advmod	_	SpaceAfter=No
+8	:	:	PUNCT	punct	_	6	punct	_	_
+9	iporara	poraraβ	NOUN	n	Rel=NCont	10	nmod	_	_
+10	potasara	potar	NOUN	n	Case=Ref|Nomzr=Ag	6	parataxis	_	_
+11	rameʔĩ	rameʔĩ	ADV	adv	_	10	advmod	_	SpaceAfter=No
+12	:	:	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = araujo.l8c03.034
 # text = Tupã resapekatu ko pe reko rekow ipaparɨpɨramo, supi karu irã sepɨne.
@@ -49069,7 +49057,7 @@
 33	awjeramajẽ	awjeramajẽ	ADV	adv	AdvType=Temp	36	advmod	_	SpaceAfter=No
 34	,	,	PUNCT	punct	_	36	punct	_	_
 35-36	serojeβɨpotareʔɨma	_	_	_	_	_	_	_	SpaceAfter=No
-35	serojeβɨ	jeβɨr	VERB	v	Rel=NCont|Voice=SCau	36	xcomp	_	_
+35	serojeβɨ	erojeβɨr	VERB	v	Rel=NCont|Voice=SCau	36	xcomp	_	_
 36	potareʔɨma	potar	VERB	v	Polarity=Neg|Priv=Yes|VerbForm=Ger	20	advcl	_	Conf=media
 37	.	.	PUNCT	punct	_	6	punct	_	_
 
@@ -49438,7 +49426,7 @@
 19	sese	ese	ADP	posp	Rel=NCont	7	obl	_	_
 20	jõ	jõ	ADV	adv	_	19	advmod	_	_
 21	aβa	aβa	NOUN	n	_	22	nmod	_	_
-22	pɨʔa	pɨʔ	NOUN	n	Case=Ref	23	nmod	_	Conf=media
+22	pɨʔa	pɨʔa	NOUN	n	_	23	nmod	_	_
 23	rorɨβamo	orɨβ	NOUN	n	Case=Tra|Rel=Cont	7	obl	_	SpaceAfter=No
 24	,	,	PUNCT	punct	_	6	punct	_	_
 25	sese	ese	ADP	posp	Rel=NCont	40	obl	_	_
@@ -49659,7 +49647,7 @@
 # text_orig = ocaangyepè acè tecô cuaba, oçaangyepe acè juru ymombeû oyabo, ndeicatui aba oauçupâra çupe Tupa remimeengoama mombegoabo, oyabo.
 # text_status = automatico
 # annotation = automatico
-1	Oka	oka	NOUN	n	_	7	nsubj	_	Conf=media
+1	Oka	ok	NOUN	n	Case=Ref	7	nsubj	_	Conf=media
 2	ni	_	NOUN	n	_	7	obl	_	Conf=baixa
 3	epe	epe	PART	prcl	_	7	discourse	_	_
 4	ase	ase	PRON	pron	PronType=Prs	5	nmod	_	_
@@ -49848,7 +49836,7 @@
 # text_status = automatico
 # annotation = automatico
 1	Pemaem	_	X	_	_	6	dep	_	Conf=baixa|Orth=1618
-2	rameʔĩ	ame	NOUN	n	Degree=Dim|Rel=Cont	6	obj	_	Conf=media
+2	rameʔĩ	rameʔĩ	ADV	adv	_	1	advmod	_	_
 3	ɨβaka	ɨβak	NOUN	n	Case=Ref	6	obl	_	_
 4	rese	ese	ADP	posp	Rel=Cont	3	case	_	SpaceAfter=No
 5	,	,	PUNCT	punct	_	6	punct	_	_
@@ -49859,9 +49847,9 @@
 10	pejmojn	in	VERB	v	Number[subj]=Plur|Person[obj]=3|Person[subj]=2|Voice=Cau	6	parataxis	_	_
 11	raʔu	aʔuβ	NOUN	n	Rel=Cont	6	parataxis	_	Conf=media
 12	peʔaŋa	ʔaŋ	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2	11	nsubj	_	_
-13	sese	ese	ADP	posp	Rel=NCont	11	obl	_	_
-14	sepʲaka	epʲak	NOUN	n	Case=Ref|Rel=NCont	15	nmod	_	Conf=media
-15	rameʔĩ	ame	NOUN	n	Degree=Dim|Rel=Cont	11	obl	_	Conf=media|SpaceAfter=No
+13	sese	ese	ADP	posp	Rel=NCont	14	obl	_	_
+14	sepʲaka	epʲak	VERB	v	Rel=NCont|VerbForm=Ger	11	advcl	_	Conf=media
+15	rameʔĩ	rameʔĩ	ADV	adv	_	14	advmod	_	SpaceAfter=No
 16	,	,	PUNCT	punct	_	6	punct	_	_
 17	pesepʲak	epʲak	VERB	v	Number[subj]=Plur|Person[obj]=3|Person[subj]=2	6	parataxis	_	_
 18	ipo	po	NOUN	n	Rel=NCont	19	nmod	_	Conf=media
@@ -50113,7 +50101,7 @@
 1	Awjeteramo	awjeʔɨteramo	ADV	adv	_	5	advmod	_	_
 2	rimaʔe	erimaʔe	ADV	adv	AdvType=Temp	5	advmod	_	_
 3	ʃerete	ete	NOUN	n	Number[psor]=Sing|Person[psor]=1|Rel=Cont	5	nsubj	_	_
-4	najmomoʃɨ	momoʃɨ	NOUN	n	Polarity=Neg|Rel=NCont	5	obl	_	Conf=media
+4	najmomoʃɨ	poʃɨ	NOUN	n	Polarity=Neg|Rel=NCont|Voice=Cau	5	obl	_	Conf=media
 5	eʔi	ʔi	VERB	v	Person=3	0	root	_	_
 6	ipo	po	NOUN	n	Rel=NCont	7	nmod	_	Conf=media
 7	rekopoʃɨ	ekopoʃɨ	NOUN	n	Rel=Cont	5	obl	_	_
@@ -50161,7 +50149,7 @@
 18	,	,	PUNCT	punct	_	19	punct	_	_
 19	eʔi	ʔi	VERB	v	Person=3	0	root	_	_
 20	oaŋajpawera	aŋajpaβ	NOUN	n	Case=Ref|Reflex=Yes|Tense=Past	21	nmod	_	_
-21	rerojeβɨsareʔɨma	jeβɨr	NOUN	n	Case=Ref|Nomzr=Ag|Polarity=Neg|Priv=Yes|Rel=Cont|Voice=SCau	19	nsubj	_	Conf=media
+21	rerojeβɨsareʔɨma	erojeβɨr	NOUN	n	Case=Ref|Nomzr=Ag|Polarity=Neg|Priv=Yes|Rel=Cont|Voice=SCau	19	nsubj	_	Conf=media
 22	ne	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	19	obl	_	SpaceAfter=No
 23	.	.	PUNCT	punct	_	19	punct	_	_
 
@@ -50235,8 +50223,8 @@
 22	:	:	PUNCT	punct	_	14	punct	_	_
 
 # sent_id = araujo.l8c04.1.033
-# text = Jaŋ teʔepe ise asawsuβ raʔe tape jẽ: na βaʔe katuramo sekoreme ruã, ʃeaŋajpaβa asawsuβ reʔĩ tape jẽ, pejeroɨrõmo, pe jemo tekokʷapa. ɨβaka ajõ nopaβi so ene ɨβakɨpe tekoporaŋa jõ, ndo pabaêprema ruã.
-# text_marked = Jaŋ teʔepe ise asawsuβ raʔe tape jẽ: na βaʔe katuramo sekoreme ruã, ʃeaŋajpaβa asawsuβ reʔĩ tape jẽ, pejeroɨrõmo, pe jemo tekokʷapa. ɨβaka ajõ nopaβi so ene ɨβakɨpe tekoporaŋa jõ, ⟨ndo⟩ ⟨pabaêprema⟩ ruã.
+# text = Jaŋ teʔepe ise asawsuβ raʔe tape jẽ: na maʔe katuramo sekoreme ruã, ʃeaŋajpaβa asawsuβ reʔĩ tape jẽ, pejeroɨrõmo, pe jemo tekokʷapa. ɨβaka ajõ nopaβi so ene ɨβakɨpe tekoporaŋa jõ, ndo pabaêprema ruã.
+# text_marked = Jaŋ teʔepe ise asawsuβ raʔe tape jẽ: na maʔe katuramo sekoreme ruã, ʃeaŋajpaβa asawsuβ reʔĩ tape jẽ, pejeroɨrõmo, pe jemo tekokʷapa. ɨβaka ajõ nopaβi so ene ɨβakɨpe tekoporaŋa jõ, ⟨ndo⟩ ⟨pabaêprema⟩ ruã.
 # text_orig = yâg tépe yxè açauçub rae tapeye: nam baecaturamo cecóreme ruã, xeangaipaba açauçub rei tapeyê, peyeroirómo, penhemó tecocuâ pa. Igbâca anhó nopabi xoéne igbacupe tecô poranganhô, ndo pabaêprema ruâ.
 # text_status = automatico
 # annotation = automatico
@@ -50249,7 +50237,7 @@
 7	jẽ	jẽ	PART	prcl	_	6	discourse	_	SpaceAfter=No
 8	:	:	PUNCT	punct	_	4	punct	_	_
 9	na	na	PART	prcl	Polarity=Neg	16	advmod	_	_
-10	βaʔe	_	NOUN	n	Nomzr=Rel	11	nmod	_	Conf=baixa
+10	maʔe	maʔe	NOUN	n	_	11	nmod	_	_
 11	katuramo	katu	NOUN	n	Case=Tra	12	obl	_	_
 12	sekoreme	eko	NOUN	n	Mood=Sub|Rel=NCont	16	advcl	_	_
 13	ruã	ruã	PART	prcl	Polarity=Neg	12	advmod	_	SpaceAfter=No
@@ -50892,7 +50880,7 @@
 8	,	,	PUNCT	punct	_	40	punct	_	_
 9	ipupe	pupe	ADP	posp	Rel=NCont	10	obl	_	_
 10	ojej	_	VERB	v	_	40	parataxis	_	Conf=baixa
-11	pɨʔa	pɨʔ	NOUN	n	Case=Ref	10	nsubj	_	Conf=media
+11	pɨʔa	pɨʔa	NOUN	n	_	10	nsubj	_	_
 12	konipo	konipo	CCONJ	cconj	ConjType=Disj	13	cc	_	_
 13	oje	er	NOUN	n	Reflex=Yes	40	parataxis	_	Conf=baixa
 14	ip	_	NOUN	n	_	15	nmod	_	Conf=baixa
@@ -50919,7 +50907,7 @@
 35	ase	ase	PRON	pron	PronType=Prs	37	nsubj	_	_
 36	ipupe	pupe	ADP	posp	Rel=NCont	37	obl	_	_
 37	oje	er	NOUN	n	Reflex=Yes	40	parataxis	_	Conf=baixa
-38	ipɨʔa	pɨʔ	NOUN	n	Case=Ref|Rel=NCont	37	obl	_	Conf=media|SpaceAfter=No
+38	ipɨʔa	pɨʔa	NOUN	n	Rel=NCont	37	obl	_	SpaceAfter=No
 39	,	,	PUNCT	punct	_	40	punct	_	_
 40	ojaβo	ʔi	VERB	v	Person=3|VerbForm=Ger	0	root	_	_
 41	tejẽ	tejẽ	ADV	adv	_	40	advmod	_	SpaceAfter=No

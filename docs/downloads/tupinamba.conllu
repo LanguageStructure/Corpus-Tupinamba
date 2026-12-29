@@ -8370,7 +8370,7 @@
 11	,	,	PUNCT	punct	_	10	punct	_	_
 12	imomosema	mosem	VERB	v	Aspect=Iter|Red=Mo|Rel=NCont|VerbForm=Ger|Voice=Cau	6	advcl	_	_
 13	,	,	PUNCT	punct	_	12	punct	_	_
-14	imomoʃɨaβo	imomoʃɨ	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	12	conj	_	_
+14	imomoʃɨaβo	poʃɨ	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	12	conj	_	_
 15	,	,	PUNCT	punct	_	14	punct	_	_
 16	iʔaŋajpaβa	iʔaŋajpaβ	NOUN	n	Case=Ref|Rel=NCont	17	obj	_	_
 17	momurwaβo	momuru	VERB	v	VerbForm=Ger|Voice=Cau	6	advcl	_	_
@@ -9667,7 +9667,7 @@
 2	Tupã	Tupã	PROPN	propn	_	1	compound	_	_
 3	temõ	temõ	PART	prcl	_	4	discourse	_	_
 4	ojke	ike	VERB	vi	Person=3	0	root	_	_
-5	pɨʔamo	pɨʔ	NOUN	n	Case=Tra	4	obl	_	_
+5	pɨʔamo	pɨʔa	NOUN	n	Case=Tra	4	obl	_	_
 6	,	,	PUNCT	punct	_	4	punct	_	_
 7	christão	christão	NOUN	n	_	4	vocative	_	_
 8	we	we	PART	prcl	_	7	discourse	_	_

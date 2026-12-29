@@ -58,7 +58,7 @@
 11	,	,	PUNCT	punct	_	10	punct	_	_
 12	imomosema	mosem	VERB	v	Aspect=Iter|Red=Mo|Rel=NCont|VerbForm=Ger|Voice=Cau	6	advcl	_	_
 13	,	,	PUNCT	punct	_	12	punct	_	_
-14	imomoʃɨaβo	imomoʃɨ	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	12	conj	_	_
+14	imomoʃɨaβo	poʃɨ	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	12	conj	_	_
 15	,	,	PUNCT	punct	_	14	punct	_	_
 16	iʔaŋajpaβa	iʔaŋajpaβ	NOUN	n	Case=Ref|Rel=NCont	17	obj	_	_
 17	momurwaβo	momuru	VERB	v	VerbForm=Ger|Voice=Cau	6	advcl	_	_
@@ -335,7 +335,7 @@
 2	Santa	Santa	PROPN	propn	_	3	compound	_	_
 3	Maria	Maria	PROPN	propn	_	1	obj	_	SpaceAfter=No
 4	,	,	PUNCT	punct	_	1	punct	_	_
-5	janepɨʔa	pɨʔ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	8	obl	_	Conf=media
+5	janepɨʔa	pɨʔa	NOUN	n	Clusivity=In|Number[psor]=Plur|Person[psor]=1	8	obl	_	_
 6	pupe	pupe	ADP	posp	Rel=Cont	5	case	_	_
 7	seko	eko	NOUN	n	Rel=NCont	8	obj	_	_
 8	monepa	moneβ	VERB	v	VerbForm=Ger	1	advcl	_	Conf=media|SpaceAfter=No
@@ -619,14 +619,14 @@
 # verses = 21-22
 # source_ref = p. 96
 # text_status = automatico
-# annotation = automatico
-1	Nerepʲaka	epʲak	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	2	obj	_	Conf=media
+# annotation = revisado
+1	Nerepʲaka	epʲak	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	2	obj	_	_
 2	pota	potar	VERB	v	VerbForm=Ger	5	advcl	_	_
 3	jẽ	jẽ	PART	prcl	_	2	discourse	_	SpaceAfter=No
 4	,	,	PUNCT	punct	_	5	punct	_	_
 5	jaju	ur	VERB	v	Clusivity=In|Number=Plur|Person=1	0	root	_	_
-6	kʷepe	kʷepe	ADV	adv	_	5	obl	_	Conf=media
-7	swi	swi	NOUN	n	_	6	case	_	Conf=media|SpaceAfter=No
+6	kʷepe	kʷepe	ADV	adv	_	5	obl	_	_
+7	swi	swi	ADP	posp	Rel=Cont	6	case	_	SpaceAfter=No
 8	.	.	PUNCT	punct	_	5	punct	_	_
 
 # sent_id = poemas.04.s11
@@ -906,12 +906,12 @@
 # verses = 17-18
 # source_ref = p. 102
 # text_status = automatico
-# annotation = automatico
-1	Pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	2	obj	_	Conf=media
-2	repʲakaʔupa	epʲakaʔuβ	VERB	v	Rel=Cont|VerbForm=Ger	4	advcl	_	Conf=media|SpaceAfter=No
+# annotation = revisado
+1	Pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	2	obj	_	_
+2	repʲakaʔupa	epʲakaʔuβ	VERB	v	Rel=Cont|VerbForm=Ger	4	advcl	_	SpaceAfter=No
 3	,	,	PUNCT	punct	_	4	punct	_	_
 4	ajur	ur	VERB	v	Number=Sing|Person=1	0	root	_	_
-5	ʃeroka	oka	NOUN	n	Number[psor]=Sing|Person[psor]=1|Rel=Cont	4	obl	_	Conf=media
+5	ʃeroka	ok	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1|Rel=Cont	4	obl	_	_
 6	swi	swi	ADP	posp	Rel=Cont	5	case	_	SpaceAfter=No
 7	.	.	PUNCT	punct	_	4	punct	_	_
 
@@ -948,13 +948,13 @@
 # verses = 23-24
 # source_ref = p. 102
 # text_status = automatico
-# annotation = automatico
-1	ʃeaβe	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	5	nsubj	_	Conf=media|SpaceAfter=No
+# annotation = revisado
+1	ʃeaβe	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	5	nsubj	_	SpaceAfter=No
 2	,	,	PUNCT	punct	_	5	punct	_	_
-3	sawsukatwape	awsuβ	NOUN	n	Case=Loc|Intens=Yes|Nomzr=Circ|Rel=NCont	5	obl	_	Conf=media|SpaceAfter=No
+3	sawsukatwape	awsuβ	NOUN	n	Case=Loc|Intens=Yes|Nomzr=Circ|Rel=NCont	5	obl	_	SpaceAfter=No
 4	,	,	PUNCT	punct	_	5	punct	_	_
-5	tarur	ur	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=SCau	0	root	_	Conf=media
-6	ʃepɨʔa	pɨʔ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	5	obl	_	Conf=media
+5	tarur	ur	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=SCau	0	root	_	_
+6	ʃepɨʔa	pɨʔa	NOUN	n	Number[psor]=Sing|Person[psor]=1	5	obl	_	_
 7	pupe	pupe	ADP	posp	Rel=Cont	6	case	_	SpaceAfter=No
 8	.	.	PUNCT	punct	_	5	punct	_	_
 
@@ -1340,18 +1340,18 @@
 # verses = 39-42
 # source_ref = p. 108
 # text_status = automatico
-# annotation = automatico
-1	Pejo	ur	VERB	v	Mood=Imp|Number=Plur|Person=2	0	root	_	Conf=media
+# annotation = revisado
+1	Pejo	ur	VERB	v	Mood=Imp|Number=Plur|Person=2	0	root	_	_
 2	paβẽ	paβẽ	PRON	pron	PronType=Tot	1	nsubj	_	_
 3	jẽ	jẽ	PART	prcl	_	2	discourse	_	SpaceAfter=No
 4	,	,	PUNCT	punct	_	1	punct	_	_
 5	Jesu	Jesu	PROPN	propn	_	6	obj	_	_
-6	momoraŋa	momoraŋ	VERB	v	VerbForm=Ger	1	advcl	_	Conf=media|SpaceAfter=No
+6	momoraŋa	momoraŋ	VERB	v	VerbForm=Ger	1	advcl	_	SpaceAfter=No
 7	,	,	PUNCT	punct	_	1	punct	_	_
-8	sawsuβa	awsuβ	NOUN	n	Case=Ref|Rel=NCont	9	obj	_	Conf=media
-9	raʔaŋa	aʔaŋ	VERB	v	Rel=Cont|VerbForm=Ger	1	advcl	_	Conf=media|SpaceAfter=No
+8	sawsuβa	awsuβ	NOUN	n	Case=Ref|Rel=NCont	9	obj	_	_
+9	raʔaŋa	aʔaŋ	VERB	v	Rel=Cont|VerbForm=Ger	1	advcl	_	SpaceAfter=No
 10	,	,	PUNCT	punct	_	1	punct	_	_
-11	ʃeirũnamo	irũnamo	ADP	posp	Number[psor]=Sing|Person[psor]=1|Rel=Cont	1	obl	_	Conf=media
+11	ʃeirũnamo	irũnamo	ADP	posp	Number[psor]=Sing|Person[psor]=1|Rel=Cont	1	obl	_	_
 12	βe	βe	ADV	adv	_	11	advmod	_	SpaceAfter=No
 13	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -1544,7 +1544,7 @@
 8	,	,	PUNCT	punct	_	7	punct	_	_
 9	kʷese	kʷese	ADV	adv	AdvType=Temp	7	advmod	_	SpaceAfter=No
 10	,	,	PUNCT	punct	_	7	punct	_	_
-11	ʃeroka	oka	NOUN	n	Number[psor]=Sing|Person[psor]=1|Rel=Cont	7	obj	_	Conf=media|SpaceAfter=No
+11	ʃeroka	ok	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1|Rel=Cont	7	obj	_	SpaceAfter=No
 12	,	,	PUNCT	punct	_	7	punct	_	_
 13	ko	ko	DET	dem	_	16	obl	_	_
 14	pupe	pupe	ADP	posp	Rel=Cont	13	case	_	_
@@ -1894,7 +1894,7 @@
 7	ijetanoŋape	jetanoŋ	NOUN	n	Case=Loc|Nomzr=Circ|Rel=NCont	9	obl	_	Conf=media|SpaceAfter=No
 8	,	,	PUNCT	punct	_	9	punct	_	_
 9	sorɨ	orɨβ	NOUN	n	Rel=NCont	0	root	_	_
-10	nepɨʔa	pɨʔ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2	9	nsubj	_	Conf=media|SpaceAfter=No
+10	nepɨʔa	pɨʔa	NOUN	n	Number[psor]=Sing|Person[psor]=2	9	nsubj	_	SpaceAfter=No
 11	.	.	PUNCT	punct	_	9	punct	_	_
 
 # sent_id = poemas.08.s11
@@ -1928,7 +1928,7 @@
 # source_ref = p. 120
 # text_status = automatico
 # annotation = automatico
-1	Nepope	por	NOUN	n	Case=Loc|Number[psor]=Sing|Person[psor]=2	2	obl	_	_
+1	Nepope	po	NOUN	n	Case=Loc|Number[psor]=Sing|Person[psor]=2	2	obl	_	_
 2	owapɨka	apɨk	VERB	v	Person=3|VerbForm=Ger	4	advcl	_	SpaceAfter=No
 3	,	,	PUNCT	punct	_	4	punct	_	_
 4	oso	so	VERB	v	Person=3	0	root	_	_
@@ -2244,7 +2244,7 @@
 7	,	,	PUNCT	punct	_	4	punct	_	_
 8	opa	opaβ	PRON	pron	PronType=Tot	9	nmod	_	_
 9	oβoja	βoja	NOUN	n	Reflex=Yes	11	obj	_	Conf=media
-10	nepope	por	NOUN	n	Case=Loc|Number[psor]=Sing|Person[psor]=2	11	obl	_	_
+10	nepope	po	NOUN	n	Case=Loc|Number[psor]=Sing|Person[psor]=2	11	obl	_	_
 11	imoŋwapa	kʷaβ	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	4	advcl	_	Conf=media|SpaceAfter=No
 12	.	.	PUNCT	punct	_	4	punct	_	_
 
@@ -2600,7 +2600,7 @@
 7	ʃejɨʔãme	jɨʔã	NOUN	n	Case=Loc|Number[psor]=Sing|Person[psor]=1	8	obl	_	_
 8	terejke	ike	VERB	v	Mood=Per|Number=Sing|Person=2	1	parataxis	_	SpaceAfter=No
 9	,	,	PUNCT	punct	_	8	punct	_	_
-10	ʃepɨʔa	pɨʔ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	11	obj	_	Conf=media
+10	ʃepɨʔa	pɨʔa	NOUN	n	Number[psor]=Sing|Person[psor]=1	11	obj	_	_
 11	moĩŋatwaβo	in	VERB	v	Intens=Yes|VerbForm=Ger|Voice=Cau	8	advcl	_	Conf=media|SpaceAfter=No
 12	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -2667,7 +2667,7 @@
 9	tekopoʃɨ	ekopoʃɨ	NOUN	n	Rel=Hum	10	obj	_	_
 10	momoraŋa	momoraŋ	VERB	v	VerbForm=Ger	2	advcl	_	Conf=media|SpaceAfter=No
 11	,	,	PUNCT	punct	_	2	punct	_	_
-12	ʃepɨʔa	pɨʔ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	13	obj	_	Conf=media
+12	ʃepɨʔa	pɨʔa	NOUN	n	Number[psor]=Sing|Person[psor]=1	13	obj	_	_
 13	poβupoβu	poβur	VERB	v	Aspect=Iter|Red=Di|VerbForm=Ger	2	advcl	_	SpaceAfter=No
 14	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -2713,12 +2713,12 @@
 # verses = 50-51
 # source_ref = p. 132
 # text_status = automatico
-# annotation = automatico
+# annotation = revisado
 1	Jori	ur	VERB	v	Mood=Imp|Number=Sing|Person=2	0	root	_	_
 2	ajaŋa	ajaŋ	NOUN	n	Case=Ref	3	obj	_	_
-3	monɨja	monɨj	VERB	v	VerbForm=Ger	1	advcl	_	Conf=media|SpaceAfter=No
+3	monɨja	monɨj	VERB	v	VerbForm=Ger	1	advcl	_	SpaceAfter=No
 4	,	,	PUNCT	punct	_	1	punct	_	_
-5	taʃemomoʃɨ	momoʃɨ	VERB	v	Mood=Per|Number[obj]=Sing|Person[obj]=1|Person[subj]=3	1	parataxis	_	Conf=media
+5	taʃemomoʃɨ	poʃɨ	VERB	v	Mood=Per|Number[obj]=Sing|Person[obj]=1|Person[subj]=3|Voice=Cau	1	parataxis	_	_
 6	umẽ	umẽ	PART	prcl	Mood=Imp|Polarity=Neg	5	advmod	_	SpaceAfter=No
 7	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -2731,7 +2731,7 @@
 1	ʃerarõŋatu	arõ	VERB	v	Intens=Yes|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=1|Person[subj]=2	0	root	_	Conf=media
 2	jepe	jepe	PRON	pron	Number=Sing|Person=2|PronType=Prs	1	nsubj	_	Conf=media|SpaceAfter=No
 3	,	,	PUNCT	punct	_	1	punct	_	_
-4	nepɨʔa	pɨʔ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2	6	obl	_	Conf=media
+4	nepɨʔa	pɨʔa	NOUN	n	Number[psor]=Sing|Person[psor]=2	6	obl	_	_
 5	pupe	pupe	ADP	posp	Rel=Cont	4	case	_	_
 6	ʃemima	mim	VERB	v	Person[psor]=1|VerbForm=Ger	1	advcl	_	Conf=media|SpaceAfter=No
 7	.	.	PUNCT	punct	_	1	punct	_	_
@@ -2834,7 +2834,7 @@
 # annotation = automatico
 1	ʃe	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
 2	ʃeʔaŋa	ʔaŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	3	obj	_	_
-3	ajmomoʃɨ	momoʃɨ	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1	0	root	_	SpaceAfter=No
+3	ajmomoʃɨ	poʃɨ	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	Conf=media|SpaceAfter=No
 4	,	,	PUNCT	punct	_	3	punct	_	_
 5	ʃejara	jar	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	6	nmod	_	_
 6	jeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref	7	obj	_	_
@@ -3053,7 +3053,7 @@
 # source_ref = p. 138
 # text_status = automatico
 # annotation = automatico
-1	Nepope	por	NOUN	n	Case=Loc|Number[psor]=Sing|Person[psor]=2	2	obl	_	_
+1	Nepope	po	NOUN	n	Case=Loc|Number[psor]=Sing|Person[psor]=2	2	obl	_	_
 2	imeʔẽŋatuw	meʔeŋ	NOUN	n	Intens=Yes|NonFoc=Yes|Rel=NCont	0	root	_	Conf=media|SpaceAfter=No
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -3425,7 +3425,7 @@
 # text_status = automatico
 # annotation = automatico
 1	Torosapeko	apeko	VERB	v	Clusivity=Ex|Mood=Per|Number[subj]=Plur|Person[obj]=3|Person[subj]=1	0	root	_	_
-2	neroka	oka	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	1	obj	_	Conf=media|SpaceAfter=No
+2	neroka	ok	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	1	obj	_	SpaceAfter=No
 3	,	,	PUNCT	punct	_	1	punct	_	_
 4	ne	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	6	obj	_	_
 5	memẽ	memẽ	ADV	adv	AdvType=Temp	6	advmod	_	_
@@ -3965,13 +3965,13 @@
 # verses = 47-48
 # source_ref = p. 154
 # text_status = automatico
-# annotation = automatico
+# annotation = revisado
 1	ʃe	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	7	nsubj	_	_
-2	Waraparĩ	Waraparĩ	PROPN	propn	_	7	obl	_	Conf=media
+2	Waraparĩ	Waraparĩ	PROPN	propn	_	7	obl	_	_
 3	swi	swi	ADP	posp	Rel=Cont	2	case	_	SpaceAfter=No
 4	,	,	PUNCT	punct	_	7	punct	_	_
 5	rainha	rainha	NOUN	n	_	6	obj	_	_
-6	repʲaka	epʲak	VERB	v	Rel=Cont|VerbForm=Ger	7	advcl	_	Conf=media
+6	repʲaka	epʲak	VERB	v	Rel=Cont|VerbForm=Ger	7	advcl	_	_
 7	aju	ur	VERB	v	Number=Sing|Person=1	0	root	_	SpaceAfter=No
 8	.	.	PUNCT	punct	_	7	punct	_	_
 
@@ -4209,7 +4209,7 @@
 1	Ejnupãnupã	nupã	VERB	v	Aspect=Iter|Mood=Imp|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Red=Di	0	root	_	_
 2	moʃɨ	moʃɨ	NOUN	n	_	1	obj	_	SpaceAfter=No
 3	,	,	PUNCT	punct	_	1	punct	_	_
-4	taʃemomoʃɨ	momoʃɨ	VERB	v	Mood=Per|Number[obj]=Sing|Person[obj]=1|Person[subj]=3	1	parataxis	_	Conf=media
+4	taʃemomoʃɨ	poʃɨ	VERB	v	Mood=Per|Number[obj]=Sing|Person[obj]=1|Person[subj]=3|Voice=Cau	1	parataxis	_	Conf=media
 5	umẽ	umẽ	PART	prcl	Mood=Imp|Polarity=Neg	4	advmod	_	SpaceAfter=No
 6	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -4521,17 +4521,18 @@
 19	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = poemas.13.s01
-# text = Pitaŋĩmorawsuβara, janeruβa, janejara.
+# text = Pitaŋĩ morawsuβara, janeruβa, janejara.
 # verses = 1-2
 # source_ref = p. 160
 # text_status = automatico
 # annotation = automatico
-1	Pitaŋĩmorawsuβara	pitaŋĩmorawsuβar	NOUN	n	Case=Ref	0	root	_	Conf=media|SpaceAfter=No
-2	,	,	PUNCT	punct	_	1	punct	_	_
-3	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	1	appos	_	SpaceAfter=No
-4	,	,	PUNCT	punct	_	1	punct	_	_
-5	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	1	appos	_	SpaceAfter=No
-6	.	.	PUNCT	punct	_	1	punct	_	_
+1	Pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	2	nmod	_	Conf=media
+2	morawsuβara	morawsuβar	NOUN	n	Case=Ref	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	1	appos	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	1	appos	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = poemas.13.s02
 # text = Pitaŋĩ paʔi Jesu owejɨ janerekoape, janeʔaŋa rawsupape.
@@ -4563,17 +4564,18 @@
 6	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = poemas.13.s04
-# text = Pitaŋĩmorawsuβara, janeruβa, janejara.
+# text = Pitaŋĩ morawsuβara, janeruβa, janejara.
 # verses = 8-9
 # source_ref = p. 160
 # text_status = automatico
 # annotation = automatico
-1	Pitaŋĩmorawsuβara	pitaŋĩmorawsuβar	NOUN	n	Case=Ref	0	root	_	Conf=media|SpaceAfter=No
-2	,	,	PUNCT	punct	_	1	punct	_	_
-3	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	1	appos	_	SpaceAfter=No
-4	,	,	PUNCT	punct	_	1	punct	_	_
-5	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	1	appos	_	SpaceAfter=No
-6	.	.	PUNCT	punct	_	1	punct	_	_
+1	Pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	2	nmod	_	Conf=media
+2	morawsuβara	morawsuβar	NOUN	n	Case=Ref	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	1	appos	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	1	appos	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = poemas.13.s05
 # text = Ijɨrõŋatupota janeβo, janerawsupa.
@@ -4604,7 +4606,7 @@
 7	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = poemas.13.s07
-# text = Pejori, tjaroβja Pitaŋĩmorawsuβara, janeruβa, janejara.
+# text = Pejori, tjaroβja Pitaŋĩ morawsuβara, janeruβa, janejara.
 # verses = 14-16
 # source_ref = p. 160
 # text_status = automatico
@@ -4612,12 +4614,13 @@
 1	Pejori	ur	VERB	v	Mood=Imp|Number=Plur|Person=2	0	root	_	SpaceAfter=No
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	tjaroβja	eroβjar	VERB	v	Clusivity=In|Mood=Per|Number[subj]=Plur|Person[obj]=3|Person[subj]=1	1	parataxis	_	_
-4	Pitaŋĩmorawsuβara	pitaŋĩmorawsuβar	NOUN	n	Case=Ref	3	obj	_	Conf=media|SpaceAfter=No
-5	,	,	PUNCT	punct	_	4	punct	_	_
-6	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	4	appos	_	SpaceAfter=No
-7	,	,	PUNCT	punct	_	4	punct	_	_
-8	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	4	appos	_	SpaceAfter=No
-9	.	.	PUNCT	punct	_	1	punct	_	_
+4	Pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	5	nmod	_	Conf=media
+5	morawsuβara	morawsuβar	NOUN	n	Case=Ref	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	5	appos	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	5	punct	_	_
+9	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	5	appos	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = poemas.13.s08
 # text = Naβaβɨkaβa ruã Maria, isɨporaŋa.
@@ -4646,7 +4649,7 @@
 6	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = poemas.13.s10
-# text = Pejori, pejajuβã Pitaŋĩmorawsuβara, janeruβa, janejara.
+# text = Pejori, pejajuβã Pitaŋĩ morawsuβara, janeruβa, janejara.
 # verses = 21-23
 # source_ref = p. 162
 # text_status = automatico
@@ -4654,12 +4657,13 @@
 1	Pejori	ur	VERB	v	Mood=Imp|Number=Plur|Person=2	0	root	_	SpaceAfter=No
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	pejajuβã	ajuβan	VERB	v	Mood=Imp|Number[subj]=Plur|Person[obj]=3|Person[subj]=2	1	parataxis	_	Conf=media
-4	Pitaŋĩmorawsuβara	pitaŋĩmorawsuβar	NOUN	n	Case=Ref	3	obj	_	Conf=media|SpaceAfter=No
-5	,	,	PUNCT	punct	_	4	punct	_	_
-6	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	4	appos	_	SpaceAfter=No
-7	,	,	PUNCT	punct	_	4	punct	_	_
-8	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	4	appos	_	SpaceAfter=No
-9	.	.	PUNCT	punct	_	1	punct	_	_
+4	Pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	5	nmod	_	Conf=media
+5	morawsuβara	morawsuβar	NOUN	n	Case=Ref	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	5	appos	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	5	punct	_	_
+9	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	5	appos	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = poemas.13.s11
 # text = Ko putuna ri, sɨari Maria rɨge swi.
@@ -4692,7 +4696,7 @@
 7	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = poemas.13.s13
-# text = Niajmomarãpotari Pitaŋĩmorawsuβara, janeruβa, janejara.
+# text = Niajmomarãpotari Pitaŋĩ morawsuβara, janeruβa, janejara.
 # verses = 28-30
 # source_ref = p. 162
 # text_status = automatico
@@ -4700,12 +4704,13 @@
 1-2	Niajmomarãpotari	_	_	_	_	_	_	_	_
 1	Niajmomarã	marã	VERB	v	Clusivity=In|Number[subj]=Plur|Person[obj]=3|Person[subj]=1|Voice=Cau	2	xcomp	_	_
 2	potari	potar	VERB	v	Polarity=Neg	0	root	_	Conf=media
-3	Pitaŋĩmorawsuβara	pitaŋĩmorawsuβar	NOUN	n	Case=Ref	2	obj	_	Conf=media|SpaceAfter=No
-4	,	,	PUNCT	punct	_	3	punct	_	_
-5	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	3	appos	_	SpaceAfter=No
-6	,	,	PUNCT	punct	_	3	punct	_	_
-7	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	3	appos	_	SpaceAfter=No
-8	.	.	PUNCT	punct	_	2	punct	_	_
+3	Pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	4	nmod	_	Conf=media
+4	morawsuβara	morawsuβar	NOUN	n	Case=Ref	2	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	4	appos	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	4	punct	_	_
+8	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	4	appos	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = poemas.13.s14
 # text = Jajmomoreawsu roʔɨ, imojasewasewaβo.
@@ -4720,7 +4725,7 @@
 5	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = poemas.13.s15
-# text = Isɨ iasoʔikatwaβo, ojopʲa roʔɨ swi iporeawsumirĩ, Pitaŋĩmorawsuβara, janeruβa, janejara.
+# text = Isɨ iasoʔikatwaβo, ojopʲa roʔɨ swi iporeawsumirĩ, Pitaŋĩ morawsuβara, janeruβa, janejara.
 # verses = 33-37
 # source_ref = p. 162
 # text_status = automatico
@@ -4733,12 +4738,13 @@
 6	swi	swi	ADP	posp	Rel=Cont	5	case	_	_
 7	iporeawsumirĩ	poreawsuβ	NOUN	n	Degree=Dim|Rel=NCont	4	obj	_	Conf=media|SpaceAfter=No
 8	,	,	PUNCT	punct	_	7	punct	_	_
-9	Pitaŋĩmorawsuβara	pitaŋĩmorawsuβar	NOUN	n	Case=Ref	7	appos	_	Conf=media|SpaceAfter=No
-10	,	,	PUNCT	punct	_	7	punct	_	_
-11	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	7	appos	_	SpaceAfter=No
-12	,	,	PUNCT	punct	_	7	punct	_	_
-13	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	7	appos	_	SpaceAfter=No
-14	.	.	PUNCT	punct	_	4	punct	_	_
+9	Pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	10	nmod	_	Conf=media
+10	morawsuβara	morawsuβar	NOUN	n	Case=Ref	7	appos	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	7	punct	_	_
+12	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	7	appos	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	7	punct	_	_
+14	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	7	appos	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = poemas.13.s16
 # text = Ikamusej kunumĩ, osɨ kamwaβo oupa.
@@ -4769,7 +4775,7 @@
 7	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = poemas.13.s18
-# text = Janepojpota, koʔɨ, Pitaŋĩmorawsuβara, janeruβa, janejara.
+# text = Janepojpota, koʔɨ, Pitaŋĩ morawsuβara, janeruβa, janejara.
 # verses = 42-44
 # source_ref = p. 162
 # text_status = automatico
@@ -4780,12 +4786,13 @@
 3	,	,	PUNCT	punct	_	2	punct	_	_
 4	koʔɨ	koʔɨr	ADV	adv	AdvType=Temp	2	advmod	_	SpaceAfter=No
 5	,	,	PUNCT	punct	_	2	punct	_	_
-6	Pitaŋĩmorawsuβara	pitaŋĩmorawsuβar	NOUN	n	Case=Ref	2	nsubj	_	Conf=media|SpaceAfter=No
-7	,	,	PUNCT	punct	_	6	punct	_	_
-8	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	6	appos	_	SpaceAfter=No
-9	,	,	PUNCT	punct	_	6	punct	_	_
-10	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	6	appos	_	SpaceAfter=No
-11	.	.	PUNCT	punct	_	2	punct	_	_
+6	Pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	7	nmod	_	Conf=media
+7	morawsuβara	morawsuβar	NOUN	n	Case=Ref	2	nsubj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	7	punct	_	_
+9	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	7	appos	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	7	punct	_	_
+11	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	7	appos	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = poemas.13.s19
 # text = Jaseʔo porarasape, kunumĩporaŋa ruj.
@@ -4816,7 +4823,7 @@
 8	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = poemas.13.s21
-# text = Okerĩ, omoupape, Pitaŋĩmorawsuβara, janeruβa, janejara.
+# text = Okerĩ, omoupape, Pitaŋĩ morawsuβara, janeruβa, janejara.
 # verses = 49-51
 # source_ref = p. 164
 # text_status = automatico
@@ -4825,12 +4832,13 @@
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	omoupape	mouβ	NOUN	n	Case=Loc|Nomzr=Circ|Reflex=Yes	1	obl	_	Conf=media|SpaceAfter=No
 4	,	,	PUNCT	punct	_	1	punct	_	_
-5	Pitaŋĩmorawsuβara	pitaŋĩmorawsuβar	NOUN	n	Case=Ref	1	nsubj	_	Conf=media|SpaceAfter=No
-6	,	,	PUNCT	punct	_	5	punct	_	_
-7	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	5	appos	_	SpaceAfter=No
-8	,	,	PUNCT	punct	_	5	punct	_	_
-9	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	5	appos	_	SpaceAfter=No
-10	.	.	PUNCT	punct	_	1	punct	_	_
+5	Pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	6	nmod	_	Conf=media
+6	morawsuβara	morawsuβar	NOUN	n	Case=Ref	1	nsubj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	6	punct	_	_
+8	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	6	appos	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	6	punct	_	_
+10	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	6	appos	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = poemas.13.s22
 # text = Ojara kʷapa βe, sɨwasume rerekoara ojosupota ojara, kaβara reru isupe.
@@ -4855,7 +4863,7 @@
 14	.	.	PUNCT	punct	_	8	punct	_	_
 
 # sent_id = poemas.13.s23
-# text = Sorɨβĩ tura rese Pitaŋĩmorawsuβara, janeruβa, janejara.
+# text = Sorɨβĩ tura rese Pitaŋĩ morawsuβara, janeruβa, janejara.
 # verses = 56-58
 # source_ref = p. 164
 # text_status = automatico
@@ -4863,12 +4871,13 @@
 1	Sorɨβĩ	orɨβ	NOUN	n	Degree=Dim|Rel=NCont	0	root	_	Conf=media
 2	tura	ura	NOUN	n	Rel=NCont	1	obl	_	_
 3	rese	ese	ADP	posp	Rel=Cont	2	case	_	_
-4	Pitaŋĩmorawsuβara	pitaŋĩmorawsuβar	NOUN	n	Case=Ref	1	nsubj	_	Conf=media|SpaceAfter=No
-5	,	,	PUNCT	punct	_	4	punct	_	_
-6	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	4	appos	_	SpaceAfter=No
-7	,	,	PUNCT	punct	_	4	punct	_	_
-8	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	4	appos	_	SpaceAfter=No
-9	.	.	PUNCT	punct	_	1	punct	_	_
+4	Pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	5	nmod	_	Conf=media
+5	morawsuβara	morawsuβar	NOUN	n	Case=Ref	1	nsubj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	5	appos	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	5	punct	_	_
+9	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	5	appos	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = poemas.13.s24
 # text = Tjaso janejaβe janejarete repʲaka, janeʔaŋa mojewaka, serasoβo soβake.
@@ -4889,19 +4898,20 @@
 11	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = poemas.13.s25
-# text = Tomaʔẽ janerese Pitaŋĩmorawsuβara, janeruβa, janejara.
+# text = Tomaʔẽ janerese Pitaŋĩ morawsuβara, janeruβa, janejara.
 # verses = 63-65
 # source_ref = p. 164
 # text_status = automatico
-# annotation = automatico
-1	Tomaʔẽ	maʔe	VERB	v	Mood=Per|Person=3	0	root	_	Conf=media
+# annotation = revisado
+1	Tomaʔẽ	maʔe	VERB	v	Mood=Per|Person=3	0	root	_	_
 2	janerese	ese	ADP	posp	Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	1	obl	_	_
-3	Pitaŋĩmorawsuβara	pitaŋĩmorawsuβar	NOUN	n	Case=Ref	1	nsubj	_	Conf=media|SpaceAfter=No
-4	,	,	PUNCT	punct	_	3	punct	_	_
-5	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	3	appos	_	SpaceAfter=No
-6	,	,	PUNCT	punct	_	3	punct	_	_
-7	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	3	appos	_	SpaceAfter=No
-8	.	.	PUNCT	punct	_	1	punct	_	_
+3	Pitaŋĩ	pitaŋĩ	NOUN	n	Case=Ref	4	nmod	_	_
+4	morawsuβara	morawsuβar	NOUN	n	Case=Ref	1	nsubj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	4	appos	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	4	punct	_	_
+8	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	4	appos	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = poemas.13.s26
 # text = Tjajemopɨsasu, tekopʷera peʔapapa.
@@ -4931,7 +4941,7 @@
 8	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = poemas.13.s28
-# text = Tjanerarõ Jesu, Pitaŋĩmorawsuβara, janeruβa, janejara.
+# text = Tjanerarõ Jesu, Pitaŋĩ morawsuβara, janeruβa, janejara.
 # verses = 70-72
 # source_ref = p. 164
 # text_status = automatico
@@ -4939,12 +4949,13 @@
 1	Tjanerarõ	arõ	VERB	v	Clusivity=In|Mood=Per|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	0	root	_	Conf=media
 2	Jesu	Jesu	PROPN	propn	_	1	nsubj	_	SpaceAfter=No
 3	,	,	PUNCT	punct	_	2	punct	_	_
-4	Pitaŋĩmorawsuβara	pitaŋĩmorawsuβar	NOUN	n	Case=Ref	2	appos	_	Conf=media|SpaceAfter=No
-5	,	,	PUNCT	punct	_	2	punct	_	_
-6	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	2	appos	_	SpaceAfter=No
-7	,	,	PUNCT	punct	_	2	punct	_	_
-8	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	2	appos	_	SpaceAfter=No
-9	.	.	PUNCT	punct	_	1	punct	_	_
+4	Pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	5	nmod	_	Conf=media
+5	morawsuβara	morawsuβar	NOUN	n	Case=Ref	2	appos	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	2	punct	_	_
+7	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	2	appos	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	2	punct	_	_
+9	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	2	appos	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = poemas.13.s29
 # text = Isɨ Maria supe tjaʔe, jajetanoŋa: “Tou janeposanoŋa, omemɨra irũmo βe.
@@ -4969,20 +4980,21 @@
 15	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = poemas.13.s30
-# text = Tjanepeʔa umẽ Pitaŋĩmorawsuβara, janeruβa, janejara”.
+# text = Tjanepeʔa umẽ Pitaŋĩ morawsuβara, janeruβa, janejara”.
 # verses = 77-79
 # source_ref = p. 166
 # text_status = automatico
 # annotation = automatico
 1	Tjanepeʔa	peʔa	VERB	v	Clusivity=In|Mood=Per|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	0	root	_	Conf=media
 2	umẽ	umẽ	PART	prcl	Mood=Imp|Polarity=Neg	1	advmod	_	_
-3	Pitaŋĩmorawsuβara	pitaŋĩmorawsuβar	NOUN	n	Case=Ref	1	nsubj	_	Conf=media|SpaceAfter=No
-4	,	,	PUNCT	punct	_	3	punct	_	_
-5	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	3	appos	_	SpaceAfter=No
-6	,	,	PUNCT	punct	_	3	punct	_	_
-7	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	3	appos	_	SpaceAfter=No
-8	”	”	PUNCT	punct	_	1	punct	_	SpaceAfter=No
-9	.	.	PUNCT	punct	_	1	punct	_	_
+3	Pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	4	nmod	_	Conf=media
+4	morawsuβara	morawsuβar	NOUN	n	Case=Ref	1	nsubj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	4	appos	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	4	punct	_	_
+8	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	4	appos	_	SpaceAfter=No
+9	”	”	PUNCT	punct	_	1	punct	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = poemas.13.s31
 # text = Tjaso jajerureβo Santa Maria supe, tasekoateʔɨm umẽ, janeʔaŋa moiŋoβeβo.
@@ -5004,7 +5016,7 @@
 12	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = poemas.13.s32
-# text = Tojmeʔeŋ kori janeβo Pitaŋĩmorawsuβara, janeruβa, janejara.
+# text = Tojmeʔeŋ kori janeβo Pitaŋĩ morawsuβara, janeruβa, janejara.
 # verses = 84-86
 # source_ref = p. 166
 # text_status = automatico
@@ -5012,12 +5024,13 @@
 1	Tojmeʔeŋ	meʔeŋ	VERB	v	Mood=Per|Person[obj]=3|Person[subj]=3	0	root	_	_
 2	kori	kori	ADV	adv	AdvType=Temp	1	advmod	_	_
 3	janeβo	jane	PRON	pron	Case=Dat|Clusivity=In|Number=Plur|Person=1|PronType=Prs	1	obl	_	_
-4	Pitaŋĩmorawsuβara	pitaŋĩmorawsuβar	NOUN	n	Case=Ref	1	nsubj	_	Conf=media|SpaceAfter=No
-5	,	,	PUNCT	punct	_	4	punct	_	_
-6	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	4	appos	_	SpaceAfter=No
-7	,	,	PUNCT	punct	_	4	punct	_	_
-8	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	4	appos	_	SpaceAfter=No
-9	.	.	PUNCT	punct	_	1	punct	_	_
+4	Pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	5	nmod	_	Conf=media
+5	morawsuβara	morawsuβar	NOUN	n	Case=Ref	1	nsubj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	5	appos	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	5	punct	_	_
+9	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	5	appos	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = poemas.13.s33
 # text = Pejori, pitaŋa waβo, Tupana resaeta, Kunumĩ mokona ma, pejɨʔãme imomɨtaβo.
@@ -5042,7 +5055,7 @@
 15	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = poemas.13.s34
-# text = Tasorɨ, pepojkatwaβo, Pitaŋĩmorawsuβara, janeruβa, janejara.
+# text = Tasorɨ, pepojkatwaβo, Pitaŋĩ morawsuβara, janeruβa, janejara.
 # verses = 91-93
 # source_ref = p. 166
 # text_status = automatico
@@ -5051,12 +5064,13 @@
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	pepojkatwaβo	poj	VERB	v	Intens=Yes|Person[psor]=2|VerbForm=Ger	1	advcl	_	Conf=media|SpaceAfter=No
 4	,	,	PUNCT	punct	_	1	punct	_	_
-5	Pitaŋĩmorawsuβara	pitaŋĩmorawsuβar	NOUN	n	Case=Ref	1	nsubj	_	Conf=media|SpaceAfter=No
-6	,	,	PUNCT	punct	_	5	punct	_	_
-7	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	5	appos	_	SpaceAfter=No
-8	,	,	PUNCT	punct	_	5	punct	_	_
-9	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	5	appos	_	SpaceAfter=No
-10	.	.	PUNCT	punct	_	1	punct	_	_
+5	Pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	6	nmod	_	Conf=media
+6	morawsuβara	morawsuβar	NOUN	n	Case=Ref	1	nsubj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	6	punct	_	_
+8	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	6	appos	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	6	punct	_	_
+10	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	6	appos	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = poemas.13.s35
 # text = Tupã sɨaŋaturama , ajeroβja nerese
@@ -5264,7 +5278,7 @@
 # text_status = automatico
 # annotation = automatico
 1	Ajmomaʔete	momaʔete	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1	0	root	_	_
-2	neroka	oka	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	1	obj	_	Conf=media|SpaceAfter=No
+2	neroka	ok	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	1	obj	_	SpaceAfter=No
 3	,	,	PUNCT	punct	_	1	punct	_	_
 4	ipupe	pupe	ADP	posp	Rel=NCont	5	obl	_	_
 5	wiporaseja	porasej	VERB	v	Number=Sing|Person=1|VerbForm=Ger	1	advcl	_	SpaceAfter=No
@@ -6590,7 +6604,7 @@
 2	sese	ese	ADP	posp	Rel=NCont	3	obl	_	_
 3	wiporanupa	poranuβ	VERB	v	Number=Sing|Person=1|VerbForm=Ger	7	advcl	_	SpaceAfter=No
 4	,	,	PUNCT	punct	_	7	punct	_	_
-5	ʃeroka	oka	NOUN	n	Number[psor]=Sing|Person[psor]=1|Rel=Cont	7	obl	_	Conf=media
+5	ʃeroka	ok	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1|Rel=Cont	7	obl	_	_
 6	swi	swi	ADP	posp	Rel=Cont	5	case	_	_
 7	aju	ur	VERB	v	Number=Sing|Person=1	0	root	_	SpaceAfter=No
 8	.	.	PUNCT	punct	_	7	punct	_	_
