@@ -4905,7 +4905,7 @@
 # annotation = revisado
 1	Tomaʔẽ	maʔe	VERB	v	Mood=Per|Person=3	0	root	_	_
 2	janerese	ese	ADP	posp	Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	1	obl	_	_
-3	Pitaŋĩ	pitaŋĩ	NOUN	n	Case=Ref	4	nmod	_	_
+3	Pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	4	nmod	_	_
 4	morawsuβara	morawsuβar	NOUN	n	Case=Ref	1	nsubj	_	SpaceAfter=No
 5	,	,	PUNCT	punct	_	4	punct	_	_
 6	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	4	appos	_	SpaceAfter=No
