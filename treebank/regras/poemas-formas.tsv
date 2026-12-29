@@ -212,7 +212,7 @@ taʃemomotar	momotar	VERB	v	Mood=Per|Number[obj]=Sing|Person[obj]=1|Person[subj]
 neroβaporãŋatu	oβaporaŋ	NOUN	n	Intens=Yes|Number[psor]=Sing|Person[psor]=2|Rel=Cont	n		
 peroβaporãŋatu	oβaporaŋ	NOUN	n	Intens=Yes|Number[psor]=Plur|Person[psor]=2|Rel=Cont	n		
 nemoaŋaturamete	aŋaturam	VERB	v	Intens=Yes|Number[obj]=Sing|Person[obj]=2|Person[subj]=3|Voice=Cau	fin	vt	
-taʃemomoʃɨ	momoʃɨ	VERB	v	Mood=Per|Number[obj]=Sing|Person[obj]=1|Person[subj]=3	fin	vt	
+taʃemomoʃɨ	poʃɨ	VERB	v	Mood=Per|Number[obj]=Sing|Person[obj]=1|Person[subj]=3|Voice=Cau	fin	vt	
 taʃemokajem	mokajem	VERB	v	Mood=Per|Number[obj]=Sing|Person[obj]=1|Person[subj]=3	fin	vt	
 ajaŋarɨrɨja	ajaŋrɨrɨj	NOUN	n	Case=Ref	n		
 osoapa	so	VERB	v	Aspect=Compl|Person=3	fin		
@@ -322,7 +322,6 @@ enojẽ	nojẽ	VERB	v	Mood=Imp|Number=Sing|Person=2	fin
 jui	jui	NOUN	n	_	n		
 tapereraso	so	VERB	v	Mood=Per|Number[obj]=Plur|Person[obj]=2|Person[subj]=3|Voice=SCau	fin	vt	
 pejkoete	iko	VERB	v	Intens=Yes|Mood=Imp|Number=Plur|Person=2	fin		
-Pitaŋĩmorawsuβara	pitaŋĩmorawsuβar	NOUN	n	Case=Ref	n		
 ow	ur	VERB	v	Person=3	fin		
 naβaβɨkaβa	aβaβɨk	NOUN	n	Case=Ref|Nomzr=Circ|Polarity=Neg	n		
 isɨporaŋa	sɨporaŋ	NOUN	n	Case=Ref|Rel=NCont	n		

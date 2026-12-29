@@ -408,12 +408,12 @@ def segment(seg):
                     attach(t, left[-1], 'conj')
                     continue
             argument(t, nearest(t, heads, after=True), words, commas, main)
-        elif t.an.lemma == 'βerameʔĩ':                             # oβeβeβo βerameʔĩ, como que voando
+        elif t.an.lemma in ('βerameʔĩ', 'rameʔĩ'):                             # oβeβeβo βerameʔĩ, como que voando
             p = next((x for x in reversed(words) if x.i < t.i and x.kind not in ('part', 'adp', 'adv')), None)
             p = p if p is not None and not below(p, t) else nearest(t, heads)
             if p.an.upos != 'VERB':                                # miape βerameʔĩ, como pão
                 t.an = t.an._replace(upos='ADV', xpos='adv')
-            attach(t, p, 'xcomp' if p.an.upos == 'VERB' else 'advmod')
+            attach(t, p, 'xcomp' if t.an.upos == 'VERB' else 'advmod')
         elif k == 'adv':
             if t.an.lemma in ('βe', 'aβe', 'jõ', 'ete') and t.i and words[0] is not t:
                 p = next(x for x in reversed(words) if x.i < t.i)
