@@ -11,7 +11,7 @@
   núcleos, relações e classes. As mudanças estão em `treebank/regras/catecismo-leitura.tsv`, e as árvores lidas trazem
   `syntax = lida`. Continuam automáticas e não foram revisadas.
 - `treebank/ud/`: o arquivo do próximo release da UD_Tupinamba-TuDeT, com a treebank na ortografia do livro e as 43 frases já
-  revisadas do catecismo e dos poemas, e a lista do que falta registrar ou decidir.
+  revisadas do catecismo e dos poemas, e a lista do que falta registrar ou decidir. O catecismo lido espera a revisão em `not-to-release/`.
 - Página de estatísticas no site: palavras por texto, formas e sequências mais frequentes, diversidade lexical, classes,
   relações e traços. A análise feita à mão e a automática são contadas à parte.
 - Os 17 poemas em tupi de Anchieta (1.091 versos), na ortografia do livro e sem tradução, em

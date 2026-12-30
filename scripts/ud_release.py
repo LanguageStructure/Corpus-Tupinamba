@@ -2,7 +2,8 @@
 """Prepara o arquivo do próximo release da UD_Tupinamba-TuDeT em `treebank/ud/`.
 
 Entram a treebank anotada à mão, na ortografia do livro, e as frases do catecismo e dos poemas com
-`annotation = revisado`. As árvores automáticas ficam fora. Nada é enviado ao UD: o arquivo é copiado para lá
+`annotation = revisado`. As árvores automáticas que já passaram pela segunda leitura ficam em `not-to-release/`, porque o
+UD não aceita classe e relação só automáticas; cada uma passa ao arquivo do release quando for revisada. Nada é enviado ao UD: o arquivo é copiado para lá
 quando o autor pedir. Um traço que ainda não está em `regras/tracos_ud.tsv`, isto é, registrado no UD, fica fora do
 arquivo e volta sozinho quando entrar na tabela.
 
@@ -15,7 +16,9 @@ import sys
 import common as C
 
 OUT = C.ROOT / 'treebank' / 'ud' / 'tpn_tudet-ud-test.conllu'
+PENDING = OUT.parent / 'not-to-release' / 'catecismo-automatico.conllu'
 KEEP = ('text_por', 'text_por_status', 'text_eng', 'source', 'source_ref')
+MARKS = ('Auto=', 'Gloss=', 'Orth=', 'Conf=')
 REGISTERED = {(r['feature'], r['upos'], v) for r in C.read_tsv(C.ROOT / 'treebank/regras/tracos_ud.tsv')
               for v in r['values'].split()}
 GLOSS = re.compile(r'gloss_\w+=(.+)')
@@ -27,12 +30,14 @@ def misc(value):
     for item in value.split('|'):
         if m := GLOSS.fullmatch(item):
             out.append(f'Gloss={m[1]}')
-        elif item.startswith(('Auto=', 'Gloss=', 'Orth=')):
+        elif item.startswith(MARKS):
             out.append(item)
     return out
 
 
 def unregistered(feat, upos):
+    if feat == 'Typo=Yes':  # o validador o exige nas palavras partidas
+        return False
     name, value = feat.split('=')
     return any((name, upos, v) not in REGISTERED for v in value.split(','))
 
@@ -57,28 +62,31 @@ def release(sentence):
     s.meta += [(k, sentence.get(k)) for k in KEEP if sentence.get(k)]
     if not sentence.get('source'):
         s.meta.append(('source', sid.split('.')[0]))
+    if sentence.get('annotation') == 'automatico':
+        s.meta.append(('annotation', 'automatico'))
     return s
 
 
 def build():
     treebank = C.read_conllu(C.ROOT / 'docs/downloads/tupinamba.conllu')
     reviewed = [s for p in (C.CATECHISM_TREES, C.POEM_TREES) for s in C.read_conllu(p) if s.get('annotation') == 'revisado']
-    out = [release(s) for s in [*treebank, *reviewed]]
-    ids = [s.get('sent_id') for s in out]
+    # Uma unidade ligada à treebank repete um pedaço de uma frase que já está no release.
+    pending = [s for s in C.read_conllu(C.CATECHISM_TREES)
+               if s.get('annotation') == 'automatico' and s.get('syntax') == 'lida' and not s.get('treebank_id')]
+    files = {OUT: [release(s) for s in [*treebank, *reviewed]], PENDING: [release(s) for s in pending]}
+    ids = [s.get('sent_id') for out in files.values() for s in out]
     assert len(ids) == len(set(ids)), 'sent_id repetido'
-    return out
+    return files
 
 
 def main():
-    out = build()
-    text = '\n'.join(map(str, out)) + '\n'
-    if '--check' in sys.argv:
-        if not OUT.exists() or OUT.read_text(encoding='utf-8') != text:
-            sys.exit(f'{OUT.relative_to(C.ROOT)} está desatualizado: rode python scripts/ud_release.py')
-        return
-    OUT.parent.mkdir(exist_ok=True)
-    OUT.write_text(text, encoding='utf-8')
-    print(f'{len(out)} sentenças, {sum(len(s.words) for s in out)} palavras em {OUT.relative_to(C.ROOT)}')
+    for path, out in build().items():
+        name = path.relative_to(C.ROOT)
+        if '--check' not in sys.argv:
+            C.write_conllu(path, out)
+            print(f'{len(out)} sentenças, {sum(len(s.words) for s in out)} palavras em {name}')
+        elif not path.exists() or path.read_text(encoding='utf-8') != '\n'.join(map(str, out)) + '\n':
+            sys.exit(f'{name} está desatualizado: rode python scripts/ud_release.py')
 
 
 if __name__ == '__main__':
