@@ -105,6 +105,17 @@ svg [data-ficha]:hover,svg .on{fill:var(--elo);text-decoration:underline}
 .ficha dl{margin:0}.ficha dl div{display:flex;gap:var(--e2)}.ficha dt{color:var(--tinta-2);flex:0 0 7.2em}.ficha dd{margin:0}
 .ficha .parte+.parte{border-top:1px solid var(--linha);margin-top:var(--e3);padding-top:var(--e3)}
 
+.ficha .vb+.vb{margin-top:var(--e4)}
+/* Exemplo do livro: na ficha e na página do dicionário */
+.ex{border-left:3px solid var(--mare-forte);padding-left:var(--e3);margin:var(--e3) 0}.ex p{margin:0!important;overflow-wrap:anywhere}
+.glosada{display:flex;flex-wrap:wrap;gap:var(--e1) var(--e4);font-size:var(--t-1);margin:var(--e1) 0}.glosada>span{display:grid}.glosada span+span{color:var(--tinta-2)}.glosada>span+span{color:inherit}.glosada b{color:var(--elo)}
+
+/* ---------- Dicionário ---------- */
+.letras{display:flex;flex-wrap:wrap;gap:0 var(--e1);margin:0 0 var(--e4)}.letras a{display:grid;place-items:center;min-width:36px;min-height:var(--toque);font:700 var(--t1)/1 var(--texto);text-decoration:none}.letras a:hover{text-decoration:underline}
+.dic h2{margin:var(--e6) 0 0;color:var(--mangue)}.dic article{padding:var(--e4) 0;border-bottom:1px solid var(--linha);max-width:90ch;scroll-margin-top:calc(var(--topo) + 16px)}
+.dic article:target{background:color-mix(in srgb,var(--marca) 45%,transparent)}.dic h3{display:inline;font-size:var(--t2);margin-right:var(--e2)}.dic h3 a{color:inherit;text-decoration:none}.dic h3 a:hover{color:var(--elo)}
+.dic p{margin:var(--e1) 0}.dic .glosa{font-size:1.125rem;margin:var(--e1) 0}.dic ol.glosa{padding-left:1.3em}
+
 /* ---------- Página inicial ---------- */
 .hero{position:relative;min-height:min(max(640px,50vw),calc(100svh - var(--topo) - 96px));display:grid;align-items:center;padding:var(--e7) var(--margem) 110px;overflow:hidden}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 50%}

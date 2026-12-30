@@ -18,6 +18,7 @@ GRAMMAR = ROOT / 'corpus' / 'gramatica-gerardi'
 GRAMMAR_TREES = ROOT / 'treebank' / 'gramatica.conllu'          # os exemplos glosados da gramática
 
 GLOSSARY = ROOT / 'treebank' / 'glossario.tsv'                 # glosa de cada lema, em português
+DICTIONARY = ROOT / 'dicionario' / 'verbetes.tsv'               # o dicionário tirado da gramática
 
 UNIT_FIELDS = ['id', 'section', 'n', 'speaker', 'text_source', 'text_book', 'status',
                'text_por', 'text_eng', 'ref', 'dup_of', 'note', 'source_id', 'source_line']

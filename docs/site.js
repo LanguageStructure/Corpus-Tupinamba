@@ -1,9 +1,9 @@
 /* Cabeçalho, rodapé e funções comuns a todas as páginas. */
 const EN = document.documentElement.lang === 'en';
 const MENU = EN
-  ? [['textos.html', 'Texts'], ['busca.html', 'Search'], ['lexico.html', 'Lexicon'], ['arvores.html', 'Treebank'],
+  ? [['textos.html', 'Texts'], ['busca.html', 'Search'], ['dicionario.html', 'Dictionary'], ['lexico.html', 'Lexicon'], ['arvores.html', 'Treebank'],
      ['estatisticas.html', 'Statistics'], ['cobertura.html', 'Progress'], ['downloads.html', 'Downloads'], ['sobre.html', 'About']]
-  : [['textos.html', 'Textos'], ['busca.html', 'Busca'], ['lexico.html', 'Léxico'], ['arvores.html', 'Árvores'],
+  : [['textos.html', 'Textos'], ['busca.html', 'Busca'], ['dicionario.html', 'Dicionário'], ['lexico.html', 'Léxico'], ['arvores.html', 'Árvores'],
      ['estatisticas.html', 'Estatísticas'], ['cobertura.html', 'Andamento'], ['downloads.html', 'Downloads'], ['sobre.html', 'Sobre']];
 const REPO = 'https://github.com/LanguageStructure/Corpus-Tupinamba';
 const $ = (s, el = document) => el.querySelector(s);
@@ -49,8 +49,8 @@ function skeleton(text) {
   btn.onclick = () => btn.setAttribute('aria-expanded', header.classList.toggle('open'));
   const footer = document.createElement('footer');
   footer.innerHTML = `<div>${brand}<p>${EN ? 'Cite as' : 'Como citar'}: FERRAZ GERARDI, Fabrício. <i>Corpus Tupinambá</i>. ${EN ? 'Version' : 'Versão'} 0.1. Zenodo, 2026. <a href="https://doi.org/10.5281/zenodo.25659844">doi.org/10.5281/zenodo.25659844</a></p></div>
-    <ul>${MENU.slice(0, 4).map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}</ul>
-    <ul>${MENU.slice(4).map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}<li><a href="design.html">${EN ? 'Design system' : 'Sistema visual'}</a></li>
+    <ul>${MENU.slice(0, 5).map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}</ul>
+    <ul>${MENU.slice(5).map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}<li><a href="design.html">${EN ? 'Design system' : 'Sistema visual'}</a></li>
       <li><a href="${REPO}">GitHub</a></li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/${EN ? '' : 'deed.pt-br'}" rel="license">${EN ? 'Data' : 'Dados'}: CC BY-SA 4.0</a></li></ul>`;
   document.body.append(footer);
 })();

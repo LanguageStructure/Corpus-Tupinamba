@@ -15,6 +15,7 @@ Site: https://languagestructure.github.io/Corpus-Tupinamba/
 | [`treebank/`](treebank/README.md) | A treebank em CoNLL-U, o catecismo e os poemas de Anchieta pré-anotados e os exemplos da gramática. **Arquivos canônicos: editar aqui.** |
 | [`orthography/`](orthography/README.md) | A ortografia do corpus e as regras de conversão. |
 | [`sources/`](sources/README.md) | As fontes como foram recebidas. Não editar. |
+| `dicionario/` | Dicionário tupinambá–português tirado da gramática de Ferraz Gerardi (2023). Veja [`dicionario/README.md`](dicionario/README.md). |
 | `validation/` | Problemas encontrados pela validação e registro da importação. |
 | `scripts/` | Importação, alinhamento, validação e geração do site. |
 | `docs/` | O site. As contagens da página de estatísticas vêm de `scripts/corpus_stats.py`. `docs/data/` e `docs/downloads/` são gerados. As cores, letras e componentes ficam em `docs/site.css` e estão descritos em `docs/design.html`. |

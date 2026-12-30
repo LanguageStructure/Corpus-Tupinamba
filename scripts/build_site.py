@@ -11,6 +11,7 @@ from collections import Counter, defaultdict
 import book_text
 import common as C
 import corpus_stats
+import dictionary
 
 DOCS = C.ROOT / 'docs'
 WORD = re.compile(r"[^\W\d_]+(?:[’'‘\-][^\W\d_]+)*")
@@ -178,6 +179,17 @@ def build():
     lexicon = [{'l': k[0], 'u': k[1], 'n': v['n'], 'f': sorted(v['forms'].items(), key=lambda x: (-x[1], x[0])),
                 's': v['sents'], **({'g': glossary[k[0]]['glosa']} if k[0] in glossary else {})} for k, v in sorted(lemmas.items())]
     cards = word_cards([[t['rows'] for t in f] for f in (trees, auto_trees, poem_trees)], glossary)
+    entries, cited, by_lemma = dictionary.build({k: c['n'] for k, c in cards.items()})
+    for lemma, card in cards.items():
+        if lemma in by_lemma:
+            card['v'] = by_lemma[lemma]
+            card['o'] = dictionary.other_senses(card.pop('g', ''), [entries[i] for i in card['v']])
+            if not card['o']:
+                del card['o']
+    for x in lexicon:                                              # o dicionário vale mais que o glossário
+        found = [entries[i] for i in by_lemma.get(x['l'], ()) if x['u'] in entries[i]['u']]
+        if found:
+            x['g'] = '|'.join(g for e in found for g in e['g'])
 
     main_units = [u for u in units if not u['dup_of']]
     tokens = [w for u in main_units for w in words(C.strip_speaker(u['text_source']))]
@@ -221,6 +233,8 @@ def build():
         DOCS / 'downloads/catecismo-araujo.conllu': C.CATECHISM_TREES.read_text(encoding='utf-8'),
         DOCS / 'downloads/poemas-anchieta.conllu': C.POEM_TREES.read_text(encoding='utf-8'),
         DOCS / 'data/palavras.json': dump(cards),
+        DOCS / 'data/dicionario.json': dump(entries), DOCS / 'data/dicionario-exemplos.json': dump(cited),
+        DOCS / 'downloads/dicionario-gramatica.tsv': C.DICTIONARY.read_text(encoding='utf-8'),
         DOCS / 'downloads/glossario.tsv': C.GLOSSARY.read_text(encoding='utf-8'),
         DOCS / 'downloads/poemas-anchieta-versos.tsv': C.VERSES.read_text(encoding='utf-8'),
         DOCS / 'downloads/catecismo-araujo-unidades.tsv': C.tsv_text(C.UNIT_FIELDS, unit_rows),
