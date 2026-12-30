@@ -1810,7 +1810,7 @@
 3	pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	2	appos	_	Conf=media|SpaceAfter=No
 4	,	,	PUNCT	punct	_	11	punct	_	_
 5	tɨgepe	ɨge	NOUN	n	Case=Loc|Rel=NCont	11	obl	_	Conf=media
-6	oenape	in	NOUN	n	Case=Loc|Nomzr=Circ|Reflex=Yes	9	obl	_	Conf=media|SpaceAfter=No
+6	oenape	in	NOUN	n	Case=Loc|Nomzr=Circ|Reflex=Yes	9	nmod	_	Conf=media|SpaceAfter=No
 7	,	,	PUNCT	punct	_	9	punct	_	_
 8	nerura	ura	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	9	obj	_	_
 9	anupape	anuβ	NOUN	n	Case=Loc|Nomzr=Circ	11	obl	_	Conf=media|SpaceAfter=No
@@ -2617,7 +2617,7 @@
 5	oremokajemete	mokajem	VERB	v	Clusivity=Ex|Intens=Yes|Number[obj]=Plur|Person[obj]=1|Person[subj]=3	0	root	_	Conf=media|SpaceAfter=No
 6	,	,	PUNCT	punct	_	5	punct	_	_
 7	ajaŋa	ajaŋ	NOUN	n	Case=Ref	8	nmod	_	_
-8	ratape	ata	NOUN	n	Case=Loc|Rel=Cont	10	obl	_	_
+8	ratape	ata	NOUN	n	Case=Loc|Rel=Cont	10	nmod	_	_
 9	jẽ	jẽ	PART	prcl	_	8	discourse	_	_
 10	orekajawama	kaj	NOUN	n	Case=Ref|Clusivity=Ex|Nomzr=Circ|Number[psor]=Plur|Person[psor]=1|Tense=Fut	5	obl	_	Conf=media
 11	ri	ri	ADP	posp	Rel=Cont	10	case	_	SpaceAfter=No
@@ -3459,7 +3459,7 @@
 # source_ref = p. 144
 # text_status = automatico
 # annotation = automatico
-1	Naete	aete	NOUN	n	Polarity=Neg	2	advmod	_	_
+1	Naete	aete	NOUN	n	Polarity=Neg	2	dep	_	_
 2	nemomoraŋi	momoraŋ	NOUN	n	NonFoc=Yes|Number[psor]=Sing|Person[psor]=2	0	root	_	SpaceAfter=No
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -3725,7 +3725,7 @@
 # source_ref = p. 150
 # text_status = automatico
 # annotation = automatico
-1	Pe	ape	NOUN	n	_	2	det	_	_
+1	Pe	ape	NOUN	n	_	2	nmod	_	_
 2	kuʔape	kuʔa	NOUN	n	Case=Loc	5	obl	_	SpaceAfter=No
 3	,	,	PUNCT	punct	_	5	punct	_	_
 4	kunumĩ	kunumĩ	NOUN	n	_	5	nsubj	_	_
@@ -3953,9 +3953,9 @@
 8	,	,	PUNCT	punct	_	10	punct	_	_
 9	ʃete	ise	PRON	pron	Foc=Yes|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	_
 10	toroporaka	porakar	VERB	v	Mood=Per|Number[obj]=Sing|Number[subj]=Sing|Person[obj]=2|Person[subj]=1	2	parataxis	_	Conf=media|SpaceAfter=No
-11	,	,	PUNCT	punct	_	10	punct	_	_
+11	,	,	PUNCT	punct	_	13	punct	_	_
 12	Jetuʔu	Jetuʔu	PROPN	propn	_	13	nmod	_	Conf=media
-13	raɨra	aʔɨr	NOUN	n	Case=Ref|Rel=Cont	10	nsubj	_	Conf=media|SpaceAfter=No
+13	raɨra	aʔɨr	NOUN	n	Case=Ref|Rel=Cont	9	appos	_	Conf=media|SpaceAfter=No
 14	,	,	PUNCT	punct	_	13	punct	_	_
 15	ise	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	13	appos	_	SpaceAfter=No
 16	.	.	PUNCT	punct	_	2	punct	_	_
@@ -4287,7 +4287,7 @@
 1	Nerese	ese	ADP	posp	Number[psor]=Sing|Person[psor]=2|Rel=Cont	2	obl	_	_
 2	wiporanupa	poranuβ	VERB	v	Number=Sing|Person=1|VerbForm=Ger	8	advcl	_	SpaceAfter=No
 3	,	,	PUNCT	punct	_	2	punct	_	_
-4	rejamo	reja	NOUN	n	Case=Tra	5	obl	_	Conf=media
+4	rejamo	reja	NOUN	n	Case=Tra	5	nmod	_	Conf=media
 5	nereko	eko	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	2	obl	_	_
 6	re	rire	ADP	posp	_	5	case	_	SpaceAfter=No
 7	,	,	PUNCT	punct	_	8	punct	_	_
@@ -4456,7 +4456,7 @@
 # annotation = automatico
 1	Nitɨβi	tɨβ	NOUN	n	Polarity=Neg|Rel=NCont	0	root	_	_
 2	ʃerasapaβa	asaβ	NOUN	n	Case=Ref|Nomzr=Circ|Number[psor]=Sing|Person[psor]=1|Rel=Cont	1	nsubj	_	_
-3	owataβaʔe	wata	NOUN	n	Nomzr=Rel|Person=3	2	obl	_	Conf=media
+3	owataβaʔe	wata	NOUN	n	Nomzr=Rel|Person=3	1	obl	_	Conf=media
 4	supe	supe	ADP	posp	Rel=Cont	3	case	_	SpaceAfter=No
 5	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -4905,7 +4905,7 @@
 # annotation = revisado
 1	Tomaʔẽ	maʔe	VERB	v	Mood=Per|Person=3	0	root	_	_
 2	janerese	ese	ADP	posp	Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	1	obl	_	_
-3	Pitaŋĩ	pitaŋĩ	NOUN	n	Case=Ref	4	nmod	_	_
+3	Pitaŋĩ	pitaŋ	NOUN	n	Degree=Dim	4	nmod	_	_
 4	morawsuβara	morawsuβar	NOUN	n	Case=Ref	1	nsubj	_	SpaceAfter=No
 5	,	,	PUNCT	punct	_	4	punct	_	_
 6	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	4	appos	_	SpaceAfter=No

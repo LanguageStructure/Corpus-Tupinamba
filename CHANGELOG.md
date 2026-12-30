@@ -4,6 +4,11 @@
 
 - Os exemplos glosados da gramática de Ferraz Gerardi (2023) em `corpus/gramatica-gerardi/` e em CoNLL-U, em
   `treebank/gramatica.conllu`: 756 sentenças, 2.226 palavras. As árvores vêm da glosa, por programa, e não foram conferidas pelo autor.
+- Segunda passada na sintaxe automática dos livros 1 a 6 do catecismo: um programa releu as 2.129 árvores uma a uma e corrigiu
+  núcleos, relações e classes. As mudanças estão em `treebank/regras/catecismo-leitura.tsv`, e as árvores lidas trazem
+  `syntax = lida`. Continuam automáticas e não foram revisadas.
+- `treebank/ud/`: o arquivo do próximo release da UD_Tupinamba-TuDeT, com a treebank na ortografia do livro e as 43 frases já
+  revisadas do catecismo e dos poemas, e a lista do que falta registrar ou decidir.
 - Página de estatísticas no site: palavras por texto, formas e sequências mais frequentes, diversidade lexical, classes,
   relações e traços. A análise feita à mão e a automática são contadas à parte.
 - Os 17 poemas em tupi de Anchieta (1.091 versos), na ortografia do livro e sem tradução, em

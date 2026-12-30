@@ -70,7 +70,7 @@ poemas.08.s01	10	pora	11	nsubj
 poemas.08.s04	1	Aβape	3	det
 poemas.08.s05	2	João	11	nsubj
 poemas.08.s05	3	pitaŋĩ	2	appos
-poemas.08.s05	6	oenape	9	obl
+poemas.08.s05	6	oenape	9	nmod
 poemas.08.s05	8	nerura	9	obj
 poemas.08.s05	13	Jesu	17	obj
 poemas.08.s05	15	ojarĩ	13	appos
@@ -108,7 +108,7 @@ poemas.09.s07	5	ɨβɨtu	6	nsubj
 poemas.09.s07	8	tapiʔirusu	9	nsubj
 poemas.09.s11	3	ʃejarĩ	1	vocative
 poemas.09.s14	3	oreruβɨpɨ	1	appos
-poemas.09.s14	8	ratape	10	obl
+poemas.09.s14	8	ratape	10	nmod
 poemas.09.s17	1	Ajaŋa	2	nsubj
 poemas.09.s18	1	Kunumĩporaŋ	4	vocative
 poemas.09.s18	2	Jesu	1	appos
@@ -135,7 +135,7 @@ poemas.11.s21	1	Ajaŋa	2	nsubj
 poemas.11.s25	4	ne	6	obj
 poemas.11.s26	5	janejara	6	nsubj
 poemas.11.s26	9	kujã	12	obl
-poemas.11.s27	1	Naete	2	advmod
+poemas.11.s27	1	Naete	2	dep
 poemas.11.s32	5	pakatu	6	nmod
 poemas.11.s32	6	apɨaβa	4	nsubj
 poemas.11.s37	6	jarete	3	vocative
@@ -146,7 +146,7 @@ poemas.12.s01	3	ʃeretama	1	appos
 poemas.12.s01	5	iswi	6	obl
 poemas.12.s02	2	ʃerapisarĩ	6	dislocated
 poemas.12.s02	5	ʔareteaŋaturama	6	obj
-poemas.12.s04	1	Pe	2	det
+poemas.12.s04	1	Pe	2	nmod
 poemas.12.s09	1	ʃe	5	nsubj
 poemas.12.s09	2	Parati	3	nmod
 poemas.12.s10	11	Senhora	9	vocative
@@ -166,7 +166,7 @@ poemas.12.s17	5	seta	2	parataxis
 poemas.12.s17	7	neβoja	5	nsubj
 poemas.12.s17	9	ʃete	10	nsubj
 poemas.12.s17	10	toroporaka	2	parataxis
-poemas.12.s17	13	raɨra	10	nsubj
+poemas.12.s17	13	raɨra	9	appos
 poemas.12.s17	15	ise	13	appos
 poemas.12.s18	1	ʃe	7	nsubj
 poemas.12.s18	2	Waraparĩ	7	obl
@@ -175,7 +175,7 @@ poemas.12.s30	2	ko	3	advmod
 poemas.12.s30	5	neβo	3	obl
 poemas.12.s32	2	ko	3	advmod
 poemas.12.s32	4	amõ	3	obj
-poemas.12.s42	4	rejamo	5	obl
+poemas.12.s42	4	rejamo	5	nmod
 poemas.12.s43	2	Ɨβɨtɨrape	1	obl
 poemas.12.s43	4	ɨβɨtɨra	5	nmod
 poemas.12.s44	2	tape	3	obl
@@ -191,7 +191,7 @@ poemas.12.s46	10	rerekoβo	0	root
 poemas.12.s50	1	ʃe	3	nsubj
 poemas.12.s50	2	Juikũ	1	appos
 poemas.12.s52	2	ʃerasapaβa	1	nsubj
-poemas.12.s52	3	owataβaʔe	2	obl
+poemas.12.s52	3	owataβaʔe	1	obl
 poemas.12.s52	4	supe	3	case
 poemas.12.s54	4	ʃerupʲara	2	appos
 poemas.12.s55	2	Grácia	1	vocative

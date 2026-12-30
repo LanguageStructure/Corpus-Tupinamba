@@ -38,10 +38,11 @@ python scripts/align_treebank.py    # refaz a correspondência entre treebank e 
 python scripts/preannotate.py       # refaz a pré-anotação do catecismo e dos poemas, menos o que já foi revisado
 python scripts/grammar_examples.py  # refaz as árvores dos exemplos da gramática
 python scripts/build_site.py        # regenera docs/data e docs/downloads
+python scripts/ud_release.py        # refaz o arquivo do próximo release do UD, em treebank/ud/
 python -m http.server -d docs       # mostra o site em http://localhost:8000
 ```
 
-Depois de editar um arquivo canônico, rode `preannotate.py`, `validate.py` e `build_site.py` e inclua no commit o que
+Depois de editar um arquivo canônico, rode `preannotate.py`, `validate.py`, `build_site.py` e `ud_release.py` e inclua no commit o que
 eles mudarem. O GitHub Actions repete as conferências: falha se o site ou a pré-anotação estiverem desatualizados ou
 se alguma categoria de problema tiver crescido em relação a `validation/baseline.json`. Ao corrigir
 problemas, baixe a linha de base com `python scripts/validate.py --update-baseline`.
