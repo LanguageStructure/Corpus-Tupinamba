@@ -69,7 +69,7 @@ Em *Settings → Pages*, escolha *Deploy from a branch*, branch `main`, pasta `/
 
 ## Como citar
 
-> Ferraz Gerardi, Fabrício. *Corpus Tupinambá*. Versão 0.1. Zenodo, 2026. https://doi.org/10.5281/zenodo.25659844
+> Ferraz Gerardi, Fabrício. *Corpus Tupinambá*. Versão 0.2. Zenodo, 2026. https://doi.org/10.5281/zenodo.25659843
 
-Esse DOI é o da versão 0.1. O DOI [10.5281/zenodo.25659843](https://doi.org/10.5281/zenodo.25659843) leva sempre à versão
-mais recente. Os dados para programas de referências estão em [`CITATION.cff`](CITATION.cff).
+Esse DOI leva sempre à versão mais recente. Cada versão tem também o seu, na página do Zenodo; o da 0.1 é
+[10.5281/zenodo.25659844](https://doi.org/10.5281/zenodo.25659844). Os dados para programas de referências estão em [`CITATION.cff`](CITATION.cff).
