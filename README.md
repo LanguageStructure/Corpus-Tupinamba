@@ -71,5 +71,6 @@ Em *Settings → Pages*, escolha *Deploy from a branch*, branch `main`, pasta `/
 
 > Ferraz Gerardi, Fabrício. *Corpus Tupinambá*. Versão 0.2. Zenodo, 2026. https://doi.org/10.5281/zenodo.25659843
 
-Esse DOI leva sempre à versão mais recente. Cada versão tem também o seu, na página do Zenodo; o da 0.1 é
-[10.5281/zenodo.25659844](https://doi.org/10.5281/zenodo.25659844). Os dados para programas de referências estão em [`CITATION.cff`](CITATION.cff).
+Esse DOI leva sempre à versão mais recente. Para citar uma versão exata, use o DOI dela:
+[10.5281/zenodo.25810288](https://doi.org/10.5281/zenodo.25810288) (0.2) ou
+[10.5281/zenodo.25659844](https://doi.org/10.5281/zenodo.25659844) (0.1). Os dados para programas de referências estão em [`CITATION.cff`](CITATION.cff).
