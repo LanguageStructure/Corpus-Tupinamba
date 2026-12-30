@@ -40,7 +40,7 @@
 <a href="textos.html#araujo.l1c02.d1.1"><h3>Catecismo de Araújo</h3><p><i>Catecismo na língua brasílica</i>, 1618. Calendário, orações, diálogos, perguntas da confissão e exortações, em oito livros.</p><span class="n" data-src="araujo"></span></a>
 <a href="textos.html#poemas.01"><h3>Poemas de Anchieta</h3><p>Dezessete poemas em tupi, com uma primeira análise ainda não revista.</p><span class="n" data-poems></span></a>
 <a href="textos.html#tb-teatro"><h3>Teatro de Anchieta</h3><p>Frases anotadas.</p><span class="n" data-src="teatro"></span></a>
-<a href="textos.html#tb-camaroes"><h3>Cartas dos Camarões</h3><p>Escritas em tupi em 1645, durante a guerra contra os holandeses.</p><span class="n" data-src="camaroes"></span></a>
+<a href="textos.html#camaroes.1"><h3>Cartas dos Camarões</h3><p>As seis cartas escritas em tupi em 1645, durante a guerra contra os holandeses, com tradução frase a frase.</p><span class="n" data-letters></span></a>
 <a href="textos.html#tb-anchieta-arte"><h3>Exemplos das gramáticas</h3><p>Frases citadas nas artes de Anchieta e de Figueira.</p><span class="n" data-src="anchieta-arte figueira"></span></a>
 </div>
 </section>
@@ -60,6 +60,7 @@ load('stats').then(s => {
     const catechism = el.dataset.src === 'araujo', n = catechism ? c.units : el.dataset.src.split(' ').reduce((a, k) => a + SRC[k], 0);
     el.innerHTML = `<b>${num(n)}</b> ${catechism ? 'unidades' : 'frases'}`;
   }
+  $('#works [data-letters]').innerHTML = `<b>${num(s.letters.sentences)}</b> frases`;
   $('#works [data-poems]').innerHTML = `<b>${num(s.poems.verses)}</b> versos`;
   $('#facts').innerHTML = FACTS(c, t).map(([n, l]) => `<li><b>${num(n)}</b> ${l}</li>`).join('');
 }).catch(() => { $('#facts').textContent = ''; });

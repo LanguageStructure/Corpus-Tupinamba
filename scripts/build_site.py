@@ -7,6 +7,7 @@ import json
 import re
 import sys
 from collections import Counter, defaultdict
+from difflib import SequenceMatcher
 
 import book_text
 import common as C
@@ -77,6 +78,30 @@ def poem_texts(trees):
     return text, first
 
 
+def letter_texts(trees):
+    """As cartas dos Camarões, uma frase por unidade, com as linhas da edição e a tradução de cada uma."""
+    tree_text = {t['id']: C.skeleton(t['text']) for t in trees}
+    lines, sections = defaultdict(list), defaultdict(list)
+    for r in C.read_tsv(C.LETTER_LINES):
+        lines[r['sentence']].append(r)
+    for s in C.read_tsv(C.LETTER_SENTENCES):
+        rows = lines[s['id']]
+        item = {'id': s['id'], 't': ' '.join(r['text_source'] for r in rows), 'b': ' '.join(r['text_book'] for r in rows),
+                'st': 'revisado' if all(r['status'] == 'revisado' for r in rows) else 'automatico', 'p': s['text_por'],
+                'lines': [[r['text_book'], r['text_lit']] for r in rows]}
+        ids = s['treebank_ids'].split()
+        if ids:                                    # `w` é a árvore em que as palavras da frase se abrem
+            item['ud'] = ids
+            item['w'] = max(ids, key=lambda x: SequenceMatcher(None, tree_text[x], C.skeleton(item['b']), autojunk=False).ratio())
+        notes = '; '.join(filter(None, [s['note'], *(r['note'] for r in rows)]))
+        if notes:
+            item['note'] = notes
+        sections[s['letter']].append(item)
+    return {'id': 'camaroes', 'title': 'Cartas dos Camarões (1645)', 'sections': [
+        {'id': f'camaroes.{x["letter"]}', 'title': f'{x["letter"]}. {x["title"]}', 'date': x['date'], 'pages': x['pages'], 'book': '', 'chapter': '',
+         'spelling': 'treebank', 'note': x['note'], 'units': sections[x['letter']]} for x in C.read_tsv(C.LETTERS / 'letters.tsv')]}
+
+
 def word_cards(files, glossary):
     """O que a ficha de uma palavra mostra de cada lema: glosa, referências, formas e número de frases por arquivo."""
     count, forms = defaultdict(lambda: [0] * len(files)), defaultdict(Counter)
@@ -129,6 +154,13 @@ def build():
     for t in poem_trees:
         t['units'] = [first_verse[t['id']]]
     in_poem = {x: first_verse[r['sentence']] for r in C.read_tsv(C.POEM_LINKS) for x in r['treebank_ids'].split()}
+    letter_text = letter_texts([{'id': i, 'text': s.get('text')} for i, s in book_sent.items() if s.get('source') == 'camaroes'])
+    in_letter = {}
+    for section in letter_text['sections']:
+        for u in section['units']:
+            for x in u.get('ud', ()):
+                in_letter.setdefault(x, u['id'])
+    in_whole = in_poem | in_letter                 # frases da treebank que estão num texto inteiro
     annotation = {t['id']: t['an'] for t in auto_trees}
 
     by_section = defaultdict(list)
@@ -144,7 +176,7 @@ def build():
         by_section[u['section']].append(item)
     texts = [{'id': 'araujo', 'title': 'Araújo, Catecismo na língua brasílica (1618)', 'sections': [
         {'id': f'araujo.{s["section"]}', 'title': s['title'], 'book': s['book'], 'chapter': s['chapter'],
-         'spelling': s['spelling'], 'note': s['note'], 'units': by_section[s['section']]} for s in sections]}, poem_text]
+         'spelling': s['spelling'], 'note': s['note'], 'units': by_section[s['section']]} for s in sections]}, poem_text, letter_text]
 
     trees, extra = [], defaultdict(list)
     for s in sents:
@@ -153,8 +185,8 @@ def build():
         trees.append({'id': sid, 'orig': source_text if source_text != display(s.get('text')) else '', 'text': display(s.get('text')), 'p': s.get('text_por'),
                       'pa': int(s.get('text_por_status') == 'automatico'),
                       'src': s.get('source'), 'ref': s.get('source_ref'), 'units': linked[sid]['unit_ids'].split()
-                      if sid in linked else [in_poem[sid]] if sid in in_poem else [], 'rows': [[r[i] for i in (0, 1, 2, 3, 4, 5, 6, 7)] for r in s.rows]})
-        if sid not in linked and sid not in in_poem:
+                      if sid in linked else [in_whole[sid]] if sid in in_whole else [], 'rows': [[r[i] for i in (0, 1, 2, 3, 4, 5, 6, 7)] for r in s.rows]})
+        if sid not in linked and sid not in in_whole:
             extra[s.get('source')].append({'id': f'tb.{sid}', 't': '', 'st': s.get('status'), 'r': s.get('source_ref'),
                                            'ud': [[sid, 1]]})
     for src, (title, _) in C.TREEBANK_SOURCES.items():
@@ -217,11 +249,14 @@ def build():
             'upos': dict(Counter(r[3] for r in tb_words).most_common())},
         'poems': {'poems': len(poem_text['sections']), 'verses': len(verses := [u for s in poem_text['sections'] for u in s['units']]),
                   'words': sum(len(words(u['b'])) for u in verses)},
+        'letters': {'letters': len(letter_text['sections']), 'sentences': len(phrases := [u for s in letter_text['sections'] for u in s['units']]),
+                    'words': sum(len(words(u['b'])) for u in phrases), 'in_treebank': sum('ud' in u for u in phrases),
+                    'reviewed': sum(u['st'] == 'revisado' for u in phrases)},
         'catechism_trees': auto_stats, 'poem_trees': poem_stats,
         'issues': json.loads((C.ROOT / 'validation/summary.json').read_text(encoding='utf-8')),
     }
     statistics = corpus_stats.build(sents, C.read_conllu(C.CATECHISM_TREES), C.read_conllu(C.POEM_TREES),
-                                    linked.keys() | in_poem.keys(), sections, C.read_tsv(C.POEMS / 'poems.tsv'))
+                                    linked.keys() | in_whole.keys(), sections, C.read_tsv(C.POEMS / 'poems.tsv'), letter_text)
     unit_rows = [{**u, 'text_book': book[u['id']][0], 'status': book[u['id']][1]} for u in units]
     return {
         DOCS / 'data/texts.json': dump(texts), DOCS / 'data/trees.json': dump(trees),
@@ -237,6 +272,8 @@ def build():
         DOCS / 'downloads/dicionario-gramatica.tsv': C.DICTIONARY.read_text(encoding='utf-8'),
         DOCS / 'downloads/glossario.tsv': C.GLOSSARY.read_text(encoding='utf-8'),
         DOCS / 'downloads/poemas-anchieta-versos.tsv': C.VERSES.read_text(encoding='utf-8'),
+        DOCS / 'downloads/cartas-camaroes-linhas.tsv': C.LETTER_LINES.read_text(encoding='utf-8'),
+        DOCS / 'downloads/cartas-camaroes-frases.tsv': C.LETTER_SENTENCES.read_text(encoding='utf-8'),
         DOCS / 'downloads/catecismo-araujo-unidades.tsv': C.tsv_text(C.UNIT_FIELDS, unit_rows),
         DOCS / 'downloads/catecismo-araujo-secoes.tsv': C.SECTIONS.read_text(encoding='utf-8'),
         DOCS / 'downloads/catecismo-araujo-treebank.tsv':

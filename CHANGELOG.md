@@ -2,6 +2,9 @@
 
 ## Não publicado
 
+- As seis cartas dos Camarões (1645) inteiras em `corpus/cartas-camaroes/`: 204 frases e 779 linhas na ortografia do livro, com a
+  tradução livre e a justalinear de Navarro (2022, CC BY 4.0). A conversão é automática e não foi revisada. O site as mostra em Textos e
+  na Busca, e as 64 frases que já estavam na treebank ficam ligadas a elas.
 - Dicionário da gramática de Ferraz Gerardi (2023), com 851 verbetes, em `dicionario/verbetes.tsv`: página própria no
   site, com busca e os exemplos do livro, e os mesmos verbetes na ficha que abre ao clicar uma palavra. Os sentidos em
   português são propostas e não foram revisados.

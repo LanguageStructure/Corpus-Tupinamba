@@ -16,6 +16,7 @@ O corpus segue a ortografia de Gerardi, *A Role and Reference Grammar Descriptio
 | Catecismo, amostra de 22 unidades | Consulta caso a caso | `automatico` |
 | Catecismo, 2.494 unidades na grafia de 1618 | Cada palavra trocada por uma forma documentada | `automatico` |
 | Poemas de Anchieta | A grafia da edição de 1997, por regra | `automatico` |
+| Cartas dos Camarões | A grafia da edição de 2022, por regra (linhas 70 a 73) | `automatico` |
 | Catecismo, o que não é tupi ou não foi reconhecido | Nenhuma | `fonte` |
 
 A edição dos poemas marca a glotal, a consoante velar e a vogal central, e por isso eles passaram à ortografia do livro

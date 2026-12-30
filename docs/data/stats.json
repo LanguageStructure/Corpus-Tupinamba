@@ -142,6 +142,13 @@
   "verses": 1091,
   "words": 2466
  },
+ "letters": {
+  "letters": 6,
+  "sentences": 204,
+  "words": 1415,
+  "in_treebank": 67,
+  "reviewed": 0
+ },
  "catechism_trees": {
   "sentences": 2809,
   "words": 30626,
