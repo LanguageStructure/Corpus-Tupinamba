@@ -248,7 +248,7 @@ def check_poems(add, sent_ids):
 
 
 def check_letters(add, sent_ids):
-    """As cartas dos Camarões: cada linha numa frase, cada frase com tradução, e a relação com a treebank."""
+    """As cartas dos Camarões: cada linha numa frase, cada frase com tradução e árvore, e a relação com a treebank."""
     lines, sentences = C.read_tsv(C.LETTER_LINES), C.read_tsv(C.LETTER_SENTENCES)
     letters = {x['letter'] for x in C.read_tsv(C.LETTERS / 'letters.tsv')}
     ids, order = Counter(r['id'] for r in [*lines, *sentences]), []
@@ -274,6 +274,24 @@ def check_letters(add, sent_ids):
             add('cartas', s['id'], '', 'sem-traducao-por', '')
         if any(x not in sent_ids for x in s['treebank_ids'].split()):
             add('cartas', s['id'], '', 'relacao-quebrada', s['treebank_ids'])
+    periods, seen = {s['id']: [] for s in sentences}, Counter()
+    for r in lines:
+        periods.setdefault(r['sentence'], []).append(r['text_book'])
+    for s in C.read_conllu(C.LETTER_TREES):
+        sid = s.get('sent_id')
+        seen[sid] += 1
+
+        def bad(kind, detail='', row=None):
+            add('cartas', sid, row[0] if row else '', kind, detail)
+        if sid not in periods:
+            bad('sentenca-inexistente')
+            continue
+        check_structure(s, bad)
+        if s.get('annotation') != 'treebank' and ''.join(s.get('text').split()) != ''.join(''.join(periods[sid]).split()):
+            bad('texto-mudou-depois-da-revisao', ' '.join(periods[sid]))
+    for sid in periods:
+        if seen[sid] != 1:
+            add('cartas', sid, '', 'sentenca-sem-arvore' if not seen[sid] else 'id-repetido', '')
 
 
 def check_grammar(add, sent_ids):

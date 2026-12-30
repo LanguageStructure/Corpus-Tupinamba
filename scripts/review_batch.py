@@ -6,7 +6,7 @@
 O primeiro arquivo é o lote como foi entregue, que não deve ser editado; o segundo, o que voltou. As frases com
 `# revisao = sim` (ou `feita`) são aplicadas inteiras, com as propostas do lote e as mudanças do autor:
 
-- catecismo e poemas: a árvore passa a `# annotation = revisado` e não é mais regravada. Se a forma de uma palavra
+- catecismo, poemas e cartas: a árvore passa a `# annotation = revisado` e não é mais regravada. Se a forma de uma palavra
   do catecismo mudou, muda também `text_book` em `units.tsv`. A dos versos se muda à mão em `verses.tsv`;
 - treebank principal: só as colunas que mudaram, com registro em `mudancas.tsv`. As marcas `Auto=` da frase saem.
 
@@ -76,11 +76,11 @@ def clean(old, new):
 
 
 def into_draft(new, target, unit):
-    """Catecismo e poemas: a árvore revisada substitui o rascunho."""
+    """Catecismo, poemas e cartas: a árvore revisada substitui o rascunho."""
     text = written(new)
     changed = text != target.get('text')
     if changed and unit is None:
-        return 'o texto dos versos mudou; mude verses.tsv à mão'
+        return 'o texto mudou; mude verses.tsv ou lines.tsv à mão'
     if changed:
         unit.update(text_book=text, status='revisado')
     values = {'text': text, 'annotation': 'revisado'}
@@ -118,8 +118,8 @@ def into_treebank(new, target, log):
 
 def main(original, path, dry):
     before = {s.get('sent_id'): s for s in read(original)}
-    files = {p: C.read_conllu(p) for p in (C.CATECHISM_TREES, C.POEM_TREES, C.TREEBANK)}
-    # a treebank vem por último: suas frases dos poemas têm identificadores próprios
+    files = {p: C.read_conllu(p) for p in (C.CATECHISM_TREES, C.POEM_TREES, C.LETTER_TREES, C.TREEBANK)}
+    # a treebank vem por último: suas frases dos poemas e das cartas têm identificadores próprios
     where = {s.get('sent_id'): (p, s) for p, sents in files.items() for s in sents}
     units, log = C.read_tsv(C.UNITS), C.read_tsv(I.LOG)
     by_id, count, notes = {u['id']: u for u in units}, Counter(), []

@@ -1,0 +1,3671 @@
+# sent_id = camaroes.1.s01
+# text = Ajmono βejẽ ʃejeʔeŋa opamejẽ peẽme, ʃeraʔɨreta.
+# text_orig = Aîmondó benhẽ xe nhe’enga opamenhẽ peẽme, xe ra’yretá.
+# text_por = Envio minhas palavras novamente a todos vocês, meus filhos.
+# source_ref = p. 11
+# treebank_id = camaroes-0001
+# text_status = automatico
+# annotation = automatico
+1	Ajmono	so	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
+2	βejẽ	βejẽ	ADV	adv	_	1	advmod	_	_
+3	ʃejeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	1	obj	_	_
+4	opamejẽ	opaβejẽ	PRON	pron	PronType=Tot	5	nmod	_	_
+5	peẽme	peẽ	PRON	pron	Case=Dat|Number=Plur|Person=2|PronType=Prs	1	obl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	1	punct	_	_
+7	ʃeraʔɨreta	aʔɨr	NOUN	n	Case=Ref|Number=Plur|Number[psor]=Sing|Person[psor]=1|Rel=Cont	1	vocative	_	Conf=media|SpaceAfter=No
+8	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.1.s02
+# text = Perawsupa e, perekomojaŋaβa ajmono βejẽ peẽme.
+# text_orig = Pe raûsupa é, pe rekomonhangaba aîmondó benhẽ peẽme.
+# text_por = Mando-lhes determinações novamente, por os amar de fato.
+# source_ref = p. 11
+# treebank_id = camaroes-0001
+# text_status = automatico
+# annotation = automatico
+1	Perawsupa	awsuβ	VERB	v	Person[psor]=2|Rel=Cont|VerbForm=Ger	5	advcl	_	_
+2	e	e	PART	prcl	_	1	discourse	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	5	punct	_	_
+4	perekomojaŋaβa	ekomojaŋ	NOUN	n	Case=Ref|Nomzr=Circ|Number[psor]=Plur|Person[psor]=2|Rel=Cont	5	obj	_	_
+5	ajmono	so	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
+6	βejẽ	βejẽ	ADV	adv	_	5	advmod	_	_
+7	peẽme	peẽ	PRON	pron	Case=Dat|Number=Plur|Person=2|PronType=Prs	5	obl	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = camaroes.1.s03
+# text = Marãnamo ?
+# text_orig = Marãnamo?
+# text_por = Por quê?
+# source_ref = p. 12
+# treebank_id = camaroes-0002
+# text_letter = Marãnamo?
+# text_status = automatico
+# annotation = treebank
+1	Marãnamo	marãnamo	ADV	adv	_	0	root	_	_
+2	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.1.s04
+# text = Opaβejẽ peruβeteramo witekoβo e , perekokatu kajema swi .
+# text_orig = Opamenhẽ pe rubetéramo gûitekóbo é, pe rekokatu kanhema suí.
+# text_por = Por ser eu, na verdade, o pai verdadeiro de todos, para que vocês não percam sua salvação.
+# source_ref = p. 12
+# treebank_id = camaroes-0003
+# text_letter = Opamejẽ peruβeteramo witekoβo e, perekokatu kajema swi.
+# text_status = automatico
+# annotation = treebank
+1	Opaβejẽ	opaβejẽ	PRON	pron	PronType=Tot	2	nmod	_	_
+2	peruβeteramo	uβ	NOUN	n	Case=Tra|Intens=Yes|Number[psor]=Plur|Person[psor]=2|Rel=Cont	3	obl	_	_
+3	witekoβo	iko	VERB	v	Corf=Yes|Number=Sing|Person=1|VerbForm=Ger	0	root	_	_
+4	e	e	PART	prcl	_	3	discourse	_	_
+5	,	,	PUNCT	punct	_	3	punct	_	_
+6-7	perekokatu	_	_	_	_	_	_	_	_
+6	pereko	eko	NOUN	n	Number[psor]=Plur|Person[psor]=2|Rel=Cont	8	nmod	_	_
+7	katu	katu	NOUN	n	Number[psor]=Plur|Person[psor]=2|Rel=Cont	6	nmod	_	_
+8	kajema	kajem	NOUN	n	Case=Ref	3	xcomp	_	_
+9	swi	swi	ADP	posp	_	8	obl	_	_
+10	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.1.s05
+# text = Nikatui jẽ ko janeretama pupe jẽ ; pereko pupe pekajemetekatwaβo , ʃeswi , cristãoramo pereko pupe .
+# text_orig = N’i katuî nhẽ kó nhandé retama pupé nhẽ; pe rekó pupé pekanhemetekatûabo, xe suí, cristão-ramo pe rekó pupé.
+# text_por = Isto não é bom em nossa terra, e vocês se desgraçam muitíssimo com seus atos, longe de mim, em sua condição de cristãos.
+# source_ref = p. 12
+# treebank_id = camaroes-0004
+# text_letter = Nikatuj jẽ ko janeretama pupe jẽ; pereko pupe pekajemetekatwaβo, ʃeswi, cristãoramo pereko pupe.
+# text_status = automatico
+# annotation = treebank
+1	Nikatui	katu	NOUN	n	Polarity=Neg|Rel=NCont	0	root	_	_
+2	jẽ	jẽ	PART	prcl	_	1	discourse	_	_
+3	ko	ko	DET	dem	_	1	nsubj	_	_
+4	janeretama	etam	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	1	obl	_	_
+5	pupe	pupe	ADP	posp	_	4	case	_	_
+6	jẽ	jẽ	PART	prcl	_	1	discourse	_	_
+7	;	;	PUNCT	punct	_	1	punct	_	_
+8	pereko	eko	NOUN	n	Number[psor]=Plur|Person[psor]=2|Rel=Cont	10	obl	_	_
+9	pupe	pupe	ADP	posp	_	8	case	_	_
+10-11	pekajemetekatwaβo	_	_	_	_	_	_	_	_
+10	pekajem	kajem	NOUN	n	Intens=Yes|Number[psor]=Plur|Person[psor]=2|Rel=Cont	1	parataxis	_	_
+11	etekatwaβo	etekatu	ADV	adv	_	10	advmod	_	Auto=xpos
+12	,	,	PUNCT	punct	_	10	punct	_	_
+13	ʃeswi	swi	ADP	posp	_	10	discourse	_	_
+14	,	,	PUNCT	punct	_	10	punct	_	_
+15	cristãoramo	cristão	NOUN	n	Case=Tra	10	obl	_	_
+16	pereko	eko	NOUN	n	Number[psor]=Plur|Person[psor]=2|Rel=Cont	15	nmod	_	_
+17	pupe	pupe	ADP	posp	_	15	case	_	_
+18	.	.	PUNCT	punct	_	15	punct	_	_
+
+# sent_id = camaroes.1.s06
+# text = Ko ʃejeʔeŋa aimono βejẽ tekoaiβa swi pepɨsɨrõawama rese .
+# text_orig = Kó xe nhe’enga aîmondó benhẽ tekoaíba suí pe pysyrõagûama resé.
+# text_por = Dirijo estas minhas palavras de novo para salvá-los do pecado.
+# source_ref = p. 12
+# treebank_id = camaroes-0005
+# text_letter = Ko ʃejeʔeŋa ajmono βejẽ tekoaiβa swi pepɨsɨrõawama rese.
+# text_status = automatico
+# annotation = treebank
+1	Ko	ko	DET	dem	_	2	det	_	_
+2	ʃejeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	3	obj	_	_
+3	aimono	mono	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1	0	root	_	_
+4	βejẽ	βejẽ	ADV	adv	_	3	advmod	_	_
+5-6	tekoaiβa	_	_	_	_	_	_	_	_
+5	teko	eko	NOUN	n	Rel=Abs	8	obl	_	_
+6	aiβa	aiβ	NOUN	n	Case=Ref	5	nmod	_	_
+7	swi	swi	ADP	posp	_	5	case	_	_
+8	pepɨsɨrõawama	pɨsɨrõ	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2|Tense=Fut	3	advcl	_	_
+9	rese	ese	ADP	posp	Rel=Cont	8	case	_	_
+10	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = camaroes.1.s07
+# text = Emonãramo , tapeikuwa paβẽ peposaŋa peẽβe ʃeremimono .
+# text_orig = Emonãnamo, ta peîkugûá pabẽ pe posanga peẽme xe remimondó.
+# text_por = Portanto, que todos vocês reconheçam o remédio que lhes mando.
+# source_ref = p. 12
+# treebank_id = camaroes-0006
+# text_letter = Emonãnamo, tapejkuwa paβẽ peposaŋa peẽme ʃeremimono.
+# text_status = automatico
+# annotation = treebank
+1	Emonãramo	emonãramo	ADV	adv	_	3	advmod	_	_
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	tapeikuwa	kʷaβ	VERB	v	Mood=Per|Number[subj]=Plur|Person[obj]=3|Person[subj]=2	0	root	_	_
+4	paβẽ	paβẽ	PRON	pron	PronType=Tot	3	nsubj	_	_
+5	peposaŋa	posaŋ	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2	3	obj	_	_
+6	peẽβe	peẽβe	PRON	pron	PronType=Prs	7	obl	_	_
+7	ʃeremimono	mono	NOUN	n	Dev=Pass|Number[psor]=Sing|Person[psor]=1|Rel=Cont	5	appos	_	_
+8	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.1.s08
+# text = Aiko niã ise peẽβe opaβejẽ maʔe mojaŋawama rese .
+# text_orig = Aîkó niã ixé peẽme opamenhẽ ma’e monhangagûama resé.
+# text_por = Estou pronto para fazer tudo por vocês.
+# source_ref = p. 12
+# treebank_id = camaroes-0007
+# text_letter = Ajko niã ise peẽme opamejẽ maʔe mojaŋawama rese.
+# text_status = automatico
+# annotation = treebank
+1	Aiko	iko	VERB	v	Number[subj]=Sing|Person[subj]=1	0	root	_	_
+2	niã	niã	ADV	adv	_	1	advmod	_	_
+3	ise	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	nsubj	_	_
+4	peẽβe	peẽ	PRON	pron	Case=Dat|Number=Plur|Person=2|PronType=Prs	7	obl	_	_
+5	opaβejẽ	opaβejẽ	PRON	pron	PronType=Tot	6	nmod	_	_
+6	maʔe	maʔe	NOUN	n	_	7	nmod	_	_
+7	mojaŋawama	mojaŋ	NOUN	n	Case=Ref|Tense=Fut	1	advcl	_	_
+8	rese	ese	ADP	posp	Rel=Cont	7	case	_	_
+9	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = camaroes.1.s09
+# text = Sasɨete ã iseβe maʔeaiβa peremimojaŋwera rese ko marana perawsuβareʔɨma .
+# text_orig = Sasyeté ã ixébe ma’eaíba pe remimonhangûera resé kó marana, pe raûsubare’yma.
+# text_por = Esta guerra é muito dolorosa para mim, por causa das coisas más que vocês fizeram, e eu não tenho pena de vocês.
+# source_ref = p. 12
+# treebank_id = camaroes-0008
+# text_letter = Sasɨete ã iseβe maʔeaiβa peremimojaŋwera rese ko marana, perawsuβareʔɨma.
+# text_status = automatico
+# annotation = treebank
+1	Sasɨete	asɨ	NOUN	n	Intens=Yes|Rel=NCont	0	root	_	_
+2	ã	ã	PART	prcl	_	1	discourse	_	_
+3	iseβe	ise	PRON	pron	Case=Dat|Number=Sing|Person=1|PronType=Prs	1	obl	_	_
+4-5	maʔeaiβa	_	_	_	_	_	_	_	_
+4	maʔe	maʔe	NOUN	n	_	1	obl	_	_
+5	aiβa	aiβ	NOUN	n	Case=Ref	4	nmod	_	_
+6	peremimojaŋwera	mojaŋ	NOUN	n	Case=Ref|Dev=Pass|Number[psor]=Plur|Person[psor]=2|Tense=Past	4	appos	_	_
+7	rese	ese	ADP	posp	Rel=Cont	4	case	_	_
+8	ko	ko	DET	dem	_	9	det	_	_
+9	marana	maran	NOUN	n	Case=Ref	1	nsubj	_	_
+10	perawsuβareʔɨma	awsuβar	NOUN	n	Number[psor]=Plur|Person[psor]=2|Priv=Yes|Rel=Cont|VerbForm=Ger	1	xcomp	_	_
+11	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.1.s10
+# text = Marãramo , ko ɨβɨ poreteramo perekoreme , amarãmojaŋɨpe orewasemaβa ri ?
+# text_orig = Marãnamo, kó yby poretéramo pe rekóreme, amarãmonhangype oré gûasembaba ri?
+# text_por = Por que faço guerra com gente de nosso sangue, se vocês são os verdadeiros habitantes desta terra?
+# source_ref = p. 13
+# treebank_id = camaroes-0009
+# text_letter = Marãnamo, ko ɨβɨ poreteramo perekoreme, amarãmojaŋɨpe orewasemaβa ri?
+# text_status = automatico
+# annotation = treebank
+1	Marãramo	marãramo	ADV	adv	_	9	advmod	_	_
+2	,	,	PUNCT	punct	_	9	punct	_	_
+3	ko	ko	DET	dem	_	4	det	_	_
+4	ɨβɨ	ɨβɨ	NOUN	n	_	5	nmod	_	_
+5	poreteramo	por	NOUN	n	Case=Tra|Intens=Yes	6	obl	_	_
+6	perekoreme	eko	NOUN	n	Mood=Sub|Number[psor]=Plur|Person[psor]=2|Rel=Cont	9	advcl	_	_
+7	,	,	PUNCT	punct	_	9	punct	_	_
+8-9	amarãmojaŋɨpe	_	_	_	_	_	_	_	_
+8	amarã	amarãn	VERB	v	_	9	dep	_	_
+9	mojaŋɨpe	mojaŋ	VERB	v	Int=Yes	0	root	_	_
+10	orewasemaβa	wasem	NOUN	n	Case=Ref|Clusivity=Ex|Nomzr=Circ	9	obl	_	_
+11	ri	ri	ADP	posp	_	9	case	_	_
+12	?	?	PUNCT	punct	_	9	punct	_	_
+
+# sent_id = camaroes.1.s11
+# text = Nasawsuβarɨpɨramo ruã sekow ?
+# text_orig = Na saûsubarypyramo ruã sekóû?
+# text_por = Será que falta compaixão para com nossa gente?
+# source_ref = p. 13
+# treebank_id = camaroes-0010
+# text_letter = Nasawsuβarɨpɨramo ruã sekow?
+# text_status = automatico
+# annotation = treebank
+1	Nasawsuβarɨpɨramo	awsuβar	NOUN	n	Case=Tra|Nomzr=Pas|Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Polarity=Neg	0	root	_	Auto=lemma
+2	ruã	ruã	PART	prcl	Polarity=Neg	1	dep	_	_
+3	sekow	eko	NOUN	n	NonFoc=Yes|Rel=NCont	1	parataxis	_	_
+4	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.1.s12
+# text = Maʔẽtepe e mokõj ɨwã maramojaŋape ?
+# text_orig = Ma’ẽtepe é mokõî ygûã maramonhangápe?
+# text_por = Ora, já duas vezes em luta?
+# source_ref = p. 13
+# treebank_id = camaroes-0011
+# text_letter = Maʔẽtepe e mokõj ɨwã maramojaŋape?
+# text_status = automatico
+# annotation = treebank
+1	Maʔẽtepe	maʔẽ	ADV	adv	Foc=Yes|Int=Yes	3	advmod	_	_
+2	e	e	PART	prcl	_	3	dep	_	_
+3	mokõj	mokõj	NUM	num	NumType=Card	0	root	_	_
+4	ɨwã	ɨwã	ADV	adv	_	3	advmod	_	_
+5-6	maramojaŋape	_	_	_	_	_	_	_	_
+5	marã	marãn	NOUN	n	_	6	dep	_	_
+6	mojaŋape	mojaŋ	NOUN	n	Case=Loc|VerbForm=Ger	3	obl	_	_
+7	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.1.s13
+# text = Orerese omaramojãβaʔe , apɨaβaiβa Pitikoara , kajẽmaβi Serijaʔẽpe .
+# text_orig = Oré resé omaramonhãba’e, apŷabaíba pitikoara, kanhẽmbabi Serinha’ẽme.
+# text_por = Os homens maus, potiguaras que lutavam contra nós, morreram todos em Serinhaém.
+# source_ref = p. 13
+# treebank_id = camaroes-0012
+# text_letter = Orerese omaramojãβaʔe, apɨaβaiβa pitikoara, kajẽmaβi Serijaʔẽme.
+# text_status = automatico
+# annotation = treebank
+1	Orerese	ese	ADP	posp	Clusivity=Ex|Number=Sing|Person=1	2	nmod	_	_
+2-3	omaramojãβaʔe	_	_	_	_	_	_	_	_
+2	omara	maran	NOUN	n	Person=3	3	nmod	_	Auto=lemma
+3	mojãβaʔe	mojaŋ	NOUN	n	Nomzr=Rel	0	root	_	_
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5-6	apɨaβaiβa	_	_	_	_	_	_	_	_
+5	apɨaβ	apiaβ	NOUN	n	_	3	appos	_	_
+6	aiβa	aiβ	NOUN	n	Case=Ref	5	nmod	_	_
+7	Pitikoara	Pitikoara	PROPN	propn	_	5	nmod	_	_
+8	,	,	PUNCT	punct	_	3	punct	_	_
+9-10	kajẽmaβi	_	_	_	_	_	_	_	_
+9	kajẽm	kajẽm	NOUN	n	_	3	parataxis	_	_
+10	paβi	paβ	PRON	pron	PronType=Tot	9	nsubj	_	_
+11	Serijaʔẽpe	Serijaʔẽ	PROPN	propn	Case=Loc	9	obl	_	_
+12	.	.	PUNCT	punct	_	9	punct	_	_
+
+# sent_id = camaroes.1.s14
+# text = Apɨaβaiβa pɨtɨβõsara opakatu ikajemi kʷese akɨ̃ maramojaŋape .
+# text_orig = Apŷabaíba pytybõsara opakatu i kanhemi kûesé akỹ maramonhangápe.
+# text_por = Todos os que ajudavam os homens maus morreram na batalha ontem, lamentavelmente.
+# source_ref = p. 13
+# treebank_id = camaroes-0013
+# text_letter = Apɨaβaiβa pɨtɨβõsara opakatu ikajemi kʷese akɨ̃ maramojaŋape.
+# text_status = automatico
+# annotation = treebank
+1	Apɨaβaiβa	apɨaβaiβ	NOUN	n	_	2	nmod	_	_
+2	pɨtɨβõsara	pɨtɨβõ	NOUN	n	_	4	nsubj	_	_
+3	opakatu	opaβ	PRON	pron	PronType=Tot	2	nmod	_	_
+4	ikajemi	kajem	NOUN	n	_	0	root	_	_
+5	kʷese	kʷese	ADV	adv	_	4	advmod	_	_
+6	akɨ̃	akɨ̃	INTJ	intj	_	4	discourse	_	_
+7	maramojaŋape	maramojaŋ	NOUN	n	_	4	obl	_	Auto=lemma
+8	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.1.s15
+# text = Apɨaβaiβa irũramo oaʔo rese omaramojãβaʔepʷera , opakatu ikajemi oreswi .
+# text_orig = Apŷabaíba irũnamo o a’o resé omaramonhãba’epûera, opakatu i kanhemi oré suí.
+# text_por = Os que lutaram com os homens maus para sua própria desonra, todos eles pereceram por nossas mãos.
+# source_ref = p. 13
+# treebank_id = camaroes-0014
+# text_letter = Apɨaβaiβa irũnamo oaʔo rese omaramojãβaʔepʷera, opakatu ikajemi oreswi.
+# text_status = automatico
+# annotation = treebank
+1	Apɨaβaiβa	apɨaβaiβ	NOUN	n	_	5	obl	_	_
+2	irũramo	_	ADP	posp	_	1	case	_	_
+3	oaʔo	aʔo	NOUN	n	_	5	obl	_	Auto=lemma
+4	rese	ese	ADP	posp	Rel=Cont	3	case	_	_
+5	omaramojãβaʔepʷera	_	NOUN	n	_	0	root	_	_
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	opakatu	opaβ	PRON	pron	PronType=Tot	8	nsubj	_	_
+8	ikajemi	kajem	NOUN	n	_	5	parataxis	_	_
+9	oreswi	swi	ADP	posp	_	8	obl	_	_
+10	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = camaroes.1.s16
+# text = Nojemeʔeŋi jei ãwa supe quartel .
+# text_orig = N’onheme’engi îeí ãgûa supé quartel.
+# text_por = Hoje não se poupou a vida deles.
+# source_ref = p. 14
+# treebank_id = camaroes-0015
+# text_letter = Nojemeʔeŋi jei ãwa supe quartel.
+# text_status = automatico
+# annotation = treebank
+1	Nojemeʔeŋi	meʔeŋ	VERB	v	Person=3|Polarity=Neg|Reflex=Yes	0	root	_	_
+2	jei	jei	ADV	adv	_	1	advmod	_	_
+3	ãwa	ãwa	PRON	pron	_	1	obl	_	_
+4	supe	supe	ADP	posp	Case=Dat	3	case	_	_
+5	quartel	quartel	NOUN	n	_	1	nsubj	_	_
+6	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.1.s17
+# text = Marãnamo , ko ɨβɨ poreteramo ãwa rekoreme ?
+# text_orig = Marãnamo, kó yby poretéramo ãgûa rekóreme?
+# text_por = Por que isso, se eles são os habitantes verdadeiros desta terra?
+# source_ref = p. 14
+# treebank_id = camaroes-0016
+# text_letter = Marãnamo, ko ɨβɨ poreteramo ãwa rekoreme?
+# text_status = automatico
+# annotation = treebank
+1	Marãnamo	marãnamo	ADV	adv	_	5	advmod	_	_
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	ko	ko	DET	dem	_	4	det	_	_
+4	ɨβɨ	ɨβɨ	NOUN	n	_	5	nmod	_	_
+5	poreteramo	por	NOUN	n	_	0	root	_	_
+6	ãwa	ãwa	DET	dem	_	5	nsubj	_	_
+7	rekoreme	eko	NOUN	n	_	5	dep	_	_
+8	?	?	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = camaroes.1.s18
+# text = Peikuwakatu karaiβa opaβejẽ maʔeaiβa peremimojaŋa rese , opaβẽ culpa sejtɨkite aʔereme , koβaʔe swi pepɨsɨrõawama rese
+# text_orig = Peîkugûakatu karaíba opabenhẽ mba’eaíba pe remimonhanga resé, opabẽ culpa seîtykite a’ereme, koba’e suí pe pysyrõagûama resé.
+# text_por = Vocês conhecem bem os portugueses por todas as coisas más que vocês fazem, mas vocês rejeitaram toda a culpa, então, para se livrarem desta.
+# source_ref = p. 14
+# treebank_id = camaroes-0017
+# text_letter = Pejkuwakatu karaiβa opaβejẽ maʔeaiβa peremimojaŋa rese, opaβẽ culpa sejtɨkite aʔereme, koβaʔe swi pepɨsɨrõawama rese.
+# text_status = automatico
+# annotation = treebank
+1	Peikuwakatu	kʷaβ	VERB	v	_	0	root	_	_
+2	karaiβa	karaiβ	NOUN	n	_	1	obj	_	_
+3	opaβejẽ	βejẽ	NOUN	n	_	4	nmod	_	_
+4	maʔeaiβa	maʔeaiβ	NOUN	n	_	1	obl	_	_
+5	peremimojaŋa	mojaŋ	NOUN	n	_	4	nmod	_	_
+6	rese	ese	ADP	posp	Rel=Cont	4	case	_	_
+7	,	,	PUNCT	punct	_	1	punct	_	_
+8	opaβẽ	opaβ	PRON	pron	PronType=Tot	9	nmod	_	_
+9	culpa	culpa	NOUN	n	_	10	obj	_	Auto=lemma
+10	sejtɨkite	ejtɨk	NOUN	n	_	1	parataxis	_	_
+11	aʔereme	aʔereme	ADV	adv	_	10	advmod	_	_
+12	,	,	PUNCT	punct	_	10	punct	_	_
+13	koβaʔe	_	PRON	pron	_	15	obl	_	_
+14	swi	swi	ADP	posp	_	13	case	_	_
+15	pepɨsɨrõawama	pɨsɨrõ	NOUN	n	_	10	xcomp	_	Auto=lemma
+16	rese	ese	ADP	posp	Rel=Cont	15	obl	_	_
+
+# sent_id = camaroes.1.s19
+# text = Ko ise perekorama , peremimojaŋwama , perekomojaŋaβa aimono βejẽ peẽβe tapeimoaβaiβ ɨmẽ apɨaβaiβa ojopaʔũme , ojoirũramo pererekoaime .
+# text_orig = Kó ixé pe rekorama, pe remimonhangûama, pe rekomonhangaba aîmondó benhẽ peẽme ta peîmoabaíb ymẽ apŷabaíba, oîopa’ũme, oîoirũnamo pe rerekoaíme.
+# text_por = Vejam que eu lhes indico novamente o que vocês devem fazer, as determinações a seguir, para que vocês não tenham dificuldades com os homens maus se eles maltratarem vocês entre si.
+# source_ref = p. 14
+# treebank_id = camaroes-0018
+# text_letter = Ko ise perekorama, peremimojaŋwama, perekomojaŋaβa ajmono βejẽ peẽme tapejmoaβaiβ ɨmẽ apɨaβaiβa, ojopaʔũme, ojoirũnamo pererekoaime.
+# text_status = automatico
+# annotation = treebank
+1	Ko	ko	ADV	adv	_	2	discourse	_	_
+2	ise	ise	PRON	pron	PronType=Prs	8	dislocated	_	_
+3	perekorama	eko	NOUN	n	_	8	obj	_	_
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	peremimojaŋwama	_	NOUN	n	_	3	conj	_	_
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	perekomojaŋaβa	ekomojaŋ	NOUN	n	_	5	conj	_	Auto=lemma
+8	aimono	so	VERB	v	_	0	root	_	_
+9	βejẽ	βejẽ	ADV	adv	_	8	advmod	_	_
+10	peẽβe	peẽ	PRON	pron	PronType=Prs	8	obl	_	_
+11	tapeimoaβaiβ	aβaiβ	VERB	v	_	8	advcl	_	Auto=lemma
+12	ɨmẽ	umẽ	PART	prcl	_	11	dep	_	_
+13	apɨaβaiβa	apɨaβaiβ	NOUN	n	_	11	obj	_	_
+14	ojopaʔũme	_	PRON	pron	_	17	obl	_	_
+15	,	,	PUNCT	punct	_	17	punct	_	_
+16	ojoirũramo	_	PRON	pron	_	17	obl	_	_
+17	pererekoaime	erekoaiβ	NOUN	n	_	13	advcl	_	Auto=lemma
+18	.	.	PUNCT	punct	_	17	punct	_	_
+
+# sent_id = camaroes.1.s20
+# text = Iswi pesemawama maʔe apɨaβaiβa rɨrɨja swi pejeaŋune .
+# text_orig = I xuí pe semagûama mba’e apŷabaíba ryryîa suí peîeangune.
+# text_por = A saída de vocês do meio deles será algo mais que um simples abalo de gente ruim e vocês ficarão com medo.
+# source_ref = p. 14
+# treebank_id = camaroes-0019
+# text_letter = Iswi pesemawama maʔe apɨaβaiβa rɨrɨja swi pejeaŋune.
+# text_status = automatico
+# annotation = treebank
+1	Iswi	swi	ADP	posp	_	2	nmod	_	_
+2	pesemawama	sem	NOUN	n	_	3	nsubj	_	Auto=lemma
+3	maʔe	maʔe	NOUN	n	_	0	root	_	_
+4	apɨaβaiβa	apɨaβaiβ	NOUN	n	_	5	nmod	_	_
+5	rɨrɨja	rɨrɨj	NOUN	n	_	3	obl	_	_
+6	swi	swi	ADP	posp	_	5	case	_	_
+7	pejeaŋune	jeaŋu	VERB	v	_	3	parataxis	_	_
+8	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = camaroes.1.s21
+# text = Okajemeta ʔɨwama , apɨaβaiβa , oreswi .
+# text_orig = Okanhemetá ‘ybama, apŷabaíba, oré suí.
+# text_por = Muitos comandantes morrerão, homens ruins, por nossas mãos.
+# source_ref = p. 15
+# treebank_id = camaroes-0020
+# text_letter = Okajemeta ʔɨβama, apɨaβaiβa, oreswi.
+# text_status = automatico
+# annotation = treebank
+1	Okajemeta	kajem	VERB	v	Intens=Yes|Person=3	0	root	_	_
+2	ʔɨwama	ʔɨβ	NOUN	n	Case=Ref|Tense=Fut	1	nsubj	_	_
+3	,	,	PUNCT	punct	_	2	punct	_	_
+4	apɨaβaiβa	apɨaβaiβ	NOUN	n	_	2	appos	_	_
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	oreswi	swi	ADP	posp	Clusivity=Ex|Number=Plur|Person=1	1	obl	_	_
+7	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.1.s22
+# text = Kʷese orowar βejẽ 4 tuβisaβa, opaβejẽ ijanama, jeroβjasaβa.
+# text_orig = Kûesé orogûar benhẽ 4 tubixaba, opabenhẽ i nhanama, îerobîasaba.
+# text_por = Ontem prendemos mais quatro chefes e toda a sua família em que confiavam.
+# source_ref = p. 15
+# treebank_id = camaroes-0021
+# text_status = automatico
+# annotation = automatico
+1	Kʷese	kʷese	ADV	adv	AdvType=Temp	2	advmod	_	_
+2	orowar	jar	VERB	v	Clusivity=Ex|Number[subj]=Plur|Person[obj]=3|Person[subj]=1	0	root	_	Conf=media
+3	βejẽ	βejẽ	ADV	adv	_	2	advmod	_	_
+4	4	4	NUM	num	NumType=Card	5	nummod	_	_
+5	tuβisaβa	uβisaβ	NOUN	n	Case=Ref|Rel=NCont	2	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	opaβejẽ	opaβejẽ	PRON	pron	PronType=Tot	8	nmod	_	_
+8	ijanama	anam	NOUN	n	Case=Ref|Rel=NCont	5	conj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	8	punct	_	_
+10	jeroβjasaβa	jeroβjar	NOUN	n	Case=Ref|Nomzr=Circ	8	appos	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = camaroes.1.s23
+# text = Quatro cento iβoja ojopɨtera rupi orowar .
+# text_orig = 4 cento i boîá oîopytera rupi orogûar.
+# text_por = Capturamos a metade dos quatrocentos subordinados deles.
+# source_ref = p. 15
+# treebank_id = camaroes-0022
+# text_letter = 4 cento iβoja ojopɨtera rupi orowar.
+# text_status = automatico
+# annotation = treebank
+1	Quatro	quatro	NUM	num	_	2	nummod	_	_
+2	cento	_	NUM	num	_	4	nummod	_	_
+3	iβoja	βoj	NOUN	n	Case=Ref|Rel=NCont	2	nmod	_	_
+4	ojopɨtera	ojopɨter	NOUN	n	Case=Ref	6	obj	_	_
+5	rupi	upi	ADP	posp	Rel=Cont	4	case	_	_
+6	orowar	jar	VERB	vt	Clusivity=Ex|Number[subj]=Plur|Person[subj]=1	0	root	_	_
+7	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = camaroes.1.s24
+# text = Amõ okajem oreswi irũramo .
+# text_orig = Amõ okanhem oré suí irũnamo
+# text_por = Alguns morreram com eles por nossas mãos.
+# source_ref = p. 15
+# treebank_id = camaroes-0023
+# text_letter = Amõ okajem oreswi irũnamo
+# text_status = automatico
+# annotation = treebank
+1	Amõ	amõ	PRON	pron	PronType=Ind	2	nsubj	_	_
+2	okajem	kajem	VERB	v	Person[subj]=3	0	root	_	_
+3	oreswi	oreswi	ADP	posp	Clusivity=Ex|Number=Plur|Person=1	2	obl	_	_
+4	irũramo	irũramo	ADP	posp	_	2	obl	_	_
+5	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = camaroes.1.s25
+# text = Okajẽ capitão Andre de Souza βioβɨ , capitão Matheus Monteiro , capitão Gaspar Ijiβakʷagiriβa opamejẽ iβojaete aβe .
+# text_orig = Okanhẽ capitão André de Souza Bioby, capitão Matheus Monteiro, capitão Gaspar Igibaquagiribã opamenhẽ i boîaeté abé.
+# text_por = Morreu o capitão André de Souza Biobi, o capitão Mateus Monteiro, o capitão Gaspar Ijibaquajiribã e também todos os seus melhores subordinados.
+# source_ref = p. 15
+# treebank_id = camaroes-0024
+# text_letter = Okajẽ capitão André de Souza βioβɨ, capitão Matheus Monteiro, capitão Gaspar Ijiβakʷajiriβã opamejẽ iβojaete aβe.
+# text_status = automatico
+# annotation = treebank
+1	Okajẽ	kajẽm	VERB	v	Person[subj]=3	0	root	_	_
+2	capitão	capitão	NOUN	n	_	3	nmod	_	_
+3	Andre	Andre	PROPN	propn	_	1	nsubj	_	_
+4	de	_	X	_	_	3	flat	_	_
+5	Souza	Souza	PROPN	propn	_	3	flat	_	_
+6	βioβɨ	_	PROPN	propn	_	3	flat	_	_
+7	,	,	PUNCT	punct	_	3	punct	_	_
+8	capitão	capitão	NOUN	n	_	9	nmod	_	_
+9	Matheus	Matheus	PROPN	propn	_	3	conj	_	_
+10	Monteiro	Monteiro	PROPN	propn	_	9	flat	_	Auto=lemma
+11	,	,	PUNCT	punct	_	9	punct	_	_
+12	capitão	capitão	NOUN	n	_	13	nmod	_	_
+13	Gaspar	Gaspar	PROPN	propn	_	3	conj	_	_
+14	Ijiβakʷagiriβa	Ijiβakʷagiriβa	PROPN	propn	_	13	flat	_	_
+15	opamejẽ	opamejẽ	PRON	pron	PronType=Tot	16	nmod	_	_
+16	iβojaete	βoj	NOUN	n	Number=Plur|Rel=NCont	3	conj	_	_
+17	aβe	aβe	ADV	adv	_	16	cc	_	_
+18	.	.	PUNCT	punct	_	16	punct	_	_
+
+# sent_id = camaroes.1.s26
+# text = Peimoʔaŋ ɨmẽ , tuisamojaŋape orewasemaβa supe , quartel jemeʔeŋa .
+# text_orig = Peîmo’ang ymẽ, tuîxamonhangápe oré gûasembaba supé, quartel nheme’enga.
+# text_por = Não pensem que se poupa a vida dos potiguaras (da gente nossa) por esses terem sido feitos chefes.
+# source_ref = p. 15
+# treebank_id = camaroes-0025
+# text_letter = Pejmoʔaŋ ɨmẽ, tujsamojaŋape orewasemaβa supe, quartel jemeʔeŋa.
+# text_status = automatico
+# annotation = treebank
+1	Peimoʔaŋ	moʔaŋ	VERB	v	Mood=Imp|Number=Plur|Person[obj]=3|Person[subj]=2	0	root	_	_
+2	ɨmẽ	ɨmẽ	PART	prcl	Polarity=Neg	1	dep	_	_
+3	,	,	PUNCT	punct	_	1	punct	_	_
+4	tuisamojaŋape	_	NOUN	n	_	1	obl	_	_
+5	orewasemaβa	wasem	NOUN	n	Case=Ref|Clusivity=Ex|Nomzr=Circ|Number=Plur|Person=1	4	nmod	_	Auto=lemma
+6	supe	supe	ADP	posp	Case=Dat	5	case	_	_
+7	,	,	PUNCT	punct	_	1	punct	_	_
+8	quartel	quartel	NOUN	n	_	9	obj	_	_
+9	jemeʔeŋa	meʔeŋ	NOUN	n	Reflex=Yes|VerbForm=Ger	1	xcomp	_	Auto=lemma
+10	.	.	PUNCT	punct	_	9	punct	_	_
+
+# sent_id = camaroes.1.s27
+# text = Pejmoʔaŋ ɨmẽ apɨaβaiβa oreswi pepɨsɨrõ .
+# text_orig = Peîmo’ang ymẽ apŷabaíba oré suí pe pysyrõ.
+# text_por = Não pensem que os homens maus livram vocês de nós.
+# source_ref = p. 16
+# treebank_id = camaroes-0026
+# text_letter = Pejmoʔaŋ ɨmẽ apɨaβaiβa oreswi pepɨsɨrõ.
+# text_status = automatico
+# annotation = treebank
+1	Pejmoʔaŋ	moʔaŋ	VERB	v	Mood=Imp|Number=Plur|Person[obj]=3|Person[subj]=2	0	root	_	_
+2	ɨmẽ	umẽ	PART	prcl	_	1	dep	_	_
+3-4	apɨaβaiβa	_	_	_	_	_	_	_	_
+3	apɨaβ	apɨaβ	NOUN	n	_	6	nmod	_	Auto=lemma
+4	aiβa	aiβ	NOUN	n	_	3	nmod	_	_
+5	oreswi	swi	ADP	posp	_	6	nmod	_	_
+6	pepɨsɨrõ	pɨsɨrõ	NOUN	n	_	1	obj	_	_
+7	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.1.s28
+# text = Isupe jõ ã quartel jemeʔeŋi .
+# text_orig = I xupé nhõ ã quartel nheme’engi.
+# text_por = Somente a vida deles é poupada.
+# source_ref = p. 16
+# treebank_id = camaroes-0027
+# text_letter = Isupe jõ ã quartel jemeʔeŋi.
+# text_status = automatico
+# annotation = treebank
+1	Isupe	supe	ADP	posp	Rel=NCont	0	root	_	_
+2	jõ	jõ	ADV	adv	_	1	advmod	_	_
+3	ã	ã	PART	prcl	_	1	discourse	_	_
+4	quartel	quartel	NOUN	n	_	5	obj	_	_
+5	jemeʔeŋi	meʔeŋ	NOUN	n	NonFoc=Yes|Reflex=Yes	1	parataxis	_	_
+6	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = camaroes.1.s29
+# text = Marãnamo , soβajɨwaramo sekoreme ?
+# text_orig = Marãnamo, sobaîygûaramo sekóreme?
+# text_por = E por que, se eles são estrangeiros?
+# source_ref = p. 16
+# treebank_id = camaroes-0028
+# text_letter = Marãnamo, soβajɨwaramo sekoreme?
+# text_status = automatico
+# annotation = treebank
+1	Marãnamo	marãnamo	ADV	adv	_	3	advmod	_	_
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	soβajɨwaramo	_	NOUN	n	Case=Tra|Rel=NCont	0	root	_	_
+4	sekoreme	eko	NOUN	n	Mood=Sub	3	dep	_	_
+5	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.1.s30
+# text = Emonãnamo , petejẽumẽ βejẽ aβa ojemomotaβejẽmo , apɨaβaiβa maranirũramo owekorama rese .
+# text_orig = Emonãnamo, petenhẽumẽ benhẽ abá onhemomotabenhẽmo, apŷabaíba maranirũnamo o gûekorama resé.
+# text_por = Portanto, evitem que mais índios sejam atraídos de novo, e que fiquem sendo companheiros de guerra dos homens maus em suas ações futuras.
+# source_ref = p. 16
+# treebank_id = camaroes-0029
+# text_letter = Emonãnamo, petejẽumẽ βejẽ aβa ojemomotaβejẽmo, apɨaβaiβa maranirũnamo owekorama rese.
+# text_status = automatico
+# annotation = treebank
+1	Emonãnamo	emonãnamo	ADV	adv	_	3	discourse	_	_
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	petejẽumẽ	_	VERB	v	Number=Plur|Person=2|Polarity=Neg	0	root	_	_
+4	βejẽ	βejẽ	ADV	adv	_	3	advmod	_	_
+5	aβa	aβa	NOUN	n	_	6	nsubj	_	_
+6	ojemomotaβejẽmo	_	VERB	v	Person=3|Reflex=Yes	3	obj	_	_
+7	,	,	PUNCT	punct	_	6	punct	_	_
+8-9	apɨaβaiβa	_	_	_	_	_	_	_	_
+8	apɨaβ	apɨaβ	NOUN	n	_	11	nmod	_	_
+9	aiβa	aiβ	NOUN	n	_	8	nmod	_	_
+10-11	maranirũramo	_	_	_	_	_	_	_	_
+10	maran	maran	NOUN	n	_	11	nmod	_	_
+11	irũramo	irũ	NOUN	n	Case=Tra	6	obl	_	_
+12	owekorama	eko	NOUN	n	Case=Ref|Corf=Yes|Tense=Fut	8	nmod	_	_
+13	rese	ese	ADP	posp	Rel=NCont	12	case	_	_
+14	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.1.s31
+# text = Naipotaraŋaj βejẽj pekajema .
+# text_orig = Naîpotarangaî benhẽî pe kanhema.
+# text_por = Não quero mais, de jeito nenhum, a morte de vocês.
+# source_ref = p. 16
+# treebank_id = camaroes-0030
+# text_letter = Najpotaraŋaj βejẽj pekajema.
+# text_status = automatico
+# annotation = treebank
+1-2	Naipotaraŋaj	_	_	_	_	_	_	_	_
+1	Naipotar	potar	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Polarity=Neg	0	root	_	_
+2	aŋaj	aŋa	ADV	adv	Polarity=Neg	1	advmod	_	_
+3	βejẽj	βejẽj	ADV	adv	_	1	advmod	_	_
+4	pekajema	kajem	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2	1	obj	_	_
+5	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.1.s32
+# text = Emonãnamo , opamejẽ pejor ʃeropejana , iseβe pejkɨaβo .
+# text_orig = Emonãnamo, opamenhẽ peîor xe ropenhana, ixébe peîkŷabo.
+# text_por = Portanto, venham vocês todos ao meu encontro, recolhendo-se junto a mim.
+# source_ref = p. 16
+# treebank_id = camaroes-0031
+# text_letter = Emonãnamo, opamejẽ pejor ʃeropejana, iseβe pejkɨaβo.
+# text_status = automatico
+# annotation = treebank
+1	Emonãnamo	emonãnamo	ADV	adv	_	4	advmod	_	_
+2	,	,	PUNCT	punct	_	4	punct	_	_
+3	opamejẽ	opamejẽ	PRON	pron	PronType=Tot	4	vocative	_	_
+4	pejor	jor	VERB	v	Mood=Imp|Number[subj]=Plur|Person[subj]=2	0	root	_	_
+5	ʃeropejana	opejan	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1|Rel=Cont|VerbForm=Ger	4	xcomp	_	_
+6	,	,	PUNCT	punct	_	4	punct	_	_
+7	iseβe	ise	PRON	pron	Case=Dat|Number=Sing|Person=1|PronType=Prs	8	obl	_	_
+8	pejkɨaβo	ike	VERB	v	Number[subj]=Plur|Person[subj]=2|VerbForm=Ger	4	xcomp	_	_
+9	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.1.s33
+# text = ʃejɨrõŋatu ipone peẽβene opaβejẽ maʔeaiβa peremimojaŋwera resene .
+# text_orig = Xe nhyrõngatu ipóne peẽmene opabenhẽ mba’eaíba pe remimonhangûera reséne.
+# text_por = Eu vou certamente perdoar-lhes todas as coisas más que vocês fizeram.
+# source_ref = p. 16
+# treebank_id = camaroes-0032
+# text_letter = ʃejɨrõŋatu ipone peẽmene opaβejẽ maʔeaiβa peremimojaŋwera resene.
+# text_status = automatico
+# annotation = treebank
+1-2	ʃejɨrõŋatu	_	_	_	_	_	_	_	_
+1	ʃejɨrõ	jɨrõ	NOUN	n	Number[psor]=Sing|Person[psor]=1	0	root	_	_
+2	ŋatu	katu	NOUN	n	_	1	nmod	_	_
+3	ipone	ipo	ADV	adv	Tense=Fut	1	advmod	_	_
+4	peẽβene	peẽ	PRON	pron	Case=Dat|Tense=Fut	1	obl	_	_
+5	opaβejẽ	opaβejẽ	PRON	pron	PronType=Tot	6	nmod	_	_
+6-7	maʔeaiβa	_	_	_	_	_	_	_	_
+6	maʔe	maʔe	NOUN	n	_	1	obl	_	_
+7	aiβa	aiβ	NOUN	n	Case=Ref	6	nmod	_	_
+8	peremimojaŋwera	mojaŋ	NOUN	n	Case=Ref|Dev=Pass|Number[psor]=Plur|Person[psor]=2|Tense=Past	6	appos	_	_
+9	resene	ese	ADP	posp	Rel=Cont|Tense=Fut	6	case	_	_
+10	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.1.s34
+# text = Ko jõ peposaŋa .
+# text_orig = Kó nhõ pe posanga.
+# text_por = Somente este é o remédio de vocês.
+# source_ref = p. 16
+# treebank_id = camaroes-0033
+# text_letter = Ko jõ peposaŋa.
+# text_status = automatico
+# annotation = treebank
+1	Ko	ko	DET	dem	_	3	det	_	_
+2	jõ	jõ	ADV	adv	_	3	advmod	_	_
+3	peposaŋa	posaŋ	NOUN	n	Number[psor]=Plur|Person[psor]=2	0	root	_	_
+4	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.1.s35
+# text = Emonãnamo , pepuʔã sese , isui pesema .
+# text_orig = Emonãnamo, pepu’ã sesé, i xuí pesema.
+# text_por = Portanto, fiquem contra eles, afastando-se.
+# source_ref = p. 16
+# treebank_id = camaroes-0034
+# text_letter = Emonãnamo, pepuʔã sese, iswi pesema.
+# text_status = automatico
+# annotation = treebank
+1	Emonãnamo	emonãnamo	ADV	adv	_	3	discourse	_	_
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	pepuʔã	puʔam	VERB	v	Mood=Imp|Number[subj]=Plur|Person[subj]=2	0	root	_	_
+4	sese	ese	ADP	posp	Rel=NCont	3	obl	_	_
+5	,	,	PUNCT	punct	_	3	punct	_	_
+6	isui	swi	ADP	posp	Rel=NCont	7	obl	_	_
+7	pesema	sem	VERB	v	Number[subj]=Plur|Person[subj]=2|VerbForm=Ger	3	xcomp	_	_
+8	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.1.s36
+# text = Emonã perekoreme , ʃerorɨβetene .
+# text_orig = Emonã pe rekóreme, xe rorybeténe.
+# text_por = Eu vou ficar muito feliz se vocês fizerem isso.
+# source_ref = p. 17
+# treebank_id = camaroes-0035
+# text_letter = Emonã perekoreme, ʃerorɨβetene.
+# text_status = automatico
+# annotation = treebank
+1	Emonã	emonã	ADV	adv	_	2	advmod	_	_
+2	perekoreme	eko	NOUN	n	Mood=Irr|Number[psor]=Plur|Person[psor]=2|Rel=Cont	4	advcl	_	_
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	ʃerorɨβetene	orɨβ	NOUN	n	Intens=Yes|Number[psor]=Sing|Person[psor]=1|Rel=Cont|Tense=Fut	0	root	_	Auto=lemma
+5	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.1.s37
+# text = Opomoiŋojeβɨkatupe, akʷeme perekopʷera rupikatune.
+# text_orig = Opomoingoîebykatupe, akûeme pe rekopûera rupikatune.
+# text_por = Eu novamente farei vocês estarem bem, perfeitamente de acordo com seu modo de vida de antigamente.
+# source_ref = p. 17
+# text_status = automatico
+# annotation = automatico
+1	Opomoiŋojeβɨkatupe	iko	VERB	v	Intens=Yes|Number[obj]=Plur|Number[subj]=Sing|Person[obj]=2|Person[subj]=1|Voice=Cau	0	root	_	Conf=media|SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	akʷeme	akʷeme	ADV	adv	AdvType=Temp	4	advmod	_	Conf=media
+4	perekopʷera	eko	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2|Rel=Cont|Tense=Past	1	obl	_	_
+5	rupikatune	upi	ADP	posp	Intens=Yes|Rel=Cont|Tense=Fut	4	case	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.1.s38
+# text = Ko ʃejeʔeŋa rupi ojko eʔiβaʔe aʔejpe ne: imokajemetepɨramo jẽ sekowne
+# text_orig = Kó xe nhe’enga rupi oîkó e’iba’e a’eîpe ne: i mokanhemetepyramo nhẽ sekóûne
+# text_por = Os que se acharem aí, conforme eu disse, serão completamente arruinados.
+# source_ref = p. 17
+# text_status = automatico
+# annotation = automatico
+1	Ko	ko	DET	dem	_	2	det	_	_
+2	ʃejeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	4	obl	_	_
+3	rupi	upi	ADP	posp	Rel=Cont	2	case	_	_
+4	ojko	iko	VERB	v	Person=3	0	root	_	_
+5	eʔiβaʔe	ʔi	NOUN	n	Nomzr=Rel|Person=3	4	nsubj	_	_
+6	aʔejpe	aʔejpe	ADV	adv	_	4	advmod	_	Conf=media
+7	ne	ne	PART	prcl	_	4	discourse	_	Conf=media|SpaceAfter=No
+8	:	:	PUNCT	punct	_	4	punct	_	_
+9	imokajemetepɨramo	mokajem	NOUN	n	Case=Tra|Intens=Yes|Nomzr=Pas|Rel=NCont	11	obl	_	Conf=media
+10	jẽ	jẽ	PART	prcl	_	9	discourse	_	_
+11	sekowne	eko	NOUN	n	NonFoc=Yes|Rel=NCont|Tense=Fut	4	parataxis	_	_
+
+# sent_id = camaroes.1.s39
+# text = Mamõ monẽ isow ʃeswi ojewasema.
+# text_orig = Mamõ monẽ i xóû xe suí oîegûasema.
+# text_por = Para longe deveriam ir para fugir de mim.
+# source_ref = p. 17
+# text_status = automatico
+# annotation = automatico
+1	Mamõ	mamõ	ADV	adv	_	3	advmod	_	_
+2	monẽ	mone	PART	prcl	_	3	discourse	_	Conf=media
+3	isow	so	NOUN	n	NonFoc=Yes|Rel=NCont	0	root	_	_
+4	ʃeswi	swi	ADP	posp	Number[psor]=Sing|Person[psor]=1|Rel=Cont	5	obl	_	_
+5	ojewasema	jewasem	VERB	v	Person=3|VerbForm=Ger	3	advcl	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.1.s40
+# text = Tojmoaŋ ɨmẽ. aβa emonã ojkoβaʔe.
+# text_orig = T’oîmoang ymẽ. abá emonã oîkoba’e.
+# text_por = Que não finjam os índios uma fuga.
+# source_ref = p. 17
+# text_status = automatico
+# annotation = automatico
+1	Tojmoaŋ	moʔaŋ	VERB	v	Mood=Per|Person[obj]=3|Person[subj]=3	0	root	_	Conf=media
+2	ɨmẽ	umẽ	PART	prcl	Mood=Imp|Polarity=Neg	1	advmod	_	SpaceAfter=No
+3	.	.	PUNCT	punct	_	1	punct	_	_
+4	aβa	aβa	NOUN	n	_	1	nsubj	_	_
+5	emonã	emonã	ADV	adv	_	6	advmod	_	_
+6	ojkoβaʔe	iko	NOUN	n	Nomzr=Rel|Person=3	4	acl	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.1.s41
+# text = Ko marana akʷeme akɨ̃ amõ armada rekopʷera jaβe; seko akʷejβaʔe reko.
+# text_orig = Kó marana akûeme akỹ amõ armada rekopûera îabé; sekó akûeîba’e rekó.
+# text_por = Que tristeza! Esta guerra é parecida com o que era a armada; sua condição é a condição daquela.
+# source_ref = p. 17
+# text_status = automatico
+# annotation = automatico
+1	Ko	ko	DET	dem	_	2	det	_	_
+2	marana	maran	NOUN	n	Case=Ref	7	nsubj	_	_
+3	akʷeme	akʷeme	ADV	adv	AdvType=Temp	7	advmod	_	Conf=media
+4	akɨ̃	akɨ̃	INTJ	intj	_	7	discourse	_	Conf=media
+5	amõ	amõ	PRON	pron	PronType=Ind	6	nmod	_	_
+6	armada	armada	NOUN	n	_	7	nmod	_	_
+7	rekopʷera	eko	NOUN	n	Case=Ref|Rel=Cont|Tense=Past	0	root	_	_
+8	jaβe	jaβe	ADP	posp	Rel=Cont	7	case	_	SpaceAfter=No
+9	;	;	PUNCT	punct	_	7	punct	_	_
+10	seko	eko	NOUN	n	Rel=NCont	12	nsubj	_	_
+11	akʷejβaʔe	akʷej	PRON	pron	PronType=Dem	12	nmod	_	Conf=media
+12	reko	eko	NOUN	n	Rel=Cont	7	parataxis	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = camaroes.1.s42
+# text = Ise ae ajkuwa teko.
+# text_orig = Ixé aé aîkugûá tekó.
+# text_por = Eu mesmo reconheço isso.
+# source_ref = p. 17
+# text_status = automatico
+# annotation = automatico
+1	Ise	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	ae	ae	PART	prcl	_	1	discourse	_	_
+3	ajkuwa	kʷaβ	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1	0	root	_	_
+4	teko	eko	NOUN	n	_	3	obj	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.1.s43
+# text = Peteɨmẽ pejeawaβo, pekʷaẽmo ʃeswi.
+# text_orig = Peteymẽ peîeagûabo, pekûaẽmo xe suí.
+# text_por = Deixem de se desonrar, fugindo de mim.
+# source_ref = p. 17
+# text_status = automatico
+# annotation = automatico
+1	Peteɨmẽ	etejẽumẽ	VERB	v	Mood=Imp|Number=Plur|Person=2|Polarity=Neg	0	root	_	Conf=media
+2	pejeawaβo	awa	VERB	v	Number=Plur|Person=2|VerbForm=Ger	1	advcl	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	1	punct	_	_
+4	pekʷaẽmo	kʷaẽ	VERB	v	Number=Plur|Person=2|VerbForm=Ger	1	advcl	_	Conf=media
+5	ʃeswi	swi	ADP	posp	Number[psor]=Sing|Person[psor]=1|Rel=Cont	4	obl	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.1.s44
+# text = Ajmeʔeŋatu ipone perdão geral peẽmene.
+# text_orig = Aîme’engatu ipóne perdão geral peẽmene.
+# text_por = Vou-lhes dar o perdão geral, sem dúvida.
+# source_ref = p. 18
+# text_status = automatico
+# annotation = automatico
+1	Ajmeʔeŋatu	meʔeŋ	VERB	v	Intens=Yes|Number[subj]=Sing|Person[obj]=3|Person[subj]=1	0	root	_	Conf=media
+2	ipone	ipo	ADV	adv	Tense=Fut	1	advmod	_	_
+3	perdão	perdão	NOUN	n	_	1	obj	_	_
+4	geral	geral	NOUN	n	_	3	nmod	_	_
+5	peẽmene	peẽ	PRON	pron	Case=Dat|Number=Plur|Person=2|PronType=Prs|Tense=Fut	1	obl	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.1.s45
+# text = ʃeremimotaramo pejkone.
+# text_orig = Xe remimotaramo peîkóne.
+# text_por = Vocês serão meus amigos.
+# source_ref = p. 18
+# text_status = automatico
+# annotation = automatico
+1	ʃeremimotaramo	emimotar	NOUN	n	Case=Tra|Number[psor]=Sing|Person[psor]=1|Rel=Cont	2	obl	_	_
+2	pejkone	iko	VERB	v	Number=Plur|Person=2|Tense=Fut	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = camaroes.1.s46
+# text = Opamejẽ moruβisaβeta aβa ojerurete peẽme perurawama rese.
+# text_orig = Opamenhẽ morubixabetá abá oîerureté peẽme pe ruragûama resé.
+# text_por = Todos os chefes índios pedem-lhes muito que venham.
+# source_ref = p. 18
+# text_status = automatico
+# annotation = automatico
+1	Opamejẽ	opaβejẽ	PRON	pron	PronType=Tot	2	nmod	_	_
+2	moruβisaβeta	moruβisaβ	NOUN	n	Number=Plur	4	nsubj	_	_
+3	aβa	aβa	NOUN	n	_	2	nmod	_	_
+4	ojerurete	jerure	VERB	v	Intens=Yes|Person=3	0	root	_	Conf=media
+5	peẽme	peẽ	PRON	pron	Case=Dat|Number=Plur|Person=2|PronType=Prs	4	obl	_	_
+6	perurawama	ur	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2|Tense=Fut	4	obl	_	Conf=media
+7	rese	ese	ADP	posp	Rel=Cont	6	case	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.1.s47
+# text = Aʔe aβe ojmeʔẽ perdão geral peẽmene oguβisaβa owekomojaŋaβa rupi.
+# text_orig = A’e abé oîme’ẽ perdão geral peẽmene og ubixaba ogû ekomonhangaba rupi.
+# text_por = Eles também lhes darão o perdão geral, de acordo com as ordens de seu próprio chefe.
+# source_ref = p. 18
+# text_status = automatico
+# annotation = automatico
+1	Aʔe	aʔe	DET	dem	_	3	nsubj	_	_
+2	aβe	aβe	ADV	adv	_	1	advmod	_	_
+3	ojmeʔẽ	meʔeŋ	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
+4	perdão	perdão	NOUN	n	_	3	obj	_	_
+5	geral	geral	NOUN	n	_	4	nmod	_	_
+6	peẽmene	peẽ	PRON	pron	Case=Dat|Number=Plur|Person=2|PronType=Prs|Tense=Fut	3	obl	_	_
+7	oguβisaβa	uβisaβ	NOUN	n	Case=Ref|Person[psor]=3|Reflex=Yes	8	nmod	_	Conf=media
+8	owekomojaŋaβa	ekomojaŋ	NOUN	n	Case=Ref|Nomzr=Circ|Reflex=Yes	3	obl	_	Conf=media
+9	rupi	upi	ADP	posp	Rel=Cont	8	case	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.1.s48
+# text = Oje, 19 de agosto de 1645.
+# text_orig = Oîe, 19 de agosto de 1645.
+# text_por = Hoje, 19 de agosto de 1645.
+# source_ref = p. 18
+# text_status = automatico
+# annotation = automatico
+1	Oje	oje	ADV	adv	AdvType=Temp	0	root	_	Conf=media|SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	19	19	NUM	num	NumType=Card	1	appos	_	_
+4	de	de	ADP	posp	_	5	case	_	Conf=media
+5	agosto	agosto	NOUN	n	_	3	nmod	_	_
+6	de	de	ADP	posp	_	7	case	_	Conf=media
+7	1645	1645	NUM	num	NumType=Card	5	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.1.s49
+# text = Capp.am Mor Camarão
+# text_orig = Capp.am Mor Camarão
+# text_por = Capp. Mor Camarão
+# source_ref = p. 18
+# text_status = automatico
+# annotation = automatico
+1	Capp	capitão	NOUN	n	_	5	nmod	_	Conf=media|SpaceAfter=No
+2	.	.	PUNCT	punct	Typo=Yes	1	punct	_	SpaceAfter=No
+3	am	_	X	_	_	1	goeswith	_	_
+4	Mor	mor	PROPN	propn	_	1	flat	_	Conf=media
+5	Camarão	Camarão	PROPN	propn	_	0	root	_	_
+
+# sent_id = camaroes.1.s50
+# text = Pejeroβjareʔɨme, iaparɨpɨramo pejko.
+# text_orig = Pe îerobîare’yme, i aparypyramo peîkó.
+# text_por = Se vocês não confiam, vocês são uns aleijados.
+# source_ref = p. 18
+# text_status = automatico
+# annotation = automatico
+1	Pejeroβjareʔɨme	jeroβjar	NOUN	n	Mood=Sub|Number[psor]=Plur|Person[psor]=2|Polarity=Neg|Priv=Yes	4	advcl	_	Conf=media|SpaceAfter=No
+2	,	,	PUNCT	punct	_	4	punct	_	_
+3	iaparɨpɨramo	apar	NOUN	n	Case=Tra|Nomzr=Pas|Rel=NCont	4	obl	_	_
+4	pejko	iko	VERB	v	Number=Plur|Person=2	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.1.s51
+# text = Maranamo ajurujuβa ojmeʔeŋ wã ko ɨβɨ karaiβa supe?
+# text_orig = Maranamo aîuruîuba oîme’eng ûã kó yby karaíba supé?
+# text_por = Por que os holandeses já entregaram esta terra aos portugueses?
+# source_ref = p. 18
+# text_status = automatico
+# annotation = automatico
+1	Maranamo	marãnamo	ADV	adv	_	3	advmod	_	Conf=media
+2	ajurujuβa	ajurujuβ	NOUN	n	Case=Ref	3	nsubj	_	Conf=media
+3	ojmeʔeŋ	meʔeŋ	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
+4	wã	ɨwã	ADV	adv	AdvType=Temp	3	advmod	_	Conf=media
+5	ko	ko	DET	dem	_	6	det	_	_
+6	ɨβɨ	ɨβɨ	NOUN	n	_	3	obj	_	_
+7	karaiβa	karaiβ	NOUN	n	Case=Ref	3	obl	_	_
+8	supe	supe	ADP	posp	Rel=Cont	7	case	_	SpaceAfter=No
+9	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.1.s52
+# text = Emonãnamo, pejkuwa pereko.
+# text_orig = Emonãnamo, peîkugûá pe rekó.
+# text_por = Portanto, reconheçam sua condição.
+# source_ref = p. 18
+# text_status = automatico
+# annotation = automatico
+1	Emonãnamo	emonãnamo	ADV	adv	_	3	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	pejkuwa	kʷaβ	VERB	v	Number[subj]=Plur|Person[obj]=3|Person[subj]=2	0	root	_	_
+4	pereko	eko	NOUN	n	Number[psor]=Plur|Person[psor]=2|Rel=Cont	3	obj	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.1.s53
+# text = Ise anama wɨ, ajur ke pererosema tekoaβaiβa swi.
+# text_orig = Ixé anama gûy, aîur ké pe rerosema tekoabaíba suí.
+# text_por = Ó meus parentes, (que pena!) vim aqui para retirar vocês de uma morada ruim.
+# source_ref = p. 19
+# text_status = automatico
+# annotation = automatico
+1	Ise	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	nmod	_	_
+2	anama	anam	NOUN	n	Case=Ref	5	vocative	_	_
+3	wɨ	wɨ	PART	prcl	Case=Voc	2	discourse	_	Conf=media|SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	ajur	ur	VERB	v	Number=Sing|Person=1	0	root	_	_
+6	ke	ke	ADV	adv	_	5	advmod	_	_
+7	pererosema	sem	VERB	v	Person[psor]=2|Rel=Cont|VerbForm=Ger|Voice=SCau	5	advcl	_	Conf=media
+8	tekoaβaiβa	ekoaβaiβ	NOUN	n	Case=Ref|Rel=Hum	7	obl	_	Conf=media
+9	swi	swi	ADP	posp	Rel=Cont	8	case	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = camaroes.1.s54
+# text = Ko βe ajko.
+# text_orig = Kó bé aîkó.
+# text_por = Eis que aqui estou.
+# source_ref = p. 19
+# text_status = automatico
+# annotation = automatico
+1	Ko	ko	ADV	adv	_	3	advmod	_	Conf=media
+2	βe	βe	ADV	adv	_	1	advmod	_	_
+3	ajko	iko	VERB	v	Number=Sing|Person=1	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.1.s55
+# text = Pejeroβjar ise rese.
+# text_orig = Peîerobîar ixé resé.
+# text_por = Confiem em mim.
+# source_ref = p. 19
+# text_status = automatico
+# annotation = automatico
+1	Pejeroβjar	jeroβjar	VERB	v	Number=Plur|Person=2	0	root	_	Conf=media
+2	ise	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	obl	_	_
+3	rese	ese	ADP	posp	Rel=Cont	2	case	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.1.s56
+# text = Capp. am Simão Soares – Paraíba
+# text_orig = Capp. am Simão Soares – Paraíba
+# text_por = Capp. Simão Soares – Paraíba
+# source_ref = p. 19
+# text_status = automatico
+# annotation = automatico
+1	Capp	capitão	NOUN	n	_	4	nmod	_	Conf=media|SpaceAfter=No
+2	.	.	PUNCT	punct	Typo=Yes	1	punct	_	_
+3	am	_	X	_	_	1	goeswith	_	_
+4	Simão	Simão	PROPN	propn	_	0	root	_	Conf=media
+5	Soares	Soares	PROPN	propn	_	4	flat	_	Conf=media
+6	–	–	PUNCT	punct	_	4	punct	_	_
+7	Paraíba	Paraíba	PROPN	propn	_	4	parataxis	_	Conf=media
+
+# sent_id = camaroes.1.s57
+# text = Tipor ajpo ʃejeʔeŋa.
+# text_orig = T’i por aîpó xe nhe’enga.
+# text_por = Que se realizem estas minhas palavras.
+# source_ref = p. 19
+# text_status = automatico
+# annotation = automatico
+1	Tipor	por	NOUN	n	Mood=Per|Rel=NCont	0	root	_	Conf=media
+2	ajpo	ajpo	DET	dem	_	3	det	_	_
+3	ʃejeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	1	nsubj	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.2.s01
+# text = Ko ʃejeʔeŋa ajmono eneβe, neruβeteramo witekoβo e.
+# text_orig = Kó xe nhe’enga aîmondó endébe, nde rubetéramo gûitekóbo é.
+# text_por = Envio-te estas minhas palavras, estando como teu verdadeiro pai, na verdade.
+# source_ref = p. 21
+# text_status = automatico
+# annotation = automatico
+1	Ko	ko	DET	dem	_	2	det	_	_
+2	ʃejeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	3	obj	_	_
+3	ajmono	so	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
+4	eneβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	3	obl	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	3	punct	_	_
+6	neruβeteramo	uβ	NOUN	n	Case=Tra|Intens=Yes|Number[psor]=Sing|Person[psor]=2|Rel=Cont	7	obl	_	Conf=media
+7	witekoβo	iko	VERB	v	Number=Sing|Person=1|VerbForm=Ger	3	advcl	_	Conf=media
+8	e	e	PART	prcl	_	7	discourse	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.2.s02
+# text = Neremimotareʔɨma rupi e serã?
+# text_orig = Nde remimotare’yma rupi é serã?
+# text_por = Será que isto é contra tua vontade?
+# source_ref = p. 21
+# text_status = automatico
+# annotation = automatico
+1	Neremimotareʔɨma	emimotar	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Polarity=Neg|Priv=Yes|Rel=Cont	0	root	_	_
+2	rupi	upi	ADP	posp	Rel=Cont	1	case	_	_
+3	e	e	PART	prcl	_	1	discourse	_	_
+4	serã	serã	PART	prcl	Int=Yes	1	discourse	_	SpaceAfter=No
+5	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.2.s03
+# text = Marãnamo?
+# text_orig = Marãnamo?
+# text_por = Por quê?
+# source_ref = p. 21
+# text_status = automatico
+# annotation = automatico
+1	Marãnamo	marãnamo	ADV	adv	_	0	root	_	SpaceAfter=No
+2	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.2.s04
+# text = Neruβeteramo witekoβo, najpotari, christãoramo nerekoreme, nekajẽ tejẽjã, ake soʔo Tupã kuwapareʔɨma reko jaβe.
+# text_orig = Nde rubetéramo gûitekóbo, n’aîpotari, christãoramo nde rekóreme, nde kanhẽ tenhẽnhã, aké so’o Tupã kugûapare’yma rekó îabé.
+# text_por = Estando eu como teu verdadeiro pai, não quero tua morte sem sentido, por seres tu um cristão, como se fosse aquele animal que não conhece a Deus.
+# source_ref = p. 21
+# text_status = automatico
+# annotation = automatico
+1	Neruβeteramo	uβ	NOUN	n	Case=Tra|Intens=Yes|Number[psor]=Sing|Person[psor]=2|Rel=Cont	2	obl	_	Conf=media
+2	witekoβo	iko	VERB	v	Number=Sing|Person=1|VerbForm=Ger	4	advcl	_	Conf=media|SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	najpotari	potar	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Polarity=Neg	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	christãoramo	cristão	NOUN	n	Case=Tra	7	obl	_	Conf=media
+7	nerekoreme	eko	NOUN	n	Mood=Sub|Number[psor]=Sing|Person[psor]=2|Rel=Cont	4	advcl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	4	punct	_	_
+9	nekajẽ	kajem	NOUN	n	Number[psor]=Sing|Person[psor]=2	4	obj	_	Conf=media
+10	tejẽjã	tejẽ	ADV	adv	_	9	advmod	_	Conf=media|SpaceAfter=No
+11	,	,	PUNCT	punct	_	9	punct	_	_
+12	ake	ake	DET	dem	_	13	det	_	Conf=media
+13	soʔo	soʔo	NOUN	n	Case=Ref	16	nmod	_	Conf=media
+14	Tupã	Tupã	PROPN	propn	_	15	nmod	_	_
+15	kuwapareʔɨma	kʷaβ	NOUN	n	Case=Ref|Nomzr=Ag|Polarity=Neg|Priv=Yes	13	nmod	_	Conf=media
+16	reko	eko	NOUN	n	Rel=Cont	9	obl	_	_
+17	jaβe	jaβe	ADP	posp	Rel=Cont	16	case	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.2.s05
+# text = Nemoapɨsɨk ɨwã, nipo, apɨaβaiβa irũnamo nereko?
+# text_orig = Nde moapysyk ygûã, nipó, apŷabaíba irũnamo nde rekó?
+# text_por = Acaso tu estás gostando de estar com os homens maus?
+# source_ref = p. 21
+# text_status = automatico
+# annotation = automatico
+1	Nemoapɨsɨk	apɨsɨk	NOUN	n	Number[psor]=Sing|Person[psor]=2|Voice=Cau	0	root	_	Conf=media
+2	ɨwã	ɨwã	ADV	adv	AdvType=Temp	1	advmod	_	Conf=media|SpaceAfter=No
+3	,	,	PUNCT	punct	_	1	punct	_	_
+4	nipo	nipo	ADV	adv	_	1	advmod	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	1	punct	_	_
+6	apɨaβaiβa	apɨaβaiβ	NOUN	n	Case=Ref	8	obl	_	_
+7	irũnamo	irũnamo	ADP	posp	Rel=Cont	6	case	_	_
+8	nereko	eko	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	1	nsubj	_	SpaceAfter=No
+9	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.2.s06
+# text = Opaβ ɨwã nipone turusuβaʔe erereko nepope koʔɨ.
+# text_orig = Opab ygûã nipóne turusuba’e ererekó nde pópe ko’y.
+# text_por = Com certeza, tu já tens nas tuas mãos agora tudo o que é grande.
+# source_ref = p. 22
+# text_status = automatico
+# annotation = automatico
+1	Opaβ	opaβ	PRON	pron	_	5	dislocated	_	Conf=media
+2	ɨwã	ɨwã	ADV	adv	AdvType=Temp	5	advmod	_	Conf=media
+3	nipone	nipo	ADV	adv	Tense=Fut	5	advmod	_	_
+4	turusuβaʔe	urusu	NOUN	n	Nomzr=Rel|Rel=NCont	5	obj	_	_
+5	erereko	ereko	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=2	0	root	_	_
+6	nepope	po	NOUN	n	Case=Loc|Number[psor]=Sing|Person[psor]=2	5	obl	_	_
+7	koʔɨ	koʔɨr	ADV	adv	AdvType=Temp	5	advmod	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = camaroes.2.s07
+# text = Maʔe aβepe erejpotarɨβe iswi?
+# text_orig = Ma’e abépe ereîpotarybé i xuí?
+# text_por = Que mais tu queres ainda deles?
+# source_ref = p. 22
+# text_status = automatico
+# annotation = automatico
+1	Maʔe	maʔe	NOUN	n	_	3	obj	_	_
+2	aβepe	aβe	ADV	adv	Int=Yes	1	advmod	_	_
+3	erejpotarɨβe	potar	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=2	0	root	_	Conf=media
+4	iswi	swi	ADP	posp	Rel=NCont	3	obl	_	SpaceAfter=No
+5	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.2.s08
+# text = Nerete e ã sawsupape ejkoβo, christãoramo nereko pupe, nerete memẽ neʔaŋa mokajẽete pota?
+# text_orig = Nde reté é ã saûsupápe eîkóbo, christãoramo nde rekó pupé, nde reté memẽ nde ‘anga mokanhẽeté potá?
+# text_por = Tu estás sendo autêntico, de fato, (dizendo que estás) gostando deles, em tua condição de cristão, querendo matar, na verdade, teu corpo e, principalmente, tua alma?
+# source_ref = p. 22
+# text_status = automatico
+# annotation = automatico
+1	Nerete	ete	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	0	root	_	_
+2	e	e	PART	prcl	_	1	discourse	_	_
+3	ã	ã	PART	prcl	_	1	discourse	_	_
+4	sawsupape	awsuβ	VERB	v	Int=Yes|Rel=NCont|VerbForm=Ger	1	advcl	_	_
+5	ejkoβo	iko	VERB	v	Number=Sing|Person=2|VerbForm=Ger	4	advcl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	christãoramo	cristão	NOUN	n	Case=Tra	8	obl	_	Conf=media
+8	nereko	eko	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	5	obl	_	_
+9	pupe	pupe	ADP	posp	Rel=Cont	8	case	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	1	punct	_	_
+11	nerete	ete	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	14	nmod	_	_
+12	memẽ	memẽ	ADV	adv	AdvType=Temp	13	advmod	_	_
+13	neʔaŋa	ʔaŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2	11	conj	_	_
+14	mokajẽete	mokajem	NOUN	n	Intens=Yes	15	xcomp	_	Conf=media
+15	pota	potar	VERB	v	VerbForm=Ger	1	advcl	_	SpaceAfter=No
+16	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.2.s09
+# text = Ko nereko naʔekatuj jẽ sepʲaka, nerawsupa e.
+# text_orig = Kó nde rekó n’a‘ekatuî nhẽ sepîaka, nde raûsupa é.
+# text_por = Não posso ver, sem me importar, esse teu procedimento, por te amar de verdade.
+# source_ref = p. 22
+# text_status = automatico
+# annotation = automatico
+1	Ko	ko	DET	dem	_	2	det	_	_
+2	nereko	eko	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	3	obj	_	_
+3	naʔekatuj	ʔekatu	VERB	v	Number=Sing|Person=1|Polarity=Neg	0	root	_	Conf=media
+4	jẽ	jẽ	PART	prcl	_	3	discourse	_	_
+5	sepʲaka	epʲak	VERB	v	Rel=NCont|VerbForm=Ger	3	xcomp	_	Conf=media|SpaceAfter=No
+6	,	,	PUNCT	punct	_	3	punct	_	_
+7	nerawsupa	awsuβ	VERB	v	Person[psor]=2|Rel=Cont|VerbForm=Ger	3	advcl	_	_
+8	e	e	PART	prcl	_	7	discourse	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.2.s10
+# text = Ko nerekorama rese oromoŋakuwa ʃeroβake nerureme.
+# text_orig = Kó nde rekorama resé oromongakugûá xe robaké nde rureme.
+# text_por = Informamos-te sobre o que tu farás se vieres diante de mim.
+# source_ref = p. 22
+# text_status = automatico
+# annotation = automatico
+1	Ko	ko	DET	dem	_	2	det	_	_
+2	nerekorama	eko	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont|Tense=Fut	4	obl	_	_
+3	rese	ese	ADP	posp	Rel=Cont	2	case	_	_
+4	oromoŋakuwa	moŋakʷaβ	VERB	v	Clusivity=Ex|Number[obj]=Sing|Number[subj]=Plur|Person[obj]=2|Person[subj]=1	0	root	_	Conf=media
+5	ʃeroβake	oβake	ADP	posp	Number[psor]=Sing|Person[psor]=1|Rel=Cont	6	obl	_	_
+6	nerureme	ur	NOUN	n	Mood=Sub|Number[psor]=Sing|Person[psor]=2|Rel=Cont	4	advcl	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.2.s11
+# text = Opaβejẽ ko ɨβɨ pupe, maʔeaiβa neremimojaŋwera rese aʔekatu, ʃeroβake nerureme, ʃejɨrõnamo eneβe, ʃeremimotara rupikatu.
+# text_orig = Opabenhẽ kó yby pupé, ma’eaíba nde remimonhangûera resé a’ekatu, xe robaké nde rureme, xe nhyrõnamo endébe, xe remimotara rupikatu.
+# text_por = Em toda esta terra eu posso, por minha vontade, perdoar-te pelas coisas más que tu fizeste, se tu vieres diante de mim.
+# source_ref = p. 22
+# text_status = automatico
+# annotation = automatico
+1	Opaβejẽ	opaβejẽ	PRON	pron	PronType=Tot	3	nmod	_	_
+2	ko	ko	DET	dem	_	3	det	_	_
+3	ɨβɨ	ɨβɨ	NOUN	n	_	9	obl	_	_
+4	pupe	pupe	ADP	posp	Rel=Cont	3	case	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	9	punct	_	_
+6	maʔeaiβa	maʔeaiβ	NOUN	n	Case=Ref	9	obl	_	_
+7	neremimojaŋwera	mojaŋ	NOUN	n	Case=Ref|Nomzr=DevPass|Number[psor]=Sing|Person[psor]=2|Rel=Cont|Tense=Past	6	appos	_	Conf=media
+8	rese	ese	ADP	posp	Rel=Cont	7	case	_	_
+9	aʔekatu	ʔekatu	VERB	v	Number=Sing|Person=1	0	root	_	Conf=media|SpaceAfter=No
+10	,	,	PUNCT	punct	_	9	punct	_	_
+11	ʃeroβake	oβake	ADP	posp	Number[psor]=Sing|Person[psor]=1|Rel=Cont	12	obl	_	_
+12	nerureme	ur	NOUN	n	Mood=Sub|Number[psor]=Sing|Person[psor]=2|Rel=Cont	9	advcl	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	9	punct	_	_
+14	ʃejɨrõnamo	jɨrõ	NOUN	n	Case=Tra|Number[psor]=Sing|Person[psor]=1	9	xcomp	_	Conf=media
+15	eneβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	14	obl	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	9	punct	_	_
+17	ʃeremimotara	emimotar	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1|Rel=Cont	9	obl	_	_
+18	rupikatu	upi	ADP	posp	Intens=Yes|Rel=Cont	17	case	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	9	punct	_	_
+
+# sent_id = camaroes.2.s12
+# text = Emonãnamo, etejẽumẽ ã karaiβa kojpo apɨaβaŋajpaβa ʃeswi owapisara remireko rerojaβapara jeʔeŋa, ʃejeʔẽmoʔaŋa momeʔu reroβjane.
+# text_orig = Emonãnamo, etenhẽumẽ ã karaíba koîpó apŷabangaîpaba xe suí ogû apixara remirekó reroîabapara nhe’enga, xe nhe’ẽmo’anga mombe’u rerobîáne.
+# text_por = Portanto, deixa de acreditar nas palavras desses holandeses ou índios maus que fogem de mim com as esposas de seus próximos e quando eles contarem palavras fantasiosas minhas.
+# source_ref = p. 22
+# text_status = automatico
+# annotation = automatico
+1	Emonãnamo	emonãnamo	ADV	adv	_	3	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	etejẽumẽ	etejẽumẽ	VERB	v	Mood=Imp|Number=Sing|Person=2|Polarity=Neg	0	root	_	Conf=media
+4	ã	ã	PART	prcl	_	3	discourse	_	_
+5	karaiβa	karaiβ	NOUN	n	Case=Ref	12	nmod	_	_
+6	kojpo	kojpo	CCONJ	cconj	ConjType=Disj	7	cc	_	_
+7	apɨaβaŋajpaβa	apɨaβaŋajpaβ	NOUN	n	Case=Ref	5	conj	_	Conf=media
+8	ʃeswi	swi	ADP	posp	Number[psor]=Sing|Person[psor]=1|Rel=Cont	11	obl	_	_
+9	owapisara	apisar	NOUN	n	Case=Ref|Reflex=Yes	10	nmod	_	_
+10	remireko	emireko	NOUN	n	Rel=Cont	11	nmod	_	_
+11	rerojaβapara	jaβaβ	NOUN	n	Case=Ref|Nomzr=Ag|Rel=Cont|Voice=SCau	7	nmod	_	Conf=media
+12	jeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref	16	obj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	12	punct	_	_
+14	ʃejeʔẽmoʔaŋa	jeʔeŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	15	nmod	_	Conf=media
+15	momeʔu	momeʔu	NOUN	n	_	12	conj	_	_
+16	reroβjane	eroβjar	VERB	v	Rel=Cont|Tense=Fut|VerbForm=Ger	3	xcomp	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.2.s13
+# text = Memẽ ã karaiβa neremikuwakaturamo sekow, janerese owemiawsupotaramo.
+# text_orig = Memẽ ã karaíba nde remikugûakaturamo sekóû, nhandé resé ogû emiaûsupotaramo.
+# text_por = Esses brancos são sempre aquilo que tu bem conheces, em nós querendo seus escravos.
+# source_ref = p. 23
+# text_status = automatico
+# annotation = automatico
+1	Memẽ	memẽ	ADV	adv	AdvType=Temp	5	advmod	_	_
+2	ã	ã	PART	prcl	_	5	discourse	_	_
+3	karaiβa	karaiβ	NOUN	n	Case=Ref	5	nsubj	_	_
+4	neremikuwakaturamo	kʷaβ	NOUN	n	Case=Tra|Intens=Yes|Nomzr=DevPass|Number[psor]=Sing|Person[psor]=2|Rel=Cont	5	obl	_	Conf=media
+5	sekow	eko	NOUN	n	NonFoc=Yes|Rel=NCont	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	janerese	ese	ADP	posp	Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	5	obl	_	_
+8-9	owemiawsupotaramo	_	_	_	_	_	_	_	SpaceAfter=No
+8	owemiawsu	awsuβ	VERB	v	Reflex=Yes	9	xcomp	_	_
+9	potaramo	potar	NOUN	n	Case=Tra|Nomzr=DevPass	5	obl	_	Conf=media
+10	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = camaroes.2.s14
+# text = Aʔe eneβe jeʔeŋaβɨeteete.
+# text_orig = A’e endébe nhe’engabyeteeté.
+# text_por = Eles transgridem muito as promessas que te fazem.
+# source_ref = p. 23
+# text_status = automatico
+# annotation = automatico
+1	Aʔe	aʔe	DET	dem	_	3	nsubj	_	_
+2	eneβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	3	obl	_	_
+3	jeʔeŋaβɨeteete	jeʔeŋaβɨ	NOUN	n	Intens=Yes	0	root	_	Conf=media|SpaceAfter=No
+4	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.2.s15
+# text = Osaʔaŋ eneβe, nojmeʔeŋaŋaj ahẽ peẽme quartel eʔiβaʔe.
+# text_orig = Osa’ang endébe, n’oîme’engangaî ahẽ peẽme quartel e’iba’e.
+# text_por = Fazem-nas a ti e não poupam de modo nenhum a vida de vocês, como dizem.
+# source_ref = p. 23
+# text_status = automatico
+# annotation = automatico
+1	Osaʔaŋ	aʔaŋ	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
+2	eneβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	1	obl	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	1	punct	_	_
+4	nojmeʔeŋaŋaj	meʔeŋ	VERB	v	Intens=Yes|Person[obj]=3|Person[subj]=3|Polarity=Neg	1	parataxis	_	Conf=media
+5	ahẽ	ahẽ	NOUN	n	_	4	nsubj	_	_
+6	peẽme	peẽ	PRON	pron	Case=Dat|Number=Plur|Person=2|PronType=Prs	4	obl	_	_
+7	quartel	quartel	NOUN	n	_	4	obj	_	Conf=media
+8	eʔiβaʔe	ʔi	NOUN	n	Nomzr=Rel|Person=3	4	parataxis	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.2.s16
+# text = Jeʔeŋa osaʔaŋ peẽme. Marãnamo?
+# text_orig = Nhe’enga osa’ang peẽme. Marãnamo?
+# text_por = Por que lhes fazem promessas?
+# source_ref = p. 23
+# text_status = automatico
+# annotation = automatico
+1	Jeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref	2	obj	_	_
+2	osaʔaŋ	aʔaŋ	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
+3	peẽme	peẽ	PRON	pron	Case=Dat|Number=Plur|Person=2|PronType=Prs	2	obl	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	2	punct	_	_
+5	Marãnamo	marãnamo	ADV	adv	_	2	parataxis	_	SpaceAfter=No
+6	?	?	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = camaroes.2.s17
+# text = Tojko ɨmẽ ahẽ oguβisaβa reseka, tojko jẽ ko ahẽ apɨaβaiβa irũnamo,
+# text_orig = T’oîkó ymẽ ahẽ og ubixaba reseká, t’oîkó nhẽ kó ahẽ apŷabaíba irũnamo,
+# text_por = Para que eles (isto é, ‘os outros potiguaras’) não fiquem procurando seu próprio chefe, para que esses estejam com aquele homem ruim.
+# source_ref = p. 23
+# text_status = automatico
+# annotation = automatico
+1	Tojko	iko	VERB	v	Mood=Per|Person=3	0	root	_	_
+2	ɨmẽ	umẽ	PART	prcl	Mood=Imp|Polarity=Neg	1	advmod	_	_
+3	ahẽ	ahẽ	NOUN	n	_	1	nsubj	_	_
+4	oguβisaβa	uβisaβ	NOUN	n	Case=Ref|Person[psor]=3|Reflex=Yes	5	obj	_	Conf=media
+5	reseka	ekar	VERB	v	Rel=Cont|VerbForm=Ger	1	advcl	_	Conf=media|SpaceAfter=No
+6	,	,	PUNCT	punct	_	1	punct	_	_
+7	tojko	iko	VERB	v	Mood=Per|Person=3	1	parataxis	_	_
+8	jẽ	jẽ	PART	prcl	_	7	discourse	_	_
+9	ko	ko	DET	dem	_	10	det	_	_
+10	ahẽ	ahẽ	NOUN	n	_	11	nmod	_	_
+11	apɨaβaiβa	apɨaβaiβ	NOUN	n	Case=Ref	7	obl	_	_
+12	irũnamo	irũnamo	ADP	posp	Rel=Cont	11	case	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.2.s18
+# text = “Tomarãmojaŋ o Capitão-Mor rese, aʔereme tareko ko ahẽ remirekopʷera kojpo taʔɨrwera, tajɨrwera ʃeremiawsuβamo ka,” oʔjaβo e ã karaiβa.
+# text_orig = “-T’omarãmonhang o Capitão-Mor resé, a’ereme t’arekó kó ahẽ remirekopûera koîpó ta’yrûera, taîyrûera xe remiaûsubamo ká,” o’îabo é ã karaíba.
+# text_por = Aquele holandês até lhes diz que lutem com seu Capitão-Mor e que, então, vai tratar as esposas deles ou seus filhos e filhas como seus amigos.
+# source_ref = p. 23
+# text_status = automatico
+# annotation = automatico
+1	“	“	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+2	Tomarãmojaŋ	maramojaŋ	VERB	v	Mood=Per|Person=3	0	root	_	Conf=media
+3	o	o	PRON	pron	PronType=Prs|Reflex=Yes	4	nmod	_	_
+4	Capitão	capitão	NOUN	n	_	2	obl	_	Conf=media|SpaceAfter=No
+5	-	-	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+6	Mor	mor	PROPN	propn	_	4	flat	_	Conf=media
+7	rese	ese	ADP	posp	Rel=Cont	4	case	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	2	punct	_	_
+9	aʔereme	aʔereme	ADV	adv	AdvType=Temp	10	advmod	_	_
+10	tareko	ereko	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=1	2	parataxis	_	Conf=media
+11	ko	ko	DET	dem	_	12	det	_	_
+12	ahẽ	ahẽ	NOUN	n	_	13	nmod	_	_
+13	remirekopʷera	emireko	NOUN	n	Case=Ref|Rel=Cont|Tense=Past	10	obj	_	_
+14	kojpo	kojpo	CCONJ	cconj	ConjType=Disj	15	cc	_	_
+15	taʔɨrwera	aʔɨr	NOUN	n	Case=Ref|Rel=NCont|Tense=Past	13	conj	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	13	punct	_	_
+17	tajɨrwera	ajɨr	NOUN	n	Case=Ref|Rel=NCont|Tense=Past	13	conj	_	_
+18	ʃeremiawsuβamo	awsuβ	NOUN	n	Case=Tra|Nomzr=DevPass|Number[psor]=Sing|Person[psor]=1|Rel=Cont	10	obl	_	_
+19	ka	ka	PART	prcl	Speech=Man	10	discourse	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+21	”	”	PUNCT	punct	_	2	punct	_	_
+22	oʔjaβo	ʔi	VERB	v	Person=3|VerbForm=Ger	2	advcl	_	Conf=media
+23	e	e	PART	prcl	_	22	discourse	_	_
+24	ã	ã	PART	prcl	_	22	discourse	_	_
+25	karaiβa	karaiβ	NOUN	n	Case=Ref	22	nsubj	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = camaroes.2.s19
+# text = ʃejeʔeŋaβaeteete moʔaŋa raʔaŋi peẽme ise pepɨsɨrõ swi e.
+# text_orig = Xe nhe’engabaeteeté mo’anga ra’angi peẽme ixé pe pysyrõ suí é.
+# text_por = Ele tenta inventar palavras horríveis que eu teria dito para vocês, para que eu não os salve.
+# source_ref = p. 24
+# text_status = automatico
+# annotation = automatico
+1	ʃejeʔeŋaβaeteete	jeʔeŋ	NOUN	n	Case=Ref|Intens=Yes|Number[psor]=Sing|Person[psor]=1	2	nmod	_	Conf=media
+2	moʔaŋa	moʔaŋ	NOUN	n	Case=Ref	3	obj	_	Conf=media
+3	raʔaŋi	aʔaŋ	NOUN	n	NonFoc=Yes|Rel=Cont	0	root	_	_
+4	peẽme	peẽ	PRON	pron	Case=Dat|Number=Plur|Person=2|PronType=Prs	3	obl	_	_
+5	ise	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	6	nsubj	_	_
+6	pepɨsɨrõ	pɨsɨrõ	NOUN	n	Number[psor]=Plur|Person[psor]=2	3	obl	_	Conf=media
+7	swi	swi	ADP	posp	Rel=Cont	6	case	_	_
+8	e	e	PART	prcl	_	6	discourse	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.2.s20
+# text = Emonãnamo, etejeumẽ ã maʔe reroβjane.
+# text_orig = Emonãnamo, etenheumẽ ã mba’e rerobîáne.
+# text_por = Portanto, deixa de acreditar nessas coisas.
+# source_ref = p. 24
+# text_status = automatico
+# annotation = automatico
+1	Emonãnamo	emonãnamo	ADV	adv	_	3	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	etejeumẽ	etejẽumẽ	VERB	v	Mood=Imp|Number=Sing|Person=2|Polarity=Neg	0	root	_	Conf=media
+4	ã	ã	PART	prcl	_	3	discourse	_	_
+5	maʔe	maʔe	NOUN	n	_	6	obj	_	_
+6	reroβjane	eroβjar	VERB	v	Rel=Cont|Tense=Fut|VerbForm=Ger	3	xcomp	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.2.s21
+# text = Nakaraiβa ruã ise. Neruβa e ã ise.
+# text_orig = Na karaíba ruã ixé. Nde ruba é ã ixé.
+# text_por = Eu não sou um homem branco, mas, sim, o teu próprio pai.
+# source_ref = p. 24
+# text_status = automatico
+# annotation = automatico
+1	Nakaraiβa	karaiβ	NOUN	n	Case=Ref|Polarity=Neg	0	root	_	_
+2	ruã	ruã	PART	prcl	Polarity=Neg	1	advmod	_	_
+3	ise	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	nsubj	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	1	punct	_	_
+5	Neruβa	uβ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	1	parataxis	_	_
+6	e	e	PART	prcl	_	5	discourse	_	_
+7	ã	ã	PART	prcl	_	5	discourse	_	_
+8	ise	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	5	nsubj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.2.s22
+# text = Emonãnamo, terejmoaβaiβ ɨmẽ apɨaβaiβa swi janeanameta neirũmo ojkoβaʔe rerosemawama.
+# text_orig = Emonãnamo, t’ereîmoabaíb ymẽ apŷabaíba suí nhandé anametá nde irũmo oîkoba’e rerosemagûama.
+# text_por = Assim sendo, que não dificultes a futura retirada dos nossos parentes que estão contigo, por causa dos homens maus.
+# source_ref = p. 24
+# text_status = automatico
+# annotation = automatico
+1	Emonãnamo	emonãnamo	ADV	adv	_	3	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	terejmoaβaiβ	aβaiβ	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=Cau	0	root	_	Conf=media
+4	ɨmẽ	umẽ	PART	prcl	Mood=Imp|Polarity=Neg	3	advmod	_	_
+5	apɨaβaiβa	apɨaβaiβ	NOUN	n	Case=Ref	10	obl	_	_
+6	swi	swi	ADP	posp	Rel=Cont	5	case	_	_
+7	janeanameta	anam	NOUN	n	Clusivity=In|Number=Plur|Number[psor]=Plur|Person[psor]=1	10	nmod	_	_
+8	neirũmo	irũnamo	ADP	posp	Number=Sing|Person=2	9	obl	_	Conf=media
+9	ojkoβaʔe	iko	NOUN	n	Nomzr=Rel|Person=3	7	acl	_	_
+10	rerosemawama	sem	NOUN	n	Case=Ref|Nomzr=Circ|Rel=Cont|Tense=Fut|Voice=SCau	3	obj	_	Conf=media|SpaceAfter=No
+11	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.2.s23
+# text = Tererur ãwa ʃeroβake opakatu.
+# text_orig = T’ererur ãgûa xe robaké opakatu.
+# text_por = Que tragas a todos eles diante de mim.
+# source_ref = p. 24
+# text_status = automatico
+# annotation = automatico
+1	Tererur	ur	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=SCau	0	root	_	_
+2	ãwa	ãwa	PRON	pron	PronType=Dem	1	obj	_	Conf=media
+3	ʃeroβake	oβake	ADP	posp	Number[psor]=Sing|Person[psor]=1|Rel=Cont	1	obl	_	_
+4	opakatu	opaβ	PRON	pron	Intens=Yes|PronType=Tot	1	obl	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.2.s24
+# text = ʃejɨrõ ãwa supe neirũnamo βe.
+# text_orig = Xe nhyrõ ãgûa supé nde irũnamo bé.
+# text_por = Eu perdoo também àqueles que estão contigo.
+# source_ref = p. 24
+# text_status = automatico
+# annotation = automatico
+1	ʃejɨrõ	jɨrõ	NOUN	n	Number[psor]=Sing|Person[psor]=1	0	root	_	_
+2	ãwa	ãwa	PRON	pron	PronType=Dem	1	obl	_	Conf=media
+3	supe	supe	ADP	posp	Rel=Cont	2	case	_	_
+4	neirũnamo	irũnamo	ADP	posp	Number[psor]=Sing|Person[psor]=2|Rel=Cont	2	nmod	_	Conf=media
+5	βe	βe	ADV	adv	_	4	advmod	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.2.s25
+# text = Njaʔekatuj neramɨja janerekomojaŋawera mokajemetekatwaβo jajkoβo ojoupi jẽ jõ.
+# text_orig = N’îa’ekatuî nde rambynha nhandé rekomonhangagûera mokanhemetekatûabo îaîkóbo oîoupi nhẽ nhõ.
+# text_por = Teus avós não podem anular por si sós nossos regimentos.
+# source_ref = p. 24
+# text_status = automatico
+# annotation = automatico
+1	Njaʔekatuj	ʔekatu	VERB	v	Clusivity=In|Number=Plur|Person=1|Polarity=Neg	0	root	_	Conf=media
+2	neramɨja	amɨj	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	1	nsubj	_	_
+3	janerekomojaŋawera	ekomojaŋ	NOUN	n	Case=Ref|Clusivity=In|Nomzr=Circ|Number[psor]=Plur|Person[psor]=1|Rel=Cont|Tense=Past	4	obj	_	Conf=media
+4	mokajemetekatwaβo	mokajem	VERB	v	Intens=Yes|VerbForm=Ger	1	xcomp	_	Conf=media
+5	jajkoβo	iko	VERB	v	Clusivity=In|Number=Plur|Person=1|VerbForm=Ger	4	advcl	_	_
+6	ojoupi	upi	ADP	posp	_	5	obl	_	Conf=media
+7	jẽ	jẽ	PART	prcl	_	6	discourse	_	_
+8	jõ	jõ	ADV	adv	_	6	advmod	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.2.s26
+# text = Jomokajema ojepe janereko pupe narimaʔe βe ruã.
+# text_orig = Nhomokanhema oîepé nhandé rekó pupé na rima’e bé ruã.
+# text_por = A anulação de uma única lei nossa não é mais como antigamente.
+# source_ref = p. 25
+# text_status = automatico
+# annotation = automatico
+1	Jomokajema	mokajem	NOUN	n	Case=Ref	5	nsubj	_	Conf=media
+2	ojepe	ojepe	NUM	num	NumType=Card	3	nummod	_	_
+3	janereko	eko	NOUN	n	Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	1	obl	_	_
+4	pupe	pupe	ADP	posp	Rel=Cont	3	case	_	_
+5	narimaʔe	erimaʔe	ADV	adv	AdvType=Temp|Polarity=Neg	0	root	_	Conf=media
+6	βe	βe	ADV	adv	_	5	advmod	_	_
+7	ruã	ruã	PART	prcl	Polarity=Neg	5	advmod	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = camaroes.2.s27
+# text = Tujβaʔe ko joapiti rerekow ojoupi.
+# text_orig = Tuîba’e kó îoapiti rerekóû oîoupi.
+# text_por = Os velhos, segundo eles mesmos, acham que (matar os potiguaras aliados dos holandeses) é uma chacina.
+# source_ref = p. 25
+# text_status = automatico
+# annotation = automatico
+1	Tujβaʔe	tui	NOUN	n	Nomzr=Rel	4	nsubj	_	Conf=media
+2	ko	ko	DET	dem	_	3	det	_	_
+3	joapiti	apiti	NOUN	n	Voice=Rcp	4	obj	_	Conf=media
+4	rerekow	ereko	NOUN	n	NonFoc=Yes|Rel=Cont	0	root	_	_
+5	ojoupi	upi	ADP	posp	_	4	obl	_	Conf=media|SpaceAfter=No
+6	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.2.s28
+# text = Ko apɨaβaiβa e ã ko teko ojmojaŋukar, jane aʔereme e nerekokaturama rekasape e.
+# text_orig = Kó apŷabaíba é ã kó tekó oîmonhangukar, nhandé a’ereme é nde rekokaturama rekasápe é.
+# text_por = Esses próprios homens maus é que nos obrigaram a fazer essa lei e, então, nós estamos buscando que tu não te desgraces.
+# source_ref = p. 25
+# text_status = automatico
+# annotation = automatico
+1	Ko	ko	DET	dem	_	2	det	_	_
+2	apɨaβaiβa	apɨaβaiβ	NOUN	n	Case=Ref	7	nsubj	_	_
+3	e	e	PART	prcl	_	2	discourse	_	_
+4	ã	ã	PART	prcl	_	7	discourse	_	_
+5	ko	ko	DET	dem	_	6	det	_	_
+6	teko	eko	NOUN	n	_	7	obj	_	_
+7	ojmojaŋukar	mojaŋ	VERB	v	Person[obj]=3|Person[subj]=3|Voice=Cau	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	7	punct	_	_
+9	jane	jane	PRON	pron	Clusivity=In|Number=Plur|Person=1|PronType=Prs	13	nsubj	_	_
+10	aʔereme	aʔereme	ADV	adv	AdvType=Temp	13	advmod	_	_
+11	e	e	PART	prcl	_	10	discourse	_	_
+12	nerekokaturama	ekokatu	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont|Tense=Fut	13	nmod	_	_
+13	rekasape	ekar	NOUN	n	Case=Loc|Nomzr=Circ|Rel=Cont	7	parataxis	_	_
+14	e	e	PART	prcl	_	13	discourse	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = camaroes.2.s29
+# text = Ere ko ko apɨaβaiβa retãme ejkoβo, naʃepeʔaβo ruã aʔe jaβe!
+# text_orig = Eré kó kó apŷabaíba retãme eîkóbo, na xe pe’abo ruã a’e îabé!
+# text_por = Vamos, mostra que tu não me repudias como esses homens ruins, estando tu na terra deles!
+# source_ref = p. 25
+# text_status = automatico
+# annotation = automatico
+1	Ere	ʔi	VERB	v	Mood=Imp|Number=Sing|Person=2	0	root	_	Conf=media
+2	ko	ko	DET	dem	_	1	discourse	_	_
+3	ko	ko	DET	dem	_	4	det	_	_
+4	apɨaβaiβa	apɨaβaiβ	NOUN	n	Case=Ref	5	nmod	_	_
+5	retãme	etam	NOUN	n	Case=Loc|Rel=Cont	6	obl	_	_
+6	ejkoβo	iko	VERB	v	Number=Sing|Person=2|VerbForm=Ger	1	advcl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	1	punct	_	_
+8	naʃepeʔaβo	peʔa	VERB	v	Person[psor]=1|Polarity=Neg|VerbForm=Ger	1	advcl	_	Conf=media
+9	ruã	ruã	PART	prcl	Polarity=Neg	8	advmod	_	_
+10	aʔe	aʔe	DET	dem	_	8	obl	_	_
+11	jaβe	jaβe	ADP	posp	Rel=Cont	10	case	_	SpaceAfter=No
+12	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.2.s30
+# text = Ise aso Parawasupe ã janerekorama reka e.
+# text_orig = Ixé asó Paragûasupe ã nhandé rekorama reká é.
+# text_por = Eu vou para Paraguaçu, buscando aquela nossa futura morada.
+# source_ref = p. 25
+# text_status = automatico
+# annotation = automatico
+1	Ise	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	aso	so	VERB	v	Number=Sing|Person=1	0	root	_	_
+3	Parawasupe	Parawasu	PROPN	propn	Case=Loc	2	obl	_	Conf=media
+4	ã	ã	PART	prcl	_	2	discourse	_	_
+5	janerekorama	eko	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont|Tense=Fut	6	obj	_	_
+6	reka	ekar	VERB	v	Rel=Cont|VerbForm=Ger	2	advcl	_	_
+7	e	e	PART	prcl	_	6	discourse	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = camaroes.2.s31
+# text = Ise naʔekatuj ʃeruβamɨrĩ janerekokatumojaŋaβa mokajema janejoswi.
+# text_orig = Ixé na’ekatuî xe rubamyrĩ nhandé rekokatumonhangaba mokanhema nhandé îosuí.
+# text_por = Eu não posso deixar desaparecer de nós mesmos as tradições do meu finado pai.
+# source_ref = p. 25
+# text_status = automatico
+# annotation = automatico
+1	Ise	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	naʔekatuj	ʔekatu	VERB	v	Number=Sing|Person=1|Polarity=Neg	0	root	_	Conf=media
+3	ʃeruβamɨrĩ	uβ	NOUN	n	Number[psor]=Sing|Person[psor]=1|Rel=Cont	4	nmod	_	Conf=media
+4	janerekokatumojaŋaβa	ekomojaŋ	NOUN	n	Case=Ref|Clusivity=In|Intens=Yes|Nomzr=Circ|Number[psor]=Plur|Person[psor]=1|Rel=Cont	5	nmod	_	Conf=media
+5	mokajema	mokajem	NOUN	n	Case=Ref	2	xcomp	_	_
+6	janejoswi	joswi	ADP	posp	Clusivity=In|Number[psor]=Plur|Person[psor]=1|Reflex=Yes|Rel=Cont	5	obl	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = camaroes.2.s32
+# text = Emonãnamo, tererosẽ apɨaβaiβa swi janeanameta ʃeroβake.
+# text_orig = Emonãnamo, t’ererosẽ apŷabaíba suí nhandé anametá xe robaké.
+# text_por = Portanto, retira nossos parentes dos homens maus e venham para diante de mim.
+# source_ref = p. 25
+# text_status = automatico
+# annotation = automatico
+1	Emonãnamo	emonãnamo	ADV	adv	_	3	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	tererosẽ	sem	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=SCau	0	root	_	Conf=media
+4	apɨaβaiβa	apɨaβaiβ	NOUN	n	Case=Ref	3	obl	_	_
+5	swi	swi	ADP	posp	Rel=Cont	4	case	_	_
+6	janeanameta	anam	NOUN	n	Clusivity=In|Number=Plur|Number[psor]=Plur|Person[psor]=1	3	obj	_	_
+7	ʃeroβake	oβake	ADP	posp	Number[psor]=Sing|Person[psor]=1|Rel=Cont	3	obl	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.2.s33
+# text = Pejeaŋu ɨmẽ ʃeswi.
+# text_orig = Penheangu ymẽ xe suí.
+# text_por = Não tenham medo de mim.
+# source_ref = p. 26
+# text_status = automatico
+# annotation = automatico
+1	Pejeaŋu	jeaŋu	VERB	v	Number=Plur|Person=2	0	root	_	_
+2	ɨmẽ	umẽ	PART	prcl	Mood=Imp|Polarity=Neg	1	advmod	_	_
+3	ʃeswi	swi	ADP	posp	Number[psor]=Sing|Person[psor]=1|Rel=Cont	1	obl	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.2.s34
+# text = Ajpo pereko nijaβaiβaŋaj ko teko ene ipotareme imojaŋa.
+# text_orig = Aîpó pe rekó n’i îabaibangáî kó tekó endé i potareme i monhanga.
+# text_por = Fazer isso não será difícil para vocês, de modo algum, se tu o quiseres.
+# source_ref = p. 26
+# text_status = automatico
+# annotation = automatico
+1	Ajpo	ajpo	DET	dem	_	2	det	_	_
+2	pereko	eko	NOUN	n	Number[psor]=Plur|Person[psor]=2|Rel=Cont	3	nsubj	_	_
+3	nijaβaiβaŋaj	aβaiβ	NOUN	n	Intens=Yes|Polarity=Neg|Rel=NCont	0	root	_	Conf=media
+4	ko	ko	DET	dem	_	5	det	_	_
+5	teko	eko	NOUN	n	_	7	obj	_	_
+6	ene	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	7	nsubj	_	_
+7	ipotareme	potar	NOUN	n	Mood=Sub|Rel=NCont	3	advcl	_	_
+8	imojaŋa	mojaŋ	VERB	v	Rel=NCont|VerbForm=Ger	3	xcomp	_	Conf=media|SpaceAfter=No
+9	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.2.s35
+# text = Eβokʷej βe neruβa, sargento-mor Dom Diogo Pinheiro, ajmono ajpo pereko rese.
+# text_orig = Ebokûeî bé nde ruba, sargento-mor Dom Diogo Pinheiro, aîmondó aîpó pe rekó resé.
+# text_por = Eu envio também esse teu tio (ou ‘primo do teu pai’), o sargento-mor Dom Diogo Pinheiro, para vocês fazerem isso.
+# source_ref = p. 26
+# text_status = automatico
+# annotation = automatico
+1	Eβokʷej	kʷe	ADV	adv	_	12	advmod	_	Conf=media
+2	βe	βe	ADV	adv	_	1	advmod	_	_
+3	neruβa	uβ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	12	obj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	sargento	sargento	NOUN	n	_	9	nmod	_	Conf=media|SpaceAfter=No
+6	-	-	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+7	mor	mor	PROPN	propn	_	5	flat	_	Conf=media
+8	Dom	dom	NOUN	n	_	9	nmod	_	Conf=media
+9	Diogo	Diogo	PROPN	propn	_	3	appos	_	_
+10	Pinheiro	Pinheiro	PROPN	propn	_	9	flat	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	ajmono	so	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
+13	ajpo	ajpo	DET	dem	_	14	det	_	_
+14	pereko	eko	NOUN	n	Number[psor]=Plur|Person[psor]=2|Rel=Cont	12	obl	_	_
+15	rese	ese	ADP	posp	Rel=Cont	14	case	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	12	punct	_	_
+
+# sent_id = camaroes.2.s36
+# text = Paʔi Tupana ko teko rese tapepopɨtɨβõ perekokaturama rese, ʃeremimotara rupi.
+# text_orig = Pa’i Tupana kó tekó resé ta pe popytybõ pe rekokaturama resé, xe remimotara rupi.
+# text_por = Que o Senhor Deus ajude vocês nisso, para sua felicidade, conforme a minha vontade.
+# source_ref = p. 26
+# text_status = automatico
+# annotation = automatico
+1	Paʔi	paʔi	NOUN	n	_	2	compound	_	_
+2	Tupana	Tupã	PROPN	propn	_	6	nsubj	_	_
+3	ko	ko	DET	dem	_	4	det	_	_
+4	teko	eko	NOUN	n	_	6	obl	_	_
+5	rese	ese	ADP	posp	Rel=Cont	4	case	_	_
+6	tapepopɨtɨβõ	popɨtɨβõ	VERB	v	Mood=Per|Number[obj]=Plur|Person[obj]=2|Person[subj]=3	0	root	_	Conf=media
+7	perekokaturama	ekokatu	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2|Rel=Cont|Tense=Fut	6	obl	_	_
+8	rese	ese	ADP	posp	Rel=Cont	7	case	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	6	punct	_	_
+10	ʃeremimotara	emimotar	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1|Rel=Cont	6	obl	_	_
+11	rupi	upi	ADP	posp	Rel=Cont	10	case	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = camaroes.2.s37
+# text = Oje, 4 de outubro de 1645.
+# text_orig = Oye, 4 de outubro de 1645.
+# text_por = Hoje, 4 de outubro de 1645.
+# source_ref = p. 26
+# text_status = automatico
+# annotation = automatico
+1	Oje	oje	ADV	adv	AdvType=Temp	0	root	_	Conf=media|SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	4	4	NUM	num	NumType=Card	1	appos	_	_
+4	de	de	ADP	posp	_	5	case	_	Conf=media
+5	outubro	outubro	NOUN	n	_	3	nmod	_	_
+6	de	de	ADP	posp	_	7	case	_	Conf=media
+7	1645	1645	NUM	num	NumType=Card	5	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.2.s38
+# text = Opaβejẽ peruβa Capp.am Mor Camarão
+# text_orig = Opabenhẽ pe ruba Capp.am Mor Camarão
+# text_por = O pai de todos vocês, Capitão-Mor Camarão
+# source_ref = p. 26
+# text_status = automatico
+# annotation = automatico
+1	Opaβejẽ	opaβejẽ	PRON	pron	PronType=Tot	2	nmod	_	_
+2	peruβa	uβ	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2|Rel=Cont	0	root	_	_
+3	Capp	capitão	NOUN	n	_	7	nmod	_	Conf=media|SpaceAfter=No
+4	.	.	PUNCT	punct	Typo=Yes	3	punct	_	SpaceAfter=No
+5	am	_	X	_	_	3	goeswith	_	_
+6	Mor	mor	PROPN	propn	_	3	flat	_	Conf=media
+7	Camarão	Camarão	PROPN	propn	_	2	appos	_	_
+
+# sent_id = camaroes.3.s01
+# text = Paʔi Tupana ko ʃepapera towerosɨkatu nemaraneʔɨma supe ʃerorɨβawama rese.
+# text_orig = Pa’i Tupana kó xe papera t’ogûerosykatu nde marane’yma supé xe rorybagûama resé.
+# text_por = Que o Senhor Deus faça chegar bem esta minha carta Consigo, para tua salvação e para minha alegria também.
+# source_ref = p. 28
+# text_status = automatico
+# annotation = automatico
+1	Paʔi	paʔi	NOUN	n	_	2	compound	_	_
+2	Tupana	Tupã	PROPN	propn	_	5	nsubj	_	_
+3	ko	ko	DET	dem	_	4	det	_	_
+4	ʃepapera	paper	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	5	obj	_	_
+5	towerosɨkatu	sɨk	VERB	v	Intens=Yes|Mood=Per|Person[obj]=3|Person[subj]=3|Voice=SCau	0	root	_	Conf=media
+6	nemaraneʔɨma	maran	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Polarity=Neg|Priv=Yes	5	obl	_	_
+7	supe	supe	ADP	posp	Rel=Cont	6	case	_	_
+8	ʃerorɨβawama	orɨβ	NOUN	n	Case=Ref|Nomzr=Circ|Number[psor]=Sing|Person[psor]=1|Rel=Cont|Tense=Fut	5	obl	_	_
+9	rese	ese	ADP	posp	Rel=Cont	8	case	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = camaroes.3.s02
+# text = Ise ã ke, Vargem pupe, ʃerekoape, naʃemarani jẽ eneβe maʔe mojaŋawama rese, ʃeremimotara rupikatu.
+# text_orig = Ixé ã ké, Vargem pupé, xe rekoápe, na xe marani nhẽ endébe ma’e monhangagûama resé, xe remimotara rupikatu.
+# text_por = Eu, aqui, na Vargem, onde moro, não ajo mal ao fazer a ti as coisas, conforme é da minha vontade.
+# source_ref = p. 28
+# text_status = automatico
+# annotation = automatico
+1	Ise	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	10	nsubj	_	_
+2	ã	ã	PART	prcl	_	10	discourse	_	_
+3	ke	ke	ADV	adv	_	10	advmod	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	10	punct	_	_
+5	Vargem	Vargem	PROPN	propn	_	10	obl	_	_
+6	pupe	pupe	ADP	posp	Rel=Cont	5	case	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	10	punct	_	_
+8	ʃerekoape	eko	NOUN	n	Case=Loc|Number[psor]=Sing|Person[psor]=1|Rel=Cont	10	obl	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	naʃemarani	maran	NOUN	n	Number[psor]=Sing|Person[psor]=1|Polarity=Neg	0	root	_	Conf=media
+11	jẽ	jẽ	PART	prcl	_	10	discourse	_	_
+12	eneβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	14	obl	_	_
+13	maʔe	maʔe	NOUN	n	_	14	nmod	_	_
+14	mojaŋawama	mojaŋ	NOUN	n	Case=Ref|Nomzr=Circ|Tense=Fut	10	obl	_	Conf=media
+15	rese	ese	ADP	posp	Rel=Cont	14	case	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	10	punct	_	_
+17	ʃeremimotara	emimotar	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1|Rel=Cont	10	obl	_	_
+18	rupikatu	upi	ADP	posp	Intens=Yes|Rel=Cont	17	case	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = camaroes.3.s03
+# text = Ajmono βejẽ ã ʃejeʔeŋa eneβe neanameteramo witekoβo e.
+# text_orig = Aîmondó benhẽ ã xe nhe’enga endébe nde anametéramo gûitekóbo é.
+# text_por = Envio-te estas minhas palavras novamente, sendo teu verdadeiro parente.
+# source_ref = p. 29
+# text_status = automatico
+# annotation = automatico
+1	Ajmono	so	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
+2	βejẽ	βejẽ	ADV	adv	_	1	advmod	_	_
+3	ã	ã	PART	prcl	_	1	discourse	_	_
+4	ʃejeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	1	obj	_	_
+5	eneβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	1	obl	_	_
+6	neanameteramo	anam	NOUN	n	Case=Tra|Intens=Yes|Number[psor]=Sing|Person[psor]=2	7	obl	_	_
+7	witekoβo	iko	VERB	v	Number=Sing|Person=1|VerbForm=Ger	1	advcl	_	Conf=media
+8	e	e	PART	prcl	_	7	discourse	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.3.s04
+# text = Terejukaukar βejẽ e serã janu eneβe ko ʃepapera rerasoara?
+# text_orig = T’ereîukáukar benhẽ é serã nhandu endébe kó xe papera rerasoara?
+# text_por = Hás de mandar matar novamente, como antes fizeste, o que te leva esta minha carta?
+# source_ref = p. 29
+# text_status = automatico
+# annotation = automatico
+1	Terejukaukar	juka	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=Cau	0	root	_	Conf=media
+2	βejẽ	βejẽ	ADV	adv	_	1	advmod	_	_
+3	e	e	PART	prcl	_	2	discourse	_	_
+4	serã	serã	PART	prcl	Int=Yes	1	discourse	_	_
+5	janu	janu	ADV	adv	_	1	advmod	_	Conf=media
+6	eneβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	9	obl	_	_
+7	ko	ko	DET	dem	_	8	det	_	_
+8	ʃepapera	paper	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	9	nmod	_	_
+9	rerasoara	so	NOUN	n	Case=Ref|Nomzr=Ag|Rel=Cont|Voice=SCau	1	obj	_	Conf=media|SpaceAfter=No
+10	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.3.s05
+# text = Maʔẽ raʔe amõ erejukaukar ɨwa, aʔeβaʔe ã ajkuwaβ ɨwã.
+# text_orig = Ma’ẽ ra’e amõ ereîukaukar ygûá, a’eba’e ã aîkugûab ygûã.
+# text_por = Que mandaste matar o outro, isso eu já sei.
+# source_ref = p. 29
+# text_status = automatico
+# annotation = automatico
+1	Maʔẽ	maʔẽ	ADV	adv	_	4	advmod	_	Conf=media
+2	raʔe	raʔe	PART	prcl	Evident=Nfh	4	discourse	_	_
+3	amõ	amõ	PRON	pron	PronType=Ind	4	obj	_	_
+4	erejukaukar	juka	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=Cau	0	root	_	_
+5	ɨwa	ɨwã	ADV	adv	AdvType=Temp	4	advmod	_	Conf=media|SpaceAfter=No
+6	,	,	PUNCT	punct	_	4	punct	_	_
+7	aʔeβaʔe	aʔe	PRON	pron	PronType=Dem	9	obj	_	_
+8	ã	ã	PART	prcl	_	9	discourse	_	_
+9	ajkuwaβ	kʷaβ	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1	4	parataxis	_	_
+10	ɨwã	ɨwã	ADV	adv	AdvType=Temp	9	advmod	_	Conf=media|SpaceAfter=No
+11	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.3.s06
+# text = Ko marana pupe, teko kuwaparamo witekoβo e, naʃeputupaβi ajpo nereko rese.
+# text_orig = Kó marana pupé, tekó kugûaparamo gûitekóbo é, na xe putupabi aîpó nde rekó resé.
+# text_por = Nesta guerra, conhecendo eu bem os fatos, não estou admirado com esse teu comportamento.
+# source_ref = p. 29
+# text_status = automatico
+# annotation = automatico
+1	Ko	ko	DET	dem	_	2	det	_	_
+2	marana	maran	NOUN	n	Case=Ref	7	obl	_	_
+3	pupe	pupe	ADP	posp	Rel=Cont	2	case	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	7	punct	_	_
+5	teko	eko	NOUN	n	_	6	nmod	_	_
+6	kuwaparamo	kʷaβ	NOUN	n	Case=Tra|Nomzr=Ag	7	obl	_	_
+7	witekoβo	iko	VERB	v	Number=Sing|Person=1|VerbForm=Ger	10	advcl	_	Conf=media
+8	e	e	PART	prcl	_	7	discourse	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	naʃeputupaβi	putupaβ	NOUN	n	Number[psor]=Sing|Person[psor]=1|Polarity=Neg	0	root	_	Conf=media
+11	ajpo	ajpo	DET	dem	_	12	det	_	_
+12	nereko	eko	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	10	obl	_	_
+13	rese	ese	ADP	posp	Rel=Cont	12	case	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = camaroes.3.s07
+# text = Marãnamo?
+# text_orig = Marãnamo?
+# text_por = Por quê?
+# source_ref = p. 29
+# text_status = automatico
+# annotation = automatico
+1	Marãnamo	marãnamo	ADV	adv	_	0	root	_	SpaceAfter=No
+2	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.3.s08
+# text = Ajkuwakatu apɨaβaiβa pope nereko, nerekoβe aβe, ene sawsuβa.
+# text_orig = Aîkugûakatu apŷabaíba pópe nde rekó, nde rekobé abé, endé saûsuba.
+# text_por = Sei bem que estás nas mãos dos homens maus (dos holandeses) e que tu, além disso, estás bem e que gostas deles.
+# source_ref = p. 29
+# text_status = automatico
+# annotation = automatico
+1	Ajkuwakatu	kʷaβ	VERB	v	Intens=Yes|Number[subj]=Sing|Person[obj]=3|Person[subj]=1	0	root	_	Conf=media
+2	apɨaβaiβa	apɨaβaiβ	NOUN	n	Case=Ref	3	nmod	_	_
+3	pope	po	NOUN	n	Case=Loc	4	nmod	_	_
+4	nereko	eko	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	1	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	nerekoβe	ekoβe	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	4	conj	_	_
+7	aβe	aβe	ADV	adv	_	6	advmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	4	punct	_	_
+9	ene	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	10	nsubj	_	_
+10	sawsuβa	awsuβ	VERB	v	Rel=NCont|VerbForm=Ger	4	conj	_	Conf=media|SpaceAfter=No
+11	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.3.s09
+# text = Omour ã nerɨkeʔɨra, Capitão Diogo da Costa, nejeʔeŋwera iseβe imomewaβo.
+# text_orig = Omour ã nde ryke’yra, Capitão Diogo da Costa, nde nhe’engûera ixébe i mombegûabo.
+# text_por = Fizeram vir esse teu irmão, o Capitão Diogo da Costa, para me contar o que tu disseste.
+# source_ref = p. 29
+# text_status = automatico
+# annotation = automatico
+1	Omour	mour	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	Conf=media
+2	ã	ã	PART	prcl	_	1	discourse	_	_
+3	nerɨkeʔɨra	ɨkeʔɨr	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	1	obj	_	Conf=media|SpaceAfter=No
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	Capitão	capitão	NOUN	n	_	6	nmod	_	Conf=media
+6	Diogo	Diogo	PROPN	propn	_	3	appos	_	_
+7	da	de	ADP	posp	_	6	flat	_	Conf=media
+8	Costa	Costa	PROPN	propn	_	6	flat	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	1	punct	_	_
+10	nejeʔeŋwera	jeʔeŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Tense=Past	12	obj	_	_
+11	iseβe	ise	PRON	pron	Case=Dat|Number=Sing|Person=1|PronType=Prs	12	obl	_	_
+12	imomewaβo	momeʔu	VERB	v	Rel=NCont|VerbForm=Ger	1	advcl	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.3.s10
+# text = Karaiβa, nerawsupara raʔe nejeʔeŋwera owerur isupe, imomewaβo aʔe rupiβe.
+# text_orig = Karaíba, nde raûsupara ra’e nde nhe’engûera ogûerur i xupé, i mombegûabo a’e rupibé.
+# text_por = Dizem que um holandês, teu amigo, trouxe tua mensagem para ele, transmitindo-a conforme ela era.
+# source_ref = p. 29
+# text_status = automatico
+# annotation = automatico
+1	Karaiβa	karaiβ	NOUN	n	Case=Ref	6	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	nerawsupara	awsuβ	NOUN	n	Case=Ref|Nomzr=Ag|Number[psor]=Sing|Person[psor]=2|Rel=Cont	1	appos	_	_
+4	raʔe	raʔe	PART	prcl	Evident=Nfh	6	discourse	_	_
+5	nejeʔeŋwera	jeʔeŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Tense=Past	6	obj	_	_
+6	owerur	ur	VERB	v	Person[obj]=3|Person[subj]=3|Voice=SCau	0	root	_	_
+7	isupe	supe	ADP	posp	Rel=NCont	6	obl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	6	punct	_	_
+9	imomewaβo	momeʔu	VERB	v	Rel=NCont|VerbForm=Ger	6	advcl	_	_
+10	aʔe	aʔe	DET	dem	_	9	obl	_	_
+11	rupiβe	upi	ADP	posp	Rel=Cont	10	case	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = camaroes.3.s11
+# text = Nerɨkeʔɨra Capitão Diogo da Costa, ajmono eneβe ʃepapera rerasoβo koʔɨ ã.
+# text_orig = Nde ryke’yra Capitão Diogo da Costa, aîmondó endébe xe papera rerasóbo ko’y ã.
+# text_por = Envio-te teu irmão mais velho, o Capitão Diogo da Costa, para levar minha carta agora.
+# source_ref = p. 30
+# text_status = automatico
+# annotation = automatico
+1	Nerɨkeʔɨra	ɨkeʔɨr	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	7	obj	_	Conf=media
+2	Capitão	capitão	NOUN	n	_	3	nmod	_	Conf=media
+3	Diogo	Diogo	PROPN	propn	_	1	appos	_	_
+4	da	de	ADP	posp	_	3	flat	_	Conf=media
+5	Costa	Costa	PROPN	propn	_	3	flat	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	ajmono	so	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
+8	eneβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	7	obl	_	_
+9	ʃepapera	paper	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	10	obj	_	_
+10	rerasoβo	so	VERB	v	Rel=Cont|VerbForm=Ger|Voice=SCau	7	advcl	_	_
+11	koʔɨ	koʔɨr	ADV	adv	AdvType=Temp	10	advmod	_	_
+12	ã	ã	PART	prcl	_	7	discourse	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = camaroes.3.s12
+# text = Nerɨβɨra, Sargento-Mor Dom Diogo Pinheiro, ajmono eβokʷe kotɨ opaβejẽ perese, opaβejẽ peruβeteramo witekoβo e, cristãoramo.
+# text_orig = Nde rybyra, Sargento-Mor Dom Diogo Pinheiro, aîmondó ebokûé koty opabenhẽ pe resé, opabenhẽ pe rubetéramo gûitekóbo é, cristãoramo.
+# text_por = Mando para aí (também) teu irmão mais novo, o Sargento-Mor Dom Diogo Pinheiro, para apoiar vocês, sendo eu cristão e pai verdadeiro de todos.
+# source_ref = p. 30
+# text_status = automatico
+# annotation = automatico
+1	Nerɨβɨra	ɨβɨr	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	10	obj	_	Conf=media|SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	Sargento	sargento	NOUN	n	_	7	nmod	_	Conf=media|SpaceAfter=No
+4	-	-	PUNCT	punct	_	3	punct	_	SpaceAfter=No
+5	Mor	mor	PROPN	propn	_	3	flat	_	Conf=media
+6	Dom	dom	NOUN	n	_	7	nmod	_	Conf=media
+7	Diogo	Diogo	PROPN	propn	_	1	appos	_	_
+8	Pinheiro	Pinheiro	PROPN	propn	_	7	flat	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	ajmono	so	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
+11	eβokʷe	kʷe	DET	dem	_	10	obl	_	_
+12	kotɨ	kotɨ	ADP	posp	Rel=Cont	11	case	_	_
+13	opaβejẽ	opaβejẽ	PRON	pron	PronType=Tot	14	nmod	_	_
+14	perese	ese	ADP	posp	Number[psor]=Plur|Person[psor]=2|Rel=Cont	10	obl	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	10	punct	_	_
+16	opaβejẽ	opaβejẽ	PRON	pron	PronType=Tot	17	nmod	_	_
+17	peruβeteramo	uβ	NOUN	n	Case=Tra|Intens=Yes|Number[psor]=Plur|Person[psor]=2|Rel=Cont	18	obl	_	Conf=media
+18	witekoβo	iko	VERB	v	Number=Sing|Person=1|VerbForm=Ger	10	advcl	_	Conf=media
+19	e	e	PART	prcl	_	18	discourse	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	18	punct	_	_
+21	cristãoramo	cristão	NOUN	n	Case=Tra	18	obl	_	Conf=media|SpaceAfter=No
+22	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = camaroes.3.s13
+# text = Janerupawera, janerekomojaŋawera, ene aβe, ã janeanama Paraiβɨwara, Kupawaoɨwara, Uruβuremɨwara, Ɨarerojɨwara, Wɨratiamɨwara, opaβejẽ kaʔatiŋɨwara raʔɨrwera, tekokuwaβeʔɨma reko rupi, nerete memẽ neʔaŋa.
+# text_orig = Nhandé rupagûera, nhandé rekomonhangagûera, endé abé, ã nhandé anama Paraibygûara, Kupagûaoygûara, Uruburemygûara, Yareroîygûara, Gûyratiamygûara, opabenhẽ ka’atingygûara ra’yrûera, tekokugûabe’yma rekó rupi, nde reté memẽ nde ‘anga.
+# text_por = Nossas antigas terras, nossos velhos ritos, tu com esses nossos parentes paraibanos, os de Cupaguaó, os de Uruburema, os de Jareroí, os de Guiratiamim, todos os antigos filhos dos habitantes da caatinga, tudo e todos estão sob as leis dos insensatos, assim como teu corpo e tua alma também estão.
+# source_ref = p. 30
+# text_status = automatico
+# annotation = automatico
+1	Janerupawera	upaβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont|Tense=Past	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	janerekomojaŋawera	ekomojaŋ	NOUN	n	Case=Ref|Clusivity=In|Nomzr=Circ|Number[psor]=Plur|Person[psor]=1|Rel=Cont|Tense=Past	1	conj	_	Conf=media|SpaceAfter=No
+4	,	,	PUNCT	punct	_	1	punct	_	_
+5	ene	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	1	conj	_	_
+6	aβe	aβe	ADV	adv	_	5	advmod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	1	punct	_	_
+8	ã	ã	PART	prcl	_	1	discourse	_	_
+9	janeanama	anam	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	1	conj	_	_
+10	Paraiβɨwara	Paraiβɨwara	PROPN	propn	_	9	appos	_	Conf=media|SpaceAfter=No
+11	,	,	PUNCT	punct	_	10	punct	_	_
+12	Kupawaoɨwara	Kupawaoɨwara	PROPN	propn	_	10	conj	_	Conf=media|SpaceAfter=No
+13	,	,	PUNCT	punct	_	10	punct	_	_
+14	Uruβuremɨwara	Uruβuremɨwara	PROPN	propn	_	10	conj	_	Conf=media|SpaceAfter=No
+15	,	,	PUNCT	punct	_	10	punct	_	_
+16	Ɨarerojɨwara	Ɨarerojɨwara	PROPN	propn	_	10	conj	_	Conf=media|SpaceAfter=No
+17	,	,	PUNCT	punct	_	10	punct	_	_
+18	Wɨratiamɨwara	Wɨratiamɨwara	PROPN	propn	_	10	conj	_	Conf=media|SpaceAfter=No
+19	,	,	PUNCT	punct	_	1	punct	_	_
+20	opaβejẽ	opaβejẽ	PRON	pron	PronType=Tot	21	nmod	_	_
+21	kaʔatiŋɨwara	kaʔatiŋɨwar	NOUN	n	Case=Ref	22	nmod	_	Conf=media
+22	raʔɨrwera	aʔɨr	NOUN	n	Case=Ref|Rel=Cont|Tense=Past	1	conj	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	1	punct	_	_
+24	tekokuwaβeʔɨma	ekokʷaβ	NOUN	n	Case=Ref|Polarity=Neg|Priv=Yes|Rel=Abs	25	nmod	_	Conf=media
+25	reko	eko	NOUN	n	Rel=Cont	1	obl	_	_
+26	rupi	upi	ADP	posp	Rel=Cont	25	case	_	SpaceAfter=No
+27	,	,	PUNCT	punct	_	1	punct	_	_
+28	nerete	ete	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	1	conj	_	_
+29	memẽ	memẽ	ADV	adv	AdvType=Temp	30	advmod	_	_
+30	neʔaŋa	ʔaŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2	1	conj	_	SpaceAfter=No
+31	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.3.s14
+# text = Ene imokajema βejẽ jã swi e ã ʃejeʔeŋa ajmono eneβe apɨaβaiβa swi nesemawama rese.
+# text_orig = Endé i mokanhema benhẽ nhã suí é ã xe nhe’enga aîmondó endébe apŷabaíba suí nde semagûama resé.
+# text_por = Para que tu não continues a prejudicá-los, como costumas fazer, estas minhas palavras eu te mando para que tu saias de perto dos (holandeses), homens ruins.
+# source_ref = p. 31
+# text_status = automatico
+# annotation = automatico
+1	Ene	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	2	nsubj	_	_
+2	imokajema	mokajem	NOUN	n	Case=Ref|Rel=NCont	9	obl	_	_
+3	βejẽ	βejẽ	ADV	adv	_	2	advmod	_	_
+4	jã	jã	ADV	adv	_	2	advmod	_	Conf=media
+5	swi	swi	ADP	posp	_	2	case	_	Conf=media
+6	e	e	PART	prcl	_	2	discourse	_	_
+7	ã	ã	PART	prcl	_	9	discourse	_	_
+8	ʃejeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	9	obj	_	_
+9	ajmono	so	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
+10	eneβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	9	obl	_	_
+11	apɨaβaiβa	apɨaβaiβ	NOUN	n	Case=Ref	13	obl	_	_
+12	swi	swi	ADP	posp	_	11	case	_	Conf=media
+13	nesemawama	sem	NOUN	n	Case=Ref|Nomzr=Circ|Number[psor]=Sing|Person[psor]=2|Tense=Fut	9	obl	_	Conf=media
+14	rese	ese	ADP	posp	Rel=Cont	13	case	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	9	punct	_	_
+
+# sent_id = camaroes.3.s15
+# text = Emonãnamo, terejmoaβaiβɨne apɨaβaiβa swi opaβejẽ janeanama rerosemawama?
+# text_orig = Emonãnamo, t’ereîmoabaíbyne apŷabaíba suí opabenhẽ nhandé anama rerosemagûama?
+# text_por = Portanto, tu hás de dificultar a retirada de toda a nossa gente deles?
+# source_ref = p. 31
+# text_status = automatico
+# annotation = automatico
+1	Emonãnamo	emonãnamo	ADV	adv	_	3	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	terejmoaβaiβɨne	aβaiβ	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Tense=Fut|Voice=Cau	0	root	_	Conf=media
+4	apɨaβaiβa	apɨaβaiβ	NOUN	n	Case=Ref	8	obl	_	_
+5	swi	swi	ADP	posp	Rel=Cont	4	case	_	_
+6	opaβejẽ	opaβejẽ	PRON	pron	PronType=Tot	7	nmod	_	_
+7	janeanama	anam	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	8	nmod	_	_
+8	rerosemawama	sem	NOUN	n	Case=Ref|Nomzr=Circ|Rel=Cont|Tense=Fut|Voice=SCau	3	obj	_	Conf=media|SpaceAfter=No
+9	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.3.s16
+# text = Nijaβaiβaŋaj ene ãwa rerosema, ene ipotareme.
+# text_orig = N’iî abaibangaî endé ãgûa rerosema, endé i potareme.
+# text_por = Não é difícil, não que tu saias com eles, se tu o quiseres.
+# source_ref = p. 31
+# text_status = automatico
+# annotation = automatico
+1	Nijaβaiβaŋaj	aβaiβ	NOUN	n	Intens=Yes|Polarity=Neg|Rel=NCont	0	root	_	Conf=media
+2	ene	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	4	nsubj	_	_
+3	ãwa	ãwa	PRON	pron	PronType=Dem	4	obj	_	Conf=media
+4	rerosema	sem	VERB	v	Rel=Cont|VerbForm=Ger|Voice=SCau	1	advcl	_	Conf=media|SpaceAfter=No
+5	,	,	PUNCT	punct	_	1	punct	_	_
+6	ene	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	7	nsubj	_	_
+7	ipotareme	potar	NOUN	n	Mood=Sub|Rel=NCont	1	advcl	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.3.s17
+# text = Emonãnamo, etejeumẽ ã janeanama tekokuwaβeʔɨma reko rupi ejkoβo, ejemokajẽetekatwaβone.
+# text_orig = Emonãnamo, etenheumẽ ã nhandé anama tekokugûabe’yma rekó rupi eîkóbo, enhemokanhẽetekatûabone.
+# text_por = Portanto, evita estar segundo a lei desses nossos parentes insensatos, desgraçando-te muitíssimo.
+# source_ref = p. 31
+# text_status = automatico
+# annotation = automatico
+1	Emonãnamo	emonãnamo	ADV	adv	_	3	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	etejeumẽ	etejẽumẽ	VERB	v	Mood=Imp|Number=Sing|Person=2|Polarity=Neg	0	root	_	Conf=media
+4	ã	ã	PART	prcl	_	3	discourse	_	_
+5	janeanama	anam	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	7	nmod	_	_
+6	tekokuwaβeʔɨma	ekokʷaβ	NOUN	n	Case=Ref|Polarity=Neg|Priv=Yes|Rel=Abs	5	nmod	_	Conf=media
+7	reko	eko	NOUN	n	Rel=Cont	9	obl	_	_
+8	rupi	upi	ADP	posp	Rel=Cont	7	case	_	_
+9	ejkoβo	iko	VERB	v	Number=Sing|Person=2|VerbForm=Ger	3	advcl	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	9	punct	_	_
+11	ejemokajẽetekatwaβone	mokajem	VERB	v	Intens=Yes|Number=Sing|Person=2|Reflex=Yes|Tense=Fut|VerbForm=Ger	9	advcl	_	Conf=media|SpaceAfter=No
+12	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.3.s18
+# text = Emokʷej βe nerɨβɨra, Dom Diogo Pinheiro, ajmono eβokʷe kotɨ, kʷepe nesẽme apɨaβaiβa swi, nepɨsɨrõarama rese.
+# text_orig = Emokûeî bé nde rybyra, Dom Diogo Pinheiro, aîmondó ebokûé koty, kûépe nde sẽme apŷabaíba suí, nde pysyrõarama resé.
+# text_por = Também envio para aí esse teu irmão mais novo, Dom Diogo Pinheiro, se tu saíres para longe dos (holandeses,) homens maus, para que te salves.
+# source_ref = p. 31
+# text_status = automatico
+# annotation = automatico
+1	Emokʷej	emokʷej	ADV	adv	_	9	advmod	_	Conf=media
+2	βe	βe	ADV	adv	_	1	advmod	_	_
+3	nerɨβɨra	ɨβɨr	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	9	obj	_	Conf=media|SpaceAfter=No
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	Dom	dom	NOUN	n	_	6	nmod	_	Conf=media
+6	Diogo	Diogo	PROPN	propn	_	3	appos	_	_
+7	Pinheiro	Pinheiro	PROPN	propn	_	6	flat	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	ajmono	so	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
+10	eβokʷe	kʷe	DET	dem	_	9	obl	_	_
+11	kotɨ	kotɨ	ADP	posp	Rel=Cont	10	case	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	9	punct	_	_
+13	kʷepe	kʷepe	ADV	adv	_	14	advmod	_	_
+14	nesẽme	sem	NOUN	n	Case=Loc|Number[psor]=Sing|Person[psor]=2	9	advcl	_	_
+15	apɨaβaiβa	apɨaβaiβ	NOUN	n	Case=Ref	14	obl	_	_
+16	swi	swi	ADP	posp	Rel=Cont	15	case	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	9	punct	_	_
+18	nepɨsɨrõarama	pɨsɨrõ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Tense=Fut	9	obl	_	Conf=media
+19	rese	ese	ADP	posp	Rel=Cont	18	case	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	9	punct	_	_
+
+# sent_id = camaroes.3.s19
+# text = Emonãnamo, nesẽ janone, terejmoʔekatu nerɨβɨra nerekorama rese.
+# text_orig = Emonãnamo, nde sẽ nhanondé, t’ereîmo’ekatu nde rybyra nde rekorama resé.
+# text_por = Assim, antes de saíres, que faças teu irmão ficar bem, (deixando-o são e salvo).
+# source_ref = p. 32
+# text_status = automatico
+# annotation = automatico
+1	Emonãnamo	emonãnamo	ADV	adv	_	6	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	6	punct	_	_
+3	nesẽ	sem	NOUN	n	Number[psor]=Sing|Person[psor]=2	6	obl	_	Conf=media
+4	janone	janone	ADP	posp	_	3	case	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	terejmoʔekatu	ʔekatu	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=Cau	0	root	_	Conf=media
+7	nerɨβɨra	ɨβɨr	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	6	obj	_	Conf=media
+8	nerekorama	eko	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont|Tense=Fut	6	obl	_	_
+9	rese	ese	ADP	posp	Rel=Cont	8	case	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = camaroes.3.s20
+# text = Emonãnamo, neramɨ̃ja, tujβaʔe Araruna, neruβa Jawarari, amõ opaβejẽ janeanama tererur, senosema.
+# text_orig = Emonãnamo, nde ramỹînha, tuîba’e Araruna, nde ruba Îagûarari, amõ opabenhẽ nhandé anama t’ererur, senosema.
+# text_por = Portanto, traze teu avô, o velho Araruna, teu pai Jaguarari, todos os outros parentes nossos, fazendo-os sair contigo daí.
+# source_ref = p. 32
+# text_status = automatico
+# annotation = automatico
+1	Emonãnamo	emonãnamo	ADV	adv	_	14	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	14	punct	_	_
+3	neramɨ̃ja	amɨj	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	14	obj	_	Conf=media|SpaceAfter=No
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	tujβaʔe	tui	NOUN	n	Nomzr=Rel	6	nmod	_	Conf=media
+6	Araruna	Araruna	PROPN	propn	_	3	appos	_	Conf=media|SpaceAfter=No
+7	,	,	PUNCT	punct	_	3	punct	_	_
+8	neruβa	uβ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	3	conj	_	_
+9	Jawarari	Jawarari	PROPN	propn	_	8	appos	_	Conf=media|SpaceAfter=No
+10	,	,	PUNCT	punct	_	3	punct	_	_
+11	amõ	amõ	PRON	pron	PronType=Ind	13	nmod	_	_
+12	opaβejẽ	opaβejẽ	PRON	pron	PronType=Tot	13	nmod	_	_
+13	janeanama	anam	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	3	conj	_	_
+14	tererur	ur	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=SCau	0	root	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	14	punct	_	_
+16	senosema	sem	VERB	v	Rel=NCont|VerbForm=Ger|Voice=SCau	14	advcl	_	Conf=media|SpaceAfter=No
+17	.	.	PUNCT	punct	_	14	punct	_	_
+
+# sent_id = camaroes.3.s21
+# text = Koβaʔe teko, maʔewasuete eneβene, ene imojaŋeme El Rey supene.
+# text_orig = Koba’e tekó, ma’egûasueté endébene, endé i monhangeme El Rey supéne.
+# text_por = Se tu fizeres isso para El Rey, será uma ação muito grandiosa de ti.
+# source_ref = p. 32
+# text_status = automatico
+# annotation = automatico
+1	Koβaʔe	ko	NOUN	n	Nomzr=Rel	2	nmod	_	Conf=media
+2	teko	eko	NOUN	n	_	4	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	maʔewasuete	maʔe	NOUN	n	Degree=Aug|Intens=Yes	0	root	_	Conf=media
+5	eneβene	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs|Tense=Fut	4	obl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	4	punct	_	_
+7	ene	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	8	nsubj	_	_
+8	imojaŋeme	mojaŋ	NOUN	n	Mood=Sub|Rel=NCont	4	advcl	_	_
+9	El	El	PROPN	propn	_	8	obl	_	_
+10	Rey	Rey	PROPN	propn	_	9	flat	_	_
+11	supene	supe	ADP	posp	Rel=Cont|Tense=Fut	9	case	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.3.s22
+# text = Koβe ajko eneβe nereko rese, ikaneʔõβaʔerama.
+# text_orig = Kobé aîkó endébe nde rekó resé, i kane’õba’erama.
+# text_por = Eis que estou junto a ti para apoiar tua ação, que será desgastante.
+# source_ref = p. 32
+# text_status = automatico
+# annotation = automatico
+1	Koβe	ko	ADV	adv	_	2	advmod	_	Conf=media
+2	ajko	iko	VERB	v	Number=Sing|Person=1	0	root	_	_
+3	eneβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	2	obl	_	_
+4	nereko	eko	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	2	obl	_	_
+5	rese	ese	ADP	posp	Rel=Cont	4	case	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	4	punct	_	_
+7	ikaneʔõβaʔerama	kaneʔõ	NOUN	n	Case=Ref|Nomzr=Rel|Rel=NCont|Tense=Fut	4	appos	_	Conf=media|SpaceAfter=No
+8	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = camaroes.3.s23
+# text = Naapɨaβaiβa nererekopʷera jaβe ruã irã erejkone.
+# text_orig = Na apŷabaíba nde rerekopûera îabé ruã irã ereîkóne.
+# text_por = Tu viverás futuramente não como os homens maus te trataram.
+# source_ref = p. 32
+# text_status = automatico
+# annotation = automatico
+1	Naapɨaβaiβa	apɨaβaiβ	NOUN	n	Case=Ref|Polarity=Neg	2	nmod	_	_
+2	nererekopʷera	ereko	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont|Tense=Past	6	obl	_	Conf=media
+3	jaβe	jaβe	ADP	posp	Rel=Cont	2	case	_	_
+4	ruã	ruã	PART	prcl	Polarity=Neg	2	advmod	_	_
+5	irã	irã	ADV	adv	AdvType=Temp	6	advmod	_	_
+6	erejkone	iko	VERB	v	Number=Sing|Person=2|Tense=Fut	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = camaroes.3.s24
+# text = Emonãnamo, eroβjar ʃejeʔeŋa.
+# text_orig = Emonãnamo, erobîar xe nhe’enga.
+# text_por = Portanto, crê em minhas palavras.
+# source_ref = p. 32
+# text_status = automatico
+# annotation = automatico
+1	Emonãnamo	emonãnamo	ADV	adv	_	3	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	eroβjar	eroβjar	VERB	v	Mood=Imp|Number[subj]=Sing|Person[obj]=3|Person[subj]=2	0	root	_	_
+4	ʃejeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	3	obj	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.3.s25
+# text = Opaβejẽ moradores nemomeʔukatu iseβe, koβaʔe rese ʃerorɨβete witekoβo.
+# text_orig = Opabenhẽ moradores nde mombe’ukatu ixébe, koba’e resé xe rorybeté gûitekóbo.
+# text_por = Todos os moradores te elogiam para mim, ficando eu muito feliz por isso.
+# source_ref = p. 32
+# text_status = automatico
+# annotation = automatico
+1	Opaβejẽ	opaβejẽ	PRON	pron	PronType=Tot	2	nmod	_	_
+2	moradores	morador	NOUN	n	Number=Plur	3	nsubj	_	Conf=media
+3	nemomeʔukatu	momeʔu	NOUN	n	Intens=Yes|Number[psor]=Sing|Person[psor]=2	0	root	_	Conf=media
+4	iseβe	ise	PRON	pron	Case=Dat|Number=Sing|Person=1|PronType=Prs	3	obl	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	3	punct	_	_
+6	koβaʔe	ko	NOUN	n	Nomzr=Rel	8	obl	_	Conf=media
+7	rese	ese	ADP	posp	Rel=Cont	6	case	_	_
+8	ʃerorɨβete	orɨβ	NOUN	n	Intens=Yes|Number[psor]=Sing|Person[psor]=1|Rel=Cont	9	obl	_	_
+9	witekoβo	iko	VERB	v	Number=Sing|Person=1|VerbForm=Ger	3	advcl	_	Conf=media|SpaceAfter=No
+10	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.3.s26
+# text = Ajpo jõ ʃejeʔeŋa eneβe.
+# text_orig = Aîpó nhõ xe nhe’enga endébe.
+# text_por = Minhas palavras a ti são somente estas.
+# source_ref = p. 33
+# text_status = automatico
+# annotation = automatico
+1	Ajpo	ajpo	DET	dem	_	3	nsubj	_	_
+2	jõ	jõ	ADV	adv	_	1	advmod	_	_
+3	ʃejeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	0	root	_	_
+4	eneβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	3	obl	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.3.s27
+# text = Paʔi Tupana tanepopɨtɨβõ nerekorama rese.
+# text_orig = Pa’i Tupana ta nde popytybõ nde rekorama resé.
+# text_por = Que o Senhor Deus te ajude em tudo o que fizeres.
+# source_ref = p. 33
+# text_status = automatico
+# annotation = automatico
+1	Paʔi	paʔi	NOUN	n	_	2	compound	_	_
+2	Tupana	Tupã	PROPN	propn	_	3	nsubj	_	_
+3	tanepopɨtɨβõ	popɨtɨβõ	VERB	v	Mood=Per|Number[obj]=Sing|Person[obj]=2|Person[subj]=3	0	root	_	Conf=media
+4	nerekorama	eko	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont|Tense=Fut	3	obl	_	_
+5	rese	ese	ADP	posp	Rel=Cont	4	case	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.3.s28
+# text = Oje, 4 de outubro de 1645.
+# text_orig = Oîe, 4 de outubro de 1645.
+# text_por = Hoje, 4 de outubro de 1645.
+# source_ref = p. 33
+# text_status = automatico
+# annotation = automatico
+1	Oje	oje	ADV	adv	AdvType=Temp	0	root	_	Conf=media|SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	4	4	NUM	num	NumType=Card	1	appos	_	_
+4	de	de	ADP	posp	_	5	case	_	Conf=media
+5	outubro	outubro	NOUN	n	_	3	nmod	_	_
+6	de	de	ADP	posp	_	7	case	_	Conf=media
+7	1645	1645	NUM	num	NumType=Card	5	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.3.s29
+# text = Opaβejẽ janeruβa rekoβjara, nerɨkeʔɨra, Cappam Mor Camarão.
+# text_orig = Opabenhẽ nhandé ruba rekobîara, nde ryke’yra, Cappam Mor Camarão.
+# text_por = O substituto de todos os nossos pais, Teu irmão mais velho, Capitão-Mor Camarão
+# source_ref = p. 33
+# text_status = automatico
+# annotation = automatico
+1	Opaβejẽ	opaβejẽ	PRON	pron	PronType=Tot	2	nmod	_	_
+2	janeruβa	uβ	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	3	nmod	_	_
+3	rekoβjara	ekoβjar	NOUN	n	Case=Ref|Rel=Cont	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	nerɨkeʔɨra	ɨkeʔɨr	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	3	appos	_	Conf=media|SpaceAfter=No
+6	,	,	PUNCT	punct	_	3	punct	_	_
+7	Cappam	capitão	NOUN	n	_	9	nmod	_	Conf=media
+8	Mor	mor	PROPN	propn	_	7	flat	_	Conf=media
+9	Camarão	Camarão	PROPN	propn	_	3	appos	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.4.s01
+# text = Paʔi Tupana e ʃepaperi towerosɨkatu nemaraneʔɨma supe, ʃerɨβɨri wɨ, Pero Potĩ wɨ.
+# text_orig = Pa’i Tupana é xe paperi t’ogûerosykatu nde marane’yma supé, xe rybyri gûy, Pero Potĩ gûy.
+# text_por = Que o próprio Deus chegue com minha cartinha para tua salvação, ó meu irmãozinho Pedro Poti.
+# source_ref = p. 35
+# text_status = automatico
+# annotation = automatico
+1	Paʔi	paʔi	NOUN	n	_	2	compound	_	_
+2	Tupana	Tupã	PROPN	propn	_	5	nsubj	_	_
+3	e	e	PART	prcl	_	2	discourse	_	_
+4	ʃepaperi	paper	NOUN	n	NonFoc=Yes|Number[psor]=Sing|Person[psor]=1	5	obj	_	Conf=media
+5	towerosɨkatu	sɨk	VERB	v	Intens=Yes|Mood=Per|Person[obj]=3|Person[subj]=3|Voice=SCau	0	root	_	Conf=media
+6	nemaraneʔɨma	maran	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Polarity=Neg|Priv=Yes	5	obl	_	_
+7	supe	supe	ADP	posp	Rel=Cont	6	case	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	5	punct	_	_
+9	ʃerɨβɨri	ɨβɨr	NOUN	n	NonFoc=Yes|Number[psor]=Sing|Person[psor]=1|Rel=Cont	5	vocative	_	Conf=media
+10	wɨ	wɨ	PART	prcl	Case=Voc	9	discourse	_	Conf=media|SpaceAfter=No
+11	,	,	PUNCT	punct	_	9	punct	_	_
+12	Pero	Pero	PROPN	propn	_	9	appos	_	Conf=media
+13	Potĩ	Potĩ	PROPN	propn	_	12	flat	_	Conf=media
+14	wɨ	wɨ	PART	prcl	Case=Voc	12	discourse	_	Conf=media|SpaceAfter=No
+15	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = camaroes.4.s02
+# text = Eβokʷe βe ʃepaperi jamono eneβe.
+# text_orig = Ebokûé bé xe paperi îamondó endébe.
+# text_por = Enviamos a ti também essa minha cartinha.
+# source_ref = p. 35
+# text_status = automatico
+# annotation = automatico
+1	Eβokʷe	kʷe	ADV	adv	_	4	advmod	_	Conf=media
+2	βe	βe	ADV	adv	_	1	advmod	_	_
+3	ʃepaperi	paper	NOUN	n	NonFoc=Yes|Number[psor]=Sing|Person[psor]=1	4	obj	_	Conf=media
+4	jamono	so	VERB	v	Clusivity=In|Number[subj]=Plur|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
+5	eneβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	4	obl	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.4.s03
+# text = Maʔe tekope erejmoasɨ?
+# text_orig = Ma’e tekópe ereîmoasy?
+# text_por = De que tens ressentimentos?
+# source_ref = p. 35
+# text_status = automatico
+# annotation = automatico
+1	Maʔe	maʔe	NOUN	n	_	2	nmod	_	_
+2	tekope	eko	NOUN	n	Case=Ref|Int=Yes|Rel=Abs	3	obj	_	Conf=media
+3	erejmoasɨ	asɨ	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=Cau	0	root	_	SpaceAfter=No
+4	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.4.s04
+# text = Jajemojãmɨterɨpe.
+# text_orig = Îaîemonhãmbyterype.
+# text_por = Nós nos dividimos ao meio.
+# source_ref = p. 35
+# text_status = automatico
+# annotation = automatico
+1	Jajemojãmɨterɨpe	mojaŋ	VERB	v	Clusivity=In|Number=Plur|Person=1|Reflex=Yes	0	root	_	Conf=media|SpaceAfter=No
+2	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.4.s05
+# text = Maʔepe erejmoasɨ?
+# text_orig = Ma’epe ereîmoasy?
+# text_por = De que te ressentes?
+# source_ref = p. 35
+# text_status = automatico
+# annotation = automatico
+1	Maʔepe	maʔe	NOUN	n	Case=Loc	2	obj	_	_
+2	erejmoasɨ	asɨ	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=Cau	0	root	_	SpaceAfter=No
+3	?	?	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = camaroes.4.s06
+# text = Ejor esema.
+# text_orig = Eîor esema.
+# text_por = Vem, saindo daí.
+# source_ref = p. 35
+# text_status = automatico
+# annotation = automatico
+1	Ejor	jor	VERB	v	Mood=Imp|Number=Sing|Person=2	0	root	_	Conf=media
+2	esema	sem	VERB	v	Number=Sing|Person=2|VerbForm=Ger	1	advcl	_	SpaceAfter=No
+3	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.4.s07
+# text = Akʷeme βe ajko ʃekaneʔõramo nerese.
+# text_orig = Akûéme bé aîkó xe kane’õramo nde resé.
+# text_por = Há já algum tempo estou ficando cansado de ti.
+# source_ref = p. 35
+# text_status = automatico
+# annotation = automatico
+1	Akʷeme	akʷeme	ADV	adv	AdvType=Temp	3	advmod	_	Conf=media
+2	βe	βe	ADV	adv	_	1	advmod	_	_
+3	ajko	iko	VERB	v	Number=Sing|Person=1	0	root	_	_
+4	ʃekaneʔõramo	kaneʔõ	NOUN	n	Case=Tra|Number[psor]=Sing|Person[psor]=1	3	obl	_	_
+5	nerese	ese	ADP	posp	Number[psor]=Sing|Person[psor]=2|Rel=Cont	4	obl	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.4.s08
+# text = Nerɨkeʔɨra βe, Capitão-Mor aβe, memẽ nerɨβɨri, Saligento-Mor aβe.
+# text_orig = Nde ryke’yra bé, Capitão-Mor abé, memẽ nde rybyri, Saligento-Mor abé.
+# text_por = Teu primo também, o Capitão-Mor também e, mais ainda, teu irmãozinho, o Sargento-Mor.
+# source_ref = p. 35
+# text_status = automatico
+# annotation = automatico
+1	Nerɨkeʔɨra	ɨkeʔɨr	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	0	root	_	Conf=media
+2	βe	βe	ADV	adv	_	1	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	1	punct	_	_
+4	Capitão	capitão	NOUN	n	_	1	conj	_	Conf=media|SpaceAfter=No
+5	-	-	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+6	Mor	mor	PROPN	propn	_	4	flat	_	Conf=media
+7	aβe	aβe	ADV	adv	_	4	advmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	1	punct	_	_
+9	memẽ	memẽ	ADV	adv	AdvType=Temp	10	advmod	_	_
+10	nerɨβɨri	ɨβɨr	NOUN	n	NonFoc=Yes|Number[psor]=Sing|Person[psor]=2|Rel=Cont	1	conj	_	Conf=media|SpaceAfter=No
+11	,	,	PUNCT	punct	_	10	punct	_	_
+12	Saligento	sargento	NOUN	n	_	10	appos	_	Conf=media|SpaceAfter=No
+13	-	-	PUNCT	punct	_	12	punct	_	SpaceAfter=No
+14	Mor	mor	PROPN	propn	_	12	flat	_	Conf=media
+15	aβe	aβe	ADV	adv	_	12	advmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.4.s09
+# text = Esemĩ, ko ʃepapera repʲaka rupiβe.
+# text_orig = Esemĩ, kó xe papera repîaka rupibé.
+# text_por = Sai, sem pensar mais, assim que leres esta minha carta.
+# source_ref = p. 35
+# text_status = automatico
+# annotation = automatico
+1	Esemĩ	sem	VERB	v	Mood=Imp|Number=Sing|Person=2	0	root	_	Conf=media|SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	ko	ko	DET	dem	_	4	det	_	_
+4	ʃepapera	paper	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	5	nmod	_	_
+5	repʲaka	epʲak	NOUN	n	Case=Ref|Rel=Cont	1	obl	_	Conf=media
+6	rupiβe	upi	ADP	posp	Rel=Cont	5	case	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.4.s10
+# text = Marãpe erejko apɨaβaiβa rawsupa?
+# text_orig = Marãpe ereîkó apŷabaíba raûsupa?
+# text_por = Por que estás gostando dos homens maus?
+# source_ref = p. 36
+# text_status = automatico
+# annotation = automatico
+1	Marãpe	marã	ADV	adv	Int=Yes	2	advmod	_	_
+2	erejko	iko	VERB	v	Number=Sing|Person=2	0	root	_	_
+3	apɨaβaiβa	apɨaβaiβ	NOUN	n	Case=Ref	4	obj	_	_
+4	rawsupa	awsuβ	VERB	v	Rel=Cont|VerbForm=Ger	2	advcl	_	SpaceAfter=No
+5	?	?	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = camaroes.4.s11
+# text = Isepe naʃerawsuβi jepe?
+# text_orig = Ixépe na xe raûsubi îepé?
+# text_por = E de mim tu não gostas?
+# source_ref = p. 36
+# text_status = automatico
+# annotation = automatico
+1	Isepe	ise	PRON	pron	Int=Yes|Number=Sing|Person=1|PronType=Prs	2	obl	_	_
+2	naʃerawsuβi	awsuβ	VERB	v	Number[obj]=Sing|Person[obj]=1|Polarity=Neg	0	root	_	Conf=media
+3	jepe	jepe	PRON	pron	Number=Sing|Person=2|PronType=Prs	2	nsubj	_	Conf=media|SpaceAfter=No
+4	?	?	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = camaroes.4.s12
+# text = Marãpe?
+# text_orig = Marãpe?
+# text_por = Por quê?
+# source_ref = p. 36
+# text_status = automatico
+# annotation = automatico
+1	Marãpe	marã	ADV	adv	Int=Yes	0	root	_	SpaceAfter=No
+2	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.4.s13
+# text = “Reʔĩ ko ʃeganã; ne ipo ahẽ” eʔjaβo ʃeβe, ʃepeʔaβo, nejosej ʃepemo?
+# text_orig = “Re´ĩ kó xe ganã; nde ipó ahẽ” e’îabo xebe, xe pe’abo, nde îoseî xépemo?
+# text_por = Dizendo-me que te enganam, que eu certamente sou um deles, repelindo-me, tu terias afeto por mim?
+# source_ref = p. 36
+# text_status = automatico
+# annotation = automatico
+1	“	“	PUNCT	punct	_	15	punct	_	SpaceAfter=No
+2	Reʔĩ	reʔĩ	PART	prcl	Speech=Woman	4	discourse	_	_
+3	ko	ko	ADV	adv	_	4	discourse	_	Conf=media
+4	ʃeganã	ganã	NOUN	n	Number[psor]=Sing|Person[psor]=1	10	ccomp	_	Conf=media|SpaceAfter=No
+5	;	;	PUNCT	punct	_	4	punct	_	_
+6	ne	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	8	nsubj	_	_
+7	ipo	ipo	ADV	adv	_	8	advmod	_	_
+8	ahẽ	ahẽ	NOUN	n	_	4	parataxis	_	SpaceAfter=No
+9	”	”	PUNCT	punct	_	10	punct	_	_
+10	eʔjaβo	ʔi	VERB	v	Number=Sing|Person=2|VerbForm=Ger	15	advcl	_	Conf=media
+11	ʃeβe	ise	PRON	pron	Case=Dat|Number=Sing|Person=1|PronType=Prs	10	obl	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	15	punct	_	_
+13	ʃepeʔaβo	peʔa	VERB	v	Person[psor]=1|VerbForm=Ger	15	advcl	_	Conf=media|SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	nejosej	sej	NOUN	n	Number[psor]=Sing|Person[psor]=2	0	root	_	Conf=media
+16	ʃepemo	ise	PRON	pron	Case=Dat|Number=Sing|Person=1|PronType=Prs	15	obl	_	Conf=media|SpaceAfter=No
+17	?	?	PUNCT	punct	_	15	punct	_	_
+
+# sent_id = camaroes.4.s14
+# text = Karaiβa neaŋaʔo najmomeʔuj ʃwe neβe?
+# text_orig = Karaíba nde anga’o naîmombe’uî xûé ndebe?
+# text_por = Não te contarei que os portugueses se importam contigo?
+# source_ref = p. 36
+# text_status = automatico
+# annotation = automatico
+1	Karaiβa	karaiβ	NOUN	n	Case=Ref	2	nmod	_	_
+2	neaŋaʔo	aŋaʔo	NOUN	n	Number[psor]=Sing|Person[psor]=2	3	obj	_	Conf=media
+3	najmomeʔuj	momeʔu	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Polarity=Neg	0	root	_	_
+4	ʃwe	ʃwe	PART	prcl	Polarity=Neg	3	advmod	_	_
+5	neβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	3	obl	_	SpaceAfter=No
+6	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.4.s15
+# text = Opotar ete karaiβa muruβisaβa nesema.
+# text_orig = Opotar eté karaíba murubixaba nde sema.
+# text_por = O chefe dos portugueses quer muito a tua saída.
+# source_ref = p. 36
+# text_status = automatico
+# annotation = automatico
+1	Opotar	potar	VERB	v	Person[obj]=3|Person[subj]=3	0	root	_	_
+2	ete	ete	ADV	adv	Intens=Yes	1	advmod	_	_
+3	karaiβa	karaiβ	NOUN	n	Case=Ref	4	nmod	_	_
+4	muruβisaβa	uβisaβ	NOUN	n	Case=Ref	1	nsubj	_	Conf=media
+5	nesema	sem	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2	1	obj	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.4.s16
+# text = Sorɨβete niã opaβejẽ karaiβeta Paraiβɨwara nejemeʔeŋawera rureme.
+# text_orig = Sorybeté niã opabenhẽ karaibetá Paraibygûara nde îeme’engagûera rureme.
+# text_por = Todos os portugueses da Paraíba ficariam muito felizes se viessem aqueles que se rendessem contigo.
+# source_ref = p. 36
+# text_status = automatico
+# annotation = automatico
+1	Sorɨβete	orɨβ	NOUN	n	Intens=Yes|Rel=NCont	0	root	_	_
+2	niã	niã	PART	prcl	_	1	discourse	_	_
+3	opaβejẽ	opaβejẽ	PRON	pron	PronType=Tot	4	nmod	_	_
+4	karaiβeta	karaiβ	NOUN	n	Number=Plur	1	nsubj	_	_
+5	Paraiβɨwara	Paraiβɨwara	PROPN	propn	_	4	appos	_	Conf=media
+6	nejemeʔeŋawera	meʔeŋ	NOUN	n	Case=Ref|Nomzr=Circ|Number[psor]=Sing|Person[psor]=2|Reflex=Yes|Tense=Past	7	nsubj	_	Conf=media
+7	rureme	ur	NOUN	n	Mood=Sub|Rel=Cont	1	advcl	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.4.s17
+# text = Nesema aβaime, ejmour aβa amõ ʃemoŋakʷapa tasone nerenosema, kojpo ene ikuwapaβa rupi.
+# text_orig = Nde sema abaíme, eîmour abá amõ xe mongakuapa t’asóne nde renosema, koîpó endé i kugûapaba rupi.
+# text_por = Se tua saída for difícil, manda algum índio para me informar disso, e eu vou para te retirar. Ou, então, avisa-me por um sinal teu.
+# source_ref = p. 36
+# text_status = automatico
+# annotation = automatico
+1	Nesema	sem	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2	2	nsubj	_	_
+2	aβaime	aβaiβ	NOUN	n	Mood=Sub	4	advcl	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	ejmour	mour	VERB	v	Mood=Imp|Number[subj]=Sing|Person[obj]=3|Person[subj]=2	0	root	_	_
+5	aβa	aβa	NOUN	n	_	4	obj	_	_
+6	amõ	amõ	PRON	pron	PronType=Ind	5	nmod	_	_
+7	ʃemoŋakʷapa	moŋakʷaβ	VERB	v	Person[psor]=1|VerbForm=Ger	4	advcl	_	_
+8	tasone	so	VERB	v	Mood=Per|Number=Sing|Person=1|Tense=Fut	4	advcl	_	_
+9	nerenosema	sem	VERB	v	Person[psor]=2|Rel=Cont|VerbForm=Ger|Voice=SCau	8	advcl	_	Conf=media|SpaceAfter=No
+10	,	,	PUNCT	punct	_	4	punct	_	_
+11	kojpo	kojpo	CCONJ	cconj	ConjType=Disj	13	cc	_	_
+12	ene	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	13	nmod	_	_
+13	ikuwapaβa	kʷaβ	NOUN	n	Case=Ref|Nomzr=Circ|Rel=NCont	4	conj	_	_
+14	rupi	upi	ADP	posp	Rel=Cont	13	case	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.4.s18
+# text = Omeʔẽmota niã moruβisaβa, nesema rese, maʔẽwasuete neβe.
+# text_orig = Ome’ẽmotá niã morubixaba, nde sema resé, ma’ẽgûasueté ndebe.
+# text_por = O chefe quer dar-te, por tua saída, algo muito grandioso.
+# source_ref = p. 37
+# text_status = automatico
+# annotation = automatico
+1-2	Omeʔẽmota	_	_	_	_	_	_	_	_
+1	Omeʔẽ	meʔeŋ	VERB	v	Person[obj]=3|Person[subj]=3	2	xcomp	_	_
+2	mota	potar	VERB	v	_	0	root	_	Conf=media
+3	niã	niã	PART	prcl	_	2	discourse	_	_
+4	moruβisaβa	moruβisaβ	NOUN	n	Case=Ref	2	nsubj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	2	punct	_	_
+6	nesema	sem	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2	2	obl	_	_
+7	rese	ese	ADP	posp	Rel=Cont	6	case	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	2	punct	_	_
+9	maʔẽwasuete	maʔe	NOUN	n	Degree=Aug|Intens=Yes	2	obj	_	Conf=media
+10	neβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	2	obl	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = camaroes.4.s19
+# text = Ejor esema.
+# text_orig = Eîor esema.
+# text_por = Vem, saindo daí.
+# source_ref = p. 37
+# text_status = automatico
+# annotation = automatico
+1	Ejor	jor	VERB	v	Mood=Imp|Number=Sing|Person=2	0	root	_	Conf=media
+2	esema	sem	VERB	v	Number=Sing|Person=2|VerbForm=Ger	1	advcl	_	SpaceAfter=No
+3	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.4.s20
+# text = Naʃerawsupe jepe?
+# text_orig = Na xe raûsupe îepé?
+# text_por = Tu não gostas de mim?
+# source_ref = p. 37
+# text_status = automatico
+# annotation = automatico
+1	Naʃerawsupe	awsuβ	VERB	v	Int=Yes|Number[obj]=Sing|Person[obj]=1|Polarity=Neg	0	root	_	Conf=media
+2	jepe	jepe	PRON	pron	Number=Sing|Person=2|PronType=Prs	1	nsubj	_	Conf=media|SpaceAfter=No
+3	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.4.s21
+# text = Omanõ rakaʔe nerɨβɨra Lippe Tokaja; janesɨ omanõ Musuʔɨpe.
+# text_orig = Omanõ raka’e nde rybyra Lippe Tokaîa; îandé sy omanõ Musu’ype.
+# text_por = Morreu teu irmão mais novo, Lippe Tocaia; nossa mãe morreu no Muçuí.
+# source_ref = p. 37
+# text_status = automatico
+# annotation = automatico
+1	Omanõ	manõ	VERB	v	Person=3	0	root	_	_
+2	rakaʔe	rakaʔe	ADV	adv	AdvType=Temp	1	advmod	_	_
+3	nerɨβɨra	ɨβɨr	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	1	nsubj	_	Conf=media
+4	Lippe	Lippe	PROPN	propn	_	3	appos	_	_
+5	Tokaja	Tokaja	PROPN	propn	_	4	flat	_	Conf=media|SpaceAfter=No
+6	;	;	PUNCT	punct	_	1	punct	_	_
+7	janesɨ	sɨ	NOUN	n	Clusivity=In|Number[psor]=Plur|Person[psor]=1	8	nsubj	_	_
+8	omanõ	manõ	VERB	v	Person=3	1	parataxis	_	_
+9	Musuʔɨpe	Musuʔɨpe	PROPN	propn	_	8	obl	_	Conf=media|SpaceAfter=No
+10	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.4.s22
+# text = Ajpo jote, ʃerɨβɨrɨ wɨ.
+# text_orig = Aîpó nhote, xe rybyry gûy.
+# text_por = Somente isso te digo, ó meu irmão mais novo.
+# source_ref = p. 37
+# text_status = automatico
+# annotation = automatico
+1	Ajpo	ajpo	DET	dem	_	0	root	_	_
+2	jote	jõ	ADV	adv	Foc=Yes	1	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	1	punct	_	_
+4	ʃerɨβɨrɨ	ɨβɨr	NOUN	n	Number[psor]=Sing|Person[psor]=1|Rel=Cont	1	vocative	_	Conf=media
+5	wɨ	wɨ	PART	prcl	Case=Voc	4	discourse	_	Conf=media|SpaceAfter=No
+6	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.4.s23
+# text = Nerɨkeʔɨra, Capitão Diogo da Costa.
+# text_orig = Nde ryke’yra, Capitão Diogo da Costa.
+# text_por = Teu irmão mais velho, Capitão Diogo da Costa.
+# source_ref = p. 37
+# text_status = automatico
+# annotation = automatico
+1	Nerɨkeʔɨra	ɨkeʔɨr	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	0	root	_	Conf=media|SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	Capitão	capitão	NOUN	n	_	4	nmod	_	Conf=media
+4	Diogo	Diogo	PROPN	propn	_	1	appos	_	_
+5	da	de	ADP	posp	_	4	flat	_	Conf=media
+6	Costa	Costa	PROPN	propn	_	4	flat	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.4.s24
+# text = Oje, daçaçeti de oitubro, 1645.
+# text_orig = Oîe, daçaçeti de oitubro, 1645.
+# text_por = Hoje, dezessete de outubro de 1645.
+# source_ref = p. 37
+# text_status = automatico
+# annotation = automatico
+1	Oje	oje	ADV	adv	AdvType=Temp	0	root	_	Conf=media|SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	daçaçeti	dezessete	NUM	num	NumType=Card	1	appos	_	Conf=media
+4	de	de	ADP	posp	_	5	case	_	Conf=media
+5	oitubro	outubro	NOUN	n	_	3	nmod	_	Conf=media|SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	1645	1645	NUM	num	NumType=Card	5	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.5.s01
+# text = Ao sñor Capitão Pedro Potĩ Janejara Paʔi Tupã e tekoβekatu tomeʔeŋ eneβe.
+# text_orig = Ao sñor Capitão Pedro Potĩ Îandé Îara Pa’i Tupã é tekobekatu t’ome’eng endébe.
+# text_por = Ao senhor Capitão Pedro Poti o próprio Deus, Nosso Senhor, te dê saúde.
+# source_ref = p. 39
+# treebank_id = camaroes-0036
+# text_status = automatico
+# annotation = automatico
+1	Ao	a	ADP	posp	_	4	case	_	Conf=media
+2	sñor	senhor	NOUN	n	_	4	nmod	_	Conf=media
+3	Capitão	capitão	NOUN	n	_	4	nmod	_	Conf=media
+4	Pedro	Pedro	PROPN	propn	_	11	obl	_	_
+5	Potĩ	Potĩ	PROPN	propn	_	4	flat	_	Conf=media
+6	Janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	8	nmod	_	_
+7	Paʔi	paʔi	NOUN	n	_	8	compound	_	_
+8	Tupã	Tupã	PROPN	propn	_	11	nsubj	_	_
+9	e	e	PART	prcl	_	8	discourse	_	_
+10	tekoβekatu	tekoβe	NOUN	n	Intens=Yes	11	obj	_	Conf=media
+11	tomeʔeŋ	meʔeŋ	VERB	v	Mood=Per|Person[obj]=3|Person[subj]=3	0	root	_	_
+12	eneβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	11	obl	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	11	punct	_	_
+
+# sent_id = camaroes.5.s02
+# text = Iko ʃepapera ene sepʲak janone, ʃerorɨkatu ã opaβejẽ pemaraneʔɨma rese wiporanupa, ʃeaβe ã, naʃemarani jẽ witekoβo.
+# text_orig = Ikó xe papera endé sepîak îanondé, xe rorykatu ã opabenhẽ pe marane’yma resé gûiporandupa, xe abé ã, na xe marani nhẽ gûitekóbo.
+# text_por = Antes de tu leres esta minha carta, que saibas que eu estou muito feliz, e pergunto pela saúde de todos vocês, eu também não estando mal, na verdade.
+# source_ref = p. 39
+# treebank_id = camaroes-0037
+# text_status = automatico
+# annotation = automatico
+1	Iko	ko	DET	dem	_	2	det	_	_
+2	ʃepapera	paper	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	4	obj	_	_
+3	ene	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	4	nsubj	_	_
+4	sepʲak	epʲak	NOUN	n	Rel=NCont	7	advcl	_	_
+5	janone	janone	ADP	posp	_	4	case	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	ʃerorɨkatu	orɨβ	NOUN	n	Intens=Yes|Number[psor]=Sing|Person[psor]=1|Rel=Cont	0	root	_	Conf=media
+8	ã	ã	PART	prcl	_	7	discourse	_	_
+9	opaβejẽ	opaβejẽ	PRON	pron	PronType=Tot	10	nmod	_	_
+10	pemaraneʔɨma	maran	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2|Polarity=Neg|Priv=Yes	12	obl	_	_
+11	rese	ese	ADP	posp	Rel=Cont	10	case	_	_
+12	wiporanupa	poranuβ	VERB	v	Number=Sing|Person=1|VerbForm=Ger	7	advcl	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	7	punct	_	_
+14	ʃeaβe	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	17	nsubj	_	Conf=media
+15	ã	ã	PART	prcl	_	17	discourse	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	17	punct	_	_
+17	naʃemarani	maran	NOUN	n	Number[psor]=Sing|Person[psor]=1|Polarity=Neg	7	parataxis	_	Conf=media
+18	jẽ	jẽ	PART	prcl	_	17	discourse	_	_
+19	witekoβo	iko	VERB	v	Number=Sing|Person=1|VerbForm=Ger	17	advcl	_	Conf=media|SpaceAfter=No
+20	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = camaroes.5.s03
+# text = Peẽme maʔe mojaŋawama rese, maʔe peremimotara, maʔe mojaŋawama rese ajmono ã ʃesoldados eβapo, nerape ɨpɨpe, pesema rese, “Pekʷaj ãwa amõ sema repʲaka” wiʔjaβo.
+# text_orig = Peẽme ma’e monhangagûama resé, ma’e pe remimotara, ma’e monhangagûama resé aîmondó ã xe soldados ebapó, nde rapé ypype, pe sema resé, “-Pekûaî ãgûa amõ sema repîaka” gûi’îabo.
+# text_por = Para fazer-lhes as coisas, as coisas que vocês desejam, para fazer as coisas, envio estes meus soldados aí, perto dos teus caminhos, para a saída de vocês, dizendo-lhes: – Observem a saída de alguns dos seus.
+# source_ref = p. 40
+# treebank_id = camaroes-0037 camaroes-0038
+# text_status = automatico
+# annotation = automatico
+1	Peẽme	peẽ	PRON	pron	Case=Dat|Number=Plur|Person=2|PronType=Prs	3	obl	_	_
+2	maʔe	maʔe	NOUN	n	_	3	nmod	_	_
+3	mojaŋawama	mojaŋ	NOUN	n	Case=Ref|Nomzr=Circ|Tense=Fut	12	obl	_	Conf=media
+4	rese	ese	ADP	posp	Rel=Cont	3	case	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	3	punct	_	_
+6	maʔe	maʔe	NOUN	n	_	3	appos	_	_
+7	peremimotara	emimotar	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2|Rel=Cont	6	appos	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	12	punct	_	_
+9	maʔe	maʔe	NOUN	n	_	10	nmod	_	_
+10	mojaŋawama	mojaŋ	NOUN	n	Case=Ref|Nomzr=Circ|Tense=Fut	12	obl	_	Conf=media
+11	rese	ese	ADP	posp	Rel=Cont	10	case	_	_
+12	ajmono	so	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
+13	ã	ã	PART	prcl	_	12	discourse	_	_
+14	ʃesoldados	soldado	NOUN	n	Number=Plur|Number[psor]=Sing|Person[psor]=1	12	obj	_	Conf=media
+15	eβapo	eβapo	ADV	adv	_	12	advmod	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	12	punct	_	_
+17	nerape	ape	NOUN	n	Number[psor]=Sing|Person[psor]=2|Rel=Cont	12	obl	_	_
+18	ɨpɨpe	ɨpɨpe	ADP	posp	Rel=Cont	17	case	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	12	punct	_	_
+20	pesema	sem	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2	12	obl	_	Conf=media
+21	rese	ese	ADP	posp	Rel=Cont	20	case	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	12	punct	_	_
+23	“	“	PUNCT	punct	_	12	punct	_	SpaceAfter=No
+24	Pekʷaj	so	VERB	v	Mood=Imp|Number=Plur|Person=2	30	ccomp	_	_
+25	ãwa	ãwa	PRON	pron	PronType=Dem	26	nmod	_	Conf=media
+26	amõ	amõ	PRON	pron	PronType=Ind	27	nmod	_	_
+27	sema	sem	NOUN	n	Case=Ref	28	obj	_	_
+28	repʲaka	epʲak	VERB	v	Rel=Cont|VerbForm=Ger	24	advcl	_	Conf=media|SpaceAfter=No
+29	”	”	PUNCT	punct	_	30	punct	_	_
+30	wiʔjaβo	ʔi	VERB	v	Number=Sing|Person=1|VerbForm=Ger	12	advcl	_	Conf=media|SpaceAfter=No
+31	.	.	PUNCT	punct	_	12	punct	_	_
+
+# sent_id = camaroes.5.s04
+# text = Ajmono Capitão Diogo da Costa, “Pejpɨsɨk aβa amõ kojpo kujã amõ tapejmoŋeta”. “Perenosema e iko orojur” peje isupe.
+# text_orig = Aîmondó Capitão Diogo da Costa, “-Peîpysyk abá amõ koîpó kunhã amõ ta peîmongetá”. “-Pe renosema é ikó oroîur” peîé i supé.
+# text_por = Mandei o capitão Diogo da Costa, dizendo-lhe: – Prenda alguns homens ou algumas mulheres para conversar e diga a eles que vocês foram para retirá-los.
+# source_ref = p. 40
+# treebank_id = camaroes-0039
+# text_status = automatico
+# annotation = automatico
+1	Ajmono	so	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
+2	Capitão	capitão	NOUN	n	_	3	nmod	_	Conf=media
+3	Diogo	Diogo	PROPN	propn	_	1	obj	_	_
+4	da	de	ADP	posp	_	3	flat	_	Conf=media
+5	Costa	Costa	PROPN	propn	_	3	flat	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	1	punct	_	_
+7	“	“	PUNCT	punct	_	1	punct	_	SpaceAfter=No
+8	Pejpɨsɨk	pɨsɨk	VERB	v	Number[subj]=Plur|Person[obj]=3|Person[subj]=2	1	parataxis	_	_
+9	aβa	aβa	NOUN	n	_	8	obj	_	_
+10	amõ	amõ	PRON	pron	PronType=Ind	9	nmod	_	_
+11	kojpo	kojpo	CCONJ	cconj	ConjType=Disj	12	cc	_	_
+12	kujã	kujã	NOUN	n	_	9	conj	_	_
+13	amõ	amõ	PRON	pron	PronType=Ind	12	nmod	_	_
+14	tapejmoŋeta	moŋeta	VERB	v	Mood=Per|Number[subj]=Plur|Person[obj]=3|Person[subj]=2	8	advcl	_	SpaceAfter=No
+15	”	”	PUNCT	punct	_	1	punct	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	1	punct	_	_
+17	“	“	PUNCT	punct	_	1	punct	_	SpaceAfter=No
+18	Perenosema	sem	VERB	v	Person[psor]=2|Rel=Cont|VerbForm=Ger|Voice=SCau	21	advcl	_	Conf=media
+19	e	e	PART	prcl	_	18	discourse	_	_
+20	iko	ko	ADV	adv	_	21	advmod	_	Conf=media
+21	orojur	ur	VERB	v	Clusivity=Ex|Number=Plur|Person=1	23	ccomp	_	SpaceAfter=No
+22	”	”	PUNCT	punct	_	23	punct	_	_
+23	peje	ʔi	VERB	v	Number=Plur|Person=2	1	parataxis	_	_
+24	isupe	supe	ADP	posp	Rel=NCont	23	obl	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.5.s05
+# text = “Pejmoŋeta rajẽ; imoŋeta rojre, tapejmono ãwa moŋakʷapa”, wiʔjaβo.
+# text_orig = “Peîmongetá ranhẽ; i mongetá roîré, ta peîmondó ãgûa mongakuapa”, gûi’îabo.
+# text_por = Conversem com eles primeiro e, depois de conversar, faça-os ir para dar notícias a vocês.
+# source_ref = p. 40
+# treebank_id = camaroes-0039
+# text_status = automatico
+# annotation = automatico
+1	“	“	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+2	Pejmoŋeta	moŋeta	VERB	v	Number[subj]=Plur|Person[obj]=3|Person[subj]=2	0	root	_	_
+3	rajẽ	raje	ADV	adv	AdvType=Temp	2	advmod	_	SpaceAfter=No
+4	;	;	PUNCT	punct	_	2	punct	_	_
+5	imoŋeta	moŋet	NOUN	n	Case=Ref|Rel=NCont	8	obl	_	Conf=media
+6	rojre	rire	ADP	posp	_	5	case	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	tapejmono	so	VERB	v	Mood=Per|Number[subj]=Plur|Person[obj]=3|Person[subj]=2|Voice=Cau	2	parataxis	_	_
+9	ãwa	ãwa	PRON	pron	PronType=Dem	8	obj	_	Conf=media
+10	moŋakʷapa	moŋakʷaβ	VERB	v	VerbForm=Ger	8	advcl	_	SpaceAfter=No
+11	”	”	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	2	punct	_	_
+13	wiʔjaβo	ʔi	VERB	v	Number=Sing|Person=1|VerbForm=Ger	2	parataxis	_	Conf=media|SpaceAfter=No
+14	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = camaroes.5.s06
+# text = Paʔi Tupã janejara remikuwaβamo , iko ʃejeʔeŋa aimono eneβe , Sr Pedro Poti .
+# text_orig = Pa’i Tupã Îandé Îara reminguabamo, ikó xe nhe’enga aîmondó endébe, Snor Pedro Potĩ.
+# text_por = Envio-te estas minhas palavras, senhor Pedro Poti, como coisa sabida de Nosso Senhor Deus.
+# source_ref = p. 40
+# treebank_id = camaroes-0040
+# text_letter = Paʔi Tupã Janejara remiŋuaβamo, iko ʃejeʔeŋa ajmono eneβe, Snor Pedro Potĩ.
+# text_status = automatico
+# annotation = treebank
+1	Paʔi	paʔi	NOUN	n	_	2	compound	_	_
+2	Tupã	Tupã	PROPN	propn	_	3	compound	_	_
+3	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number=Plur|Person=1	4	nmod	_	_
+4	remikuwaβamo	kuwaβ	NOUN	n	Case=Tra|Nomzr=DevPass|Rel=NCont	7	obj	_	_
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	iko	iko	DET	dem	_	7	det	_	_
+7	ʃejeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref|Number=Sing|Person[psor]=1	8	obj	_	_
+8	aimono	mono	VERB	v	Number=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
+9	eneβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	8	obl	_	_
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	Sr	senhor	NOUN	n	_	9	appos	_	_
+12	Pedro	Pedro	PROPN	propn	_	11	compound	_	_
+13	Poti	Poti	PROPN	propn	_	12	flat	_	_
+14	.	.	PUNCT	punct	_	11	punct	_	_
+
+# sent_id = camaroes.5.s07
+# text = Marãnamo?
+# text_orig = Marãnamo?
+# text_por = Por quê?
+# source_ref = p. 41
+# treebank_id = camaroes-0041
+# text_status = automatico
+# annotation = automatico
+1	Marãnamo	marãnamo	ADV	adv	_	0	root	_	SpaceAfter=No
+2	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.5.s08
+# text = ʃe ã neanama retekatu.
+# text_orig = Xe ã nde anama retekatu.
+# text_por = Vê que eu sou teu parente legítimo.
+# source_ref = p. 41
+# treebank_id = camaroes-0041
+# text_status = automatico
+# annotation = automatico
+1	ʃe	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+2	ã	ã	PART	prcl	_	4	discourse	_	_
+3	neanama	anam	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2	4	nmod	_	_
+4	retekatu	ete	NOUN	n	Intens=Yes|Rel=Cont	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.5.s09
+# text = Ejor esema Ajaŋa rata nuŋara swi
+# text_orig = Eîor esema Anhanga ratá nungara suí.
+# text_por = Vem para sair do que é parecido ao fogo do diabo.
+# source_ref = p. 41
+# treebank_id = camaroes-0042
+# text_letter = Ejor esema Ajaŋa rata nuŋara swi.
+# text_status = automatico
+# annotation = treebank
+1	Ejor	ur	VERB	v	Mood=Imp|Number=Sing|Person=2	0	root	_	_
+2	esema	sem	VERB	v	Number=Sing|Person=2|VerbForm=Ger	1	advcl	_	_
+3	Ajaŋa	Ajaŋa	PROPN	propn	_	4	nmod	_	_
+4	rata	ata	NOUN	n	Rel=Cont	5	nmod	_	_
+5	nuŋara	nuŋara	NOUN	n	_	2	obl	_	_
+6	swi	swi	ADP	posp	_	5	case	_	_
+
+# sent_id = camaroes.5.s10
+# text = Ejkuwaβ christãoramo nereko .
+# text_orig = Eîkuab cristãoramo nde rekó!
+# text_por = Reconhece tua condição de cristão!
+# source_ref = p. 41
+# treebank_id = camaroes-0043
+# text_letter = Ejkʷaβ cristãoramo nereko!
+# text_status = automatico
+# annotation = treebank
+1	Ejkuwaβ	kuwaβ	VERB	v	Mood=Imp|Number=Sing|Person=2	0	root	_	_
+2	christãoramo	christão	NOUN	n	Case=Tra	3	obl	_	_
+3	nereko	eko	NOUN	n	Number=Sing|Person=2|Rel=Cont	1	ccomp	_	_
+4	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.5.s11
+# text = Marã erejmokajẽmotaretekatu christãoramo nereko ?
+# text_orig = Marã ereîmokanhẽmotaretekatupe cristãoramo nde rekó?
+# text_por = Por que queres perder verdadeiramente tua condição de cristão?
+# source_ref = p. 41
+# treebank_id = camaroes-0044
+# text_letter = Marã erejmokajẽmotaretekatupe cristãoramo nereko?
+# text_status = automatico
+# annotation = treebank
+1	Marã	marã	ADV	adv	_	3	advmod	_	_
+2-3	erejmokajẽmotaretekatu	_	_	_	_	_	_	_	_
+2	erejmokajẽ	mokajẽ	VERB	v	Number=Sing|Person[obj]=3|Person[subj]=2	3	xcomp	_	_
+3	motaretekatu	potar	VERB	v	Intens=Yes	0	root	_	_
+4	christãoramo	christão	NOUN	n	Case=Tra	5	nmod	_	_
+5	nereko	eko	NOUN	n	Number=Sing|Person=2|Rel=Cont	3	obj	_	_
+6	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.5.s12
+# text = Marã erejmokajẽʔmotarete Paʔi Tupã raʔɨramo nereko ?
+# text_orig = Marã ereîmokanhẽmotaretépe Pa’i Tupã ra’yramo nde rekó?
+# text_por = Por que queres verdadeiramente perder teu estado de filho do Senhor Deus?
+# source_ref = p. 41
+# treebank_id = camaroes-0045
+# text_letter = Marã erejmokajẽmotaretepe Paʔi Tupã raʔɨramo nereko?
+# text_status = automatico
+# annotation = treebank
+1	Marã	marã	ADV	adv	_	3	advmod	_	_
+2-3	erejmokajẽʔmotarete	_	_	_	_	_	_	_	_
+2	erejmokajẽʔ	mokajẽm	VERB	v	Number=Sing|Person[obj]=3|Person[subj]=2|Voice=Cau	3	xcomp	_	_
+3	motarete	potar	VERB	v	Intens=Yes	0	root	_	_
+4	Paʔi	paʔi	NOUN	n	_	5	compound	_	_
+5	Tupã	Tupã	PROPN	propn	_	6	nmod	_	_
+6	raʔɨramo	aʔɨr	NOUN	n	Case=Tra	7	nmod	_	_
+7	nereko	eko	NOUN	n	_	3	obj	_	_
+8	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.5.s13
+# text = Marã erejkopotarete ?
+# text_orig = Marã ereîkopotaretépe?
+# text_por = Que queres fazer, na verdade?
+# source_ref = p. 41
+# treebank_id = camaroes-0046
+# text_letter = Marã erejkopotaretepe?
+# text_status = automatico
+# annotation = treebank
+1	Marã	marã	ADV	adv	_	3	advmod	_	_
+2-3	erejkopotarete	_	_	_	_	_	_	_	_
+2	erejko	iko	VERB	v	Number=Sing|Person[subj]=2	3	xcomp	_	_
+3	potarete	potar	VERB	v	Intens=Yes	0	root	_	_
+4	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.5.s14
+# text = Tekokʷaβeʔɨmamo, erejemokajẽmotaretekatu ene ajẽ ejkoβo.
+# text_orig = Tekokuabe’ymamo, erenhemokanhẽmotaretekatu endé anhẽ eîkóbo.
+# text_por = Sendo ignorante, tu estás, de fato, querendo muitíssimo arruinar-te.
+# source_ref = p. 41
+# treebank_id = camaroes-0047
+# text_status = automatico
+# annotation = automatico
+1	Tekokʷaβeʔɨmamo	ekokʷaβ	NOUN	n	Case=Tra|Polarity=Neg|Priv=Yes|Rel=Abs	4	obl	_	Conf=media|SpaceAfter=No
+2	,	,	PUNCT	punct	_	4	punct	_	_
+3-4	erejemokajẽmotaretekatu	_	_	_	_	_	_	_	_
+3	erejemokajẽ	mokajem	VERB	v	Number=Sing|Person=2|Reflex=Yes	4	xcomp	_	_
+4	motaretekatu	potar	VERB	v	Intens=Yes	0	root	_	Conf=media
+5	ene	ene	PRON	pron	Number=Sing|Person=2|PronType=Prs	4	nsubj	_	_
+6	ajẽ	ajẽ	ADV	adv	_	4	advmod	_	_
+7	ejkoβo	iko	VERB	v	Number=Sing|Person=2|VerbForm=Ger	4	xcomp	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.5.s15
+# text = Moβɨ christãokajema eresepʲa ?
+# text_orig = Mobype cristão-kanhema eresepîá?
+# text_por = Quantos cristãos perdidos viste?
+# source_ref = p. 41
+# treebank_id = camaroes-0048
+# text_letter = Moβɨpe cristãokajema eresepʲa?
+# text_status = automatico
+# annotation = treebank
+1	Moβɨ	moβɨ	ADV	adv	_	2	advmod	_	_
+2-3	christãokajema	_	_	_	_	_	_	_	_
+2	christão	christão	NOUN	n	_	4	obj	_	_
+3	kajema	kajem	NOUN	n	Case=Ref	2	nmod	_	_
+4	eresepʲa	epʲak	VERB	v	Number=Sing|Person[obj]=3|Person[subj]=1	0	root	_	_
+5	?	?	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.5.s16
+# text = Karaiβa naokajemaʔe ruã.
+# text_orig = Karaíba na okanhemba’e ruã.
+# text_por = Não são os portugueses que se perdem.
+# source_ref = p. 41
+# treebank_id = camaroes-0049
+# text_status = automatico
+# annotation = automatico
+1	Karaiβa	karaiβ	NOUN	n	Case=Ref	2	nsubj	_	_
+2	naokajemaʔe	kajem	NOUN	n	Nomzr=Rel|Polarity=Neg	0	root	_	Conf=media
+3	ruã	ruã	PART	prcl	Polarity=Neg	2	discourse	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = camaroes.5.s17
+# text = Marãnamo?
+# text_orig = Marãnamo?
+# text_por = Por quê?
+# source_ref = p. 41
+# treebank_id = camaroes-0050
+# text_status = automatico
+# annotation = automatico
+1	Marãnamo	marãnamo	ADV	adv	_	0	root	_	SpaceAfter=No
+2	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.5.s18
+# text = Cristãoramo sekoreme, neʔikatuj Paʔi Tupã imokajema.
+# text_orig = Cristãoramo sekóreme, nd’e’ikatuî Pa’i Tupã i mokanhema.
+# text_por = Porque, por serem cristãos, o Senhor Deus não pode os fazer perecer.
+# source_ref = p. 41
+# treebank_id = camaroes-0050
+# text_status = automatico
+# annotation = automatico
+1	Cristãoramo	cristão	NOUN	n	Case=Tra	2	obl	_	Conf=media
+2	sekoreme	eko	NOUN	n	Mood=Sub|Rel=NCont	4	advcl	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	neʔikatuj	eʔikatu	VERB	v	Person=3|Polarity=Neg	0	root	_	_
+5	Paʔi	paʔi	NOUN	n	_	6	compound	_	_
+6	Tupã	Tupã	PROPN	propn	_	4	nsubj	_	_
+7	imokajema	mokajem	NOUN	n	Case=Ref|Rel=NCont	4	xcomp	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.5.s19
+# text = Iko βe orojko perenosema mota, sr. Capitão-Mor Antônio Felipe Camarão jeʔeŋa rupi, opaβejẽ karaiβa ruβisaβa jeʔeŋa rupi βe.
+# text_orig = Ikó bé oroîkó pe renosema motá, sr. Capitão-Mor Antônio Felipe Camarão nhe’enga rupi, opabenhẽ karaíba rubixaba nhe’enga rupi bé.
+# text_por = Aqui estamos, novamente, querendo a retirada de vocês, conforme as palavras do senhor Capitão-Mor Antônio Felipe Camarão e também conforme as palavras do chefe de todos os portugueses.
+# source_ref = p. 42
+# treebank_id = camaroes-0051
+# text_status = automatico
+# annotation = automatico
+1	Iko	ko	ADV	adv	_	3	advmod	_	Conf=media
+2	βe	βe	ADV	adv	_	1	advmod	_	_
+3	orojko	iko	VERB	v	Clusivity=Ex|Number=Plur|Person=1	0	root	_	_
+4	perenosema	sem	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2|Rel=Cont|Voice=SCau	5	obj	_	Conf=media
+5	mota	potar	VERB	v	VerbForm=Ger|Voice=Cau	3	advcl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	sr	senhor	NOUN	n	_	12	nmod	_	Conf=media|SpaceAfter=No
+8	.	.	PUNCT	punct	_	12	punct	_	_
+9	Capitão	capitão	NOUN	n	_	12	nmod	_	Conf=media|SpaceAfter=No
+10	-	-	PUNCT	punct	_	9	punct	_	SpaceAfter=No
+11	Mor	mor	PROPN	propn	_	9	flat	_	Conf=media
+12	Antônio	Antônio	PROPN	propn	_	15	nmod	_	_
+13	Felipe	Felipe	PROPN	propn	_	12	flat	_	_
+14	Camarão	Camarão	PROPN	propn	_	12	flat	_	_
+15	jeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref	5	obl	_	_
+16	rupi	upi	ADP	posp	Rel=Cont	15	case	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	15	punct	_	_
+18	opaβejẽ	opaβejẽ	PRON	pron	PronType=Tot	19	nmod	_	_
+19	karaiβa	karaiβ	NOUN	n	Case=Ref	20	nmod	_	_
+20	ruβisaβa	uβisaβ	NOUN	n	Case=Ref|Rel=Cont	21	nmod	_	_
+21	jeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref	15	conj	_	_
+22	rupi	upi	ADP	posp	Rel=Cont	21	case	_	_
+23	βe	βe	ADV	adv	_	21	advmod	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.5.s20
+# text = ʃeputuβaβete ã witekoβo perese, oreswi pejewasema repʲaka; napeanama ruãtepe ore?
+# text_orig = Xe putubabeté ã gûitekóbo pe resé, oré suí pe nhegûasema repîaka; na pe anama ruãtepe oré?
+# text_por = Eu estou admirado com vocês, vendo sua fuga para longe de nós; mas não somos nós seus parentes?
+# source_ref = p. 42
+# treebank_id = camaroes-0052 camaroes-0053
+# text_status = automatico
+# annotation = automatico
+1	ʃeputuβaβete	putupaβ	NOUN	n	Intens=Yes|Number[psor]=Sing|Person[psor]=1	0	root	_	Conf=media
+2	ã	ã	PART	prcl	_	1	discourse	_	_
+3	witekoβo	iko	VERB	v	Number=Sing|Person=1|VerbForm=Ger	1	advcl	_	Conf=media
+4	perese	ese	ADP	posp	Number[psor]=Plur|Person[psor]=2|Rel=Cont	1	obl	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	1	punct	_	_
+6	oreswi	swi	ADP	posp	Clusivity=Ex|Number[psor]=Plur|Person[psor]=1|Rel=Cont	7	obl	_	_
+7	pejewasema	jewasem	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2	8	obj	_	Conf=media
+8	repʲaka	epʲak	VERB	v	Rel=Cont|VerbForm=Ger	1	advcl	_	Conf=media|SpaceAfter=No
+9	;	;	PUNCT	punct	_	1	punct	_	_
+10	napeanama	anam	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2|Polarity=Neg	1	parataxis	_	_
+11	ruãtepe	ruã	PART	prcl	Int=Yes|Polarity=Neg	10	discourse	_	Conf=media
+12	ore	ore	PRON	pron	Clusivity=Ex|Number=Plur|Person=1|PronType=Prs	10	nsubj	_	SpaceAfter=No
+13	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.5.s21
+# text = Maʔe rese oreamotareʔɨm jepe ?
+# text_orig = Ma’e resépe oré amotare’ym peîepé?
+# text_por = Por que vocês nos detestam?
+# source_ref = p. 42
+# treebank_id = camaroes-0054
+# text_letter = Maʔe resepe oreamotareʔɨm pejepe?
+# text_status = automatico
+# annotation = treebank
+1	Maʔe	maʔe	NOUN	n	_	3	obl	_	_
+2	rese	ese	ADP	posp	Rel=Cont	1	case	_	_
+3	oreamotareʔɨm	potar	VERB	vi	Clusivity=Ex|Number=Plur|Person[subj]=1|Priv=Yes	0	root	_	_
+4	jepe	jepe	PRON	pron	_	3	nsubj	_	_
+5	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.5.s22
+# text = Ore noromojaŋi maʔeaʔiβa amõ peʔẽmo .
+# text_orig = Oré n’oromonhangi ma’eaíba amõ peẽmo.
+# text_por = Nós não lhes fizemos nenhum mal.
+# source_ref = p. 42
+# treebank_id = camaroes-0055
+# text_letter = Ore noromojaŋi maʔeaiβa amõ peẽmo.
+# text_status = automatico
+# annotation = treebank
+1	Ore	ore	PRON	pron	Clusivity=Ex|Number=Plur|Person=1|PronType=Prs	2	nsubj	_	_
+2	noromojaŋi	Orenoromojaŋ	VERB	v	Clusivity=Ex|Number=Plur|Person[subj]=1|Polarity=Neg	0	root	_	_
+3-4	maʔeaʔiβa	_	_	_	_	_	_	_	_
+3	maʔe	maʔe	NOUN	n	_	2	obj	_	_
+4	aʔiβa	aʔiβ	NOUN	n	Case=Ref	3	nmod	_	_
+5	amõ	amõ	PRON	pron	PronType=Ind	3	nmod	_	_
+6	peʔẽmo	ʔẽmo	PRON	pron	Case=Dat|Number=Plur|Person=2|PronType=Prs	2	obl	_	_
+7	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = camaroes.5.s23
+# text = Neʔĩ , ʔẽ najmojaŋi maʔeaʔiβa amõ oreβe .
+# text_orig = Neĩ, peẽ na peîmonhangi ma’eaíba amõ orébe.
+# text_por = Tudo bem, vocês não fizeram nenhum mal para nós.
+# source_ref = p. 42
+# treebank_id = camaroes-0056
+# text_letter = Neĩ, peẽ napejmojaŋi maʔeaiβa amõ oreβe.
+# text_status = automatico
+# annotation = treebank
+1	Neʔĩ	neʔĩ	INTJ	intj	_	4	discourse	_	_
+2	,	,	PUNCT	punct	_	4	punct	_	_
+3	ʔẽ	ʔẽ	PART	prcl	_	4	nmod	_	_
+4	najmojaŋi	najmojaŋ	VERB	v	Number=Sing|Person[obj]=3|Person[subj]=1|Polarity=Neg	0	root	_	_
+5-6	maʔeaʔiβa	_	_	_	_	_	_	_	_
+5	maʔe	maʔe	NOUN	n	_	4	obj	_	_
+6	aʔiβa	aʔiβ	NOUN	n	Case=Ref	5	nmod	_	_
+7	amõ	amõ	PRON	pron	PronType=Ind	5	nmod	_	_
+8	oreβe	ore	NOUN	n	Case=Dat|Clusivity=Ex|Number=Plur|Person=1	4	obl	_	_
+9	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.5.s24
+# text = Emokʷej βe capitão-mor papera sow eneβe.
+# text_orig = Emokûeî bé capitão-mor papera sóû endébe.
+# text_por = Para aí também vai a carta do Capitão-Mor para ti.
+# source_ref = p. 42
+# treebank_id = camaroes-0057
+# text_status = automatico
+# annotation = automatico
+1	Emokʷej	emokʷej	ADV	adv	_	7	advmod	_	Conf=media
+2	βe	βe	ADV	adv	_	1	advmod	_	_
+3	capitão	capitão	NOUN	n	_	6	nmod	_	Conf=media|SpaceAfter=No
+4	-	-	PUNCT	punct	_	3	punct	_	SpaceAfter=No
+5	mor	mor	PROPN	propn	_	3	flat	_	Conf=media
+6	papera	paper	NOUN	n	Case=Ref	7	nsubj	_	_
+7	sow	so	NOUN	n	NonFoc=Yes	0	root	_	_
+8	eneβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	7	obl	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = camaroes.5.s25
+# text = Emokʷej βe Antônio Paraupaβa supe amõ capitão-mor papera sow.
+# text_orig = Emokûeî bé Antônio Paraupaba supé amõ capitão-mor papera sóû.
+# text_por = Vai também para aí outra carta do Capitão-Mor para Antônio Paraupaba.
+# source_ref = p. 42
+# treebank_id = camaroes-0058
+# text_status = automatico
+# annotation = automatico
+1	Emokʷej	emokʷej	ADV	adv	_	11	advmod	_	Conf=media
+2	βe	βe	ADV	adv	_	1	advmod	_	_
+3	Antônio	Antônio	PROPN	propn	_	11	obl	_	_
+4	Paraupaβa	Paraupaβa	PROPN	propn	_	3	flat	_	Conf=media
+5	supe	supe	ADP	posp	Rel=Cont	3	case	_	_
+6	amõ	amõ	PRON	pron	PronType=Ind	10	nmod	_	_
+7	capitão	capitão	NOUN	n	_	10	nmod	_	Conf=media|SpaceAfter=No
+8	-	-	PUNCT	punct	_	7	punct	_	SpaceAfter=No
+9	mor	mor	PROPN	propn	_	7	flat	_	Conf=media
+10	papera	paper	NOUN	n	Case=Ref	11	nsubj	_	_
+11	sow	so	NOUN	n	NonFoc=Yes	0	root	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	11	punct	_	_
+
+# sent_id = camaroes.5.s26
+# text = Paʔi Tupã temõ ojke pepɨʔa pemo, cristão we!
+# text_orig = Pa’i Tupã temõ oîké pe py’a pemo, cristão gûé!
+# text_por = Oxalá o Senhor Deus entrasse em seus corações, ó cristãos!
+# source_ref = p. 42
+# treebank_id = camaroes-0059
+# text_status = automatico
+# annotation = automatico
+1	Paʔi	paʔi	NOUN	n	_	2	compound	_	_
+2	Tupã	Tupã	PROPN	propn	_	4	nsubj	_	_
+3	temõ	temõ	PART	prcl	Mood=Opt	4	discourse	_	_
+4	ojke	ike	VERB	v	Person=3	0	root	_	_
+5	pepɨʔa	pɨʔa	NOUN	n	Case=Loc|Mood=Cnd|Number[psor]=Plur|Person[psor]=2|Typo=Yes	4	obl	_	Conf=media|Join=pepɨʔapemo
+6	pemo	_	X	_	_	5	goeswith	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	4	punct	_	_
+8	cristão	cristão	NOUN	n	_	4	vocative	_	_
+9	we	we	PART	prcl	Case=Voc	8	discourse	_	SpaceAfter=No
+10	!	!	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.5.s27
+# text = Aʔemo peseme orerorɨβetemo , pesememo , memẽ repʲakamo .
+# text_orig = A’emo pe sẽmo oré rorybetémo, pe sẽmemo, memẽ pe repîakamo.
+# text_por = E se vocês saíssem, nós estaríamos muito felizes, para vê-los sempre.
+# source_ref = p. 43
+# treebank_id = camaroes-0060
+# text_letter = Aʔemo pesẽmo orerorɨβetemo, pesẽmemo, memẽ perepʲakamo.
+# text_status = automatico
+# annotation = treebank
+1	Aʔemo	aʔemo	PART	prcl	_	2	nmod	_	_
+2	peseme	sem	NOUN	n	Case=Loc|Number=Plur|Person=2	3	nmod	_	_
+3	orerorɨβetemo	rorɨβetemo	VERB	v	Clusivity=Ex|Intens=Yes|Mood=Cnd|Number=Plur|Person=1	0	root	_	_
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	pesememo	sem	VERB	vt	Mood=Cnd|Number=Plur|Person=2	3	advcl	_	_
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	memẽ	memẽ	ADV	adv	_	8	advmod	_	_
+8	repʲakamo	epʲak	NOUN	n	Case=Tra	5	advcl	_	_
+9	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = camaroes.5.s28
+# text = Emokʷej βe mokõj kujã ajmono peẽme, moranuβa rerasoβo, tomomeʔu ke ʃereko eneβe.
+# text_orig = Emokûeî bé mokõî kunhã aîmondó peẽme, moranduba rerasóbo, t’omombe’u ké xe rekó endébe.
+# text_por = Para aí também mandei duas mulheres até vocês, para levar notícias e para que te contem minha situação aqui.
+# source_ref = p. 43
+# treebank_id = camaroes-0061
+# text_status = automatico
+# annotation = automatico
+1	Emokʷej	emokʷej	ADV	adv	_	5	advmod	_	Conf=media
+2	βe	βe	ADV	adv	_	1	advmod	_	_
+3	mokõj	mokõj	NUM	num	NumType=Card	4	nummod	_	_
+4	kujã	kujã	NOUN	n	_	5	obj	_	_
+5	ajmono	so	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
+6	peẽme	peẽ	PRON	pron	Case=Dat|Number=Plur|Person=2|PronType=Prs	5	obl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	5	punct	_	_
+8	moranuβa	poranuβ	NOUN	n	Case=Ref|Rel=Abs	9	obj	_	Conf=media
+9	rerasoβo	so	VERB	v	Rel=Cont|VerbForm=Ger|Voice=SCau	5	advcl	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	5	punct	_	_
+11	tomomeʔu	momeʔu	VERB	v	Mood=Per|Person[obj]=3|Person[subj]=3	5	parataxis	_	_
+12	ke	ke	ADV	adv	_	11	advmod	_	_
+13	ʃereko	eko	NOUN	n	Number[psor]=Sing|Person[psor]=1|Rel=Cont	11	obj	_	_
+14	eneβe	ene	PRON	pron	Case=Dat|Number=Sing|Person=2|PronType=Prs	11	obl	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = camaroes.5.s29
+# text = Ajpo jõ moranuβa sow .
+# text_orig = Aîpó nhõ moranduba sóû.
+# text_por = Vão essas notícias somente.
+# source_ref = p. 43
+# treebank_id = camaroes-0062
+# text_letter = Ajpo jõ moranuβa sow.
+# text_status = automatico
+# annotation = treebank
+1	Ajpo	ajpo	DET	dem	_	3	det	_	_
+2	jõ	jõ	ADV	adv	_	4	advmod	_	_
+3	moranuβa	poranuβ	NOUN	n	Case=Ref	4	nsubj	_	_
+4	sow	so	NOUN	n	NonFoc=Yes|Rel=NCont	0	root	_	_
+5	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.5.s30
+# text = Peikoβekatu peikoβo .
+# text_orig = Peîkobekatu peîkóbo.
+# text_por = Que vocês estejam vivendo bem.
+# source_ref = p. 43
+# treebank_id = camaroes-0063
+# text_letter = Pejkoβekatu pejkoβo.
+# text_status = automatico
+# annotation = treebank
+1	Peikoβekatu	ikoβe	VERB	n	Intens=Yes|Number=Plur|Person[subj]=2	0	root	_	_
+2	peikoβo	iko	VERB	v	Number=Plur|Person=2|VerbForm=Ger	1	xcomp	_	_
+3	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.5.s31
+# text = Paʔi Tupã tojko irũnamo .
+# text_orig = Pa’i Tupã t’oîkó pe irũnamo.
+# text_por = O Senhor Deus esteja com vocês.
+# source_ref = p. 43
+# treebank_id = camaroes-0064
+# text_letter = Paʔi Tupã tojko peirũnamo.
+# text_status = automatico
+# annotation = treebank
+1	Paʔi	paʔi	NOUN	n	_	3	compound	_	_
+2	Tupã	Tupã	PROPN	propn	_	1	compound	_	_
+3	tojko	iko	VERB	v	Mood=Per|Number=Sing|Person[subj]=3	0	root	_	_
+4	irũnamo	irũnamo	ADP	posp	_	3	obl	_	_
+5	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.5.s32
+# text = Hoje 21 de outubro, 1645 anos.
+# text_orig = Hoje 21 de outubro, 1645 anos.
+# text_por = Hoje, 21 de outubro de 1645.
+# source_ref = p. 43
+# text_status = automatico
+# annotation = automatico
+1	Hoje	hoje	ADV	adv	AdvType=Temp	0	root	_	Conf=media
+2	21	21	NUM	num	NumType=Card	1	appos	_	_
+3	de	de	ADP	posp	_	4	case	_	Conf=media
+4	outubro	outubro	NOUN	n	_	2	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	1645	1645	NUM	num	NumType=Card	7	nummod	_	_
+7	anos	ano	NOUN	n	_	4	nmod	_	Conf=media|SpaceAfter=No
+8	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.5.s33
+# text = Nerɨβɨra, nerawsupara, Sargento-Mor Dom Diogo Pinheiro Camarão.
+# text_orig = Nde rybyra, nde raûsupara, Sargento-Mor Dom Diogo Pinheiro Camarão.
+# text_por = Teu irmão mais novo e teu amigo, Sargento-Mor Dom Diogo Pinheiro Camarão.
+# source_ref = p. 43
+# text_status = automatico
+# annotation = automatico
+1	Nerɨβɨra	ɨβɨr	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	0	root	_	Conf=media|SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	nerawsupara	awsuβ	NOUN	n	Case=Ref|Nomzr=Ag|Number[psor]=Sing|Person[psor]=2|Rel=Cont	1	conj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	1	punct	_	_
+5	Sargento	sargento	NOUN	n	_	9	nmod	_	Conf=media|SpaceAfter=No
+6	-	-	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+7	Mor	mor	PROPN	propn	_	5	flat	_	Conf=media
+8	Dom	dom	NOUN	n	_	9	nmod	_	Conf=media
+9	Diogo	Diogo	PROPN	propn	_	1	appos	_	_
+10	Pinheiro	Pinheiro	PROPN	propn	_	9	flat	_	_
+11	Camarão	Camarão	PROPN	propn	_	9	flat	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.6.s01
+# text = Paʔi Tupã tojko peirũnamo, pemomaraneʔɨma, Snor capitãoeta we.
+# text_orig = Pa’i Tupã t’oîkó pe irũnamo, pe momarane’yma, Snor capitão-etá gûé.
+# text_por = Que o Senhor Deus esteja com vocês, dando-lhes saúde, ó senhores capitães.
+# source_ref = p. 44
+# text_status = automatico
+# annotation = automatico
+1	Paʔi	paʔi	NOUN	n	_	2	compound	_	_
+2	Tupã	Tupã	PROPN	propn	_	3	nsubj	_	_
+3	tojko	iko	VERB	v	Mood=Per|Person=3	0	root	_	_
+4	peirũnamo	irũnamo	ADP	posp	Number[psor]=Plur|Person[psor]=2|Rel=Cont	3	obl	_	Conf=media|SpaceAfter=No
+5	,	,	PUNCT	punct	_	3	punct	_	_
+6	pemomaraneʔɨma	maran	VERB	v	Person[psor]=2|Polarity=Neg|Priv=Yes|VerbForm=Ger|Voice=Cau	3	advcl	_	Conf=media|SpaceAfter=No
+7	,	,	PUNCT	punct	_	3	punct	_	_
+8	Snor	senhor	NOUN	n	_	9	nmod	_	Conf=media
+9	capitãoeta	capitão	NOUN	n	Number=Plur	3	vocative	_	Conf=media
+10	we	we	PART	prcl	Case=Voc	9	discourse	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.6.s02
+# text = ʃerorɨkatu ã pemaraneʔɨma rese wiporanupa, ʃeaβe ã naʃemarani jẽ witekoβo.
+# text_orig = Xe rorykatu ã pe marane’yma resé gûiporandupa, xe abé ã na xe marani nhẽ gûitekóbo.
+# text_por = Eu estou muito feliz, perguntando se vocês estão bem. Eu, na verdade, também não estou mal.
+# source_ref = p. 44
+# text_status = automatico
+# annotation = automatico
+1	ʃerorɨkatu	orɨβ	NOUN	n	Intens=Yes|Number[psor]=Sing|Person[psor]=1|Rel=Cont	0	root	_	Conf=media
+2	ã	ã	PART	prcl	_	1	discourse	_	_
+3	pemaraneʔɨma	maran	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2|Polarity=Neg|Priv=Yes	5	obl	_	_
+4	rese	ese	ADP	posp	Rel=Cont	3	case	_	_
+5	wiporanupa	poranuβ	VERB	v	Number=Sing|Person=1|VerbForm=Ger	1	advcl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	1	punct	_	_
+7	ʃeaβe	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	9	nsubj	_	Conf=media
+8	ã	ã	PART	prcl	_	9	discourse	_	_
+9	naʃemarani	maran	NOUN	n	Number[psor]=Sing|Person[psor]=1|Polarity=Neg	1	parataxis	_	Conf=media
+10	jẽ	jẽ	PART	prcl	_	9	discourse	_	_
+11	witekoβo	iko	VERB	v	Number=Sing|Person=1|VerbForm=Ger	9	advcl	_	Conf=media|SpaceAfter=No
+12	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.6.s03
+# text = Peẽme maʔe perekoteβẽsaβa mojaŋawama rese, ajmono ã ʃejeʔeŋa peẽme 4, capitãoeta we, Capitão Barthezar Araβerana, Capitão Gaspar Kararu, Capitão Pedro Valadina, Capitão Jenaja.
+# text_orig = Peẽme ma’e pe rekotebẽsaba monhangagûama resé, aîmondó ã xe nhe’enga peẽme 4, capitão-etá gûé, Capitão Barthezar Araberana, Capitão Gaspar Cararu, Capitão Pedro Valadina, Capitão Îendaîa.
+# text_por = Enviei estas minhas palavras a vocês quatro, ó capitães Baltazar Araberana, Gaspar Cararu, Pedro Valadina e Jandaia, para que vocês façam as coisas necessárias.
+# source_ref = p. 44
+# text_status = automatico
+# annotation = automatico
+1	Peẽme	peẽ	PRON	pron	Case=Dat|Number=Plur|Person=2|PronType=Prs	4	obl	_	_
+2	maʔe	maʔe	NOUN	n	_	3	nmod	_	_
+3	perekoteβẽsaβa	ikoteβẽ	NOUN	n	Case=Ref|Nomzr=Circ|Number[psor]=Plur|Person[psor]=2|Rel=Cont	4	nmod	_	_
+4	mojaŋawama	mojaŋ	NOUN	n	Case=Ref|Nomzr=Circ|Tense=Fut	7	obl	_	Conf=media
+5	rese	ese	ADP	posp	Rel=Cont	4	case	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	ajmono	so	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
+8	ã	ã	PART	prcl	_	7	discourse	_	_
+9	ʃejeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	7	obj	_	_
+10	peẽme	peẽ	PRON	pron	Case=Dat|Number=Plur|Person=2|PronType=Prs	7	obl	_	_
+11	4	4	NUM	num	NumType=Card	10	nummod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	7	punct	_	_
+13	capitãoeta	capitão	NOUN	n	Number=Plur	7	vocative	_	Conf=media
+14	we	we	PART	prcl	Case=Voc	13	discourse	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	13	punct	_	_
+16	Capitão	capitão	NOUN	n	_	17	nmod	_	Conf=media
+17	Barthezar	Barthezar	PROPN	propn	_	13	appos	_	_
+18	Araβerana	Araβerana	PROPN	propn	_	17	flat	_	Conf=media|SpaceAfter=No
+19	,	,	PUNCT	punct	_	17	punct	_	_
+20	Capitão	capitão	NOUN	n	_	21	nmod	_	Conf=media
+21	Gaspar	Gaspar	PROPN	propn	_	17	conj	_	_
+22	Kararu	Kararu	PROPN	propn	_	21	flat	_	Conf=media|SpaceAfter=No
+23	,	,	PUNCT	punct	_	17	punct	_	_
+24	Capitão	capitão	NOUN	n	_	25	nmod	_	Conf=media
+25	Pedro	Pedro	PROPN	propn	_	17	conj	_	_
+26	Valadina	Valadina	PROPN	propn	_	25	flat	_	SpaceAfter=No
+27	,	,	PUNCT	punct	_	17	punct	_	_
+28	Capitão	capitão	NOUN	n	_	29	nmod	_	Conf=media
+29	Jenaja	Jenaja	PROPN	propn	_	17	conj	_	Conf=media|SpaceAfter=No
+30	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = camaroes.6.s04
+# text = Nã ã ʃejeʔeŋa ajmono peẽme,
+# text_orig = Nã ã xe nhe’enga aîmondó peẽme,
+# text_por = Deste modo, envio-lhes estas minhas palavras.
+# source_ref = p. 45
+# text_status = automatico
+# annotation = automatico
+1	Nã	nã	ADV	adv	_	4	advmod	_	_
+2	ã	ã	PART	prcl	_	4	discourse	_	_
+3	ʃejeʔeŋa	jeʔeŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	4	obj	_	_
+4	ajmono	so	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
+5	peẽme	peẽ	PRON	pron	Case=Dat|Number=Plur|Person=2|PronType=Prs	4	obl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.6.s05
+# text = ʃemou ra Capitão-Mor Dom Anto Fhelippe Camarão, perese, ke Paraipe.
+# text_orig = xe moú rá Capitão-Mor Dom Anto Fhelippe Camarão, pe resé, ké Paraípe.
+# text_por = O Capitão-Mor Dom Antônio Felipe Camarão fez-me vir de novo aqui à Paraíba por causa de vocês.
+# source_ref = p. 45
+# text_status = automatico
+# annotation = automatico
+1	ʃemou	mour	NOUN	n	NonFoc=Yes|Number[psor]=Sing|Person[psor]=1	0	root	_	Conf=media
+2	ra	ra	PART	prcl	_	1	discourse	_	Conf=media
+3	Capitão	capitão	NOUN	n	_	7	nmod	_	Conf=media|SpaceAfter=No
+4	-	-	PUNCT	punct	_	3	punct	_	SpaceAfter=No
+5	Mor	mor	PROPN	propn	_	3	flat	_	Conf=media
+6	Dom	dom	NOUN	n	_	7	nmod	_	Conf=media
+7	Anto	Anto	PROPN	propn	_	1	nsubj	_	Conf=media
+8	Fhelippe	Fhelippe	PROPN	propn	_	7	flat	_	_
+9	Camarão	Camarão	PROPN	propn	_	7	flat	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	1	punct	_	_
+11	perese	ese	ADP	posp	Number[psor]=Plur|Person[psor]=2|Rel=Cont	1	obl	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	1	punct	_	_
+13	ke	ke	ADV	adv	_	14	advmod	_	_
+14	Paraipe	Paraiβ	PROPN	propn	Case=Loc	1	obl	_	Conf=media|SpaceAfter=No
+15	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.6.s06
+# text = “Ejkʷatiar papera, imonoβo ãwa supe. ‘Pesemõtape oreβe? Orojur ã perenosema’, ere ãwa supe, papera monoβo”, eʔi ã ahẽ ʃemou.
+# text_orig = “-Eîkûatiar papera, i mondóbo ãgûa supé. ‘-Pesemõtápe orébe? Oroîur ã pe renosema’, eré ãgûa supé, papera mondóbo”, e’i ã ahẽ xe moú.
+# text_por = Ele me disse, quando me fez vir, que eu escrevesse uma carta para lhes enviar. Ele me disse que, ao mandar a carta, eu lhes perguntasse se vocês querem sair para junto de nós e que nós viríamos para isso.
+# source_ref = p. 45
+# text_status = automatico
+# annotation = automatico
+1	“	“	PUNCT	punct	_	27	punct	_	SpaceAfter=No
+2	Ejkʷatiar	kʷatjar	VERB	v	Mood=Imp|Number[subj]=Sing|Person[obj]=3|Person[subj]=2	27	ccomp	_	_
+3	papera	paper	NOUN	n	Case=Ref	2	obj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	2	punct	_	_
+5	imonoβo	so	VERB	v	Rel=NCont|VerbForm=Ger|Voice=Cau	2	advcl	_	_
+6	ãwa	ãwa	PRON	pron	PronType=Dem	5	obl	_	Conf=media
+7	supe	supe	ADP	posp	Rel=Cont	6	case	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	2	punct	_	_
+9	‘	‘	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+10-11	Pesemõtape	_	_	_	_	_	_	_	_
+10	Pese	sem	VERB	v	Number=Plur|Person=2	11	xcomp	_	_
+11	mõtape	potar	VERB	v	Int=Yes	19	ccomp	_	Conf=media
+12	oreβe	ore	PRON	pron	Case=Dat|Clusivity=Ex|Number=Plur|Person=1|PronType=Prs	11	obl	_	SpaceAfter=No
+13	?	?	PUNCT	punct	_	11	punct	_	_
+14	Orojur	ur	VERB	v	Clusivity=Ex|Number=Plur|Person=1	11	parataxis	_	_
+15	ã	ã	PART	prcl	_	14	discourse	_	_
+16	perenosema	sem	VERB	v	Person[psor]=2|Rel=Cont|VerbForm=Ger|Voice=SCau	14	advcl	_	Conf=media|SpaceAfter=No
+17	’	’	PUNCT	punct	_	19	punct	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	19	punct	_	_
+19	ere	ʔi	VERB	v	Mood=Imp|Number=Sing|Person=2	2	parataxis	_	Conf=media
+20	ãwa	ãwa	PRON	pron	PronType=Dem	19	obl	_	Conf=media
+21	supe	supe	ADP	posp	Rel=Cont	20	case	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	19	punct	_	_
+23	papera	paper	NOUN	n	Case=Ref	24	obj	_	_
+24	monoβo	so	VERB	v	VerbForm=Ger|Voice=Cau	19	advcl	_	SpaceAfter=No
+25	”	”	PUNCT	punct	_	27	punct	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	27	punct	_	_
+27	eʔi	ʔi	VERB	v	Person=3	0	root	_	_
+28	ã	ã	PART	prcl	_	27	discourse	_	_
+29	ahẽ	ahẽ	NOUN	n	_	27	nsubj	_	_
+30	ʃemou	mour	NOUN	n	NonFoc=Yes|Number[psor]=Sing|Person[psor]=1	27	advcl	_	Conf=media|SpaceAfter=No
+31	.	.	PUNCT	punct	_	27	punct	_	_
+
+# sent_id = camaroes.6.s07
+# text = Aʔe rupi, ã iko papera ajmono peẽme.
+# text_orig = A’e rupi, ã ikó papera aîmondó peẽme.
+# text_por = Assim, eu envio a vocês esta carta.
+# source_ref = p. 45
+# text_status = automatico
+# annotation = automatico
+1	Aʔe	aʔe	DET	dem	_	7	obl	_	_
+2	rupi	upi	ADP	posp	Rel=Cont	1	case	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	7	punct	_	_
+4	ã	ã	PART	prcl	_	7	discourse	_	_
+5	iko	ko	DET	dem	_	6	det	_	_
+6	papera	paper	NOUN	n	Case=Ref	7	obj	_	_
+7	ajmono	so	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Voice=Cau	0	root	_	_
+8	peẽme	peẽ	PRON	pron	Case=Dat|Number=Plur|Person=2|PronType=Prs	7	obl	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = camaroes.6.s08
+# text = ʃe ã najkoj tekoaiβa rese.
+# text_orig = Xe ã naîkóî tekoaíba resé.
+# text_por = Eu não faço isto por maldade.
+# source_ref = p. 45
+# text_status = automatico
+# annotation = automatico
+1	ʃe	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	ã	ã	PART	prcl	_	3	discourse	_	_
+3	najkoj	iko	VERB	v	Number=Sing|Person=1|Polarity=Neg	0	root	_	_
+4	tekoaiβa	tekoaiβ	NOUN	n	Case=Ref	3	obl	_	Conf=media
+5	rese	ese	ADP	posp	Rel=Cont	4	case	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.6.s09
+# text = Marãnamope pejewasem oreswi?
+# text_orig = Marãnamope peîegûasem oré suí?
+# text_por = Por que vocês fogem de nós?
+# source_ref = p. 45
+# text_status = automatico
+# annotation = automatico
+1	Marãnamope	marãnamo	ADV	adv	Int=Yes	2	advmod	_	_
+2	pejewasem	jewasem	VERB	v	Number=Plur|Person=2	0	root	_	_
+3	oreswi	swi	ADP	posp	Clusivity=Ex|Number[psor]=Plur|Person[psor]=1|Rel=Cont	2	obl	_	SpaceAfter=No
+4	?	?	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = camaroes.6.s10
+# text = Naoreanama ruãtepiã peẽ?
+# text_orig = Na oré anama ruãtepiã peẽ?
+# text_por = Acaso vocês não são nossos parentes?
+# source_ref = p. 45
+# text_status = automatico
+# annotation = automatico
+1	Naoreanama	anam	NOUN	n	Case=Ref|Clusivity=Ex|Number[psor]=Plur|Person[psor]=1|Polarity=Neg	0	root	_	_
+2	ruãtepiã	ruã	PART	prcl	Int=Yes|Polarity=Neg	1	discourse	_	Conf=media
+3	peẽ	peẽ	PRON	pron	Number=Plur|Person=2|PronType=Prs	1	nsubj	_	SpaceAfter=No
+4	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.6.s11
+# text = Pejmour iko ʃepapera poepɨkaβa.
+# text_orig = Peîmour ikó xe papera poepykaba.
+# text_por = Respondam a esta minha carta.
+# source_ref = p. 45
+# text_status = automatico
+# annotation = automatico
+1	Pejmour	mour	VERB	v	Number[subj]=Plur|Person[obj]=3|Person[subj]=2	0	root	_	_
+2	iko	ko	DET	dem	_	3	det	_	_
+3	ʃepapera	paper	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	4	nmod	_	_
+4	poepɨkaβa	poepɨk	NOUN	n	Case=Ref|Nomzr=Circ	1	obj	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.6.s12
+# text = Marã jajopeʔaetekatupʲãne, ojoanamamo?
+# text_orig = Marã îaîope’aetekatupîãne, oîoanamamo?
+# text_por = Por que será que nos afastaremos tanto, sendo parentes uns dos outros?
+# source_ref = p. 45
+# text_status = automatico
+# annotation = automatico
+1	Marã	marã	ADV	adv	_	2	advmod	_	_
+2	jajopeʔaetekatupʲãne	peʔa	VERB	v	Clusivity=In|Int=Yes|Intens=Yes|Number=Plur|Person=1|Tense=Fut	0	root	_	Conf=media|SpaceAfter=No
+3	,	,	PUNCT	punct	_	2	punct	_	_
+4	ojoanamamo	anam	NOUN	n	Case=Tra|PronType=Rcp	2	obl	_	Conf=media|SpaceAfter=No
+5	?	?	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = camaroes.6.s13
+# text = Janereko pupe piã jajko tekoaiβa rine?
+# text_orig = Îandé rekó pupé piã îaîkó tekoaíba rine?
+# text_por = Acaso, com este nosso modo de agir, não estaremos pecando?
+# source_ref = p. 46
+# text_status = automatico
+# annotation = automatico
+1	Janereko	eko	NOUN	n	Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	4	obl	_	_
+2	pupe	pupe	ADP	posp	Rel=Cont	1	case	_	_
+3	piã	piã	PART	prcl	Int=Yes	4	discourse	_	Conf=media
+4	jajko	iko	VERB	v	Clusivity=In|Number=Plur|Person=1	0	root	_	_
+5	tekoaiβa	tekoaiβ	NOUN	n	Case=Ref	4	obl	_	Conf=media
+6	rine	ri	ADP	posp	Rel=Cont|Tense=Fut	5	case	_	SpaceAfter=No
+7	?	?	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.6.s14
+# text = Pejmour iko ʃepapera poepɨkaβa.
+# text_orig = Peîmour ikó xe papera poepykaba.
+# text_por = Respondam a esta minha carta.
+# source_ref = p. 46
+# text_status = automatico
+# annotation = automatico
+1	Pejmour	mour	VERB	v	Number[subj]=Plur|Person[obj]=3|Person[subj]=2	0	root	_	_
+2	iko	ko	DET	dem	_	3	det	_	_
+3	ʃepapera	paper	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	4	nmod	_	_
+4	poepɨkaβa	poepɨk	NOUN	n	Case=Ref|Nomzr=Circ	1	obj	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.6.s15
+# text = “Aani” peʔe ʃeri pejemomotareʔɨme aʔereme tajkʷane pereko.
+# text_orig = “Aani” pe ‘e xe ri pe nhemomotare’yme a’ereme t’aîkuáne pe rekó.
+# text_por = Se vocês não se importarem comigo, dizendo “não”, então eu vou levar em conta o que vocês fazem.
+# source_ref = p. 46
+# text_status = automatico
+# annotation = automatico
+1	“	“	PUNCT	punct	_	8	punct	_	SpaceAfter=No
+2	Aani	aani	INTJ	intj	Polarity=Neg	4	ccomp	_	SpaceAfter=No
+3	”	”	PUNCT	punct	_	4	punct	_	_
+4	peʔe	ʔi	VERB	v	Number=Plur|Person=2	8	advcl	_	_
+5	ʃeri	ri	ADP	posp	Number[psor]=Sing|Person[psor]=1|Rel=Cont	6	obl	_	_
+6	pejemomotareʔɨme	jemomotar	NOUN	n	Case=Loc|Number[psor]=Plur|Person[psor]=2|Polarity=Neg|Priv=Yes	8	advcl	_	_
+7	aʔereme	aʔereme	ADV	adv	AdvType=Temp	8	advmod	_	_
+8	tajkʷane	kʷaβ	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=1|Tense=Fut	0	root	_	_
+9	pereko	eko	NOUN	n	Number[psor]=Plur|Person[psor]=2|Rel=Cont	8	obj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = camaroes.6.s16
+# text = “Aani” peʔereme, tajko ɨmẽne perese, naʃeputupaβi ã perese, Sñor Capitãoeta we.
+# text_orig = “Aani” pe ‘ereme, t’aîkó ymẽne pe resé, na xe putupabi ã pe resé, Sñor Capitão-etá gûé.
+# text_por = Se vocês disserem “não”, eu não vou me interessar mais por vocês, não vou me preocupar mais com vocês, ó senhores capitães.
+# source_ref = p. 46
+# text_status = automatico
+# annotation = automatico
+1	“	“	PUNCT	punct	_	6	punct	_	SpaceAfter=No
+2	Aani	aani	INTJ	intj	Polarity=Neg	4	ccomp	_	SpaceAfter=No
+3	”	”	PUNCT	punct	_	4	punct	_	_
+4	peʔereme	ʔi	NOUN	n	Mood=Sub|Number[psor]=Plur|Person[psor]=2	6	advcl	_	Conf=media|SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	tajko	iko	VERB	v	Mood=Per|Number=Sing|Person=1	0	root	_	_
+7	ɨmẽne	umẽ	PART	prcl	Mood=Imp|Polarity=Neg	6	discourse	_	_
+8	perese	ese	ADP	posp	Number[psor]=Plur|Person[psor]=2|Rel=Cont	6	obl	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	6	punct	_	_
+10	naʃeputupaβi	putupaβ	NOUN	n	Number[psor]=Sing|Person[psor]=1|Polarity=Neg	6	parataxis	_	Conf=media
+11	ã	ã	PART	prcl	_	10	discourse	_	_
+12	perese	ese	ADP	posp	Number[psor]=Plur|Person[psor]=2|Rel=Cont	10	obl	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	10	punct	_	_
+14	Sñor	senhor	NOUN	n	_	15	nmod	_	Conf=media
+15	Capitãoeta	capitão	NOUN	n	Number=Plur	10	vocative	_	Conf=media
+16	we	we	PART	prcl	Case=Voc	15	discourse	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = camaroes.6.s17
+# text = Peẽ cristãoramo perekorujẽ.
+# text_orig = Peẽ cristão-ramo pe rekoruînhẽ.
+# text_por = Vocês, como cristãos, estão doentes.
+# source_ref = p. 46
+# text_status = automatico
+# annotation = automatico
+1	Peẽ	peẽ	PRON	pron	Number=Plur|Person=2|PronType=Prs	3	nsubj	_	_
+2	cristãoramo	cristão	NOUN	n	Case=Tra	3	obl	_	Conf=media
+3	perekorujẽ	eko	NOUN	n	Number[psor]=Plur|Person[psor]=2|Rel=Cont	0	root	_	Conf=media|SpaceAfter=No
+4	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.6.s18
+# text = Koʔɨ peẽ, pekajema rese, naete katupe.
+# text_orig = Ko’y peẽ, pe kanhema resé, naeté katupe.
+# text_por = Agora, para sua desgraça, estão muito vulneráveis.
+# source_ref = p. 46
+# text_status = automatico
+# annotation = automatico
+1	Koʔɨ	koʔɨr	ADV	adv	AdvType=Temp	8	advmod	_	_
+2	peẽ	peẽ	PRON	pron	Number=Plur|Person=2|PronType=Prs	8	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	8	punct	_	_
+4	pekajema	kajem	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2	8	obl	_	Conf=media
+5	rese	ese	ADP	posp	Rel=Cont	4	case	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	8	punct	_	_
+7	naete	naete	ADV	adv	_	8	advmod	_	Conf=media
+8	katupe	katupe	ADV	adv	_	0	root	_	Conf=media|SpaceAfter=No
+9	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = camaroes.6.s19
+# text = Erimaʔe cristão rekow, Paʔi Tupã rawsuβa peʔaβo raʔu.
+# text_orig = Erima’e cristão rekóû, Pa’i Tupã raûsuba pe’abo ra’u.
+# text_por = Antigamente vocês eram cristãos, mas deixaram, infelizmente, de amar ao Senhor Deus.
+# source_ref = p. 46
+# text_status = automatico
+# annotation = automatico
+1	Erimaʔe	erimaʔe	ADV	adv	AdvType=Temp	3	advmod	_	_
+2	cristão	cristão	NOUN	n	_	3	nmod	_	_
+3	rekow	eko	NOUN	n	NonFoc=Yes|Rel=Cont	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	Paʔi	paʔi	NOUN	n	_	6	compound	_	_
+6	Tupã	Tupã	PROPN	propn	_	7	nmod	_	_
+7	rawsuβa	awsuβ	VERB	v	Rel=Cont|VerbForm=Ger	8	obj	_	Conf=media
+8	peʔaβo	peʔa	VERB	v	VerbForm=Ger	3	advcl	_	Conf=media
+9	raʔu	raʔu	PART	prcl	_	8	discourse	_	Conf=media|SpaceAfter=No
+10	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.6.s20
+# text = Ajpo jõ moranuβa sow.
+# text_orig = Aîpó nhõ moranduba sóû.
+# text_por = Vão somente estas notícias.
+# source_ref = p. 46
+# text_status = automatico
+# annotation = automatico
+1	Ajpo	ajpo	DET	dem	_	3	det	_	_
+2	jõ	jõ	ADV	adv	_	1	advmod	_	_
+3	moranuβa	poranuβ	NOUN	n	Case=Ref|Rel=Abs	4	nsubj	_	Conf=media
+4	sow	so	NOUN	n	NonFoc=Yes	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = camaroes.6.s21
+# text = Paʔi Tupã tojko peirũnamo.
+# text_orig = Pa’i Tupã t’oîkó pe irũnamo.
+# text_por = O Senhor Deus esteja com vocês.
+# source_ref = p. 46
+# text_status = automatico
+# annotation = automatico
+1	Paʔi	paʔi	NOUN	n	_	2	compound	_	_
+2	Tupã	Tupã	PROPN	propn	_	3	nsubj	_	_
+3	tojko	iko	VERB	v	Mood=Per|Person=3	0	root	_	_
+4	peirũnamo	irũnamo	ADP	posp	Number[psor]=Plur|Person[psor]=2|Rel=Cont	3	obl	_	Conf=media|SpaceAfter=No
+5	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = camaroes.6.s22
+# text = Oje, 21 de outubro 1645 Annos.
+# text_orig = Oye, 21 de outubro 1645 Annos.
+# text_por = Hoje, 21 de outubro de 1645.
+# source_ref = p. 46
+# text_status = automatico
+# annotation = automatico
+1	Oje	oje	ADV	adv	AdvType=Temp	0	root	_	Conf=media|SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	21	21	NUM	num	NumType=Card	1	appos	_	_
+4	de	de	ADP	posp	_	5	case	_	Conf=media
+5	outubro	outubro	NOUN	n	_	3	nmod	_	_
+6	1645	1645	NUM	num	NumType=Card	7	nummod	_	_
+7	Annos	ano	NOUN	n	_	5	nmod	_	Conf=media|SpaceAfter=No
+8	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = camaroes.6.s23
+# text = Perawsupara, peanametekatu, Sargento-Mor Dom Diogo Pinheiro Camarão
+# text_orig = Pe raûsupara, pe anametekatu, Sargento-Mor Dom Diogo Pinheiro Camarão
+# text_por = Do seu amigo e parente legítimo, Sargento-Mor Dom Diogo Pinheiro Camarão.
+# source_ref = p. 46
+# text_status = automatico
+# annotation = automatico
+1	Perawsupara	awsuβ	NOUN	n	Case=Ref|Nomzr=Ag|Number[psor]=Plur|Person[psor]=2|Rel=Cont	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	peanametekatu	anam	NOUN	n	Intens=Yes|Number[psor]=Plur|Person[psor]=2	1	conj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	1	punct	_	_
+5	Sargento	sargento	NOUN	n	_	9	nmod	_	Conf=media|SpaceAfter=No
+6	-	-	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+7	Mor	mor	PROPN	propn	_	5	flat	_	Conf=media
+8	Dom	dom	NOUN	n	_	9	nmod	_	Conf=media
+9	Diogo	Diogo	PROPN	propn	_	1	appos	_	_
+10	Pinheiro	Pinheiro	PROPN	propn	_	9	flat	_	_
+11	Camarão	Camarão	PROPN	propn	_	9	flat	_	_
+

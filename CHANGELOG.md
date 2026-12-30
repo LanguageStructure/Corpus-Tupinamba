@@ -2,6 +2,8 @@
 
 ## Não publicado
 
+- Todas as frases das cartas dos Camarões têm árvore, em `treebank/cartas.conllu`: 47 vêm da treebank e 157 são automáticas, ainda não
+  revisadas. No site, todas as palavras das cartas abrem a ficha com a glosa e a análise.
 - As seis cartas dos Camarões (1645) inteiras em `corpus/cartas-camaroes/`: 204 frases e 779 linhas na ortografia do livro, com a
   tradução livre e a justalinear de Navarro (2022, CC BY 4.0). A conversão é automática e não foi revisada. O site as mostra em Textos e
   na Busca, e as 64 frases que já estavam na treebank ficam ligadas a elas.

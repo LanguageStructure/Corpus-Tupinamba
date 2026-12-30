@@ -19,7 +19,7 @@ def compound(row):
 
 def cut(row):
     """As duas palavras de uma linha com lema `Xpotar`, ainda com o número e o núcleo da linha."""
-    at = max(row[1].lower().rfind('pota'), row[1].lower().rfind('mota'))
+    at = max(row[1].lower().rfind(x) for x in ('pota', 'mota', 'mõta'))
     if at < 1:
         return None
     feats = [] if row[5] == '_' else row[5].split('|')

@@ -87,7 +87,7 @@ corrigir uma linha, edite `text_book` e mude `status` para `revisado`. A divisã
 tradução livre foram feitos por programa e leitura, e as duas assinaturas da carta 1 não têm tradução justalinear no artigo.
 
 As frases da treebank (cartas 1 e 5) vêm de outra leitura e não foram mudadas: trazem, por exemplo, *peẽβe* onde a edição tem *peẽme*.
-As cartas 2, 3, 4 e 6 ainda não têm árvore.
+As árvores de todas as frases estão em `treebank/cartas.conllu`; as que não vêm da treebank são automáticas.
 
 ## Outros textos
 

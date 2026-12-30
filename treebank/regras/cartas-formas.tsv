@@ -1,0 +1,152 @@
+form	lemma	upos	xpos	feats	kind	trans	sents
+akʷeme	akʷeme	ADV	adv	AdvType=Temp	adv		
+aʔejpe	aʔejpe	ADV	adv	PronType=Dem	adv		
+ne	ne	PART	prcl	Tense=Fut	part		camaroes.1.s38
+tojmoaŋ	moʔaŋ	VERB	v	Mood=Per|Person[obj]=3|Person[subj]=3	fin	vt	
+akɨ̃	akɨ̃	INTJ	intj		part		
+akʷejβaʔe	akʷej	PRON	pron	PronType=Dem	pron		
+peteɨmẽ	etejẽumẽ	VERB	v	Mood=Imp|Number=Plur|Person=2|Polarity=Neg	fin		
+etejẽumẽ	etejẽumẽ	VERB	v	Mood=Imp|Number=Sing|Person=2|Polarity=Neg	fin		
+etejeumẽ	etejẽumẽ	VERB	v	Mood=Imp|Number=Sing|Person=2|Polarity=Neg	fin		
+pekʷaẽmo	kʷaẽ	VERB	v	Number=Plur|Person=2|VerbForm=Ger	ger		
+ajmeʔeŋatu	meʔeŋ	VERB	v	Intens=Yes|Number[subj]=Sing|Person[obj]=3|Person[subj]=1	fin	vt	
+oje	oje	ADV	adv	AdvType=Temp	adv		
+hoje	hoje	ADV	adv	AdvType=Temp	adv		
+cappam	capitão	NOUN	n	Abbr=Yes	n		
+capp	capitão	NOUN	n	Abbr=Yes	n		
+am	_	X	_		goes		camaroes.1.s49 camaroes.1.s56 camaroes.2.s38
+mor	mor	PROPN	propn		propn		
+de	de	ADP	posp		post		
+da	de	ADP	posp		post		
+ao	a	ADP	posp		post		
+sñor	senhor	NOUN	n		n		
+snor	senhor	NOUN	n		n		
+capitão	capitão	NOUN	n		n		
+capitãoeta	capitão	NOUN	n	Number=Plur	n		
+ajurujuβa	ajurujuβ	NOUN	n	Case=Ref	n		
+sargento	sargento	NOUN	n		n		
+saligento	sargento	NOUN	n		n		
+dom	dom	NOUN	n		n		
+anos	ano	NOUN	n		n		
+annos	ano	NOUN	n		n		
+daçaçeti	dezessete	NUM	num	NumType=Card	num		
+oitubro	outubro	NOUN	n		n		
+quartel	quartel	NOUN	n		n		
+cristãoramo	cristão	NOUN	n	Case=Tra	obl		
+christãoramo	cristão	NOUN	n	Case=Tra	obl		
+moradores	morador	NOUN	n	Number=Plur	n		
+ʃesoldados	soldado	NOUN	n	Number=Plur|Number[psor]=Sing|Person[psor]=1	n		
+pejeroβjareʔɨme	jeroβjar	NOUN	n	Mood=Sub|Number[psor]=Plur|Person[psor]=2|Polarity=Neg|Priv=Yes	sub		
+pejeroβjar	jeroβjar	VERB	v	Number=Plur|Person=2	fin		
+maranamo	marãnamo	ADV	adv	PronType=Int	adv		
+wã	ɨwã	ADV	adv	AdvType=Temp	adv		
+ɨwã	ɨwã	ADV	adv	AdvType=Temp	adv		
+ɨwa	ɨwã	ADV	adv	AdvType=Temp	adv		
+wɨ	wɨ	PART	prcl	Case=Voc	part		
+ojerurete	jerure	VERB	v	Intens=Yes|Person=3	fin		
+oguβisaβa	uβisaβ	NOUN	n	Case=Ref|Person[psor]=3|Reflex=Yes	n		
+ko	ko	ADV	adv	PronType=Dem	adv		camaroes.1.s54 camaroes.4.s13
+koβe	ko	ADV	adv	PronType=Dem	adv		
+tipor	por	NOUN	n	Mood=Per|Rel=NCont	pred		
+witekoβo	iko	VERB	v	Number=Sing|Person=1|VerbForm=Ger	ger		
+tejẽjã	tejẽ	ADV	adv		adv		
+jã	jã	ADV	adv		adv		
+ake	ake	DET	dem	PronType=Dem	det		
+soʔo	soʔo	NOUN	n	Case=Ref	n		
+opaβ	opaβ	PRON	pron		pron		camaroes.2.s06
+erejpotarɨβe	potar	VERB	v	Number[subj]=Sing|Person[obj]=3|Person[subj]=2	fin	vt	
+mokajẽete	mokajem	NOUN	n	Intens=Yes	n	vt	
+oromoŋakuwa	moŋakʷaβ	VERB	v	Clusivity=Ex|Number[obj]=Sing|Number[subj]=Plur|Person[obj]=2|Person[subj]=1	fin	vt	
+aʔekatu	ʔekatu	VERB	v	Number=Sing|Person=1	fin		
+naʔekatuj	ʔekatu	VERB	v	Number=Sing|Person=1|Polarity=Neg	fin		
+njaʔekatuj	ʔekatu	VERB	v	Clusivity=In|Number=Plur|Person=1|Polarity=Neg	fin		
+ʃejɨrõnamo	jɨrõ	NOUN	n	Case=Tra|Number[psor]=Sing|Person[psor]=1	obl		
+rerojaβapara	jaβaβ	NOUN	n	Case=Ref|Nomzr=Ag|Rel=Cont|Voice=SCau	n		
+ʃejeʔẽmoʔaŋa	jeʔeŋ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=1	n		
+ʃejeʔeŋaβaeteete	jeʔeŋ	NOUN	n	Case=Ref|Intens=Yes|Number[psor]=Sing|Person[psor]=1	n		
+neremikuwakaturamo	kʷaβ	NOUN	n	Case=Tra|Intens=Yes|Nomzr=DevPass|Number[psor]=Sing|Person[psor]=2|Rel=Cont	obl		
+nojmeʔeŋaŋaj	meʔeŋ	VERB	v	Intens=Yes|Person[obj]=3|Person[subj]=3|Polarity=Neg	fin	vt	
+reseka	ekar	VERB	v	Rel=Cont|VerbForm=Ger	ger	vt	
+tomarãmojaŋ	maramojaŋ	VERB	v	Mood=Per|Person=3	fin		
+tareko	ereko	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=1	fin	vt	
+oʔjaβo	ʔi	VERB	v	Person=3|VerbForm=Ger	ger		
+wiʔjaβo	ʔi	VERB	v	Number=Sing|Person=1|VerbForm=Ger	ger		
+eʔjaβo	ʔi	VERB	v	Number=Sing|Person=2|VerbForm=Ger	ger		
+ãwa	ãwa	PRON	pron	PronType=Dem	pron		
+neirũmo	irũnamo	ADP	posp	Number=Sing|Person=2	post		
+mokajemetekatwaβo	mokajem	VERB	v	Intens=Yes|VerbForm=Ger	ger	vt	
+ejemokajẽetekatwaβone	mokajem	VERB	v	Intens=Yes|Number=Sing|Person=2|Reflex=Yes|Tense=Fut|VerbForm=Ger	ger		
+ojoupi	upi	ADP	posp	PronType=Rcp	post		
+jomokajema	mokajem	NOUN	n	Case=Ref	n	vt	
+narimaʔe	erimaʔe	ADV	adv	AdvType=Temp|Polarity=Neg	adv		
+ere	ʔi	VERB	v	Mood=Imp|Number=Sing|Person=2	fin		
+naʃepeʔaβo	peʔa	VERB	v	Number[psor]=Sing|Person[psor]=1|Polarity=Neg|VerbForm=Ger	ger	vt	
+ʃepeʔaβo	peʔa	VERB	v	Number[psor]=Sing|Person[psor]=1|VerbForm=Ger	ger	vt	
+peʔaβo	peʔa	VERB	v	VerbForm=Ger	ger	vt	
+parawasupe	Parawasu	PROPN	propn	Case=Loc	propn		
+paraipe	Paraiβ	PROPN	propn	Case=Loc	propn		
+paraíba	Paraíba	PROPN	propn		propn		
+ʃeruβamɨrĩ	uβ	NOUN	n	Number[psor]=Sing|Person[psor]=1|Rel=Cont	n		
+janerekokatumojaŋaβa	ekomojaŋ	NOUN	n	Case=Ref|Clusivity=In|Intens=Yes|Nomzr=Circ|Number[psor]=Plur|Person[psor]=1|Rel=Cont	n		
+nijaβaiβaŋaj	aβaiβ	NOUN	n	Intens=Yes|Polarity=Neg|Rel=NCont	pred		
+eβokʷej	kʷe	ADV	adv	PronType=Dem	adv		
+eβokʷe	kʷe	ADV	adv	PronType=Dem	adv		camaroes.4.s02
+emokʷej	emokʷej	ADV	adv	PronType=Dem	adv		
+tapepopɨtɨβõ	popɨtɨβõ	VERB	v	Mood=Per|Number[obj]=Plur|Person[obj]=2|Person[subj]=3	fin	vt	
+tanepopɨtɨβõ	popɨtɨβõ	VERB	v	Mood=Per|Number[obj]=Sing|Person[obj]=2|Person[subj]=3	fin	vt	
+towerosɨkatu	sɨk	VERB	v	Intens=Yes|Mood=Per|Person[obj]=3|Person[subj]=3|Voice=SCau	fin	vt	
+janu	janu	ADV	adv		adv		
+rerasoara	so	NOUN	n	Case=Ref|Nomzr=Ag|Rel=Cont|Voice=SCau	n	vt	
+maʔẽ	maʔẽ	ADV	adv		adv		
+ajkuwakatu	kʷaβ	VERB	v	Intens=Yes|Number[subj]=Sing|Person[obj]=3|Person[subj]=1	fin	vt	
+nerɨkeʔɨra	ɨkeʔɨr	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	n		
+kaʔatiŋɨwara	kaʔatiŋɨwar	NOUN	n	Case=Ref	n		
+tekokuwaβeʔɨma	ekokʷaβ	NOUN	n	Case=Ref|Polarity=Neg|Priv=Yes|Rel=Abs	n		
+terejmoaβaiβɨne	aβaiβ	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Tense=Fut|Voice=Cau	fin	vt	
+nepɨsɨrõarama	pɨsɨrõ	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Tense=Fut	n	vt	
+nesẽ	sem	NOUN	n	Number[psor]=Sing|Person[psor]=2	n		
+terejmoʔekatu	ʔekatu	VERB	v	Mood=Per|Number[subj]=Sing|Person[obj]=3|Person[subj]=2|Voice=Cau	fin	vt	
+neramɨ̃ja	amɨj	NOUN	n	Case=Ref|Number[psor]=Sing|Person[psor]=2|Rel=Cont	n		
+pero	Pero	PROPN	propn		propn		
+tekope	eko	NOUN	n	Case=Ref|Int=Yes|Rel=Abs	n		
+jajemojãmɨterɨpe	mojaŋ	VERB	v	Clusivity=In|Number=Plur|Person=1|Reflex=Yes	fin		
+naʃerawsuβi	awsuβ	VERB	v	Number[obj]=Sing|Person[obj]=1|Polarity=Neg	fin	vt	
+naʃerawsupe	awsuβ	VERB	v	Int=Yes|Number[obj]=Sing|Person[obj]=1|Polarity=Neg	fin	vt	
+jepe	jepe	PRON	pron	Number=Sing|Person=2|PronType=Prs	pron		camaroes.4.s11 camaroes.4.s20
+ʃeganã	ganã	NOUN	n	Number[psor]=Sing|Person[psor]=1	pred		
+nejosej	sej	NOUN	n	Number[psor]=Sing|Person[psor]=2	pred		
+ʃepemo	ise	PRON	pron	Case=Dat|Mood=Cnd|Number=Sing|Person=1|PronType=Prs	pron		
+neaŋaʔo	aŋaʔo	NOUN	n	Number[psor]=Sing|Person[psor]=2	n		
+muruβisaβa	uβisaβ	NOUN	n	Case=Ref	n		
+omeʔẽmota	meʔeŋpotar	VERB	v	Person[obj]=3|Person[subj]=3	fin	vt	
+ʃerɨβɨrɨ	ɨβɨr	NOUN	n	Number[psor]=Sing|Person[psor]=1|Rel=Cont	n		
+ʃeaβe	ise	PRON	pron	Number=Sing|Person=1|PronType=Prs	pron		
+ʃeputuβaβete	putupaβ	NOUN	n	Intens=Yes|Number[psor]=Sing|Person[psor]=1	pred		
+ruãtepe	ruã	PART	prcl	Int=Yes|Polarity=Neg	part		
+ruãtepiã	ruã	PART	prcl	Int=Yes|Polarity=Neg	part		
+piã	piã	PART	prcl	Int=Yes	part		
+iko	ko	ADV	adv	PronType=Dem	adv		camaroes.5.s04 camaroes.5.s19
+ʃemou	mour	NOUN	n	NonFoc=Yes|Number[psor]=Sing|Person[psor]=1	nfoc	vt	
+ra	ra	PART	prcl		part		
+pesemõtape	sempotar	VERB	v	Int=Yes|Number=Plur|Person=2	fin		
+jajopeʔaetekatupʲãne	peʔa	VERB	v	Clusivity=In|Int=Yes|Intens=Yes|Number=Plur|Person=1|PronType=Rcp|Tense=Fut	fin		
+ojoanamamo	anam	NOUN	n	Case=Tra|PronType=Rcp	obl		
+peʔereme	ʔi	NOUN	n	Mood=Sub|Number[psor]=Plur|Person[psor]=2	sub		
+perekorujẽ	eko	NOUN	n	Number[psor]=Plur|Person[psor]=2|Rel=Cont	pred		
+naete	naete	ADV	adv		adv		
+katupe	katupe	ADV	adv		adv		
+raʔu	raʔu	PART	prcl		part		
+opomoiŋojeβɨkatupe	iko	VERB	v	Intens=Yes|Number[obj]=Plur|Number[subj]=Sing|Person[obj]=2|Person[subj]=1|Voice=Cau	fin	vt	
+swi	swi	ADP	posp		post		camaroes.3.s14
+ʃeraʔɨreta	aʔɨr	NOUN	n	Case=Ref|Number=Plur|Number[psor]=Sing|Person[psor]=1|Rel=Cont	n		
+nekajẽ	kajem	NOUN	n	Number[psor]=Sing|Person[psor]=2	n		
+perurawama	ur	NOUN	n	Case=Ref|Number[psor]=Plur|Person[psor]=2|Tense=Fut	n		
+ʃerorɨkatu	orɨβ	NOUN	n	Intens=Yes|Number[psor]=Sing|Person[psor]=1|Rel=Cont	pred		
+moranuβa	poranuβ	NOUN	n	Case=Ref|Rel=Abs	n		
+tekokʷaβeʔɨmamo	ekokʷaβ	NOUN	n	Case=Tra|Polarity=Neg|Priv=Yes|Rel=Abs	obl		
+erejemokajẽmotaretekatu	mokajempotar	VERB	v	Intens=Yes|Number=Sing|Person=2|Reflex=Yes	fin		
+naokajemaʔe	kajem	NOUN	n	Nomzr=Rel|Polarity=Neg	pred		
+sr	senhor	NOUN	n	Abbr=Yes	n		
+paraupaβa	Paraupaβa	PROPN	propn		propn		
+orowar	jar	VERB	v	Clusivity=Ex|Number[subj]=Plur|Person[obj]=3|Person[subj]=1	fin	vt	
+omour	mour	VERB	v	Person[obj]=3|Person[subj]=3	fin	vt	

@@ -31,7 +31,7 @@ const plain = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, 
 const RELS = {r: 'r-', s: 's-', t: 't-', i: 'i-', m: 'm-'};
 function artigo(e) {
   const rel = [e.r && `classe ${e.r}`, e.a && `relacionais atestados: ${e.a.map(x => `<i lang="tpn">${RELS[x]}</i>`).join(', ')}`].filter(Boolean).join('; ');
-  const uso = (e.k || []).map(([l, a, b, c]) => `<a href="arvores.html?lemma=${encodeURIComponent(l)}${a ? '' : b ? '&amp;src=catecismo' : '&amp;src=poemas-inteiros'}"><span lang="tpn">${esc(l)}</span> em ${num(a + b + c)} ${a + b + c === 1 ? 'frase' : 'frases'}</a>`).join(', ');
+  const uso = (e.k || []).map(([l, a, b, c, d]) => `<a href="arvores.html?lemma=${encodeURIComponent(l)}${a ? '' : b ? '&amp;src=catecismo' : c ? '&amp;src=poemas-inteiros' : '&amp;src=cartas-inteiras'}"><span lang="tpn">${esc(l)}</span> em ${num(a + b + c + d)} ${a + b + c + d === 1 ? 'frase' : 'frases'}</a>`).join(', ');
   return `<article id="${esc(e.id)}"><h3 lang="tpn"><a href="#${encodeURIComponent(e.id)}">${esc(e.v)}${e.h ? `<sup>${e.h}</sup>` : ''}</a></h3><span class="muted">${e.c}${rel ? `; ${rel}` : ''}</span>${e.ok ? ' <span class="badge ok">revisto</span>' : ''}
     ${Palavra.lista(e.g)}<p class="small muted">${Palavra.paginas(e)}${e.e ? `:${Palavra.ingles(e)}` : ''}</p>${e.n ? `<p class="small">${esc(e.n)}</p>` : ''}
     ${uso ? `<p class="small">No corpus: ${uso}</p>` : ''}${e.x ? `<details data-i="${e.i}"><summary>${e.nx > 1 ? `${num(e.nx)} exemplos` : '1 exemplo'}${e.nx > e.x.length ? `, com ${e.x.length} aqui` : ''}</summary></details>` : ''}</article>`;

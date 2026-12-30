@@ -179,6 +179,21 @@
    "baixa": 1
   }
  },
+ "letter_trees": {
+  "sentences": 204,
+  "words": 1900,
+  "annotation": {
+   "automatico": 157,
+   "treebank": 47,
+   "revisado": 0
+  },
+  "read": 0,
+  "confidence": {
+   "alta": 805,
+   "media": 352,
+   "baixa": 0
+  }
+ },
  "issues": {
   "corpus/caractere-suspeito": 10,
   "treebank/acento-na-forma": 11,

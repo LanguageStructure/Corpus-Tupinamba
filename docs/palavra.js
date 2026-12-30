@@ -134,7 +134,7 @@ const Palavra = (() => {
   function verbete(P, D, lema, pos) {
     const e = P[chave(lema, pos)] || {}, q = encodeURIComponent(lema);
     const todos = (e.v || []).map(i => D.verbetes[i]), certos = todos.filter(v => v.u.includes(pos)), vs = certos.length ? certos : todos;
-    const onde = [['', 'na treebank'], ['catecismo', 'no catecismo inteiro'], ['poemas-inteiros', 'nos poemas inteiros']]
+    const onde = [['', 'na treebank'], ['catecismo', 'no catecismo inteiro'], ['poemas-inteiros', 'nos poemas inteiros'], ['cartas-inteiras', 'nas cartas inteiras']]
       .map(([src, nome], i) => e.n?.[i] ? `<a href="arvores.html?lemma=${q}${src ? `&amp;src=${src}` : ''}">${num(e.n[i])} ${nome}</a>` : '').filter(Boolean);
     const navarro = e.d ? `<p class="small muted">Navarro (2013), p. ${esc(e.d[1].replace('-', '–'))}: <i lang="tpn">${esc(e.d[0])}</i></p>` : '';
     const livro = vs.map(v => `<div class="vb"><p class="small muted"><a href="dicionario.html#${encodeURIComponent(v.id)}" lang="tpn">${esc(v.v)}${v.h ? `<sup>${v.h}</sup>` : ''}</a>, ${v.c}</p>${lista(v.g)}
