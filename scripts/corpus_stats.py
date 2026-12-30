@@ -107,5 +107,5 @@ def build(treebank, catechism, poems, in_whole, sections, poem_rows):
         'texts': [{'id': k, 'title': title, 'collection': c, 'sentences': len(x),
                    **diversity(Counter(t for ts in x for t in ts))} for k, (title, c, x) in by_text.items()],
         'annotation': {'manual': annotation([*treebank, *reviewed]), 'automatic': annotation(automatic)},
-        'reviewed': len(reviewed),
+        'reviewed': len(reviewed), 'read': sum(s.get('syntax') == 'lida' for s in automatic),
     }
