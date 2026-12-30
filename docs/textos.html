@@ -26,15 +26,16 @@ let TEXTS, TREES, FLAT = [];
 const BOOK = b => b ? `Livro ${b}` : 'Calendário e tempos litúrgicos';
 const SPELL = {fonologica: 'Grafia da transcrição: fonológica, com glotais em parte dos casos.', mista: 'Grafia da transcrição: mistura da grafia do impresso com símbolos fonológicos.',
   impressa: 'Grafia da transcrição: a do impresso de 1618, sem glotais.', treebank: ''};
+const TREE = {automatica: 'árvore automática', parcial: 'árvore feita à mão, por conferir', revisada: 'árvore revista'};
 const SP = {PN: 'P.', SAC: 'Sac.'};
 
 function treebankLine([sid, span], solo, same) {
   const s = TREES.get(sid);
   const cover = span > 1 ? `<span class="meta">corresponde às últimas ${span} unidades · </span>` : '';
   const tr = translation(s.p, s.pa);
-  const link = `${cover}<a href="arvores.html#${sid}">árvore</a>`;
-  return solo ? `<div class="t" lang="tpn" data-sent="${sid}">${esc(s.text)}</div>${tr}<div class="meta">${link}</div>`
-    : `<div class="tb">${same ? '' : `<div class="f" lang="tpn" data-sent="${sid}">${esc(s.text)}</div>`}${tr}<div class="meta">${link}</div></div>`;
+  const link = same ? '' : `<div class="meta">${cover}<a href="arvores.html#${sid}">${solo ? TREE[s.es] : 'árvore da treebank'}</a></div>`;
+  return solo ? `<div class="t" lang="tpn" data-sent="${sid}">${esc(s.text)}</div>${tr}${link}`
+    : `<div class="tb">${same ? '' : `<div class="f" lang="tpn" data-sent="${sid}">${esc(s.text)}</div>`}${tr}${link}</div>`;
 }
 function unit(u) {
   const solo = !u.t;
@@ -42,7 +43,7 @@ function unit(u) {
     : `<div class="pair"><div class="${u.b ? 't' : 'src'}" lang="tpn">${u.b ? tupi(u.b) : esc(u.t)}</div>${u.b && u.b !== u.t ? `<div class="src" lang="tpn">${esc(u.t)}</div>` : ''}</div>`;
   const tr = translation(u.p);
   const bits = [u.r, !solo && u.st !== 'automatico' ? badge(u.st) : '',
-    u.tree ? `<a href="arvores.html#${esc(u.id)}">${u.tree === 'revisado' ? 'árvore' : 'árvore automática'}</a>` : ''].filter(Boolean);
+    u.tree ? `<a href="arvores.html#${esc(u.dup || u.id)}">${TREE[u.tree]}</a>` : ''].filter(Boolean);
   const n = solo ? '' : `<a class="no" href="#${esc(u.id)}" title="Endereço desta unidade: ${esc(u.id)}">${esc(u.id.split('.').at(-1))}</a>`;
   return `<div class="u" id="${esc(u.id)}"><div class="sp">${esc(SP[u.sp] || (u.sp ? u.sp + '.' : ''))}</div><div>${text}${tr}
     ${solo ? '' : (u.ud || []).map(x => treebankLine(x, false, u.by === 'treebank')).join('')}
@@ -51,7 +52,7 @@ function unit(u) {
 }
 function verse(u) {
   return `${u.h ? `<h2 class="part">${esc(u.h)}</h2>` : ''}<div class="v${u.z ? ' z' : ''}" id="${esc(u.id)}"><a class="no" href="#${esc(u.id)}" title="Endereço deste verso: ${esc(u.id)}">${u.v}</a>
-    <div class="t" lang="${u.lang === 'por' ? 'pt' : 'tpn'}">${esc(u.b)}</div>${u.s ? `<a class="meta" href="arvores.html#${esc(u.s)}">árvore</a>` : ''}${u.note ? `<div class="ed">${esc(u.note.replace(/^conferir:/, 'A conferir:'))}</div>` : ''}</div>`;
+    <div class="t" lang="${u.lang === 'por' ? 'pt' : 'tpn'}">${esc(u.b)}</div>${u.s || u.sv ? `<a class="meta" href="arvores.html#${esc(u.s || u.sv)}">árvore</a>` : ''}${u.note ? `<div class="ed">${esc(u.note.replace(/^conferir:/, 'A conferir:'))}</div>` : ''}</div>`;
 }
 /* Uma frase das cartas: o texto, a tradução livre e, sob pedido, a tradução linha a linha. */
 function letter(u) {
@@ -72,7 +73,7 @@ function clickable(s) {
   for (const u of s.units) {
     if (s.pages) { const id = u.s || u.sv; if (id) poem.set(id, [...poem.get(id) || [], $('.t', at(u.id))]); continue; }
     const el = at(u.id);
-    if (u.b) Palavra.ligar($('.pair .t', el), {id: u.dup || u.id, trees: 'trees-catecismo'});
+    if (u.t) Palavra.ligar($('.pair', el).firstElementChild, {id: u.dup || u.id, trees: 'trees-catecismo'});
     el.querySelectorAll('[data-sent]').forEach(x => Palavra.ligar(x, {id: x.dataset.sent, trees: 'trees'}));
   }
   for (const [id, els] of poem) Palavra.ligar(els, {id, trees: 'trees-poemas'});
@@ -85,8 +86,9 @@ function show() {
   const s = FLAT[i];
   const pending = s.units.filter(u => u.st === 'fonte').length, all = pending === s.units.length;
   const state = !pending ? 'Todas na ortografia do livro, por conversão automática.' : all ? badge('fonte') : `${num(s.units.length - pending)} na ortografia do livro, por conversão automática; as outras ainda na grafia da fonte.`;
+  const es = s.units.filter(u => !u.dup).flatMap(u => u.tree || (u.t ? [] : TREES.get(u.ud?.[0]?.[0])?.es) || []), rev = es.filter(x => x === 'revisada').length;
   $('#doc').innerHTML = `<p class="muted">${esc(s.book || s.text)}${s.chapter ? `, capítulo ${s.chapter}` : ''}</p><h1>${esc(s.title)}</h1>
-    <p class="small muted">${s.date ? 'Nas frases que têm árvore, clique' : 'Clique'} numa palavra para ver a glosa e a análise. ${s.date ? `${num(s.units.length)} frases, de ${new Date(s.date + 'T12:00').toLocaleDateString('pt-BR', {dateStyle: 'long'})}. A passagem para a ortografia do livro é automática e ainda não foi revista. Em verde, a grafia da edição. Transcrição e traduções: <a href="https://doi.org/10.1590/2178-2547-BGOELDI-2021-0034">Navarro (2022)</a>, p. ${esc(s.pages)}, CC BY 4.0.` : s.pages ? `${num(s.units.length)} versos, p. ${esc(s.pages)} da edição de 1997. A passagem para a ortografia do livro e as árvores são automáticas e ainda não foram revistas.` : `${num(s.units.length)} unidades. ${SPELL[s.spelling]} ${state}`}</p>${s.note ? `<p class="note">${esc(s.note)}</p>` : ''}
+    <p class="small muted">${s.date ? 'Nas frases que têm árvore, clique' : 'Clique'} numa palavra para ver a glosa e a análise. ${s.date ? `${num(s.units.length)} frases, de ${new Date(s.date + 'T12:00').toLocaleDateString('pt-BR', {dateStyle: 'long'})}. A passagem para a ortografia do livro é automática e ainda não foi revista. Em verde, a grafia da edição. Transcrição e traduções: <a href="https://doi.org/10.1590/2178-2547-BGOELDI-2021-0034">Navarro (2022)</a>, p. ${esc(s.pages)}, CC BY 4.0.` : s.pages ? `${num(s.units.length)} versos, p. ${esc(s.pages)} da edição de 1997. A passagem para a ortografia do livro é automática e ainda não foi revista.` : `${num(s.units.length)} unidades. ${SPELL[s.spelling]} ${state}`}</p><p class="small muted"><b>${num(es.length)}</b> ${es.length === 1 ? 'frase anotada' : 'frases anotadas'}, <b>${num(rev)}</b> ${rev === 1 ? 'revista' : 'revistas'}.</p>${s.note ? `<p class="note">${esc(s.note)}</p>` : ''}
     ${s.units.some(u => /[{⟨]/.test(u.b || '')) ? `<p class="small muted">Conversão não revisada, com erros. ${tupi('{aʔe|ae}')}: duas leituras possíveis. ${tupi('⟨poai⟩')}: palavra sem forma documentada, na grafia da fonte. O texto da transcrição acompanha cada linha, em verde.</p>` : ''}
     ${!s.date && s.units.some(u => u.t && u.ud) ? '<p class="row"><label><input type="checkbox" id="tb" checked> mostrar treebank e tradução</label></p>' : ''}
     ${s.date ? s.units.map(letter).join('') : s.pages ? `<div class="poem">${s.units.map(verse).join('')}</div>` : s.units.map(unit).join('')}

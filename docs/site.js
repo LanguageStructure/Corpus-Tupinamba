@@ -14,6 +14,9 @@ const failed = el => () => { el.textContent = 'Não foi possível carregar os da
 const STATUS = {fonte: ['', 'ainda na grafia da fonte'], automatico: ['auto', 'conversão automática'], revisado: ['ok', 'revisado']};
 /* Tradução, sempre em português. As feitas por programa e não conferidas vêm avisadas. */
 const translation = (text, unreviewed) => text ? `<p>${esc(text)}${unreviewed ? ' <span class="small muted">(tradução automática, não revista)</span>' : ''}</p>` : '';
+/* Estado da análise de uma frase (scripts/common.py, `state`). */
+const ANALISE = {revisada: ['ok', 'análise revista'], parcial: ['', 'feita à mão, com valores por conferir'], automatica: ['auto', 'análise automática']};
+const estadoAnalise = es => `<span class="badge ${ANALISE[es][0]}">${ANALISE[es][1]}</span>`;
 const badge = st => `<span class="badge ${STATUS[st][0]}">${STATUS[st][1]}</span>`;
 
 /* Marcas da conversão automática: {a|b} são leituras possíveis; ⟨x⟩, palavra sem forma documentada,

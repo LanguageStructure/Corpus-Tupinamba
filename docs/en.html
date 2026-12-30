@@ -52,7 +52,7 @@
 </main>
 <script src="site.js"></script>
 <script>
-const FACTS = (c, t) => [[c.units, "catechism units"], [c.words, "words"], [t.sentences, "annotated sentences"], [t.lemmas, "lemmas"]];
+const FACTS = p => [[p.words, 'words'], [p.types, 'distinct forms'], [p.annotated, '<a href="arvores.html?src=tudo">annotated sentences</a>'], [p.revisada, '<a href="cobertura.html">reviewed sentences</a>']];
 load('stats').then(s => {
   const c = s.catechism, t = s.treebank;
   const SRC = Object.fromEntries(t.by_source.map(x => [x.id, x.sentences]));
@@ -62,7 +62,7 @@ load('stats').then(s => {
   }
   $('#works [data-letters]').innerHTML = `<b>${num(s.letters.sentences)}</b> sentences`;
   $('#works [data-poems]').innerHTML = `<b>${num(s.poems.verses)}</b> verses`;
-  $('#facts').innerHTML = FACTS(c, t).map(([n, l]) => `<li><b>${num(n)}</b> ${l}</li>`).join('');
+  $('#facts').innerHTML = FACTS(s.progress).map(([n, l]) => `<li><b>${num(n)}</b> ${l}</li>`).join('');
 }).catch(() => { $('#facts').textContent = ''; });
 </script>
 </body>

@@ -2,6 +2,11 @@
 
 ## Não publicado
 
+- Frases anotadas e frases revistas na página inicial, em Estatísticas, em cada texto e, com o detalhe, em Andamento. Em
+  Árvores dá para abrir o corpus inteiro e filtrar pelo estado da revisão.
+- Todas as unidades, versos e frases levam à sua árvore, e todas as palavras abrem a ficha, também nas unidades repetidas, nas
+  que uma frase da treebank cobre em conjunto e nas que ainda estão na grafia de 1618. Só cinco versos em português ficam sem árvore.
+- As 756 árvores dos exemplos da gramática no site, em Árvores e nos exemplos do Dicionário, e em Downloads.
 - As seis cartas dos Camarões (1645) inteiras em `corpus/cartas-camaroes/`: 204 frases e 779 linhas na ortografia do livro, com a
   tradução livre e a justalinear de Navarro (2022, CC BY 4.0). A conversão é automática e não foi revisada. O site as mostra em Textos e
   na Busca, e as 64 frases que já estavam na treebank ficam ligadas a elas.

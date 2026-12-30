@@ -133,3 +133,17 @@ def skeleton(text):
     s = re.sub(r'c(?=[ei])', 's', s).replace('c', 'k').replace('o', 'u')
     s = re.sub(r'[^a-z]', '', s)
     return re.sub(r'(.)\1+', r'\1', s)
+
+
+def state(sentence):
+    """Estado da análise de uma frase, como na camada gold e silver do Corpus Bororo.
+
+    `revisada`: feita ou conferida à mão, sem valor proposto por programa; `parcial`: feita à mão, com algum valor ainda
+    por conferir (`Auto=` no MISC); `automatica`: proposta por programa. A treebank original não tem `# annotation`.
+    """
+    if sentence.get('annotation', 'treebank') == 'automatico':
+        return 'automatica'
+    return 'parcial' if any('Auto=' in r[9] for r in sentence.words) else 'revisada'
+
+
+STATES = ('revisada', 'parcial', 'automatica')

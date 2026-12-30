@@ -15,7 +15,10 @@
 <p>O que já foi convertido, relacionado e revisto, e o que falta. Os números são recalculados a partir dos arquivos do repositório.</p>
 </div>
 <div class="band tight">
-<section><h2>Catecismo de Araújo</h2><p id="cat" class="prose"></p><div class="stack" id="bar" aria-hidden="true"></div><ul class="legend" id="states"></ul><div class="scroll"><table><thead><tr><th>Parte</th><th class="n">Unidades</th><th class="n">Na ortografia do livro</th><th></th><th class="n">Na treebank</th><th></th></tr></thead><tbody id="books"></tbody></table></div></section>
+<section><h2>Frases anotadas e frases revistas</h2><p id="prog" class="prose"></p><div class="stack" id="progBar" aria-hidden="true"></div><ul class="legend" id="progStates"></ul>
+<div class="scroll"><table class="andamento"><thead><tr><th>Texto</th><th class="n">Frases</th><th class="n">Anotadas</th><th class="n">Revistas</th><th class="n">À mão, por conferir</th><th class="n">Automáticas</th></tr></thead><tbody id="progRows"></tbody></table></div>
+<p class="small muted prose" id="progNote"></p></section>
+<section class="sub"><h2>Catecismo de Araújo</h2><p id="cat" class="prose"></p><div class="stack" id="bar" aria-hidden="true"></div><ul class="legend" id="states"></ul><div class="scroll"><table><thead><tr><th>Parte</th><th class="n">Unidades</th><th class="n">Na ortografia do livro</th><th></th><th class="n">Na treebank</th><th></th></tr></thead><tbody id="books"></tbody></table></div></section>
 <section class="sub"><h2>Treebank</h2><p id="tb"></p><div class="scroll"><table><thead><tr><th>Texto</th><th class="n">Frases</th></tr></thead><tbody id="srcs"></tbody></table></div></section>
 <section class="sub"><h2>Catecismo pré-anotado</h2><p id="auto" class="prose"></p></section>
 <section class="sub"><h2>Poemas de Anchieta</h2><p id="poems" class="prose"></p></section>
@@ -30,7 +33,14 @@ const KIND = {'corpus/caractere-suspeito': 'Catecismo: caractere suspeito na tra
   'treebank/valor-automatico': 'Valor proposto por programa, por conferir', 'treebank/traducao-por-nao-revisada': 'Tradução automática para o português, por rever', 'treebank/sem-traducao-eng': 'Frase sem tradução em inglês', 'treebank/sem-traducao-por': 'Frase sem tradução em português', 'treebank/xpos-ausente': 'Palavra sem XPOS', 'treebank/xpos-invalido': 'XPOS inválido',
   'treebank/xpos-upos-incoerentes': 'XPOS e UPOS incoerentes', 'treebank/xpos-variante': 'XPOS com nome variante (pro/pron, pcl/prcl…)'};
 const bar = (a, b) => `<td><div class="meter"><i style="width:${b ? 100 * a / b : 0}%"></i></div></td>`;
-load('stats').then(({catechism: c, treebank: t, catechism_trees: a, poems: p, poem_trees: b, letters: l, issues}) => {
+load('stats').then(({progress: g, catechism: c, treebank: t, catechism_trees: a, poems: p, poem_trees: b, letters: l, issues}) => {
+  const kinds = [['ok', g.revisada, 'revistas', 'revisada'], ['', g.parcial, 'feitas à mão, com valores por conferir', 'parcial'], ['auto', g.automatica, 'automáticas, não revistas', 'automatica']];
+  const row = (x, tag) => `<tr>${[x.title, x.sentences, x.annotated, x.revisada, x.parcial, x.automatica].map((v, i) => i ? `<${tag} class="n">${num(v)}</${tag}>` : `<${tag}>${esc(v)}</${tag}>`).join('')}</tr>`;
+  $('#prog').innerHTML = `${g.annotated === g.sentences ? `Todas as ${num(g.sentences)} frases do corpus têm <a href="arvores.html?src=tudo">árvore sintática</a>` : `${num(g.annotated)} das ${num(g.sentences)} frases do corpus têm <a href="arvores.html?src=tudo">árvore sintática</a>`}, e ${num(g.revisada)} delas estão revistas. Quase todas as outras foram anotadas por programa e podem ter erros.`;
+  $('#progBar').innerHTML = kinds.map(([k, n]) => `<i class="${k}" style="width:${100 * n / g.annotated}%"></i>`).join('');
+  $('#progStates').innerHTML = kinds.map(([k, n, l, es]) => `<li class="${k}"><b>${num(n)}</b> <a href="arvores.html?src=tudo&amp;estado=${es}">${l}</a></li>`).join('');
+  $('#progRows').innerHTML = g.by_text.map(x => row(x, 'td')).join('') + row({...g, title: 'Todo o corpus'}, 'th');
+  $('#progNote').innerHTML = `Como no <a href="https://languagestructure.github.io/Bororo-Corpus/coverage.html">Corpus Bororo</a>, uma frase conta como revista quando a análise foi feita ou conferida à mão e não tem nenhum valor proposto por programa. Entram aqui as frases da treebank e as automáticas que o autor já conferiu. Cada frase conta uma só vez: as da treebank que estão num texto inteiro contam ali. Fora da soma ficam os ${num(g.grammar)} <a href="arvores.html?src=gramatica">exemplos da gramática</a> de Gerardi (2023), também com árvore automática, porque parte deles repete trechos destes textos, e cinco versos em português do poema 17.`;
   const done = c.units - c.status.fonte;
   $('#cat').innerHTML = `${num(c.units)} unidades em ${num(c.sections)} seções. ${num(done)} estão na ortografia do livro e ${num(c.in_treebank)} têm análise na treebank. Outras ${num(c.repeated)} unidades repetidas na transcrição não entram na conta.`;
   const states = [['ok', c.status.revisado, 'revisadas'], ['auto', c.status.automatico, 'por conversão automática, não revistas'], ['', c.status.fonte, 'ainda na grafia da fonte']];

@@ -70,7 +70,7 @@ def annotation(sentences):
             'feats': ranking(Counter(f for r in rows for f in r[5].split('|') if f != '_'))}
 
 
-def build(treebank, catechism, poems, in_whole, sections, poem_rows, letters):
+def build(treebank, catechism, poems, in_whole, sections, poem_rows, letters, grammar):
     """`treebank` já vem na ortografia do livro; `in_whole` são as suas frases que estão nos textos inteiros."""
     section_of = {s['section']: s['title'] for s in sections}
     poem_title = {p['poem']: p['title'] for p in poem_rows}
@@ -88,13 +88,14 @@ def build(treebank, catechism, poems, in_whole, sections, poem_rows, letters):
             pieces.append((COLLECTION_OF.get(src, src), f'tb-{src}', title, s.get('status'), 'treebank', s))
 
     by_collection, by_text = defaultdict(list), {}
-    states, origins = defaultdict(Counter), defaultdict(Counter)
+    states, origins, analysis = defaultdict(Counter), defaultdict(Counter), defaultdict(Counter)
     for collection, text, title, status, origin, s in pieces:
         ts = tokens(s)
         by_collection[collection].append(ts)
         by_text.setdefault(text, (title, collection, []))[2].append(ts)
         states[collection][status] += 1
         origins[collection][origin] += 1
+        analysis[collection][C.state(s)] += 1
     for section in letters['sections']:
         for u in section['units']:
             ts = [w.lower() for w in WORD.findall(u['b'])]
@@ -102,13 +103,19 @@ def build(treebank, catechism, poems, in_whole, sections, poem_rows, letters):
             by_text.setdefault(section['id'], (section['title'], 'camaroes', []))[2].append(ts)
             states['camaroes'][u['st']] += 1
             origins['camaroes']['treebank'] += 'ud' in u
+            analysis['camaroes'][u.get('tree', 'sem')] += 1
 
     scopes = {'todos': lexical([ts for x in by_collection.values() for ts in x])}
     scopes.update((k, lexical(by_collection[k])) for k in COLLECTIONS if by_collection[k])
     scopes['treebank'] = lexical([tokens(s) for s in treebank])
     automatic = [s for s in [*catechism, *poems] if s.get('annotation') == 'automatico']
     reviewed = [s for s in [*catechism, *poems] if s.get('annotation') == 'revisado']
+    counts = [{'id': k, 'title': COLLECTIONS[k], 'sentences': (n := sum(analysis[k].values())), 'annotated': n - analysis[k]['sem'],
+               **{x: analysis[k][x] for x in C.STATES}} for k in COLLECTIONS if k in by_collection]
+    progress = {'words': scopes['todos']['n'], 'types': scopes['todos']['v'], 'by_text': counts, 'grammar': grammar,
+                **{x: sum(c[x] for c in counts) for x in ('sentences', 'annotated', *C.STATES)}}
     return {
+        'progress': progress,
         'collections': [{'id': k, 'title': COLLECTIONS[k], 'status': {x: states[k][x] for x in C.STATUSES},
                          'annotation': {x: origins[k][x] for x in C.ANNOTATIONS}} for k in COLLECTIONS if k in by_collection],
         'scopes': scopes,
