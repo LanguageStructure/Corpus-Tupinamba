@@ -82,12 +82,12 @@
   "sentences": 579,
   "words": 4485,
   "no_punct": 3438,
-  "lemmas": 1259,
+  "lemmas": 1257,
   "linked": 205,
-  "por": 360,
+  "por": 361,
   "por_unreviewed": 260,
   "eng": 269,
-  "any_translation": 360,
+  "any_translation": 361,
   "by_source": [
    {
     "id": "araujo",
@@ -121,14 +121,14 @@
    }
   ],
   "upos": {
-   "NOUN": 1424,
+   "NOUN": 1418,
    "PUNCT": 1047,
    "VERB": 694,
    "ADV": 334,
    "ADP": 284,
    "PRON": 198,
    "PART": 184,
-   "PROPN": 164,
+   "PROPN": 170,
    "DET": 85,
    "INTJ": 37,
    "NUM": 17,
@@ -152,8 +152,8 @@
   },
   "read": 2129,
   "confidence": {
-   "alta": 17792,
-   "media": 3425,
+   "alta": 17793,
+   "media": 3424,
    "baixa": 2322
   }
  },
@@ -161,14 +161,14 @@
   "sentences": 444,
   "words": 3607,
   "annotation": {
-   "automatico": 425,
+   "automatico": 424,
    "treebank": 12,
-   "revisado": 7
+   "revisado": 8
   },
   "read": 0,
   "confidence": {
-   "alta": 1605,
-   "media": 734,
+   "alta": 1602,
+   "media": 729,
    "baixa": 1
   }
  },
@@ -181,9 +181,9 @@
   "treebank/nota-do-anotador": 7,
   "treebank/prontype-ausente": 116,
   "treebank/sem-traducao-eng": 310,
-  "treebank/sem-traducao-por": 219,
+  "treebank/sem-traducao-por": 218,
   "treebank/traducao-por-nao-revisada": 260,
-  "treebank/valor-automatico": 107,
+  "treebank/valor-automatico": 95,
   "treebank/xpos-ausente": 4
  }
 }

@@ -7,8 +7,8 @@
  "treebank/nota-do-anotador": 7,
  "treebank/prontype-ausente": 116,
  "treebank/sem-traducao-eng": 310,
- "treebank/sem-traducao-por": 219,
+ "treebank/sem-traducao-por": 218,
  "treebank/traducao-por-nao-revisada": 260,
- "treebank/valor-automatico": 107,
+ "treebank/valor-automatico": 95,
  "treebank/xpos-ausente": 4
 }

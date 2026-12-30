@@ -714,7 +714,7 @@
 20	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = araujo.cal.pentecostes.003
-# text = Pe reroβjasara peserok, Ajaŋa swi ipeʔaβo, imojasuka” oʔjaβo isupe. Turawera moetesaβamo, sese janemaʔenuaramo, ko ʔara jamoete.
+# text = Pe reroβjasara peserok, Ajaŋa swi ipeʔaβo, imojasuka” oʔjaβo isupe. Turawera moetesaβamo, sese janemaʔenwaramo, ko ʔara jamoete.
 # text_orig = Pe reroβjasara peserok, Aɲaŋa swi ipe’aβo, imojasuka” o’jaβo iʃupé. Turawera moetesaβamo, sesé janemaʔenduaramo, kó ʔara jamoeté.
 # text_status = automatico
 # annotation = automatico
@@ -735,7 +735,7 @@
 15	moetesaβamo	ete	NOUN	n	Case=Tra|Nomzr=Circ|Voice=Cau	22	obl	_	SpaceAfter=No
 16	,	,	PUNCT	punct	_	22	punct	_	_
 17	sese	ese	ADP	posp	Rel=NCont	22	obl	_	_
-18	janemaʔenuaramo	maʔenuar	NOUN	n	Case=Tra|Clusivity=In|Number[psor]=Plur|Person[psor]=1	22	obl	_	SpaceAfter=No
+18	janemaʔenwaramo	maʔenwar	NOUN	n	Case=Tra|Clusivity=In|Number[psor]=Plur|Person[psor]=1	22	obl	_	SpaceAfter=No
 19	,	,	PUNCT	punct	_	22	punct	_	_
 20	ko	ko	DET	dem	_	21	det	_	_
 21	ʔara	ʔar	NOUN	n	Case=Ref	22	obj	_	_
@@ -816,7 +816,7 @@
 9	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = araujo.cal.corpus-christi.001
-# text = Moraβɨkɨeʔɨma ko ʔara jamoete Tupã moŋetaβo jõte tjanemaʔenuar Tupã aβaramo oweko pupe
+# text = Moraβɨkɨeʔɨma ko ʔara jamoete Tupã moŋetaβo jõte tjanemaʔenwar Tupã aβaramo oweko pupe
 # text_orig = Moraβɨkɨeʔɨma kó ʔara jamoeté Tupã moŋetaβo ɲõte t’janemaʔenduar Tupã aβaramo owekó pupé
 # text_status = automatico
 # annotation = automatico
@@ -827,7 +827,7 @@
 5	Tupã	Tupã	PROPN	propn	_	6	obj	_	_
 6	moŋetaβo	moŋeta	VERB	v	VerbForm=Ger	4	advcl	_	_
 7	jõte	jõ	ADV	adv	_	6	advmod	_	_
-8	tjanemaʔenuar	_	NOUN	n	_	6	nsubj	_	Conf=baixa
+8	tjanemaʔenwar	_	NOUN	n	_	6	nsubj	_	Conf=baixa
 9	Tupã	Tupã	PROPN	propn	_	6	obl	_	_
 10	aβaramo	aβa	NOUN	n	Case=Tra	6	obl	_	_
 11	oweko	eko	NOUN	n	Reflex=Yes	6	obl	_	Conf=media
@@ -971,7 +971,7 @@
 22	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = araujo.cal.05.004
-# text = Amõ judeu tujβaʔe itɨmawera kʷaβeʔeŋi, sese janemojekosupa. Sese janemojekosupawera rese janemaʔenuaramo, ko ʔara jamoete.
+# text = Amõ judeu tujβaʔe itɨmawera kʷaβeʔeŋi, sese janemojekosupa. Sese janemojekosupawera rese janemaʔenwaramo, ko ʔara jamoete.
 # text_orig = Amõ judeu tujβaʔe itɨmawera kwaβeʔeŋi, sesé janemojekosupa. Sesé janemojekosupawera resé janemaʔenduaramo, kó ʔara jamoeté.
 # text_status = automatico
 # annotation = automatico
@@ -987,7 +987,7 @@
 10	Sese	ese	ADP	posp	Rel=NCont	17	obl	_	_
 11	janemojekosupawera	jekosuβ	NOUN	n	Case=Ref|Clusivity=In|Nomzr=Circ|Number[psor]=Plur|Person[psor]=1|Tense=Past|Voice=Cau	17	obl	_	Conf=media
 12	rese	ese	ADP	posp	Rel=Cont	11	case	_	_
-13	janemaʔenuaramo	maʔenuar	NOUN	n	Case=Tra|Clusivity=In|Number[psor]=Plur|Person[psor]=1	17	obl	_	SpaceAfter=No
+13	janemaʔenwaramo	maʔenwar	NOUN	n	Case=Tra|Clusivity=In|Number[psor]=Plur|Person[psor]=1	17	obl	_	SpaceAfter=No
 14	,	,	PUNCT	punct	_	17	punct	_	_
 15	ko	ko	DET	dem	_	16	det	_	_
 16	ʔara	ʔar	NOUN	n	Case=Ref	17	obj	_	_
@@ -1467,7 +1467,7 @@
 22	uka	_	NOUN	n	_	20	obl	_	Conf=baixa
 
 # sent_id = araujo.cal.08.006
-# text = Koʔɨr βe aʔeoka aʔecristãoskatupaβe imoetesaβamo: janeaβe jamoete ko ʔara pupe moraβɨkɨeʔɨma, ajpo tekoawera ri janemaʔenuaramo.
+# text = Koʔɨr βe aʔeoka aʔecristãoskatupaβe imoetesaβamo: janeaβe jamoete ko ʔara pupe moraβɨkɨeʔɨma, ajpo tekoawera ri janemaʔenwaramo.
 # text_orig = Ko’ɨr βé aʔeoka aʔecristãoskatupaβé imoetesaβamo: janeaβé jamoeté kó ʔara pupé moraβɨkɨeʔɨma, ajpó tekoawera ri janemaʔenduaramo.
 # text_status = automatico
 # annotation = automatico
@@ -1487,7 +1487,7 @@
 14	ajpo	ajpo	DET	dem	_	15	det	_	_
 15	tekoawera	eko	NOUN	n	Case=Ref|Rel=Hum|Tense=Past	8	obl	_	_
 16	ri	ri	ADP	posp	Rel=Cont	15	case	_	_
-17	janemaʔenuaramo	maʔenuar	NOUN	n	Case=Tra|Clusivity=In|Number[psor]=Plur|Person[psor]=1	8	obl	_	SpaceAfter=No
+17	janemaʔenwaramo	maʔenwar	NOUN	n	Case=Tra|Clusivity=In|Number[psor]=Plur|Person[psor]=1	8	obl	_	SpaceAfter=No
 18	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = araujo.cal.08.007
@@ -1572,7 +1572,7 @@
 33	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = araujo.cal.08.009
-# text = Teroβjara imomeʔu rese βe, serokɨpɨreʔɨma São βartolomeu piroki ijukaβo. Sese ko ʔara jamoete, “-aʔejanerese Tupã tomomaʔenuar”, jaʔjaβo ipʲasaβa, tjajekʷakuβ.
+# text = Teroβjara imomeʔu rese βe, serokɨpɨreʔɨma São βartolomeu piroki ijukaβo. Sese ko ʔara jamoete, “-aʔejanerese Tupã tomomaʔenwar”, jaʔjaβo ipʲasaβa, tjajekʷakuβ.
 # text_orig = Teroβjara imombe’u resé βé, serokɨpɨreʔɨma São βartolomeu piroki ijukaβo. Sesé kó ʔara jamoeté, “-aʔejaneresé Tupã t’omomaʔenduar”, ja’jaβo ipjasaβa, t’jajekwakuβ.
 # text_status = automatico
 # annotation = automatico
@@ -1598,7 +1598,7 @@
 19	aʔe	aʔe	DET	dem	_	22	nsubj	_	_
 20	janerese	ese	ADP	posp	Clusivity=In|Number[psor]=Plur|Person[psor]=1|Rel=Cont	22	obl	_	_
 21	Tupã	Tupã	PROPN	propn	_	22	obj	_	_
-22	tomomaʔenuar	maʔenuar	VERB	v	Mood=Per|Person[obj]=3|Person[subj]=3|Voice=Cau	15	parataxis	_	Conf=media|SpaceAfter=No
+22	tomomaʔenwar	maʔenwar	VERB	v	Mood=Per|Person[obj]=3|Person[subj]=3|Voice=Cau	15	parataxis	_	Conf=media|SpaceAfter=No
 23	”	”	PUNCT	punct	_	15	punct	_	SpaceAfter=No
 24	,	,	PUNCT	punct	_	15	punct	_	_
 25	jaʔjaβo	aʔjaβ	NOUN	n	Nomzr=Hab|Rel=NCont	15	parataxis	_	Conf=media
@@ -1959,7 +1959,7 @@
 36	.	.	PUNCT	punct	_	12	punct	_	_
 
 # sent_id = araujo.cal.11.006
-# text = iauje re e, Tupã imeʔeŋi S. Ioseph pe. Ojkʷaβ imaraŋatu-ete; aʔeaβe imaraŋatu. Neʔi teʔe oβɨkeʔɨma sese. Tupã serekoara βe ko teko ojmojaŋ, sereko-uka jote joseph supe. Ko ʔara jamoete, janejara sɨrama rese maʔenuasaβamo.
+# text = iauje re e, Tupã imeʔeŋi S. Ioseph pe. Ojkʷaβ imaraŋatu-ete; aʔeaβe imaraŋatu. Neʔi teʔe oβɨkeʔɨma sese. Tupã serekoara βe ko teko ojmojaŋ, sereko-uka jote joseph supe. Ko ʔara jamoete, janejara sɨrama rese maʔenwasaβamo.
 # text_orig = iaujé ré é, Tupã imeʔeŋi S. Ioseph pé. Ojkwaβ imaraŋatu-eté; aʔeaβé imaraŋatu. Nd’eʔi te’e oβɨkeʔɨma sesé. Tupã serekoara βé kó tekó ojmoɲaŋ, serekó-uka ɲote joseph supe. Kó ʔara jamoeté, janejara sɨrama resé maʔenduasaβamo.
 # text_status = automatico
 # annotation = automatico
@@ -2007,7 +2007,7 @@
 42	janejara	jar	NOUN	n	Case=Ref|Clusivity=In|Number[psor]=Plur|Person[psor]=1	43	nmod	_	_
 43	sɨrama	sɨ	NOUN	n	Case=Ref|Tense=Fut	40	obl	_	Conf=media
 44	rese	ese	ADP	posp	Rel=Cont	43	case	_	_
-45	maʔenuasaβamo	maʔenuar	NOUN	n	Case=Tra|Nomzr=Circ	40	obl	_	SpaceAfter=No
+45	maʔenwasaβamo	maʔenwar	NOUN	n	Case=Tra|Nomzr=Circ	40	obl	_	SpaceAfter=No
 46	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = araujo.cal.11.007
@@ -2062,7 +2062,7 @@
 45	.	.	PUNCT	punct	_	16	punct	_	_
 
 # sent_id = araujo.cal.12.001
-# text = Tesãja pupe ko ʔara jajmoete. SantAna osɨ rɨgepe Santa Maria jemojaŋawera rese janemaʔenuaramo.
+# text = Tesãja pupe ko ʔara jajmoete. SantAna osɨ rɨgepe Santa Maria jemojaŋawera rese janemaʔenwaramo.
 # text_orig = Tesãja pupé kó ʔara jajmoeté. Sant’Ana osɨ rɨgépe Santa Maria ɲemoɲaŋawera resé janemaʔenduaramo.
 # text_status = automatico
 # annotation = automatico
@@ -2079,7 +2079,7 @@
 11	Maria	Maria	PROPN	propn	_	12	nmod	_	_
 12	jemojaŋawera	jemojaŋ	NOUN	n	Case=Ref|Nomzr=Circ|Tense=Past	7	obl	_	Conf=media
 13	rese	ese	ADP	posp	Rel=Cont	12	case	_	_
-14	janemaʔenuaramo	maʔenuar	NOUN	n	Case=Tra|Clusivity=In|Number[psor]=Plur|Person[psor]=1	7	obl	_	SpaceAfter=No
+14	janemaʔenwaramo	maʔenwar	NOUN	n	Case=Tra|Clusivity=In|Number[psor]=Plur|Person[psor]=1	7	obl	_	SpaceAfter=No
 15	.	.	PUNCT	punct	_	5	punct	_	_
 
 # sent_id = araujo.cal.12.002
@@ -6003,7 +6003,7 @@
 1	Ase	ase	PRON	pron	PronType=Prs	2	nmod	_	_
 2	rarõanamotepe	arõ	NOUN	n	Case=Tra|Int=Yes|Rel=Cont	4	obl	_	_
 3	karaiβeβe	karaiβeβe	NOUN	n	_	4	nsubj	_	_
-4	rekow	iko	NOUN	n	NonFoc=Yes|Rel=Cont	0	root	_	_
+4	rekow	eko	NOUN	n	NonFoc=Yes|Rel=Cont	0	root	_	_
 5	?	?	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = araujo.l1c04.d3.018
@@ -38682,7 +38682,7 @@
 3	omɨj	_	NOUN	n	Typo=Yes	6	obl	_	Conf=baixa
 4	ʔaŋawera	_	X	_	_	3	goeswith	_	Alt=aanawera
 5	rese	ese	ADP	posp	Rel=Cont	3	case	_	_
-6	omaʔenwareʔɨma	maʔenwar	NOUN	n	Case=Ref|Polarity=Neg|Priv=Yes|Reflex=Yes	1	advcl	_	Conf=media
+6	omaʔenwareʔɨma	maʔenwar	NOUN	n	Case=Ref|Polarity=Neg|Priv=Yes|Reflex=Yes	1	advcl	_	_
 7	mo	mo	PART	prcl	Mood=Cnd	1	discourse	_	SpaceAfter=No
 8	,	,	PUNCT	punct	_	17	punct	_	_
 9	Tupã	Tupã	PROPN	propn	_	10	nmod	_	_

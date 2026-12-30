@@ -25377,7 +25377,7 @@
 3	omɨj	_	NOUN	n	Typo=Yes	6	obl	_	Conf=baixa
 4	ʔaŋawera	_	X	_	_	3	goeswith	_	_
 5	rese	ese	ADP	posp	Rel=Cont	3	case	_	_
-6	omaʔenwareʔɨma	maʔenwar	NOUN	n	Case=Ref|Polarity=Neg|Priv=Yes|Reflex=Yes	1	advcl	_	Conf=media
+6	omaʔenwareʔɨma	maʔenwar	NOUN	n	Case=Ref|Polarity=Neg|Priv=Yes|Reflex=Yes	1	advcl	_	_
 7	mo	mo	PART	prcl	Mood=Cnd	1	discourse	_	SpaceAfter=No
 8	,	,	PUNCT	punct	_	17	punct	_	_
 9	Tupã	Tupã	PROPN	propn	_	10	nmod	_	_
