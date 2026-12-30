@@ -1,0 +1,1904 @@
+sent_id	token	form	head	deprel	upos
+araujo.l1c01.artigos-humanidade.001	0				
+araujo.l1c01.artigos-humanidade.001	1	Jesu	5	nmod	
+araujo.l1c01.artigos-humanidade.001	5	rarawera	7	obl	
+araujo.l1c01.artigos-humanidade.001	7	indoara	8	nsubj	
+araujo.l1c01.artigos-humanidade.001	15	raʔɨra	20	nmod	
+araujo.l1c01.artigos-humanidade.001	16	Espírito	18	nmod	
+araujo.l1c01.artigos-humanidade.001	18	imojaŋape	20	obl	
+araujo.l1c01.artigos-humanidade.001	19	pitaŋamo	20	obl	
+araujo.l1c01.artigos-humanidade.001	20	ijemojaŋawera	12	obj	
+araujo.l1c01.artigos-humanidade.001	25	Virgem	28	obl	
+araujo.l1c01.artigos-humanidade.001	28	Y'araweea	24	obj	
+araujo.l1c01.artigos-humanidade.002	0				
+araujo.l1c01.artigos-humanidade.002	2	ase	17	obl	
+araujo.l1c01.artigos-humanidade.002	5	joʔusaβa	7	obl	
+araujo.l1c01.artigos-humanidade.002	7	imojari	17	obl	
+araujo.l1c01.artigos-humanidade.002	8	pirõ	7	goeswith	
+araujo.l1c01.artigos-humanidade.002	9	er	7	goeswith	
+araujo.l1c01.artigos-humanidade.002	10	amõ	7	goeswith	
+araujo.l1c01.artigos-humanidade.002	11	juka	7	conj	
+araujo.l1c01.artigos-humanidade.002	12	pirõ	11	goeswith	
+araujo.l1c01.artigos-humanidade.002	13	er	11	goeswith	
+araujo.l1c01.artigos-humanidade.002	14	amõ	11	goeswith	
+araujo.l1c01.artigos-humanidade.002	15	i	7	conj	
+araujo.l1c01.artigos-humanidade.002	16	tìmîbiroeramo	15	goeswith	
+araujo.l1c01.artigos-humanidade.002	17	seko	1	obj	
+araujo.l1c01.artigos-humanidade.002	22	apɨterɨpe	23	obl	
+araujo.l1c01.artigos-humanidade.002	25	aʔe	34	obl	
+araujo.l1c01.artigos-humanidade.002	26	eruβ	28	nmod	NOUN
+araujo.l1c01.artigos-humanidade.002	27	ɨpɨ	26	goeswith	
+araujo.l1c01.artigos-humanidade.002	28	karaiβ	30	nmod	
+araujo.l1c01.artigos-humanidade.002	29	eta	28	goeswith	
+araujo.l1c01.artigos-humanidade.002	30	aŋoera	34	obj	NOUN
+araujo.l1c01.artigos-humanidade.002	31	aʔepe	33	advmod	
+araujo.l1c01.artigos-humanidade.002	32	turrama	33	obj	
+araujo.l1c01.artigos-humanidade.002	33	osarõβaʔe	30	acl	
+araujo.l1c01.artigos-humanidade.002	34	renosemawera	23	conj	
+araujo.l1c01.artigos-humanidade.003	0				
+araujo.l1c01.artigos-humanidade.003	2	ʔara	6	obl	
+araujo.l1c01.artigos-humanidade.003	11	ʔɨβa	13	obl	
+araujo.l1c01.artigos-humanidade.003	13	jeupirawera	9	obj	
+araujo.l1c01.artigos-humanidade.003	14	Tupã	16	nmod	
+araujo.l1c01.artigos-humanidade.003	15	tuβa	14	appos	
+araujo.l1c01.artigos-humanidade.003	16	esa	20	obl	
+araujo.l1c01.artigos-humanidade.003	17	tu	16	goeswith	
+araujo.l1c01.artigos-humanidade.003	18	aβa	16	goeswith	
+araujo.l1c01.artigos-humanidade.003	19	kotɨ	16	case	
+araujo.l1c01.artigos-humanidade.003	20	sen	13	conj	
+araujo.l1c01.artigos-humanidade.003	27	omanõβaʔepʷera	31	nmod	
+araujo.l1c01.artigos-humanidade.003	30	ojkoβeβaʔe	27	conj	
+araujo.l1c01.artigos-humanidade.003	33	meʔeŋa	34	advcl	
+araujo.l1c01.artigos-humanidade.003	34	tura	24	obj	
+araujo.l1c01.artigos-humanidade.003	35	oʔama	34	goeswith	
+araujo.l1c01.artigos.001	0				
+araujo.l1c01.artigos.001	1	Catorze	3	nummod	
+araujo.l1c01.artigos.001	3	remieroβjarama	9	nsubj	
+araujo.l1c01.artigos.001	5	sete	3	appos	
+araujo.l1c01.artigos.001	6	Tupã	8	obl	
+araujo.l1c01.artigos.001	8	raʔaŋa	9	obl	
+araujo.l1c01.artigos.001	16	opakatuβaʔe	18	obj	
+araujo.l1c01.artigos.001	18	mojaŋa	19	advcl	
+araujo.l1c01.artigos.001	19	eʔikatuβaʔe	15	acl	
+araujo.l1c01.artigos.001	24	tuβamo	25	obl	
+araujo.l1c01.artigos.001	29	taʔɨramo	30	obl	
+araujo.l1c01.artigos.002	0				
+araujo.l1c01.artigos.002	2	Espírito	5	obl	
+araujo.l1c01.artigos.002	4	ramõ	2	case	ADP
+araujo.l1c01.artigos.002	5	seko	1	obj	
+araujo.l1c01.artigos.002	10	opakatumaʔe	12	obj	
+araujo.l1c01.artigos.002	12	mojaŋaramo	13	obl	
+araujo.l1c01.artigos.002	13	seko	8	obj	
+araujo.l1c01.artigos.002	17	moropɨsɨrõanamo	18	obl	
+araujo.l1c01.artigos.002	18	seko	16	obj	
+araujo.l1c01.artigos.002	23	rekoβe	25	obj	
+araujo.l1c01.artigos.002	24	opaβaʔerameʔɨma	23	acl	
+araujo.l1c01.artigos.002	25	meʔeŋaramo	26	obl	
+araujo.l1c01.artigos.002	26	seko	22	obj	
+araujo.l1c01.ave-maria.001	0				
+araujo.l1c01.ave-maria.001	2	Maria	1	vocative	
+araujo.l1c01.ave-maria.001	3	graça	5	obl	
+araujo.l1c01.ave-maria.001	5	tiŋi	2	appos	
+araujo.l1c01.ave-maria.001	6	simaʔe	5	goeswith	
+araujo.l1c01.ave-maria.001	12	imomeʔukatupɨramo	13	obl	
+araujo.l1c01.ave-maria.001	13	erĩ	1	parataxis	VERB
+araujo.l1c01.ave-maria.001	14	ko	13	goeswith	
+araujo.l1c01.ave-maria.001	15	kujã	13	obl	
+araujo.l1c01.ave-maria.001	17	nd'mombeukatu	1	parataxis	NOUN
+araujo.l1c01.ave-maria.001	18	pira	17	goeswith	
+araujo.l1c01.ave-maria.001	19	βe	17	advmod	
+araujo.l1c01.ave-maria.001	20	nememɨra	17	nsubj	
+araujo.l1c01.ave-maria.001	21	Jesus	20	appos	
+araujo.l1c01.ave-maria.002	0				
+araujo.l1c01.ave-maria.002	2	Maria	6	vocative	
+araujo.l1c01.ave-maria.002	4	sɨ	2	appos	
+araujo.l1c01.ave-maria.002	5	Tupã	6	obj	
+araujo.l1c01.ave-maria.002	6	eta	0	root	VERB
+araujo.l1c01.ave-maria.002	8	oreiaŋajpaβaʔe	6	obl	
+araujo.l1c01.ave-maria.002	11	koʔɨr	6	advmod	
+araujo.l1c01.ave-maria.002	13	irã	14	advmod	
+araujo.l1c01.ave-maria.002	14	orejekɨj	11	conj	
+araujo.l1c01.ave-maria.002	15	orerume	14	dep	
+araujo.l1c01.ave-maria.002	16	βeno	14	advmod	
+araujo.l1c01.ave-maria.002	18	Amen	6	discourse	
+araujo.l1c01.bem-aventurancas.001	0				
+araujo.l1c01.bem-aventurancas.001	1	Ojto	3	nummod	NUM
+araujo.l1c01.bem-aventurancas.001	3	rerekoaramo	4	obl	
+araujo.l1c01.bem-aventurancas.001	5	mojo	4	goeswith	
+araujo.l1c01.bem-aventurancas.001	6	βaʔe	4	goeswith	
+araujo.l1c01.bem-aventurancas.001	11	rerekoara	4	parataxis	
+araujo.l1c01.bem-aventurancas.001	13	oemimotarɨβo	15	obl	
+araujo.l1c01.bem-aventurancas.001	14	eʔi	15	dep	
+araujo.l1c01.bem-aventurancas.001	15	maʔeeʔɨmaʔe	11	nsubj	
+araujo.l1c01.bem-aventurancas.001	16	imaʔeramo	18	obl	
+araujo.l1c01.bem-aventurancas.001	18	rekoune	11	parataxis	
+araujo.l1c01.bem-aventurancas.001	24	ojeraneʔɨmaʔe	23	nsubj	
+araujo.l1c01.bem-aventurancas.001	25	βaʔe	24	goeswith	
+araujo.l1c01.bem-aventurancas.002	0				
+araujo.l1c01.bem-aventurancas.002	2	rerekoara	0	root	
+araujo.l1c01.bem-aventurancas.002	3	ojaseʔoβaʔe	2	nsubj	
+araujo.l1c01.bem-aventurancas.002	4	aʔeβaʔe	6	nsubj	
+araujo.l1c01.bem-aventurancas.002	6	sekoune	2	parataxis	
+araujo.l1c01.bem-aventurancas.002	10	rerekoara	2	parataxis	
+araujo.l1c01.bem-aventurancas.002	11	tekokatu	12	nmod	
+araujo.l1c01.bem-aventurancas.002	12	ʔusejtara	10	nsubj	
+araujo.l1c01.bem-aventurancas.002	13	aʔeβaʔe	15	nsubj	
+araujo.l1c01.bem-aventurancas.002	15	sekoune	10	parataxis	
+araujo.l1c01.bem-aventurancas.002	20	rerekoara	2	parataxis	
+araujo.l1c01.bem-aventurancas.002	21	iporawsuβarɨβaʔe	20	nsubj	
+araujo.l1c01.bem-aventurancas.002	23	aʔeβaʔe	25	nsubj	
+araujo.l1c01.bem-aventurancas.002	25	sekoune	20	parataxis	
+araujo.l1c01.bem-aventurancas.003	0				
+araujo.l1c01.bem-aventurancas.003	2	rerekoara	0	root	
+araujo.l1c01.bem-aventurancas.003	3	pɨʔa	5	obl	
+araujo.l1c01.bem-aventurancas.003	5	eʔi	2	nsubj	
+araujo.l1c01.bem-aventurancas.003	6	maʔe	5	goeswith	
+araujo.l1c01.bem-aventurancas.003	7	aʔeβaʔe	9	nsubj	
+araujo.l1c01.bem-aventurancas.003	8	Tupã	9	obj	
+araujo.l1c01.bem-aventurancas.003	9	osepiakɨne	2	parataxis	
+araujo.l1c01.bem-aventurancas.003	14	rerekoara	2	parataxis	
+araujo.l1c01.bem-aventurancas.003	15	jeraneʔɨma	14	nsubj	
+araujo.l1c01.bem-aventurancas.003	18	aʔeβaʔe	22	nsubj	
+araujo.l1c01.bem-aventurancas.003	19	Tupã	20	nmod	
+araujo.l1c01.bem-aventurancas.003	20	rajri	22	obl	
+araujo.l1c01.bem-aventurancas.003	21	aβamo	20	goeswith	
+araujo.l1c01.bem-aventurancas.003	22	sekoune	14	parataxis	
+araujo.l1c01.bem-aventurancas.003	27	rerekoara	2	parataxis	
+araujo.l1c01.bem-aventurancas.003	28	tekokatu	31	obl	
+araujo.l1c01.bem-aventurancas.003	31	porarasara	27	nsubj	
+araujo.l1c01.bem-aventurancas.003	34	rekow	27	parataxis	
+araujo.l1c01.confissao.001	0				
+araujo.l1c01.confissao.001	2	Tupã	1	obl	
+araujo.l1c01.confissao.001	3	opakatumaʔete	6	obj	
+araujo.l1c01.confissao.001	4	ti	3	goeswith	
+araujo.l1c01.confissao.001	5	ruʔum	3	goeswith	
+araujo.l1c01.confissao.001	6	mojaŋa	7	advcl	
+araujo.l1c01.confissao.001	7	eʔikatuβaʔe	2	acl	
+araujo.l1c01.confissao.001	8	supe	2	case	
+araujo.l1c01.confissao.001	9	Sacta	10	compound	
+araujo.l1c01.confissao.001	10	Maria	1	obl	
+araujo.l1c01.confissao.001	11	aβaβɨkawereʔɨma	10	appos	
+araujo.l1c01.confissao.001	12	supe	10	case	
+araujo.l1c01.confissao.001	13	βe	10	advmod	
+araujo.l1c01.confissao.001	15	Miguel	1	obl	
+araujo.l1c01.confissao.001	16	karaiβeβe	15	appos	
+araujo.l1c01.confissao.001	17	supe	15	case	
+araujo.l1c01.confissao.001	18	βe	15	advmod	
+araujo.l1c01.confissao.001	20	João	1	obl	
+araujo.l1c01.confissao.001	21	βatista	20	appos	
+araujo.l1c01.confissao.001	22	supe	20	case	
+araujo.l1c01.confissao.001	23	βe	20	advmod	
+araujo.l1c01.confissao.001	25	Santos	1	obl	
+araujo.l1c01.confissao.001	26	Apóstolos	25	appos	
+araujo.l1c01.confissao.001	28	Pedro	25	appos	
+araujo.l1c01.confissao.001	29	S.	30	compound	
+araujo.l1c01.confissao.001	30	Paulo	28	conj	
+araujo.l1c01.confissao.001	31	supe	25	case	
+araujo.l1c01.confissao.001	32	βe	25	advmod	
+araujo.l1c01.confissao.001	35	Santos	1	obl	
+araujo.l1c01.confissao.001	37	βe	35	advmod	
+araujo.l1c01.confissao.001	39	neβe	1	obl	
+araujo.l1c01.confissao.001	41	paʔi	39	appos	
+araujo.l1c01.confissao.001	42	aβare	41	appos	
+araujo.l1c01.confissao.002	0				
+araujo.l1c01.confissao.003	0				
+araujo.l1c01.credo.001	0				
+araujo.l1c01.credo.001	2	Tupã	1	obj	
+araujo.l1c01.credo.001	3	tuβa	2	appos	
+araujo.l1c01.credo.001	5	maʔe	7	obj	
+araujo.l1c01.credo.001	7	mojaŋa	8	advcl	
+araujo.l1c01.credo.001	8	eʔikatuβaʔe	2	acl	
+araujo.l1c01.credo.001	9	ɨβaka	12	nmod	
+araujo.l1c01.credo.001	11	ɨβɨ	9	conj	
+araujo.l1c01.credo.001	12	mojaŋara	2	appos	
+araujo.l1c01.credo.001	14	Jesu	13	obj	
+araujo.l1c01.credo.001	16	aβe	14	advmod	
+araujo.l1c01.credo.001	18	ta	14	appos	
+araujo.l1c01.credo.001	20	oj	18	acl	NOUN
+araujo.l1c01.credo.001	21	epeβaʔe	20	goeswith	
+araujo.l1c01.credo.001	23	jara	14	appos	
+araujo.l1c01.credo.001	25	Espírito	27	nmod	
+araujo.l1c01.credo.001	26	Santo	25	flat	
+araujo.l1c01.credo.001	27	imojaŋape	29	obl	
+araujo.l1c01.credo.001	28	pitaŋamo	29	obl	
+araujo.l1c01.credo.001	29	ojemojaŋɨβaʔe	14	acl	
+araujo.l1c01.credo.001	30	puwera	29	goeswith	
+araujo.l1c01.credo.001	31	aʔeβaʔe	32	nsubj	
+araujo.l1c01.credo.001	33	Maria	32	obl	
+araujo.l1c01.credo.001	34	aβa	35	nmod	
+araujo.l1c01.credo.001	35	βɨkawere	33	appos	
+araujo.l1c01.credo.001	36	ʔɨma	35	goeswith	
+araujo.l1c01.credo.001	37	swi	33	case	
+araujo.l1c01.credo.002	0				
+araujo.l1c01.credo.002	1	Pôncio	4	nsubj	
+araujo.l1c01.credo.002	2	Pilatos	1	flat	
+araujo.l1c01.credo.002	8	ɨβɨrajoasaβa	10	obl	
+araujo.l1c01.credo.002	10	imojari	14	obl	
+araujo.l1c01.credo.002	11	pirõ	10	goeswith	
+araujo.l1c01.credo.002	12	er	10	goeswith	
+araujo.l1c01.credo.002	13	amõ	10	goeswith	
+araujo.l1c01.credo.002	14	sekow	6	parataxis	
+araujo.l1c01.credo.002	16	juka	10	conj	
+araujo.l1c01.credo.002	17	pirõ	16	goeswith	
+araujo.l1c01.credo.002	18	er	16	goeswith	
+araujo.l1c01.credo.002	19	amõ	16	goeswith	
+araujo.l1c01.credo.002	21	i	10	conj	
+araujo.l1c01.credo.002	22	timibiroeramo	21	goeswith	
+araujo.l1c01.credo.003	0				
+araujo.l1c01.credo.003	1	Owegib	0	root	VERB
+araujo.l1c01.credo.003	3	apɨterɨpe	1	obl	
+araujo.l1c01.credo.003	5	ʔara	11	obl	
+araujo.l1c01.credo.003	11	sekoβejeβɨri	1	parataxis	
+araujo.l1c01.credo.003	12	ojeupir	1	parataxis	
+araujo.l1c01.credo.003	15	Tupã	21	nmod	
+araujo.l1c01.credo.003	16	tuβa	15	appos	
+araujo.l1c01.credo.003	17	opakatumaʔe	19	obj	
+araujo.l1c01.credo.003	19	mojaŋa	20	advcl	
+araujo.l1c01.credo.003	20	eʔikatuβaʔe	15	acl	
+araujo.l1c01.credo.003	21	ʔekatuaβa	23	obl	
+araujo.l1c01.credo.003	23	seni	1	parataxis	
+araujo.l1c01.credo.003	24	aʔe	26	obl	
+araujo.l1c01.credo.003	26	turi	1	parataxis	
+araujo.l1c01.credo.003	27	ojkoβeβaʔe	30	obj	
+araujo.l1c01.credo.003	28	omanõβaʔepʷera	27	conj	
+araujo.l1c01.credo.003	29	paβe	28	nmod	
+araujo.l1c01.credo.003	31	ne	26	discourse	PART
+araujo.l1c01.credo.004	0				
+araujo.l1c01.credo.004	7	i	6	flat	X
+araujo.l1c01.credo.004	8	reja	7	goeswith	
+araujo.l1c01.credo.004	9	Católica	6	flat	
+araujo.l1c01.credo.004	18	tekoaŋajpaβa	23	obl	
+araujo.l1c01.credo.004	20	moroupe	23	obl	
+araujo.l1c01.credo.004	21	moroupe	23	obl	
+araujo.l1c01.credo.004	22	Tupã	23	nmod	
+araujo.l1c01.credo.004	23	jɨrõ	17	obj	
+araujo.l1c01.credo.004	24	aroβjar	1	parataxis	
+araujo.l1c01.credo.004	26	rekoβe	24	obj	
+araujo.l1c01.credo.004	27	jẽ	26	goeswith	
+araujo.l1c01.credo.004	28	βɨra	26	goeswith	
+araujo.l1c01.credo.004	29	oamã	26	goeswith	
+araujo.l1c01.credo.004	35	Amen	1	discourse	
+araujo.l1c01.dons.001	0				
+araujo.l1c01.dons.001	1	Espírito	3	nmod	
+araujo.l1c01.dons.001	2	Santo	1	flat	
+araujo.l1c01.dons.001	3	remimeʔeŋa	0	root	
+araujo.l1c01.dons.001	7	remimotara	10	obl	
+araujo.l1c01.dons.001	10	kʷaβa	3	parataxis	
+araujo.l1c01.dons.001	11	2	3	parataxis	
+araujo.l1c01.dons.001	13	tekokʷaβa	3	parataxis	
+araujo.l1c01.dons.001	17	Tupã	18	nmod	
+araujo.l1c01.dons.001	20	maʔe	21	obj	
+araujo.l1c01.dons.001	21	momeʔu	3	parataxis	
+araujo.l1c01.dons.001	25	mɨatã	3	parataxis	
+araujo.l1c01.dons.001	29	kʷaβa	3	parataxis	
+araujo.l1c01.dons.001	33	morawsuβara	3	parataxis	
+araujo.l1c01.dons.001	37	moaβaete	3	parataxis	
+araujo.l1c01.mandamentos-igreja.001	0				
+araujo.l1c01.mandamentos-igreja.001	1	Domingo	7	obl	
+araujo.l1c01.mandamentos-igreja.001	3	ʔara	7	obl	
+araujo.l1c01.mandamentos-igreja.001	4	marãtekoaβeʔɨma	3	appos	
+araujo.l1c01.mandamentos-igreja.001	5	reseβe	3	case	
+araujo.l1c01.mandamentos-igreja.001	7	renuβa	0	root	
+araujo.l1c01.mandamentos-igreja.001	10	sejsu	12	obl	
+araujo.l1c01.mandamentos-igreja.001	12	jemomeʔu	7	parataxis	
+araujo.l1c01.mandamentos-igreja.001	15	Páscoa	17	obl	
+araujo.l1c01.mandamentos-igreja.001	17	tupãrara	7	parataxis	
+araujo.l1c01.mandamentos-igreja.001	21	Madre	23	nmod	
+araujo.l1c01.mandamentos-igreja.001	23	jekʷakupuaja	25	obl	
+araujo.l1c01.mandamentos-igreja.001	25	jekʷakuβa	7	parataxis	
+araujo.l1c01.mandamentos-igreja.002	0				
+araujo.l1c01.mandamentos-igreja.002	1	Opa	6	nmod	NUM
+araujo.l1c01.mandamentos-igreja.002	2	komo	1	goeswith	
+araujo.l1c01.mandamentos-igreja.002	3	jaβiʔõ	1	det	
+araujo.l1c01.mandamentos-igreja.002	4	Tupã	9	obl	
+araujo.l1c01.mandamentos-igreja.002	6	ojepe	9	obl	
+araujo.l1c01.mandamentos-igreja.002	9	moja	0	root	
+araujo.l1c01.mandamentos-igreja.002	10	oka	9	goeswith	
+araujo.l1c01.mandamentos-igreja.002	14	tupãpotameʔeŋano	9	parataxis	
+araujo.l1c01.mandamentos.001	0				
+araujo.l1c01.mandamentos.001	1	Tupã	3	nmod	
+araujo.l1c01.mandamentos.001	23	marãtekoaβeʔɨma	22	conj	
+araujo.l1c01.mandamentos.001	30	nedciabe	28	conj	NOUN
+araujo.l1c01.mandamentos.001	34	eporapiti	3	parataxis	VERB
+araujo.l1c01.mandamentos.001	43	ome	42	advmod	PART
+araujo.l1c01.mandamentos.002	0				
+araujo.l1c01.mandamentos.002	8	rume	7	advmod	PART
+araujo.l1c01.mandamentos.002	9	nerapisara	10	nmod	
+araujo.l1c01.mandamentos.002	10	remi	7	obl	
+araujo.l1c01.mandamentos.002	11	tekote	10	goeswith	
+araujo.l1c01.mandamentos.002	12	ʃe10	10	goeswith	
+araujo.l1c01.mandamentos.002	15	rume	14	advmod	PART
+araujo.l1c01.mandamentos.002	17	maʔe	14	obl	
+araujo.l1c01.mandamentos.003	0				
+araujo.l1c01.mandamentos.003	1	Opakatu	3	nmod	DET
+araujo.l1c01.mandamentos.003	3	maʔe	6	nmod	
+araujo.l1c01.mandamentos.003	5	ase	6	nmod	
+araujo.l1c01.mandamentos.003	6	sawsuβa	9	obl	
+araujo.l1c01.mandamentos.003	8	ase	9	nmod	
+araujo.l1c01.mandamentos.003	9	Tupã	0	root	
+araujo.l1c01.mandamentos.003	12	oje	17	obl	
+araujo.l1c01.mandamentos.003	13	awsuβa	12	goeswith	
+araujo.l1c01.mandamentos.003	14	jaβe	12	case	
+araujo.l1c01.mandamentos.003	17	rawsuβ	9	parataxis	
+araujo.l1c01.mandamentos.003	18	aŋ	17	goeswith	
+araujo.l1c01.mandamentos.003	19	o	17	goeswith	
+araujo.l1c01.misericordia-1.001	0				
+araujo.l1c01.misericordia-1.001	1	Mijas	4	obj	
+araujo.l1c01.misericordia-1.001	2	ɨβɨ	1	goeswith	
+araujo.l1c01.misericordia-1.001	3	βora	1	goeswith	
+araujo.l1c01.misericordia-1.001	4	poja	0	root	
+araujo.l1c01.misericordia-1.001	8	ã	9	dep	
+araujo.l1c01.misericordia-1.001	9	usejβora	10	obj	
+araujo.l1c01.misericordia-1.001	10	moʔɨʔu	4	parataxis	
+araujo.l1c01.misericordia-1.001	14	ika	17	obl	
+araujo.l1c01.misericordia-1.001	15	tupeno	14	goeswith	
+araujo.l1c01.misericordia-1.001	17	moaoβa	4	parataxis	
+araujo.l1c01.misericordia-1.001	22	repʲaka	4	parataxis	
+araujo.l1c01.misericordia-1.001	27	momɨta	4	parataxis	
+araujo.l1c01.misericordia-1.001	31	renosema	4	parataxis	
+araujo.l1c01.misericordia-1.001	35	teʔõ	38	obj	
+araujo.l1c01.misericordia-1.001	36	mo	35	goeswith	
+araujo.l1c01.misericordia-1.001	37	era	35	goeswith	
+araujo.l1c01.misericordia-1.001	38	tɨma	4	parataxis	
+araujo.l1c01.misericordia-2.001	0				
+araujo.l1c01.misericordia-2.001	3	sekokatusawama	4	obj	
+araujo.l1c01.misericordia-2.001	7	j	8	dep	
+araujo.l1c01.misericordia-2.001	8	tekokʷaβeʔɨmaʔe	10	obj	
+araujo.l1c01.misericordia-2.001	10	motekokʷaβa	4	parataxis	
+araujo.l1c01.misericordia-2.001	19	ojko	22	obj	
+araujo.l1c01.misericordia-2.001	20	moʔa	19	goeswith	
+araujo.l1c01.misericordia-2.001	21	βaʔe	19	goeswith	
+araujo.l1c01.misericordia-2.001	22	jenojena	4	parataxis	
+araujo.l1c01.misericordia-2.001	26	jowereko	31	obl	
+araujo.l1c01.misericordia-2.001	27	memuã	26	goeswith	
+araujo.l1c01.misericordia-2.001	28	awera	26	goeswith	
+araujo.l1c01.misericordia-2.001	29	rese	26	case	
+araujo.l1c01.misericordia-2.001	45	ojkoβeβaʔe	51	obl	
+araujo.l1c01.misericordia-2.001	47	omanõβaʔep	51	obl	
+araujo.l1c01.misericordia-2.001	48	oera	47	goeswith	
+araujo.l1c01.misericordia-2.001	49	reseβe	47	case	
+araujo.l1c01.misericordia-2.001	51	tupãmoŋeta	4	parataxis	
+araujo.l1c01.novissimos.001	0				
+araujo.l1c01.novissimos.001	5	Tupã	7	nmod	
+araujo.l1c01.novissimos.001	16	ɨβakɨpe	17	nmod	
+araujo.l1c01.padre-nosso.001	0				
+araujo.l1c01.padre-nosso.001	1	Rerub	9	vocative	
+araujo.l1c01.padre-nosso.001	2	ʔɨβa	4	obl	
+araujo.l1c01.padre-nosso.001	4	tekoar	1	acl	
+araujo.l1c01.padre-nosso.001	6	imoetepɨramo	9	obl	
+araujo.l1c01.padre-nosso.001	10	tour	9	parataxis	
+araujo.l1c01.padre-nosso.001	11	nerejn	10	nsubj	
+araujo.l1c01.padre-nosso.001	12	otojemojaŋ	9	parataxis	VERB
+araujo.l1c01.padre-nosso.001	13	neremimotara	12	nsubj	
+araujo.l1c01.padre-nosso.001	14	ɨβɨpe	12	obl	
+araujo.l1c01.padre-nosso.001	15	ɨβakɨpe	17	obl	
+araujo.l1c01.padre-nosso.001	17	jemoɨ	12	advcl	
+araujo.l1c01.padre-nosso.001	18	apɨaβeβe	17	dep	
+araujo.l1c01.padre-nosso.001	19	remiʔu	23	obj	
+araujo.l1c01.padre-nosso.001	20	ʔara	22	obl	
+araujo.l1c01.padre-nosso.001	22	ndoara	19	acl	
+araujo.l1c01.padre-nosso.002	0				
+araujo.l1c01.padre-nosso.002	5	oretereko	9	obl	
+araujo.l1c01.padre-nosso.002	6	memuã	5	goeswith	
+araujo.l1c01.padre-nosso.002	7	sara	5	goeswith	
+araujo.l1c01.padre-nosso.002	8	supe	5	case	
+araujo.l1c01.padre-nosso.002	9	oreɲiron	1	advcl	NOUN
+araujo.l1c01.padre-nosso.002	10	jaβe	9	case	ADP
+araujo.l1c01.padre-nosso.002	12	rume	11	advmod	PART
+araujo.l1c01.padre-nosso.002	13	jepe	11	nsubj	PRON
+araujo.l1c01.padre-nosso.002	14	ten	11	obl	
+araujo.l1c01.padre-nosso.002	15	ta	14	goeswith	
+araujo.l1c01.padre-nosso.002	16	são	14	goeswith	
+araujo.l1c01.padre-nosso.002	17	pupe	14	case	
+araujo.l1c01.padre-nosso.002	20	cironte	19	goeswith	
+araujo.l1c01.padre-nosso.002	21	jepe	19	nsubj	PRON
+araujo.l1c01.padre-nosso.002	26	Amen	1	discourse	
+araujo.l1c01.pecados.001	0				
+araujo.l1c01.pecados.001	2	tekoaŋajpaβa	3	nmod	
+araujo.l1c01.pecados.001	4	ɨpɨ	3	goeswith	
+araujo.l1c01.pecados.001	36	reko	38	obl	
+araujo.l1c01.pecados.001	37	reces	36	case	ADP
+araujo.l1c01.pecados.001	38	jemorɨrɨjeʔɨma	3	parataxis	
+araujo.l1c01.potencias.001	0				
+araujo.l1c01.potencias.001	16	aβa	15	goeswith	
+araujo.l1c01.sacramentos.001	0				
+araujo.l1c01.sacramentos.001	3	sɨβape	6	obl	
+araujo.l1c01.sacramentos.001	4	aβarewasu	6	nsubj	
+araujo.l1c01.sacramentos.001	6	noŋa	1	parataxis	
+araujo.l1c01.sacramentos.001	7	tupãrara	1	parataxis	
+araujo.l1c01.sacramentos.001	8	jemomeʔu	1	parataxis	
+araujo.l1c01.sacramentos.001	10	ren	15	obl	
+araujo.l1c01.sacramentos.001	12	ase	15	obl	
+araujo.l1c01.sacramentos.001	14	janɨkarajβ	15	obj	
+araujo.l1c01.sacramentos.001	15	inoŋa	1	parataxis	
+araujo.l1c01.sacramentos.001	17	jemo	18	dep	
+araujo.l1c01.sacramentos.001	18	aβare	1	parataxis	
+araujo.l1c01.sacramentos.001	19	menara	1	parataxis	
+araujo.l1c01.salve-rainha.001	0				
+araujo.l1c01.salve-rainha.001	2	raija	1	vocative	
+araujo.l1c01.salve-rainha.001	3	morawsuβara	4	nmod	
+araujo.l1c01.salve-rainha.001	4	sɨ	2	appos	
+araujo.l1c01.salve-rainha.001	5	tekoβe	2	appos	
+araujo.l1c01.salve-rainha.001	8	orejeroβjasaβa	2	appos	
+araujo.l1c01.salve-rainha.001	10	Salve	13	discourse	
+araujo.l1c01.salve-rainha.001	18	memɨramo	13	obl	
+araujo.l1c01.salve-rainha.002	0				
+araujo.l1c01.salve-rainha.002	5	ɨβɨ	7	nmod	
+araujo.l1c01.salve-rainha.002	6	tigoaja	7	nmod	
+araujo.l1c01.salve-rainha.002	7	iasewaβa	3	obl	
+araujo.l1c01.salve-rainha.002	12	jeruresar	16	vocative	
+araujo.l1c01.salve-rainha.002	13	eβouj	14	det	DET
+araujo.l1c01.salve-rainha.002	16	eroβak	3	parataxis	
+araujo.l1c01.salve-rainha.002	19	Jesus	28	obj	
+araujo.l1c01.salve-rainha.002	20	imomeʔuw	19	appos	
+araujo.l1c01.salve-rainha.002	21	katupɨra	20	goeswith	
+araujo.l1c01.salve-rainha.002	22	nememɨra	19	appos	
+araujo.l1c01.salve-rainha.002	25	jopeʔasawera	26	nmod	
+araujo.l1c01.salve-rainha.002	26	sɨk	28	advcl	
+araujo.l1c01.salve-rainha.002	28	esepʲaukar	3	parataxis	VERB
+araujo.l1c01.salve-rainha.003	0				
+araujo.l1c01.salve-rainha.003	8	Virgem	1	vocative	
+araujo.l1c01.salve-rainha.003	15	Maria	11	vocative	
+araujo.l1c01.salve-rainha.003	17	sɨ	15	appos	
+araujo.l1c01.salve-rainha.003	20	aŋaturãne	11	parataxis	
+araujo.l1c01.salve-rainha.003	22	remienõjwera	24	obl	
+araujo.l1c01.salve-rainha.003	24	orejekosuβawama	20	obl	
+araujo.l1c01.salve-rainha.003	27	Amen	1	discourse	
+araujo.l1c01.santa-cruz.001	0				
+araujo.l1c01.santa-cruz.001	1	Santa	2	compound	
+araujo.l1c01.santa-cruz.001	2	cruz	3	nmod	
+araujo.l1c01.santa-cruz.001	3	raʔaŋaβa	6	obl	
+araujo.l1c01.santa-cruz.001	6	orepɨsɨrõ	0	root	
+araujo.l1c01.santa-cruz.001	7	jepe	6	nsubj	PRON
+araujo.l1c01.santa-cruz.001	9	Tupã	6	vocative	
+araujo.l1c01.santa-cruz.001	10	orejar	9	appos	
+araujo.l1c01.santa-cruz.001	11	oreamotareʔɨmara	6	obl	
+araujo.l1c01.santa-cruz.001	14	tuβa	20	nmod	
+araujo.l1c01.santa-cruz.001	16	taʔɨra	14	conj	
+araujo.l1c01.santa-cruz.001	18	Espírito	14	conj	
+araujo.l1c01.santa-cruz.001	20	rera	6	obl	
+araujo.l1c01.santa-cruz.001	22	Amen	6	discourse	
+araujo.l1c01.santa-cruz.001	25	padre	6	parataxis	
+araujo.l1c01.sentidos.001	0				
+araujo.l1c01.sentidos.001	1	Siŋ	6	nummod	NUM
+araujo.l1c01.sentidos.001	2	ko	1	goeswith	
+araujo.l1c01.sentidos.001	4	rete	6	nmod	
+araujo.l1c01.sentidos.001	5	maʔe	6	nmod	
+araujo.l1c01.sentidos.001	6	kʷapaβa	0	root	
+araujo.l1c01.sentidos.001	10	maʔe	6	parataxis	
+araujo.l1c01.sentidos.001	15	renuβa	6	parataxis	
+araujo.l1c01.sentidos.001	20	retuna	6	parataxis	
+araujo.l1c01.sentidos.001	24	maʔe	26	nmod	
+araujo.l1c01.sentidos.001	25	iʔuupɨra	24	acl	
+araujo.l1c01.sentidos.001	26	raʔaŋa	6	parataxis	
+araujo.l1c01.sentidos.001	32	mokõ	6	parataxis	
+araujo.l1c01.virtudes-cardeais.001	0				
+araujo.l1c01.virtudes-cardeais.001	7	aβa	10	obl	
+araujo.l1c01.virtudes-cardeais.001	10	meʔeŋa	3	parataxis	
+araujo.l1c01.virtudes-teologais.001	0				
+araujo.l1c01.virtudes-teologais.001	3	Tupã	4	nmod	
+araujo.l1c01.virtudes-teologais.001	4	monbegoaβa	2	appos	NOUN
+araujo.l1c01.virtudes-teologais.001	19	Tupã	20	nmod	
+araujo.l1c01.virtudes-teologais.001	20	ra	2	parataxis	
+araujo.l1c01.virtudes-teologais.001	21	uʔuβa	20	goeswith	
+araujo.l1c01.virtudes.001	0				
+araujo.l1c01.virtudes.001	10	roβajara	5	parataxis	
+araujo.l1c01.virtudes.001	11	jemoeteeʔɨma	10	appos	
+araujo.l1c01.virtudes.001	24	moropotareʔɨma	22	appos	
+araujo.l1c01.virtudes.002	0				
+araujo.l1c01.virtudes.002	7	maʔew	9	nmod	
+araujo.l1c01.virtudes.002	8	etete	7	advmod	ADV
+araujo.l1c01.virtudes.002	9	roβajara	2	parataxis	
+araujo.l1c01.virtudes.002	11	oja	13	obl	
+araujo.l1c01.virtudes.002	13	maʔew	9	appos	
+araujo.l1c01.virtudes.002	18	moasɨ	19	nmod	
+araujo.l1c01.virtudes.002	19	roβo	2	parataxis	
+araujo.l1c01.virtudes.002	20	jara	19	goeswith	
+araujo.l1c01.virtudes.002	22	joawsuβa	19	appos	
+araujo.l1c01.virtudes.002	27	reko	29	obl	
+araujo.l1c01.virtudes.002	29	jemorɨrɨje	31	nmod	
+araujo.l1c01.virtudes.002	34	reko	36	obl	
+araujo.l1c01.virtudes.002	36	jemorɨrɨja	31	appos	
+araujo.l1c02.d1.0.001	0				
+araujo.l1c02.d1.0.001	7	Maria	5	obl	
+araujo.l1c02.d1.0.001	8	aβaβɨkawereʔɨma	7	appos	
+araujo.l1c02.d1.0.001	9	supe	7	case	
+araujo.l1c02.d1.0.001	11	Miguel	5	obl	
+araujo.l1c02.d1.0.001	12	karaiβeβe	11	appos	
+araujo.l1c02.d1.0.001	13	supe	11	case	
+araujo.l1c02.d1.0.001	14	βe	11	advmod	
+araujo.l1c02.d1.0.001	17	Ioan	5	obl	
+araujo.l1c02.d1.0.001	18	oBaptista	17	appos	
+araujo.l1c02.d1.0.001	19	supe	17	case	ADP
+araujo.l1c02.d1.0.001	20	βe	17	advmod	
+araujo.l1c02.d1.0.001	22	Santos	5	obl	
+araujo.l1c02.d1.0.001	23	Apóstolos	22	appos	
+araujo.l1c02.d1.0.001	25	Pedro	22	appos	
+araujo.l1c02.d1.0.001	26	S.	27	compound	
+araujo.l1c02.d1.0.001	27	Paulo	25	conj	
+araujo.l1c02.d1.0.001	28	supe	22	case	
+araujo.l1c02.d1.0.001	29	βe	22	advmod	
+araujo.l1c02.d1.0.001	31	neβe	5	obl	
+araujo.l1c02.d1.0.001	33	paʔi	31	appos	
+araujo.l1c02.d1.0.001	34	aβare	33	appos	
+araujo.l1c02.d1.0.001	36	ipaβe	40	obl	
+araujo.l1c02.d1.0.001	38	rese	36	case	
+araujo.l1c02.d1.0.001	40	netupãmoŋetarama	5	obl	
+araujo.l1c02.d1.1.004	0				
+araujo.l1c02.d1.1.004	2	omanõmo	0	root	
+araujo.l1c02.d1.1.004	3	janejara	2	nsubj	
+araujo.l1c02.d1.1.005	0				
+araujo.l1c02.d1.1.006	0				
+araujo.l1c02.d1.1.007	0				
+araujo.l1c02.d1.1.009	0				
+araujo.l1c02.d1.1.009	1	Santa	2	compound	
+araujo.l1c02.d1.1.009	3	raʔaŋaβa	0	root	
+araujo.l1c02.d1.1.010	0				
+araujo.l1c02.d1.1.010	1	Orepɨsɨrõ	0	root	
+araujo.l1c02.d1.1.010	2	jepe	1	nsubj	PRON
+araujo.l1c02.d1.1.010	4	Tupã	1	vocative	
+araujo.l1c02.d1.1.010	5	orejar	4	appos	
+araujo.l1c02.d1.1.011	0				
+araujo.l1c02.d1.1.012	0				
+araujo.l1c02.d1.1.012	1	Tuβa	8	nmod	
+araujo.l1c02.d1.1.012	3	taʔɨra	1	conj	
+araujo.l1c02.d1.1.012	5	Espírito	1	conj	
+araujo.l1c02.d1.1.013	0				
+araujo.l1c02.d1.1.014	0				
+araujo.l1c02.d1.1.017	0				
+araujo.l1c02.d1.1.017	2	Tupã	1	nsubj	
+araujo.l1c02.d1.1.017	3	ijeʔeŋ	1	obj	
+araujo.l1c02.d1.1.017	4	memuã	3	goeswith	
+araujo.l1c02.d1.1.017	5	ʃejuru	1	obl	
+araujo.l1c02.d1.1.018	0				
+araujo.l1c02.d1.1.020	0				
+araujo.l1c02.d1.1.021	0				
+araujo.l1c02.d1.1.021	1	Aseja	4	obl	
+araujo.l1c02.d1.1.023	0				
+araujo.l1c02.d1.1.023	1	Santíssima	2	compound	
+araujo.l1c02.d1.1.023	2	Trindade	0	root	
+araujo.l1c02.d1.1.024	0				
+araujo.l1c02.d1.1.024	2	taʔɨra	1	conj	
+araujo.l1c02.d1.1.025	0				
+araujo.l1c02.d1.1.026	0				
+araujo.l1c02.d1.1.028	0				
+araujo.l1c02.d1.1.029	0				
+araujo.l1c02.d1.1.029	1	Koʔepe	4	advmod	ADV
+araujo.l1c02.d1.1.029	2	maran	4	nsubj	
+araujo.l1c02.d1.1.029	3	teko	2	goeswith	
+araujo.l1c02.d1.1.029	4	omoʔaŋekoajme	0	root	
+araujo.l1c02.d1.1.031	0				
+araujo.l1c02.d1.1.032	0				
+araujo.l1c02.d1.1.034	0				
+araujo.l1c02.d1.1.038	0				
+araujo.l1c02.d1.1.039	0				
+araujo.l1c02.d1.1.039	1	Koʔepe	3	advmod	ADV
+araujo.l1c02.d1.1.041	0				
+araujo.l1c02.d1.1.045	0				
+araujo.l1c02.d1.1.045	4	βjara	3	goeswith	
+araujo.l1c02.d1.1.045	5	supe	3	case	
+araujo.l1c02.d1.1.046	0				
+araujo.l1c03.d2.002	0				
+araujo.l1c03.d2.009	0				
+araujo.l1c03.d2.009	1	Aβape	0	root	
+araujo.l1c03.d2.009	2	Jesu	1	nsubj	
+araujo.l1c03.d2.013	0				
+araujo.l1c03.d2.018	0				
+araujo.l1c03.d2.018	1	Natuβi	0	root	
+araujo.l1c03.d2.018	3	ojemojaŋ	1	parataxis	
+araujo.l1c03.d2.018	6	osɨ	8	nmod	
+araujo.l1c03.d2.018	7	iatõimɨreʔɨma	8	nmod	
+araujo.l1c03.d2.018	8	riguèpe	3	obl	NOUN
+araujo.l1c04.d3.001	0				
+araujo.l1c04.d3.001	1	Aβapame	3	obj	PRON
+araujo.l1c04.d3.001	4	ojkoteβemo	3	advcl	
+araujo.l1c04.d3.002	0				
+araujo.l1c04.d3.002	1	Jesus	2	obj	
+araujo.l1c04.d3.003	0				
+araujo.l1c04.d3.004	0				
+araujo.l1c04.d3.005	0				
+araujo.l1c04.d3.005	3	ase	5	nsubj	
+araujo.l1c04.d3.005	4	Jesus	5	obj	
+araujo.l1c04.d3.006	0				
+araujo.l1c04.d3.006	1	Moropɨsɨrõana	2	ccomp	
+araujo.l1c04.d3.007	0				
+araujo.l1c04.d3.007	3	Jesus	4	obj	
+araujo.l1c04.d3.008	0				
+araujo.l1c04.d3.009	0				
+araujo.l1c04.d3.009	2	ʔereme	5	advcl	
+araujo.l1c04.d3.009	4	asem	5	nsubj	PRON
+araujo.l1c04.d3.009	5	yerocîo	0	root	VERB
+araujo.l1c04.d3.010	0				
+araujo.l1c04.d3.010	2	Maria	3	obj	
+araujo.l1c04.d3.010	3	ʔereme	0	root	
+araujo.l1c04.d3.011	0				
+araujo.l1c04.d3.012	0				
+araujo.l1c04.d3.013	0				
+araujo.l1c04.d3.013	7	maraneʔɨma	4	obl	
+araujo.l1c04.d3.013	8	oamã	7	goeswith	
+araujo.l1c04.d3.013	9	rese	7	case	
+araujo.l1c04.d3.013	11	rekokaturama	4	obl	
+araujo.l1c04.d3.014	0				
+araujo.l1c04.d3.015	0				
+araujo.l1c04.d3.015	1	Aβape	6	nsubj	PRON
+araujo.l1c04.d3.015	2	ase	5	obl	
+araujo.l1c04.d3.016	0				
+araujo.l1c04.d3.016	2	Maria	0	root	
+araujo.l1c04.d3.016	4	sɨ	2	appos	
+araujo.l1c04.d3.016	5	karaiβeβe	2	conj	
+araujo.l1c04.d3.016	7	rarõana	5	appos	
+araujo.l1c04.d3.016	8	aβe	5	advmod	
+araujo.l1c04.d3.020	0				
+araujo.l1c04.d3.020	2	o	1	discourse	PART
+araujo.l1c04.d3.022	0				
+araujo.l1c04.d3.024	0				
+araujo.l1c04.d3.024	4	tekoaŋajpaβa	1	conj	
+araujo.l1c04.d3.024	6	maʔeaiβa	1	conj	
+araujo.l1c04.d3.024	8	βe	6	advmod	
+araujo.l1c04.d3.028	0				
+araujo.l1c04.d3.028	3	ɨβakɨpe	4	obl	
+araujo.l1c04.d3.028	4	tekoara	2	acl	
+araujo.l1c04.d3.029	0				
+araujo.l1c04.d3.030	0				
+araujo.l1c04.d3.031	0				
+araujo.l1c04.d3.031	4	isupe	5	obl	
+araujo.l1c04.d3.031	5	ojerureβo	2	advcl	VERB
+araujo.l1c04.d3.032	0				
+araujo.l1c04.d3.032	3	janejara	2	appos	
+araujo.l1c04.d3.032	6	taʃerawsuβar	1	parataxis	
+araujo.l1c04.d3.033	0				
+araujo.l1c04.d3.034	0				
+araujo.l1c04.d3.035	0				
+araujo.l1c04.d3.035	2	ase	5	nsubj	
+araujo.l1c04.d3.035	4	ʔara	5	obj	
+araujo.l1c04.d3.035	7	imoeteβo	5	advcl	
+araujo.l1c04.d3.035	9	ipupe	12	obl	
+araujo.l1c04.d3.035	10	to	12	obj	
+araujo.l1c04.d3.035	11	raβa	10	goeswith	
+araujo.l1c04.d3.035	12	mojaŋa	7	conj	
+araujo.l1c04.d3.036	0				
+araujo.l1c04.d3.036	1	Ɨβakɨpe	3	obl	
+araujo.l1c04.d3.036	2	Tupã	3	nmod	
+araujo.l1c04.d3.036	3	imoetekatu	5	obl	
+araujo.l1c04.d3.036	5	omaʔenwaramo	0	root	
+araujo.l1c04.d3.037	0				
+araujo.l1c04.d3.038	0				
+araujo.l1c04.d3.038	1	Seko	4	obl	
+araujo.l1c04.d3.038	2	katuawera	1	goeswith	
+araujo.l1c04.d3.038	3	rupi	1	case	
+araujo.l1c04.d3.038	4	ojkopot	5	dep	
+araujo.l1c04.d3.038	5	ajkokatupe	9	ccomp	
+araujo.l1c04.d3.039	0				
+araujo.l1c04.d3.040	0				
+araujo.l1c04.d3.040	1	Sawsupa	8	advcl	
+araujo.l1c04.d3.040	3	totupãmoŋeta	8	ccomp	
+araujo.l1c04.d3.040	8	ojaβo	0	root	
+araujo.l1c04.d3.040	10	ise	11	obj	
+araujo.l1c04.d3.040	11	omoetereme	12	ccomp	
+araujo.l1c04.d3.040	12	ojaβo	8	parataxis	
+araujo.l1c04.d3.041	0				
+araujo.l1c04.d3.041	4	ase	7	nsubj	
+araujo.l1c04.d3.041	6	ʔara	7	obj	
+araujo.l1c04.d3.042	0				
+araujo.l1c04.d3.042	1	Tupã	5	nmod	
+araujo.l1c04.d3.042	2	isupe	4	obl	
+araujo.l1c04.d3.042	5	moeteawama	0	root	
+araujo.l1c04.d3.043	0				
+araujo.l1c04.d3.043	3	rekow	0	root	
+araujo.l1c04.d3.043	5	ojkjaβo	3	advcl	
+araujo.l1c04.d3.044	0				
+araujo.l1c04.d3.044	1	Oje	0	root	VERB
+araujo.l1c04.d3.044	2	ɨpɨ	1	goeswith	
+araujo.l1c04.d3.044	3	ik	1	obl	
+araujo.l1c04.d3.044	4	ʔara	3	goeswith	
+araujo.l1c04.d3.044	5	ʔɨβa	3	goeswith	
+araujo.l1c04.d3.044	6	pupe	3	case	
+araujo.l1c04.d3.045	0				
+araujo.l1c04.d3.046	0				
+araujo.l1c04.d3.047	0				
+araujo.l1c04.d3.048	0				
+araujo.l1c04.d3.048	2	aŋajpamiri	6	obl	
+araujo.l1c04.d3.048	4	aseβe	6	obl	
+araujo.l1c04.d3.048	5	Tupã	6	nmod	
+araujo.l1c04.d3.048	6	nhirõnaoama	0	root	NOUN
+araujo.l1c04.d3.048	7	rese	6	case	
+araujo.l1c04.d3.049	0				
+araujo.l1c04.d3.049	2	ak	3	nsubj	PRON
+araujo.l1c04.d3.049	3	rekow	0	root	
+araujo.l1c04.d3.049	5	oisɨ	3	advcl	
+araujo.l1c04.d3.049	6	pɨʔa	5	goeswith	
+araujo.l1c04.d3.050	0				
+araujo.l1c04.d3.052	0				
+araujo.l1c04.d3.052	2	moŋaraiβɨpɨra	4	nsubj	
+araujo.l1c04.d3.052	7	rekoβesaβamo	4	obl	
+araujo.l1c04.d3.052	8	mo	9	dep	
+araujo.l1c04.d3.052	9	jewasemukar	4	parataxis	
+araujo.l1c04.d3.052	10	Ajaŋa	9	obj	
+araujo.l1c04.d3.052	13	Amen	9	discourse	
+araujo.l1c04.d3.053	0				
+araujo.l1c04.d3.053	3	ase	1	nsubj	
+araujo.l1c04.d3.053	4	tɨβi	1	obj	
+araujo.l1c04.d3.053	5	ik	1	obl	
+araujo.l1c04.d3.053	6	ʔara	5	goeswith	
+araujo.l1c04.d3.053	7	ʔɨβa	5	goeswith	
+araujo.l1c04.d3.053	8	pupe	5	case	
+araujo.l1c04.d3.054	0				
+araujo.l1c04.d3.055	0				
+araujo.l1c04.d3.056	0				
+araujo.l1c04.d3.056	2	ase	6	nsubj	
+araujo.l1c04.d3.056	3	Ajaŋa	1	nsubj	
+araujo.l1c04.d3.057	0				
+araujo.l1c04.d3.057	3	ase	2	nsubj	
+araujo.l1c04.d3.057	8	moŋetaβo	2	advcl	
+araujo.l1c04.d3.058	0				
+araujo.l1c04.d3.058	1	Ʃejar	7	vocative	
+araujo.l1c04.d3.058	2	Jesu	1	appos	
+araujo.l1c04.d3.058	7	ajenoŋ	31	ccomp	
+araujo.l1c04.d3.058	13	aʔe	14	nsubj	
+araujo.l1c04.d3.058	14	taxerobaçab	7	parataxis	VERB
+araujo.l1c04.d3.058	16	aʔe	17	nsubj	
+araujo.l1c04.d3.058	17	taʃerarõ	7	parataxis	
+araujo.l1c04.d3.058	19	aʔe	21	nsubj	
+araujo.l1c04.d3.058	21	taʃepɨ	7	parataxis	VERB
+araujo.l1c04.d3.058	22	cîron	21	goeswith	
+araujo.l1c04.d3.058	24	aʔe	26	nsubj	
+araujo.l1c04.d3.058	26	taʃererasow	7	parataxis	VERB
+araujo.l1c04.d3.058	27	ri	26	advmod	PART
+araujo.l1c04.d3.058	29	pe	26	obl	
+araujo.l1c04.d3.058	31	eʔi	0	root	
+araujo.l1c04.d3.059	0				
+araujo.l1c04.d3.060	0				
+araujo.l1c04.d3.060	1	Ʃejar	4	vocative	
+araujo.l1c04.d3.060	2	Jesu	1	appos	
+araujo.l1c04.d3.060	4	esesape	24	ccomp	VERB
+araujo.l1c04.d3.060	5	kori	4	advmod	
+araujo.l1c04.d3.060	7	resa	4	obj	
+araujo.l1c04.d3.060	9	ta	4	parataxis	
+araujo.l1c04.d3.060	11	emene	9	advmod	PART
+araujo.l1c04.d3.060	13	ʔara	9	obl	
+araujo.l1c04.d3.060	15	nejeʔeŋa	9	obj	
+araujo.l1c04.d3.060	17	neremimotara	20	obl	
+araujo.l1c04.d3.060	19	ʃe	20	obj	
+araujo.l1c04.d3.060	20	moingô	4	parataxis	VERB
+araujo.l1c04.d3.060	21	jepe	20	nsubj	PRON
+araujo.l1c04.d3.060	22	kori	20	advmod	
+araujo.l1c05.d4.0.001	0				
+araujo.l1c05.d4.0.001	7	Morerub	12	ccomp	
+araujo.l1c05.d4.0.001	9	ɨβakɨpe	10	obl	
+araujo.l1c05.d4.0.001	10	tekoar	7	acl	
+araujo.l1c05.d4.0.002	0				
+araujo.l1c05.d4.0.002	4	erimaʔe	3	advmod	
+araujo.l1c05.d4.0.003	0				
+araujo.l1c05.d4.0.003	1	Janejara	5	dislocated	
+araujo.l1c05.d4.0.003	2	Jesu	1	appos	
+araujo.l1c05.d4.0.003	4	aʔe	5	nsubj	
+araujo.l1c05.d4.0.003	6	neri	5	goeswith	
+araujo.l1c05.d4.0.003	7	βaʔe	5	goeswith	
+araujo.l1c05.d4.0.003	8	oyorupe	5	obl	
+araujo.l1c05.d4.0.003	9	katu	8	goeswith	
+araujo.l1c05.d4.0.004	0				
+araujo.l1c05.d4.0.005	0				
+araujo.l1c05.d4.0.006	0				
+araujo.l1c05.d4.0.006	2	paβepe	3	nmod	
+araujo.l1c05.d4.0.006	3	cristãos	1	nsubj	
+araujo.l1c05.d4.0.006	4	ajpoβaʔe	5	obj	
+araujo.l1c05.d4.0.006	5	kʷaβa	1	obl	NOUN
+araujo.l1c05.d4.0.006	6	oʔama	5	goeswith	
+araujo.l1c05.d4.0.006	7	rese	5	case	
+araujo.l1c05.d4.0.007	0				
+araujo.l1c05.d4.0.008	0				
+araujo.l1c05.d4.0.008	1	Tupã	5	obl	
+araujo.l1c05.d4.0.008	2	kupepe	1	case	ADP
+araujo.l1c05.d4.0.008	3	ase	5	nsubj	
+araujo.l1c05.d4.0.008	4	oreruβ	5	ccomp	
+araujo.l1c05.d4.0.009	0				
+araujo.l1c05.d4.0.010	0				
+araujo.l1c05.d4.0.011	0				
+araujo.l1c05.d4.0.012	0				
+araujo.l1c05.d4.0.013	0				
+araujo.l1c05.d4.0.015	0				
+araujo.l1c05.d4.0.015	6	Tupã	8	nsubj	
+araujo.l1c05.d4.0.015	7	imojaŋa	8	obj	
+araujo.l1c05.d4.0.015	8	potasape	3	obl	
+araujo.l1c05.d4.0.016	0				
+araujo.l1c05.d4.0.016	4	Tupã	7	nsubj	
+araujo.l1c05.d4.0.017	0				
+araujo.l1c05.d4.0.017	2	ruβa	8	nmod	
+araujo.l1c05.d4.0.017	5	sɨ	2	conj	
+araujo.l1c05.d4.0.017	8	rawsuβa	11	obl	
+araujo.l1c05.d4.0.017	11	rawsupa	0	root	
+araujo.l1c05.d4.0.017	13	oʔa	11	obl	NOUN
+araujo.l1c05.d4.0.017	14	ɨreteramo	13	goeswith	
+araujo.l1c05.d4.0.017	16	rer	11	advcl	
+araujo.l1c05.d4.0.017	17	esoβo	16	goeswith	
+araujo.l1c05.d4.0.018	0				
+araujo.l1c05.d4.0.018	3	ak	2	nsubj	PRON
+araujo.l1c05.d4.0.018	5	Tupã	9	obl	
+araujo.l1c05.d4.0.018	8	oreruβ	9	ccomp	
+araujo.l1c05.d4.0.018	9	ojaβo	2	advcl	
+araujo.l1c05.d4.0.019	0				
+araujo.l1c05.d4.0.019	4	ka	1	discourse	
+araujo.l1c05.d4.0.019	10	asapiakatupe	8	parataxis	
+araujo.l1c05.d4.0.020	0				
+araujo.l1c05.d4.0.020	1	Oti	0	root	VERB
+araujo.l1c05.d4.0.020	2	jemo	1	discourse	
+araujo.l1c05.d4.0.020	3	serã	1	discourse	
+araujo.l1c05.d4.0.020	4	iaŋajpaβaʔe	1	nsubj	
+araujo.l1c05.d4.0.020	6	oreruβ	8	ccomp	
+araujo.l1c05.d4.0.020	8	ojaβo	1	advcl	
+araujo.l1c05.d4.0.021	0				
+araujo.l1c05.d4.0.021	1	Otinhemo	0	root	VERB
+araujo.l1c05.d4.0.022	0				
+araujo.l1c05.d4.0.023	0				
+araujo.l1c05.d4.0.023	3	ʃeruβete	1	obj	
+araujo.l1c05.d4.0.023	5	najari	1	parataxis	
+araujo.l1c05.d4.0.024	0				
+araujo.l1c05.d4.0.024	7	oreruβ	8	ccomp	
+araujo.l1c05.d4.0.024	8	ojaβo	2	advcl	
+araujo.l1c05.d4.0.025	0				
+araujo.l1c05.d4.0.025	1	Ajeroβjakatupe	7	ccomp	
+araujo.l1c05.d4.0.025	2	ʃeruβa	1	obl	
+araujo.l1c05.d4.0.025	3	Tupã	2	appos	
+araujo.l1c05.d4.0.025	4	rese	2	case	
+araujo.l1c05.d4.0.025	7	eʔi	0	root	
+araujo.l1c05.d4.0.025	8	aʔe	11	nsubj	
+araujo.l1c05.d4.0.025	10	ipo	11	advmod	
+araujo.l1c05.d4.0.025	11	ʃerereko	13	ccomp	
+araujo.l1c05.d4.0.025	13	eʔi	7	parataxis	
+araujo.l1c05.d4.0.025	15	aʔe	16	nsubj	
+araujo.l1c05.d4.0.025	16	ʃepɨsɨrõ	24	ccomp	
+araujo.l1c05.d4.0.025	18	aʔe	21	nsubj	
+araujo.l1c05.d4.0.025	19	ʃerekoteβesaβa	21	obj	
+araujo.l1c05.d4.0.025	21	ojmeʔeŋ	16	parataxis	
+araujo.l1c05.d4.0.025	24	eʔi	7	parataxis	
+araujo.l1c05.d4.0.026	0				
+araujo.l1c05.d4.0.026	1	Ojeroβjakatupe	0	root	
+araujo.l1c05.d4.0.026	6	ajpo	7	obj	
+araujo.l1c05.d4.0.026	7	ojaβo	1	advcl	
+araujo.l1c05.d4.0.026	9	ojeroβjakatu	1	parataxis	
+araujo.l1c05.d4.0.026	11	aβa	14	nsubj	
+araujo.l1c05.d4.0.026	12	βiãe	14	discourse	PART
+araujo.l1c05.d4.0.026	13	oaʔɨra	14	obj	
+araujo.l1c05.d4.0.026	16	memetipo	23	advmod	
+araujo.l1c05.d4.0.026	17	Tupã	23	nsubj	
+araujo.l1c05.d4.0.026	18	maʔe	20	nmod	
+araujo.l1c05.d4.0.026	19	retiruã	18	det	DET
+araujo.l1c05.d4.0.026	20	jaramo	21	obl	
+araujo.l1c05.d4.0.026	21	ojkoβaʔe	17	acl	
+araujo.l1c05.d4.0.026	23	rawsuβane	14	parataxis	
+araujo.l1c05.d4.0.027	0				
+araujo.l1c05.d4.0.027	1	Marãnamope	4	advmod	
+araujo.l1c05.d4.0.027	2	ase	4	nsubj	
+araujo.l1c05.d4.0.027	3	oreruβ	4	ccomp	
+araujo.l1c05.d4.0.027	6	ʃeruβ	8	ccomp	
+araujo.l1c05.d4.0.027	8	oenhote	4	advcl	
+araujo.l1c05.d4.0.027	9	ʔeɨma	8	goeswith	
+araujo.l1c05.d4.0.028	0				
+araujo.l1c05.d4.0.028	1	Ojõ	10	obl	NOUN
+araujo.l1c05.d4.0.028	2	anam	1	goeswith	
+araujo.l1c05.d4.0.028	3	eteramo	1	goeswith	
+araujo.l1c05.d4.0.028	4	paβe	1	nmod	
+araujo.l1c05.d4.0.028	7	raʔɨreteramo	10	obl	
+araujo.l1c05.d4.0.028	8	paβe	7	nmod	
+araujo.l1c05.d4.0.028	10	kʷapa	0	root	
+araujo.l1c05.d4.0.028	12	opoawsuβa	13	obj	
+araujo.l1c05.d4.0.028	13	pota	10	advcl	
+araujo.l1c05.d4.1.001	0				
+araujo.l1c05.d4.1.001	1	MbbObî	2	nummod	NUM
+araujo.l1c05.d4.1.001	5	eru	4	goeswith	
+araujo.l1c05.d4.1.001	6	reʔõ	4	goeswith	
+araujo.l1c05.d4.1.001	8	oreruβ	10	ccomp	
+araujo.l1c05.d4.1.001	10	eʔiβaʔe	11	nmod	
+araujo.l1c05.d4.1.001	11	raʔaŋa	4	advcl	
+araujo.l1c05.d4.1.002	0				
+araujo.l1c05.d4.1.003	0				
+araujo.l1c05.d4.1.004	0				
+araujo.l1c05.d4.1.004	1	Imoetepɨramo	4	obl	
+araujo.l1c05.d4.1.004	2	nd	3	dep	
+araujo.l1c05.d4.1.005	0				
+araujo.l1c05.d4.1.005	3	ase	5	nsubj	
+araujo.l1c05.d4.1.005	4	ajpo	5	obj	
+araujo.l1c05.d4.1.006	0				
+araujo.l1c05.d4.1.006	1	Ta	2	dep	
+araujo.l1c05.d4.1.006	2	nereroβja	14	ccomp	
+araujo.l1c05.d4.1.006	3	paβe	4	nmod	
+araujo.l1c05.d4.1.006	4	aβa	2	nsubj	
+araujo.l1c05.d4.1.006	6	ogubamo	9	obl	NOUN
+araujo.l1c05.d4.1.006	8	omojaŋaramo	9	obl	
+araujo.l1c05.d4.1.006	10	kʷapa	2	advcl	
+araujo.l1c05.d4.1.006	12	nemoeteβo	2	advcl	
+araujo.l1c05.d4.1.007	0				
+araujo.l1c05.d4.1.008	0				
+araujo.l1c05.d4.1.008	1	Cristãos	0	root	
+araujo.l1c05.d4.1.008	4	tekoara	1	acl	
+araujo.l1c05.d4.1.009	0				
+araujo.l1c05.d4.1.010	0				
+araujo.l1c05.d4.1.010	3	repʲaka	14	advcl	
+araujo.l1c05.d4.1.010	6	moŋaraiβɨpɨreʔɨma	14	nsubj	
+araujo.l1c05.d4.1.010	8	Tupã	9	obj	
+araujo.l1c05.d4.1.010	9	mobeu	14	advcl	VERB
+araujo.l1c05.d4.1.010	10	katu	9	goeswith	
+araujo.l1c05.d4.1.011	0				
+araujo.l1c05.d4.1.011	1	aʔe	6	nmod	
+araujo.l1c05.d4.1.011	4	jẽ	6	nmod	
+araujo.l1c05.d4.1.011	6	aβɨara	11	nsubj	
+araujo.l1c05.d4.1.011	10	Tupã	11	obj	
+araujo.l1c05.d4.1.011	15	seko	16	obj	
+araujo.l1c05.d4.1.011	16	potarukar	11	advcl	
+araujo.l1c05.d4.1.011	17	ʔeɨma	16	goeswith	
+araujo.l1c05.d4.2.001	0				
+araujo.l1c05.d4.2.001	3	amoae	5	nmod	
+araujo.l1c05.d4.2.001	4	ak	5	nmod	PRON
+araujo.l1c05.d4.2.001	5	ʃejeruresaβa	2	nsubj	
+araujo.l1c05.d4.2.002	0				
+araujo.l1c05.d4.2.002	1	Tour	3	ccomp	
+araujo.l1c05.d4.2.002	3	oeʔi	0	root	VERB
+araujo.l1c05.d4.2.003	0				
+araujo.l1c05.d4.2.003	2	ojaβope	5	advcl	
+araujo.l1c05.d4.2.003	3	ase	5	nsubj	
+araujo.l1c05.d4.2.003	4	ajpo	5	obj	
+araujo.l1c05.d4.2.003	5	ycu	0	root	NOUN
+araujo.l1c05.d4.2.003	7	nejõ	9	nmod	
+araujo.l1c05.d4.2.003	9	reko	16	ccomp	
+araujo.l1c05.d4.2.003	10	jepe	9	discourse	
+araujo.l1c05.d4.2.003	12	oreruβisakatu	14	obl	
+araujo.l1c05.d4.2.003	13	ramõ	12	goeswith	
+araujo.l1c05.d4.2.003	14	ejkoβo	9	advcl	
+araujo.l1c05.d4.2.003	16	ojaβo	5	parataxis	
+araujo.l1c05.d4.2.004	0				
+araujo.l1c05.d4.2.004	2	oeko	3	xcomp	
+araujo.l1c05.d4.2.004	3	potape	6	advcl	
+araujo.l1c05.d4.2.004	5	ajpo	6	obj	
+araujo.l1c05.d4.2.004	6	iʔew	0	root	
+araujo.l1c05.d4.2.005	0				
+araujo.l1c05.d4.2.005	1	Tupã	2	nmod	
+araujo.l1c05.d4.2.005	2	βoj	5	obl	
+araujo.l1c05.d4.2.005	3	aramo	2	goeswith	
+araujo.l1c05.d4.2.005	4	jõ	2	advmod	
+araujo.l1c05.d4.2.005	8	rapʲa	9	xcomp	
+araujo.l1c05.d4.2.005	10	Ajaŋa	12	nsubj	
+araujo.l1c05.d4.2.005	11	ojaramo	12	obl	
+araujo.l1c05.d4.2.005	12	seko	13	obj	
+araujo.l1c05.d4.2.005	13	potareʔɨma	5	advcl	
+araujo.l1c05.d4.2.006	0				
+araujo.l1c05.d4.2.007	0				
+araujo.l1c05.d4.2.007	2	ip	1	goeswith	
+araujo.l1c05.d4.2.007	3	aβamo	1	goeswith	
+araujo.l1c05.d4.2.008	0				
+araujo.l1c05.d4.2.008	2	ojaβo	7	advcl	
+araujo.l1c05.d4.2.008	4	ase	7	nsubj	
+araujo.l1c05.d4.2.008	5	tour	7	ccomp	
+araujo.l1c05.d4.2.008	6	nerejn	5	nsubj	
+araujo.l1c05.d4.2.008	7	ojeʔu	0	root	VERB
+araujo.l1c05.d4.2.009	0				
+araujo.l1c05.d4.2.009	1	Toroβasene	6	ccomp	VERB
+araujo.l1c05.d4.2.009	2	ɨβakɨpe	1	obl	
+araujo.l1c05.d4.2.009	3	nerekoaβ	1	obl	
+araujo.l1c05.d4.2.009	4	etepe	3	goeswith	
+araujo.l1c05.d4.2.009	5	nejepiakukasape	3	appos	
+araujo.l1c05.d4.2.010	0				
+araujo.l1c05.d4.2.010	1	Maʔepe	3	obj	
+araujo.l1c05.d4.2.010	6	ne	3	discourse	PART
+araujo.l1c05.d4.2.011	0				
+araujo.l1c05.d4.2.012	0				
+araujo.l1c05.d4.2.013	0				
+araujo.l1c05.d4.2.013	8	asaβo	7	goeswith	
+araujo.l1c05.d4.2.014	0				
+araujo.l1c05.d4.2.015	0				
+araujo.l1c05.d4.2.015	1	ʔari	2	nsubj	NOUN
+araujo.l1c05.d4.2.015	2	paβ	4	advcl	
+araujo.l1c05.d4.3.001	0				
+araujo.l1c05.d4.3.002	0				
+araujo.l1c05.d4.3.002	1	Tojemojãŋneremimotara	6	ccomp	
+araujo.l1c05.d4.3.002	2	ɨβakɨpe	3	obl	
+araujo.l1c05.d4.3.002	6	eʔi	0	root	
+araujo.l1c05.d4.3.003	0				
+araujo.l1c05.d4.3.003	3	ase	5	nsubj	
+araujo.l1c05.d4.3.003	4	ajpo	5	obj	
+araujo.l1c05.d4.3.004	0				
+araujo.l1c05.d4.3.004	1	Tojko	12	ccomp	
+araujo.l1c05.d4.3.004	2	paβe	3	nmod	
+araujo.l1c05.d4.3.004	3	ɨβɨpesuara	1	nsubj	
+araujo.l1c05.d4.3.004	7	ɨβak	10	nmod	
+araujo.l1c05.d4.3.004	8	jõ	7	goeswith	
+araujo.l1c05.d4.3.004	9	ʔara	7	goeswith	
+araujo.l1c05.d4.3.004	10	reko	1	obl	
+araujo.l1c05.d4.3.004	12	ojaβo	0	root	
+araujo.l1c05.d4.3.005	0				
+araujo.l1c05.d4.3.005	4	remimotara	1	obj	
+araujo.l1c05.d4.3.006	0				
+araujo.l1c05.d4.3.006	3	ase	4	nmod	
+araujo.l1c05.d4.3.006	4	iaŋajpaβaʔe	11	nsubj	
+araujo.l1c05.d4.3.006	10	remimotara	11	obj	
+araujo.l1c05.d4.3.006	12	jaʔu	11	goeswith	
+araujo.l1c05.d4.3.006	13	ni	11	goeswith	
+araujo.l1c05.d4.3.007	0				
+araujo.l1c05.d4.3.007	4	reko	5	obj	
+araujo.l1c05.d4.3.008	0				
+araujo.l1c05.d4.3.008	6	oawsuβa	3	conj	
+araujo.l1c05.d4.3.008	8	oeko	9	obj	
+araujo.l1c05.d4.3.008	9	aβɨ	3	conj	
+araujo.l1c05.d4.3.008	10	ʔema	9	goeswith	
+araujo.l1c05.d4.3.009	0				
+araujo.l1c05.d4.3.009	1	Marãnamo	9	advmod	
+araujo.l1c05.d4.3.009	3	ase	9	nsubj	
+araujo.l1c05.d4.3.009	4	tojemojãŋ	9	ccomp	
+araujo.l1c05.d4.3.009	5	neremimo	4	nsubj	
+araujo.l1c05.d4.3.009	6	mã	5	goeswith	
+araujo.l1c05.d4.3.009	7	tara	5	goeswith	
+araujo.l1c05.d4.3.009	9	iʔew	0	root	
+araujo.l1c05.d4.3.010	0				
+araujo.l1c05.d4.3.010	1	Maʔepoʃɨ	3	nmod	
+araujo.l1c05.d4.3.010	2	ogoo	3	nmod	NOUN
+araujo.l1c05.d4.3.010	3	remimotara	6	obl	
+araujo.l1c05.d4.3.010	5	niko	6	xcomp	VERB
+araujo.l1c05.d4.3.010	6	potareʔɨma	0	root	VERB
+araujo.l1c05.d4.3.010	9	remimotara	10	obj	
+araujo.l1c05.d4.3.010	10	moranbuê	11	xcomp	VERB
+araujo.l1c05.d4.3.010	11	pota	6	advcl	
+araujo.l1c05.d4.3.011	0				
+araujo.l1c05.d4.3.011	1	Maʔemaʔepe	3	obj	
+araujo.l1c05.d4.3.011	2	Ajaŋa	3	nsubj	
+araujo.l1c05.d4.3.012	0				
+araujo.l1c05.d4.3.012	3	jeʔeŋa	4	obj	
+araujo.l1c05.d4.3.012	6	oatape	8	obl	
+araujo.l1c05.d4.3.012	11	ɨβakɨpe	13	obl	
+araujo.l1c05.d4.3.012	12	tupãrorɨpape	13	obl	
+araujo.l1c05.d4.3.012	13	janeso	14	obj	
+araujo.l1c05.d4.4.001	0				
+araujo.l1c05.d4.4.001	3	amoae	5	nmod	
+araujo.l1c05.d4.4.001	5	jeruresaβa	2	nsubj	
+araujo.l1c05.d4.4.002	0				
+araujo.l1c05.d4.4.002	1	Oreremiʔu	4	obj	
+araujo.l1c05.d4.4.002	2	ʔara	3	obl	
+araujo.l1c05.d4.4.002	3	jaβiʔõnuara	1	acl	
+araujo.l1c05.d4.4.003	0				
+araujo.l1c05.d4.4.003	3	remiʔu	5	nmod	
+araujo.l1c05.d4.4.003	4	are	5	nmod	PRON
+araujo.l1c05.d4.4.003	5	jeruresaβa	1	nsubj	
+araujo.l1c05.d4.4.004	0				
+araujo.l1c05.d4.4.004	1	Ak	2	nmod	PRON
+araujo.l1c05.d4.4.004	3	remiʔu	0	root	
+araujo.l1c05.d4.4.004	4	rema	3	goeswith	
+araujo.l1c05.d4.4.004	8	remiʔurama	3	parataxis	
+araujo.l1c05.d4.4.005	0				
+araujo.l1c05.d4.4.005	1	Maʔepe	4	nsubj	
+araujo.l1c05.d4.4.006	0				
+araujo.l1c05.d4.4.006	2	iʔuupɨra	1	acl	
+araujo.l1c05.d4.4.006	4	rekoβe	8	obl	
+araujo.l1c05.d4.4.006	5	são	4	goeswith	
+araujo.l1c05.d4.4.006	6	amã	4	goeswith	
+araujo.l1c05.d4.4.006	7	rese	4	case	
+araujo.l1c05.d4.4.006	8	remimojaŋwera	1	appos	
+araujo.l1c05.d4.4.007	0				
+araujo.l1c05.d4.4.007	1	Na	2	advmod	
+araujo.l1c05.d4.4.008	0				
+araujo.l1c05.d4.4.008	5	hôte	4	goeswith	
+araujo.l1c05.d4.4.008	11	ase	12	obj	
+araujo.l1c05.d4.4.008	12	moyecoçubucâ	9	advcl	VERB
+araujo.l1c05.d4.4.009	0				
+araujo.l1c05.d4.4.010	0				
+araujo.l1c05.d4.4.010	1	Aani	3	discourse	
+araujo.l1c05.d4.4.010	2	amoae	3	nmod	
+araujo.l1c05.d4.4.010	3	oê	0	root	NOUN
+araujo.l1c05.d4.4.010	4	coteben	3	goeswith	
+araujo.l1c05.d4.4.010	5	saβa	3	goeswith	
+araujo.l1c05.d4.4.010	6	reseβe	3	case	
+araujo.l1c05.d4.4.010	8	omaraneʔɨmawama	3	conj	
+araujo.l1c05.d4.4.010	11	opoʔe	3	conj	NOUN
+araujo.l1c05.d4.4.010	12	raβawama	11	goeswith	
+araujo.l1c05.d4.4.010	13	reseβe	11	case	
+araujo.l1c05.d4.4.011	0				
+araujo.l1c05.d4.4.011	1	Maʔe	5	nsubj	
+araujo.l1c05.d4.4.012	0				
+araujo.l1c05.d4.4.012	8	rekoβesaβa	4	appos	
+araujo.l1c05.d4.4.013	0				
+araujo.l1c05.d4.4.014	0				
+araujo.l1c05.d4.4.014	1	Janejara	4	nmod	
+araujo.l1c05.d4.4.014	2	Jesu	1	appos	
+araujo.l1c05.d4.4.014	4	rete	0	root	NOUN
+araujo.l1c05.d4.4.015	0				
+araujo.l1c05.d4.4.015	3	ʔaŋa	4	nsubj	
+araujo.l1c05.d4.4.016	0				
+araujo.l1c05.d4.4.016	1	Aseβe	5	obl	
+araujo.l1c05.d4.4.016	2	aβare	5	nsubj	
+araujo.l1c05.d4.4.016	4	Sacrameto	5	obj	
+araujo.l1c05.d4.4.016	5	meʔeŋe	0	root	
+araujo.l1c05.d4.4.016	6	ne	5	discourse	PART
+araujo.l1c05.d4.4.017	0				
+araujo.l1c05.d4.4.017	2	katu	1	goeswith	
+araujo.l1c05.d4.4.017	3	serã	1	discourse	
+araujo.l1c05.d4.4.017	6	ʔaŋa	1	nsubj	
+araujo.l1c05.d4.4.017	7	Santo	8	compound	
+araujo.l1c05.d4.4.017	8	sacramento	1	obj	
+araujo.l1c05.d4.4.018	0				
+araujo.l1c05.d4.4.019	0				
+araujo.l1c05.d4.4.019	2	katu	1	goeswith	
+araujo.l1c05.d4.4.019	4	rerekoβo	1	advcl	
+araujo.l1c05.d4.4.020	0				
+araujo.l1c05.d4.4.020	3	ʔejɨme	2	goeswith	
+araujo.l1c05.d4.4.021	0				
+araujo.l1c05.d4.4.021	5	remiʔu	1	nsubj	
+araujo.l1c05.d4.4.022	0				
+araujo.l1c05.d4.4.023	0				
+araujo.l1c05.d4.4.023	4	miʔu	6	ccomp	
+araujo.l1c05.d4.4.024	0				
+araujo.l1c05.d4.5.001	0				
+araujo.l1c05.d4.5.002	0				
+araujo.l1c05.d4.5.002	1	Nejɨrõ	12	ccomp	
+araujo.l1c05.d4.5.002	5	orereko	9	obl	
+araujo.l1c05.d4.5.002	6	memuã	5	goeswith	
+araujo.l1c05.d4.5.002	7	sara	5	goeswith	
+araujo.l1c05.d4.5.002	8	supe	5	case	
+araujo.l1c05.d4.5.002	9	ore	1	advcl	NOUN
+araujo.l1c05.d4.5.002	10	irõ	9	goeswith	
+araujo.l1c05.d4.5.002	11	jaβe	9	case	ADP
+araujo.l1c05.d4.5.003	0				
+araujo.l1c05.d4.5.003	5	amume	1	advmod	ADV
+araujo.l1c05.d4.5.004	0				
+araujo.l1c05.d4.5.004	1	Oje	0	root	VERB
+araujo.l1c05.d4.5.004	2	mojɨrõ	1	goeswith	
+araujo.l1c05.d4.5.004	5	aŋajpa	1	advcl	
+araujo.l1c05.d4.5.004	8	ase	9	nmod	
+araujo.l1c05.d4.5.004	9	rawsu	10	obj	
+araujo.l1c05.d4.5.004	10	peʔaβo	1	advcl	
+araujo.l1c05.d4.5.005	0				
+araujo.l1c05.d4.5.005	1	Marãpe	3	advmod	
+araujo.l1c05.d4.5.005	2	ase	3	nsubj	
+araujo.l1c05.d4.5.005	3	rekowi	0	root	
+araujo.l1c05.d4.5.005	4	mojɨrõmo	3	advcl	
+araujo.l1c05.d4.5.006	0				
+araujo.l1c05.d4.5.006	1	Ojemoβo	0	root	VERB
+araujo.l1c05.d4.5.006	2	re	1	goeswith	
+araujo.l1c05.d4.5.006	3	awsuβ	1	goeswith	
+araujo.l1c05.d4.5.006	5	oʔaŋa	8	obj	
+araujo.l1c05.d4.5.006	6	ip	5	goeswith	
+araujo.l1c05.d4.5.006	7	aβa	5	goeswith	
+araujo.l1c05.d4.5.006	8	moasɨaβo	1	advcl	
+araujo.l1c05.d4.5.006	10	ser	11	dep	
+araujo.l1c05.d4.5.006	11	ojasewaβo	1	advcl	
+araujo.l1c05.d4.5.006	13	serojeβɨpotareʔɨma	1	advcl	
+araujo.l1c05.d4.5.007	0				
+araujo.l1c05.d4.5.008	0				
+araujo.l1c05.d4.5.008	1	Xeamgai	11	ccomp	
+araujo.l1c05.d4.5.008	2	paβẽte	1	goeswith	
+araujo.l1c05.d4.5.008	3	Tupã	5	nmod	
+araujo.l1c05.d4.5.008	4	ʃeruβete	3	appos	
+araujo.l1c05.d4.5.008	11	eʔi	0	root	
+araujo.l1c05.d4.5.008	13	sawsuβeʔɨma	19	ccomp	
+araujo.l1c05.d4.5.008	17	mã	13	discourse	
+araujo.l1c05.d4.5.009	0				
+araujo.l1c05.d4.5.010	0				
+araujo.l1c05.d4.5.010	6	open	7	dep	
+araujo.l1c05.d4.5.010	7	ʔupa	8	obj	
+araujo.l1c05.d4.5.010	8	nupãmo	1	advcl	
+araujo.l1c05.d4.5.010	13	meʔeŋa	1	advcl	
+araujo.l1c05.d4.5.010	17	maʔe	18	obj	
+araujo.l1c05.d4.5.010	18	poraraβo	1	advcl	VERB
+araujo.l1c05.d4.5.010	22	rawsuβa	1	advcl	
+araujo.l1c05.d4.5.011	0				
+araujo.l1c05.d4.5.011	1	Aʔepe	6	advmod	
+araujo.l1c05.d4.5.011	3	ʔara	6	obl	
+araujo.l1c05.d4.5.011	5	sepɨ	6	nsubj	
+araujo.l1c05.d4.5.011	6	sɨkejime	0	root	
+araujo.l1c05.d4.5.012	0				
+araujo.l1c05.d4.5.012	1	Purgatório	4	obl	
+araujo.l1c05.d4.5.012	2	pe	1	case	ADP
+araujo.l1c05.d4.5.013	0				
+araujo.l1c05.d4.5.013	1	Maria	2	advmod	ADV
+araujo.l1c05.d4.5.013	3	ase	2	nsubj	
+araujo.l1c05.d4.5.013	4	Tupã	5	obj	
+araujo.l1c05.d4.5.013	5	môbupota	2	advcl	VERB
+araujo.l1c05.d4.5.014	0				
+araujo.l1c05.d4.5.014	1	Orerereko	5	obl	
+araujo.l1c05.d4.5.014	2	memuã	1	goeswith	
+araujo.l1c05.d4.5.014	3	sara	1	goeswith	
+araujo.l1c05.d4.5.014	4	supe	1	case	
+araujo.l1c05.d4.5.014	5	ore	9	advcl	NOUN
+araujo.l1c05.d4.5.014	6	jɨrõ	5	goeswith	
+araujo.l1c05.d4.5.014	7	jaβe	5	case	
+araujo.l1c05.d4.5.014	9	nenejɨrõ	12	ccomp	
+araujo.l1c05.d4.5.014	10	oreβe	9	obl	
+araujo.l1c05.d4.5.015	0				
+araujo.l1c05.d4.5.015	4	janerereko	8	obl	
+araujo.l1c05.d4.5.015	5	memuã	4	goeswith	
+araujo.l1c05.d4.5.015	6	sara	4	goeswith	
+araujo.l1c05.d4.5.015	7	supe	4	case	
+araujo.l1c05.d4.5.015	8	jane	1	obj	NOUN
+araujo.l1c05.d4.5.015	9	jɨrõ	8	goeswith	
+araujo.l1c05.d4.5.016	0				
+araujo.l1c05.d4.5.016	3	emonã	5	advmod	
+araujo.l1c05.d4.5.016	8	ase	9	nmod	
+araujo.l1c05.d4.5.016	9	rawsukatu	1	advcl	
+araujo.l1c05.d4.5.016	10	aβ	9	goeswith	
+araujo.l1c05.d4.5.016	11	oaseβe	9	obl	
+araujo.l1c05.d4.5.016	12	oje	1	obl	
+araujo.l1c05.d4.5.016	13	reko	12	goeswith	
+araujo.l1c05.d4.5.016	14	akaturamo	12	goeswith	
+araujo.l1c05.d4.5.017	0				
+araujo.l1c05.d4.5.018	0				
+araujo.l1c05.d4.5.018	1	Janeojeʔeŋa	5	obl	
+araujo.l1c05.d4.5.018	2	aβɨara	1	goeswith	
+araujo.l1c05.d4.5.018	3	rese	1	case	
+araujo.l1c05.d4.5.019	0				
+araujo.l1c05.d4.5.020	0				
+araujo.l1c05.d4.5.020	1	Santa	2	compound	
+araujo.l1c05.d4.5.020	2	cruz	3	obl	
+araujo.l1c05.d4.5.020	3	omoja	8	obl	
+araujo.l1c05.d4.5.020	4	sape	3	goeswith	
+araujo.l1c05.d4.5.020	16	uʔuβa	17	nmod	
+araujo.l1c05.d4.6.001	0				
+araujo.l1c05.d4.6.002	0				
+araujo.l1c05.d4.6.002	1	Oreβo	10	ccomp	NOUN
+araujo.l1c05.d4.6.002	2	ʔarukar	1	goeswith	
+araujo.l1c05.d4.6.002	3	umẽ	1	advmod	
+araujo.l1c05.d4.6.002	4	jepe	1	nsubj	PRON
+araujo.l1c05.d4.6.002	5	ten	1	obl	
+araujo.l1c05.d4.6.002	6	ta	5	goeswith	
+araujo.l1c05.d4.6.002	7	são	5	goeswith	
+araujo.l1c05.d4.6.002	8	pupe	5	case	
+araujo.l1c05.d4.6.002	10	eʔi	0	root	
+araujo.l1c05.d4.6.003	0				
+araujo.l1c05.d4.6.003	3	ese	5	nsubj	PRON
+araujo.l1c05.d4.6.003	4	tentação	5	obj	
+araujo.l1c05.d4.6.004	0				
+araujo.l1c05.d4.6.004	1	Ajaŋa	3	nsubj	
+araujo.l1c05.d4.6.004	2	ase	3	obj	
+araujo.l1c05.d4.6.004	3	moaju	4	nmod	
+araujo.l1c05.d4.6.004	4	potara	0	root	
+araujo.l1c05.d4.6.004	8	roʔo	11	nsubj	
+araujo.l1c05.d4.6.004	10	momoʃɨ	11	nmod	
+araujo.l1c05.d4.6.004	11	potara	4	conj	
+araujo.l1c05.d4.6.004	13	βe	11	advmod	
+araujo.l1c05.d4.6.005	0				
+araujo.l1c05.d4.6.006	0				
+araujo.l1c05.d4.6.006	1	Maʔeasɨ	0	root	
+araujo.l1c05.d4.6.006	3	aβa	5	nsubj	
+araujo.l1c05.d4.6.006	4	ase	5	obj	
+araujo.l1c05.d4.6.006	5	rereko	1	conj	
+araujo.l1c05.d4.6.006	6	memuã	5	goeswith	
+araujo.l1c05.d4.6.006	7	supe	5	case	
+araujo.l1c05.d4.6.006	9	maʔeete	12	nmod	
+araujo.l1c05.d4.6.006	10	ti	9	goeswith	
+araujo.l1c05.d4.6.006	11	ruʔum	9	goeswith	
+araujo.l1c05.d4.6.006	12	oeminborara	1	conj	NOUN
+araujo.l1c05.d4.6.006	13	tîba	12	goeswith	
+araujo.l1c05.d4.6.006	14	supe	12	case	ADP
+araujo.l1c05.d4.6.007	0				
+araujo.l1c05.d4.6.007	2	ame	1	discourse	PART
+araujo.l1c05.d4.6.007	4	ajpoβaʔe	6	obj	
+araujo.l1c05.d4.6.007	6	iporara	1	ccomp	
+araujo.l1c05.d4.6.008	0				
+araujo.l1c05.d4.6.009	0				
+araujo.l1c05.d4.6.010	0				
+araujo.l1c05.d4.6.010	3	ɨβɨ	1	obl	
+araujo.l1c05.d4.6.010	4	peẽβe	3	goeswith	
+araujo.l1c05.d4.6.010	8	ɨβakɨpe	10	obl	
+araujo.l1c05.d4.6.010	10	reraso	12	obj	
+araujo.l1c05.d4.6.010	11	sapɨʔa	12	advmod	ADV
+araujo.l1c05.d4.6.010	12	pota	6	advcl	
+araujo.l1c05.d4.6.011	0				
+araujo.l1c05.d4.6.011	5	ajpo	6	obj	
+araujo.l1c05.d4.6.012	0				
+araujo.l1c05.d4.6.012	1	Oremopɨatã	11	ccomp	
+araujo.l1c05.d4.6.012	2	na	1	dep	
+araujo.l1c05.d4.6.012	3	tu	1	dep	
+araujo.l1c05.d4.6.012	4	jepe	1	nsubj	PRON
+araujo.l1c05.d4.6.012	5	to	1	parataxis	
+araujo.l1c05.d4.6.012	7	rumene	5	advmod	PART
+araujo.l1c05.d4.6.013	0				
+araujo.l1c05.d4.6.013	4	oʔa	5	xcomp	VERB
+araujo.l1c05.d4.6.013	8	jeʔeŋa	9	obj	
+araujo.l1c05.d4.6.013	9	aβɨ	5	advcl	
+araujo.l1c05.d4.6.013	11	ten	14	nmod	
+araujo.l1c05.d4.6.013	12	ta	11	goeswith	
+araujo.l1c05.d4.6.013	13	são	11	goeswith	
+araujo.l1c05.d4.6.013	14	jaβa	5	obl	
+araujo.l1c05.d4.6.014	0				
+araujo.l1c05.d4.6.015	0				
+araujo.l1c05.d4.6.016	0				
+araujo.l1c05.d4.6.016	1	Maʔe	2	nmod	
+araujo.l1c05.d4.6.016	2	oʔemiβo	7	obl	
+araujo.l1c05.d4.6.016	3	rara	2	goeswith	
+araujo.l1c05.d4.6.016	4	ti	2	goeswith	
+araujo.l1c05.d4.6.016	5	ba	2	goeswith	
+araujo.l1c05.d4.6.016	6	supe	2	case	ADP
+araujo.l1c05.d4.6.017	0				
+araujo.l1c05.d4.6.017	1	Na	2	advmod	
+araujo.l1c05.d4.6.017	2	Ajaŋa	5	nsubj	
+araujo.l1c05.d4.6.017	4	asem	5	obj	PRON
+araujo.l1c05.d4.6.017	5	oʔar	0	root	
+araujo.l1c05.d4.6.017	6	tekoaŋajpaβa	5	obl	
+araujo.l1c05.d4.6.018	0				
+araujo.l1c05.d4.6.018	3	ruã	2	discourse	
+araujo.l1c05.d4.6.018	5	ase	6	obj	
+araujo.l1c05.d4.6.018	6	raamgraangn	2	parataxis	NOUN
+araujo.l1c05.d4.6.018	7	hôte	6	goeswith	
+araujo.l1c05.d4.6.018	8	Ajaŋa	6	nsubj	
+araujo.l1c05.d4.6.018	10	ase	12	nsubj	
+araujo.l1c05.d4.6.018	12	ojemoaβaŋa	2	parataxis	
+araujo.l1c05.d4.6.018	13	imorɨpa	12	advcl	
+araujo.l1c05.d4.6.018	14	opɨatã	15	obj	
+araujo.l1c05.d4.6.018	15	potareinamo	12	advcl	VERB
+araujo.l1c05.d4.6.019	0				
+araujo.l1c05.d4.6.019	5	tent	2	nsubj	NOUN
+araujo.l1c05.d4.6.019	6	são	5	goeswith	
+araujo.l1c05.d4.6.019	8	Ajaŋa	5	conj	
+araujo.l1c05.d4.6.019	11	roʔo	5	conj	
+araujo.l1c05.d4.6.019	14	raʔaŋa	5	conj	
+araujo.l1c05.d4.6.020	0				
+araujo.l1c05.d4.6.021	0				
+araujo.l1c05.d4.6.022	0				
+araujo.l1c05.d4.6.022	1	Ma	4	discourse	INTJ
+araujo.l1c05.d4.6.022	2	ʔetako	1	goeswith	
+araujo.l1c05.d4.6.022	3	jusana	4	nsubj	
+araujo.l1c05.d4.6.022	4	omninhöte	0	root	VERB
+araujo.l1c05.d4.6.022	6	wɨra	8	nsubj	
+araujo.l1c05.d4.6.022	8	oso	4	parataxis	
+araujo.l1c05.d4.6.022	10	oʔa	8	conj	
+araujo.l1c05.d4.6.022	12	aso	4	parataxis	
+araujo.l1c05.d4.6.023	0				
+araujo.l1c05.d4.6.023	7	Xepîtîbon	9	ccomp	NOUN
+araujo.l1c05.d4.6.023	8	jepe	7	nsubj	PRON
+araujo.l1c05.d4.6.024	0				
+araujo.l1c05.d4.6.024	1	Neʔi	9	discourse	
+araujo.l1c05.d4.6.024	2	teʔe	9	advmod	
+araujo.l1c05.d4.6.024	5	opɨt	9	advcl	
+araujo.l1c05.d4.6.024	6	jijβone	5	goeswith	
+araujo.l1c05.d4.6.024	7	me	5	goeswith	
+araujo.l1c05.d4.6.024	9	pɨatã	0	root	
+araujo.l1c05.d4.6.024	10	na	9	goeswith	
+araujo.l1c05.d4.6.024	11	turamo	9	goeswith	
+araujo.l1c05.d4.6.024	15	rejtɨka	9	advcl	
+araujo.l1c05.d4.7.001	0				
+araujo.l1c05.d4.7.002	0				
+araujo.l1c05.d4.7.002	1	Orepɨsɨrõte	6	ccomp	
+araujo.l1c05.d4.7.002	2	jepe	1	nsubj	PRON
+araujo.l1c05.d4.7.002	3	maʔeaiβa	1	obl	
+araujo.l1c05.d4.7.003	0				
+araujo.l1c05.d4.7.003	3	ase	5	nsubj	
+araujo.l1c05.d4.7.003	4	maʔeaiβa	5	obj	
+araujo.l1c05.d4.7.004	0				
+araujo.l1c05.d4.7.004	6	raʔaŋa	1	appos	
+araujo.l1c05.d4.7.004	7	supe	1	case	
+araujo.l1c05.d4.7.005	0				
+araujo.l1c05.d4.7.006	0				
+araujo.l1c05.d4.7.006	4	aβɨ	1	appos	
+araujo.l1c05.d4.7.006	5	supe	1	case	
+araujo.l1c05.d4.7.007	0				
+araujo.l1c05.d4.7.007	1	Maʔe	2	nmod	
+araujo.l1c05.d4.7.007	4	pecado	2	nsubj	
+araujo.l1c05.d4.7.008	0				
+araujo.l1c05.d4.7.008	1	Maʔe	2	nmod	
+araujo.l1c05.d4.7.008	3	sese	7	obl	
+araujo.l1c05.d4.7.008	5	Tupã	7	nsubj	
+araujo.l1c05.d4.7.008	6	ase	7	obj	
+araujo.l1c05.d4.7.008	7	rawsupe	2	parataxis	
+araujo.l1c05.d4.7.008	8	ao	7	goeswith	
+araujo.l1c05.d4.7.008	13	meʔeŋa	7	advcl	
+araujo.l1c05.d4.7.009	0				
+araujo.l1c05.d4.7.009	1	Neʔi	9	discourse	
+araujo.l1c05.d4.7.009	2	teʔe	9	advmod	
+araujo.l1c05.d4.7.009	3	nipo	9	advmod	
+araujo.l1c05.d4.7.009	4	ase	9	nsubj	
+araujo.l1c05.d4.7.009	5	pecado	9	obj	
+araujo.l1c05.d4.7.009	8	aβɨ	5	appos	
+araujo.l1c05.d4.7.009	9	moaβaeteβo	0	root	
+araujo.l1c05.d4.7.009	10	teʔõ	9	obl	
+araujo.l1c05.d4.7.009	13	maʔe	10	conj	
+araujo.l1c05.d4.7.009	16	sose	13	case	
+araujo.l1c05.d4.7.010	0				
+araujo.l1c05.d4.7.011	0				
+araujo.l1c05.d4.7.011	1	Maʔe	6	obl	
+araujo.l1c05.d4.7.011	2	çpebepe	1	case	ADP
+araujo.l1c05.d4.7.011	3	ase	6	nsubj	
+araujo.l1c05.d4.7.011	4	maʔe	6	obj	
+araujo.l1c05.d4.7.011	5	aβa	4	goeswith	
+araujo.l1c05.d4.7.012	0				
+araujo.l1c05.d4.7.012	2	rata	0	root	
+araujo.l1c05.d4.7.012	5	βoja	2	conj	
+araujo.l1c05.d4.7.012	7	jawara	2	conj	
+araujo.l1c05.d4.7.012	9	opaβĩ	12	nmod	
+araujo.l1c05.d4.7.012	12	sumarã	2	conj	
+araujo.l1c05.d4.7.012	14	kojpo	17	cc	
+araujo.l1c05.d4.7.012	17	rupiara	2	conj	
+araujo.l1c05.d4.7.012	20	Amen	2	discourse	
+araujo.l1c05.d4.7.013	0				
+araujo.l1c05.d4.7.013	3	ase	7	nsubj	
+araujo.l1c05.d4.7.013	5	Amen	7	obj	
+araujo.l1c05.d4.7.014	0				
+araujo.l1c05.d4.7.014	1	Tipor	5	ccomp	NOUN
+araujo.l1c05.d4.7.014	3	ʃejeruresaβa	1	nsubj	
+araujo.l1c05.d4.7.015	0				
+araujo.l1c05.d4.7.016	0				
+araujo.l1c05.d4.7.017	0				
+araujo.l1c05.d4.7.017	4	Tupã	5	nmod	
+araujo.l1c05.d4.7.018	0				
+araujo.l1c05.d4.7.018	2	karu	1	advmod	ADV
+araujo.l1c05.d4.7.019	0				
+araujo.l1c05.d4.7.019	1	Maʔepe	3	obj	
+araujo.l1c05.d4.7.020	0				
+araujo.l1c05.d4.7.020	1	Janejara	4	nmod	
+araujo.l1c05.d4.7.020	2	Jesu	1	appos	
+araujo.l1c05.d4.7.020	4	rekoawera	9	obl	
+araujo.l1c05.d4.7.020	6	sese	9	obl	
+araujo.l1c05.d4.7.020	7	ipo	9	advmod	
+araujo.l1c05.d4.7.020	8	Tupã	9	nsubj	
+araujo.l1c05.d4.7.020	9	ʃerawsuβarɨne	13	ccomp	
+araujo.l1c05.d4.7.020	11	reʔa	9	discourse	
+araujo.l1c05.d4.estais.001	0				
+araujo.l1c05.d4.estais.003	0				
+araujo.l1c05.d4.estais.003	1	Marãnamote	5	advmod	
+araujo.l1c05.d4.estais.003	2	pe	5	discourse	
+araujo.l1c05.d4.estais.003	4	rekoara	5	ccomp	
+araujo.l1c05.d4.estais.003	5	ʃeiʔew	0	root	
+araujo.l1c05.d4.estais.003	6	isupe	5	obl	
+araujo.l1c05.d4.estais.004	0				
+araujo.l1c05.d4.estais.004	1	Ɨβakɨpe	2	obl	
+araujo.l1c05.d4.estais.004	2	iaŋaturamaʔe	6	obl	
+araujo.l1c05.d4.estais.004	6	pɨʔa	8	obj	
+araujo.l1c05.d4.estais.004	7	kuʔuka	6	goeswith	
+araujo.l1c05.d4.estais.005	0				
+araujo.l1c05.d4.estais.006	0				
+araujo.l1c05.d4.estais.006	9	ase	12	nsubj	
+araujo.l1c05.d4.estais.006	12	repʲaka	2	advcl	
+araujo.l1c05.d4.estais.006	13	ʔuβi	12	goeswith	
+araujo.l1c05.d4.estais.006	15	ɨβɨβo	16	obl	
+araujo.l1c05.d4.estais.006	17	reroɨrõmo	12	conj	
+araujo.l1c05.d4.estais.007	0				
+araujo.l1c05.d4.estais.007	2	eʔipe	0	root	
+araujo.l1c05.d4.estais.007	7	omaʔemone	2	advcl	
+araujo.l1c05.d4.estais.008	0				
+araujo.l1c05.d4.estais.008	1	Ɨβakɨpe	3	obl	
+araujo.l1c05.d4.estais.008	3	reko	6	ccomp	
+araujo.l1c05.d4.estais.008	4	umã	3	advmod	
+araujo.l1c05.d4.estais.008	6	eʔi	0	root	
+araujo.l1c05.d4.estais.008	13	pema	8	discourse	PART
+araujo.l1c05.d4.estais.008	15	eʔi	6	parataxis	
+araujo.l1c05.d4.estais.009	0				
+araujo.l1c05.d4.estais.009	6	ɨβɨ	3	nsubj	
+araujo.l1c05.d4.estais.009	8	rekoaβa	6	appos	
+araujo.l1c05.d4.estais.010	0				
+araujo.l1c05.d4.estais.010	6	tase	7	obj	PRON
+araujo.l1c05.d4.estais.010	11	ak	12	nsubj	PRON
+araujo.l1c06.d5.0.001	0				
+araujo.l1c06.d5.0.002	0				
+araujo.l1c06.d5.0.002	1	Ave	3	ccomp	
+araujo.l1c06.d5.0.002	2	Maria	1	vocative	
+araujo.l1c06.d5.0.003	0				
+araujo.l1c06.d5.0.003	1	Marãβaʔe	2	nmod	
+araujo.l1c06.d5.0.003	2	ku	0	root	
+araujo.l1c06.d5.0.003	5	Maria	2	nsubj	
+araujo.l1c06.d5.0.004	0				
+araujo.l1c06.d5.0.004	1	Kujã	0	root	
+araujo.l1c06.d5.0.004	2	aŋaturamete	1	nmod	
+araujo.l1c06.d5.0.004	3	aβaβɨkawereʔɨma	1	appos	
+araujo.l1c06.d5.0.004	6	sɨ	1	appos	
+araujo.l1c06.d5.0.004	7	ɨβakɨpe	8	obl	
+araujo.l1c06.d5.0.004	8	ojkoβaʔe	1	acl	
+araujo.l1c06.d5.0.005	0				
+araujo.l1c06.d5.0.005	3	Ave	5	obj	
+araujo.l1c06.d5.0.005	6	nijɨpɨj	5	goeswith	
+araujo.l1c06.d5.0.005	7	erĩ	5	advmod	ADV
+araujo.l1c06.d5.0.005	8	βaʔe	7	goeswith	
+araujo.l1c06.d5.0.006	0				
+araujo.l1c06.d5.0.007	0				
+araujo.l1c06.d5.0.008	0				
+araujo.l1c06.d5.0.009	0				
+araujo.l1c06.d5.0.009	1	Maʔe	3	nmod	
+araujo.l1c06.d5.0.009	3	jeʔeŋape	4	obj	
+araujo.l1c06.d5.0.010	0				
+araujo.l1c06.d5.0.010	1	Erejko	7	ccomp	
+araujo.l1c06.d5.0.010	5	taʔɨra	7	nsubj	
+araujo.l1c06.d5.0.010	7	e	0	root	VERB
+araujo.l1c06.d5.0.010	9	owerur	7	parataxis	
+araujo.l1c06.d5.0.011	0				
+araujo.l1c06.d5.0.011	2	ojkoβope	8	advcl	
+araujo.l1c06.d5.0.011	4	taʔɨra	8	nsubj	
+araujo.l1c06.d5.0.011	5	osɨramo	8	obl	
+araujo.l1c06.d5.0.011	7	Maria	8	obj	
+araujo.l1c06.d5.0.011	8	rari	0	root	
+araujo.l1c06.d5.0.012	0				
+araujo.l1c06.d5.0.012	1	Ciguepe	3	obl	
+araujo.l1c06.d5.0.012	2	pitangamo	3	obl	
+araujo.l1c06.d5.0.012	3	onhemonhanga	0	root	VERB
+araujo.l1c06.d5.0.013	0				
+araujo.l1c06.d5.0.013	1	Maria	4	advmod	ADV
+araujo.l1c06.d5.0.013	2	Santa	3	compound	
+araujo.l1c06.d5.0.013	3	Maria	4	nsubj	
+araujo.l1c06.d5.0.014	0				
+araujo.l1c06.d5.0.014	1	Tupãmoŋeta	2	obj	
+araujo.l1c06.d5.0.014	2	seneme	0	root	
+araujo.l1c06.d5.0.015	0				
+araujo.l1c06.d5.0.015	4	Maria	1	nsubj	
+araujo.l1c06.d5.0.015	6	karaiβeβe	1	obj	
+araujo.l1c06.d5.0.016	0				
+araujo.l1c06.d5.0.017	0				
+araujo.l1c06.d5.0.017	4	seteeʔɨmaʔeramo	5	obl	
+araujo.l1c06.d5.0.017	5	seko	2	advcl	
+araujo.l1c06.d5.0.017	6	eʔɨmete	5	goeswith	
+araujo.l1c06.d5.0.019	0				
+araujo.l1c06.d5.0.019	1	M	3	dep	
+araujo.l1c06.d5.0.019	3	ojerokɨ	0	root	
+araujo.l1c06.d5.0.019	4	katupe	3	goeswith	
+araujo.l1c06.d5.0.019	6	Maria	3	obl	
+araujo.l1c06.d5.0.019	8	imoŋetaβo	3	advcl	
+araujo.l1c06.d5.0.020	0				
+araujo.l1c06.d5.0.020	4	sɨramo	5	obl	
+araujo.l1c06.d5.0.020	5	cecôprema	6	obj	NOUN
+araujo.l1c06.d5.0.020	8	imoetekatu	1	advcl	VERB
+araujo.l1c06.d5.0.020	9	aβ	8	goeswith	
+araujo.l1c06.d5.0.020	10	o	8	goeswith	
+araujo.l1c06.d5.0.021	0				
+araujo.l1c06.d5.0.021	1	Memetipo	4	advmod	
+araujo.l1c06.d5.0.021	2	ase	4	nsubj	
+araujo.l1c06.d5.0.021	3	isupe	4	obl	
+araujo.l1c06.d5.0.021	4	ojerokɨaβone	0	root	
+araujo.l1c06.d5.0.022	0				
+araujo.l1c06.d5.0.022	3	oenɨpɨãeʔɨjβokatu	5	advmod	ADV
+araujo.l1c06.d5.1.001	0				
+araujo.l1c06.d5.1.002	0				
+araujo.l1c06.d5.1.002	3	tɨnɨseβaʔe	4	ccomp	
+araujo.l1c06.d5.1.003	0				
+araujo.l1c06.d5.1.003	4	graça	5	obj	
+araujo.l1c06.d5.1.004	0				
+araujo.l1c06.d5.1.005	0				
+araujo.l1c06.d5.1.005	1	Marãeteʔĩpe	0	root	ADV
+araujo.l1c06.d5.1.005	2	ase	4	nsubj	
+araujo.l1c06.d5.1.005	4	rerekoβo	1	advcl	
+araujo.l1c06.d5.1.006	0				
+araujo.l1c06.d5.1.006	1	Tupã	2	nmod	
+araujo.l1c06.d5.1.006	5	Tupã	6	nmod	
+araujo.l1c06.d5.1.006	9	sawsup	7	advcl	
+araujo.l1c06.d5.1.006	10	aŋ	9	goeswith	
+araujo.l1c06.d5.1.006	11	o	9	goeswith	
+araujo.l1c06.d5.1.007	0				
+araujo.l1c06.d5.1.008	0				
+araujo.l1c06.d5.1.008	13	teko	12	goeswith	
+araujo.l1c06.d5.1.009	0				
+araujo.l1c06.d5.1.009	5	serekoara	2	nsubj	
+araujo.l1c06.d5.1.010	0				
+araujo.l1c06.d5.1.011	0				
+araujo.l1c06.d5.1.011	1	No	0	root	VERB
+araujo.l1c06.d5.1.011	2	ʔiripe	1	goeswith	
+araujo.l1c06.d5.1.011	3	amõnɨme	1	advmod	ADV
+araujo.l1c06.d5.1.011	5	ʔaŋa	1	obl	
+araujo.l1c06.d5.1.012	0				
+araujo.l1c06.d5.1.013	0				
+araujo.l1c06.d5.1.013	1	Marãeteʔĩpe	0	root	ADV
+araujo.l1c06.d5.1.013	3	ʔaŋa	1	nsubj	
+araujo.l1c06.d5.1.013	4	imokajem	1	advcl	
+araujo.l1c06.d5.1.014	0				
+araujo.l1c06.d5.1.014	1	Ipoʃɨ	0	root	
+araujo.l1c06.d5.1.014	3	imemek	1	conj	
+araujo.l1c06.d5.1.014	5	Ajaŋa	7	nmod	
+araujo.l1c06.d5.1.014	7	po	10	obl	
+araujo.l1c06.d5.1.014	8	wɨrɨβo	7	case	ADP
+araujo.l1c06.d5.1.014	9	jẽ	7	discourse	
+araujo.l1c06.d5.1.014	10	sekow	1	parataxis	
+araujo.l1c06.d5.1.014	12	satape	13	obl	
+araujo.l1c06.d5.1.014	13	oso	10	advcl	
+araujo.l1c06.d5.1.014	14	janone	13	mark	
+araujo.l1c06.d5.1.015	0				
+araujo.l1c06.d5.1.015	1	Tɨnɨsẽŋatupe	0	root	
+araujo.l1c06.d5.1.015	3	Maria	1	nsubj	
+araujo.l1c06.d5.1.015	5	maʔeete	1	obl	
+araujo.l1c06.d5.1.015	6	graça	7	nmod	
+araujo.l1c06.d5.1.015	7	jaβa	5	acl	
+araujo.l1c06.d5.1.015	8	rese	5	case	
+araujo.l1c06.d5.1.016	0				
+araujo.l1c06.d5.1.016	8	miri	7	advmod	ADV
+araujo.l1c06.d5.1.016	9	ʔaŋa	8	goeswith	
+araujo.l1c06.d5.1.016	11	jeʔeŋa	7	obj	
+araujo.l1c06.d5.1.017	0				
+araujo.l1c06.d5.1.017	6	ajpo	7	obj	
+araujo.l1c06.d5.1.018	0				
+araujo.l1c06.d5.1.018	1	Xeraûçûbucâ	6	ccomp	
+araujo.l1c06.d5.1.018	2	jepe	1	nsubj	PRON
+araujo.l1c06.d5.1.018	3	Tupã	1	obl	
+araujo.l1c06.d5.1.018	6	eʔi	0	root	
+araujo.l1c06.d5.1.018	16	imonɨj	7	advcl	VERB
+araujo.l1c06.d5.1.018	17	ni	16	goeswith	
+araujo.l1c06.d5.1.018	18	sema	16	goeswith	
+araujo.l1c06.d5.1.018	20	eʔi	6	parataxis	
+araujo.l1c06.d5.2.001	0				
+araujo.l1c06.d5.2.002	0				
+araujo.l1c06.d5.2.003	0				
+araujo.l1c06.d5.2.004	0				
+araujo.l1c06.d5.2.004	6	ipɨʔape	1	conj	
+araujo.l1c06.d5.2.005	0				
+araujo.l1c06.d5.2.006	0				
+araujo.l1c06.d5.2.006	3	Tupã	5	obl	
+araujo.l1c06.d5.2.006	5	omaʔenwaramo	7	obl	
+araujo.l1c06.d5.2.006	7	sawsupa	18	advcl	
+araujo.l1c06.d5.2.006	9	isupe	10	obl	
+araujo.l1c06.d5.2.006	10	one	18	advcl	VERB
+araujo.l1c06.d5.2.006	13	sesape	14	obl	
+araujo.l1c06.d5.2.006	14	ʃerekow	18	ccomp	
+araujo.l1c06.d5.2.006	15	re	14	discourse	PART
+araujo.l1c06.d5.2.006	16	i	15	goeswith	
+araujo.l1c06.d5.2.007	0				
+araujo.l1c06.d5.2.008	0				
+araujo.l1c06.d5.2.008	7	eʔɨmetemonaemo	6	goeswith	
+araujo.l1c06.d5.2.009	0				
+araujo.l1c06.d5.2.010	0				
+araujo.l1c06.d5.2.010	2	janeroʔo	3	obj	
+araujo.l1c06.d5.2.010	3	ra	1	appos	
+araujo.l1c06.d5.2.011	0				
+araujo.l1c06.d5.2.011	2	eʔipe	0	root	
+araujo.l1c06.d5.2.011	5	oweru	2	advcl	
+araujo.l1c06.d5.2.012	0				
+araujo.l1c06.d5.2.012	3	neme	5	nmod	
+araujo.l1c06.d5.2.012	4	βɨra	3	goeswith	
+araujo.l1c06.d5.2.012	9	ʃejrunamo	11	obl	
+araujo.l1c06.d5.2.012	15	ʃe	16	nsubj	
+araujo.l1c06.d5.2.012	16	Paceme	11	advcl	NOUN
+araujo.l1c06.d5.2.013	0				
+araujo.l1c06.d5.2.013	5	ajpo	6	obj	
+araujo.l1c06.d5.2.014	0				
+araujo.l1c06.d5.2.014	1	Tojko	15	ccomp	
+araujo.l1c06.d5.2.014	9	taʃemaʔenwar	1	parataxis	
+araujo.l1c06.d5.2.014	10	çauçucatuâbo	9	advcl	VERB
+araujo.l1c06.d5.2.014	13	aβɨeʔɨma	9	advcl	
+araujo.l1c06.d5.2.014	15	ojaβo	0	root	
+araujo.l1c06.d5.3.001	0				
+araujo.l1c06.d5.3.002	0				
+araujo.l1c06.d5.3.003	0				
+araujo.l1c06.d5.3.003	4	Maria	1	nsubj	
+araujo.l1c06.d5.3.004	0				
+araujo.l1c06.d5.3.004	7	Tupã	8	nmod	
+araujo.l1c06.d5.3.004	9	menwera	8	goeswith	
+araujo.l1c06.d5.3.004	10	oese	11	obl	ADP
+araujo.l1c06.d5.3.005	0				
+araujo.l1c06.d5.3.005	4	iʔãŋatu	2	obl	
+araujo.l1c06.d5.3.005	5	raʔaŋamo	4	goeswith	
+araujo.l1c06.d5.3.006	0				
+araujo.l1c06.d5.3.006	6	apipe	4	case	ADP
+araujo.l1c06.d5.3.007	0				
+araujo.l1c06.d5.3.008	0				
+araujo.l1c06.d5.3.008	1	Aβaaβ	21	nsubj	
+araujo.l1c06.d5.3.008	4	oeko	10	obl	
+araujo.l1c06.d5.3.008	10	ojkoβo	21	advcl	
+araujo.l1c06.d5.3.008	12	j	13	dep	
+araujo.l1c06.d5.3.008	13	moʔa	21	advcl	
+araujo.l1c06.d5.3.008	14	tiruã	13	advmod	ADV
+araujo.l1c06.d5.3.008	16	imoʔar	21	advcl	
+araujo.l1c06.d5.3.008	17	eʔɨmeβe	16	mark	
+araujo.l1c06.d5.3.008	18	aʔerameʔi	19	advmod	ADV
+araujo.l1c06.d5.3.008	19	imoʔa	21	advcl	
+araujo.l1c06.d5.3.008	22	ʔɨmamo	21	goeswith	
+araujo.l1c06.d5.3.009	0				
+araujo.l1c06.d5.3.009	1	ʔari	5	obl	NOUN
+araujo.l1c06.d5.3.009	2	reko	1	goeswith	
+araujo.l1c06.d5.3.009	3	pukujpe	1	case	
+araujo.l1c06.d5.3.009	4	aβa	5	nsubj	
+araujo.l1c06.d5.3.009	5	imomeʔukatune	0	root	
+araujo.l1c06.d5.3.010	0				
+araujo.l1c06.d5.3.011	0				
+araujo.l1c06.d5.3.011	2	eʔipe	0	root	
+araujo.l1c06.d5.3.011	5	Imobeucatu	7	obl	
+araujo.l1c06.d5.3.011	6	pɨʔiramo	5	goeswith	
+araujo.l1c06.d5.3.011	7	erejko	9	ccomp	
+araujo.l1c06.d5.3.011	9	ojaβo	2	advcl	
+araujo.l1c06.d5.3.012	0				
+araujo.l1c06.d5.3.012	3	maʔekatu	7	ccomp	
+araujo.l1c06.d5.3.012	5	tekokatu	3	conj	
+araujo.l1c06.d5.3.012	7	eʔi	0	root	
+araujo.l1c06.d5.3.012	10	ok	9	goeswith	
+araujo.l1c06.d5.3.012	11	nememɨra	9	nsubj	
+araujo.l1c06.d5.3.012	12	tekokatu	9	obj	
+araujo.l1c06.d5.3.012	13	ʔi	12	goeswith	
+araujo.l1c06.d5.3.012	14	amõ	12	nmod	
+araujo.l1c06.d5.3.012	15	oreβe	9	obl	
+araujo.l1c06.d5.3.012	17	liporeauçubûmê	9	parataxis	VERB
+araujo.l1c06.d5.3.012	18	oreʔaŋa	17	nsubj	
+araujo.l1c06.d5.3.012	20	eʔi	7	parataxis	
+araujo.l1c06.d5.4.001	0				
+araujo.l1c06.d5.4.001	6	Maria	7	obj	
+araujo.l1c06.d5.4.001	7	monogetabo	2	advcl	VERB
+araujo.l1c06.d5.4.002	0				
+araujo.l1c06.d5.4.002	2	katupe	1	goeswith	
+araujo.l1c06.d5.4.002	3	ra	1	goeswith	
+araujo.l1c06.d5.4.002	4	aβe	1	advmod	
+araujo.l1c06.d5.4.002	6	Jesus	5	appos	
+araujo.l1c06.d5.4.003	0				
+araujo.l1c06.d5.4.003	3	ajpo	2	nsubj	
+araujo.l1c06.d5.4.004	0				
+araujo.l1c06.d5.4.004	2	Isabel	5	nmod	
+araujo.l1c06.d5.4.004	3	y	2	appos	
+araujo.l1c06.d5.4.004	4	mu	3	goeswith	
+araujo.l1c06.d5.4.004	5	nheengoera	0	root	
+araujo.l1c06.d5.4.005	0				
+araujo.l1c06.d5.4.006	0				
+araujo.l1c06.d5.4.006	1	Osupa	4	advcl	
+araujo.l1c06.d5.4.006	4	soreme	0	root	
+araujo.l1c06.d5.4.007	0				
+araujo.l1c06.d5.4.008	0				
+araujo.l1c06.d5.4.008	1	Imemɨra	4	obj	
+araujo.l1c06.d5.4.008	3	João	1	appos	
+araujo.l1c06.d5.4.008	4	rurureme	0	root	
+araujo.l1c06.d5.4.009	0				
+araujo.l1c06.d5.4.009	6	Maria	7	nmod	
+araujo.l1c06.d5.4.009	7	riguepe	1	obl	NOUN
+araujo.l1c06.d5.4.010	0				
+araujo.l1c06.d5.4.011	0				
+araujo.l1c06.d5.4.011	3	ase	7	nsubj	
+araujo.l1c06.d5.4.011	8	yeauçubuçari	7	goeswith	
+araujo.l1c06.d5.4.012	0				
+araujo.l1c06.d5.4.012	1	Imemɨra	3	obj	
+araujo.l1c06.d5.4.012	3	mobeu	0	root	VERB
+araujo.l1c06.d5.4.012	4	kamuaβo	3	goeswith	
+araujo.l1c06.d5.4.013	0				
+araujo.l1c06.d5.4.013	1	Maraŋatuetepe	3	advmod	ADV
+araujo.l1c06.d5.4.013	2	ase	3	nsubj	
+araujo.l1c06.d5.4.013	3	i	0	root	NOUN
+araujo.l1c06.d5.4.013	4	monbeû	3	goeswith	
+araujo.l1c06.d5.4.013	5	katu	3	goeswith	
+araujo.l1c06.d5.4.014	0				
+araujo.l1c06.d5.4.014	1	Tupãeteramo	2	obl	
+araujo.l1c06.d5.4.014	3	momewaβo	0	root	
+araujo.l1c06.d5.4.014	5	maʔe	7	nmod	
+araujo.l1c06.d5.4.014	7	mojaŋaramo	10	obl	
+araujo.l1c06.d5.4.014	9	janejaramo	10	obl	
+araujo.l1c06.d5.4.014	10	seko	12	obj	
+araujo.l1c06.d5.4.014	11	mo	12	dep	
+araujo.l1c06.d5.4.014	12	βewaβo	3	conj	
+araujo.l1c06.d5.4.015	0				
+araujo.l1c06.d5.4.016	0				
+araujo.l1c06.d5.4.016	2	mojemojaŋawera	12	obj	
+araujo.l1c06.d5.4.016	3	iʔarawera	2	conj	
+araujo.l1c06.d5.4.016	5	seʔõawera	2	conj	
+araujo.l1c06.d5.4.016	7	sekoβe	2	conj	
+araujo.l1c06.d5.4.016	8	jẽ	7	goeswith	
+araujo.l1c06.d5.4.016	9	βjawera	7	goeswith	
+araujo.l1c06.d5.4.016	11	sekoaŋaturama	2	conj	
+araujo.l1c06.d5.4.016	12	momewaβo	0	root	
+araujo.l1c06.d5.4.016	14	aβa	16	obl	
+araujo.l1c06.d5.4.016	16	reroβj	12	advcl	
+araujo.l1c06.d5.4.016	17	aru	16	goeswith	
+araujo.l1c06.d5.4.016	18	ka	16	goeswith	
+araujo.l1c06.d5.5.001	0				
+araujo.l1c06.d5.5.002	0				
+araujo.l1c06.d5.5.002	2	Maria	5	vocative	
+araujo.l1c06.d5.5.002	4	sɨ	2	appos	
+araujo.l1c06.d5.5.002	13	orejekɨj	9	conj	
+araujo.l1c06.d5.5.002	14	orerumeno	13	dep	
+araujo.l1c06.d5.5.003	0				
+araujo.l1c06.d5.5.003	1	Sorɨkatupe	0	root	
+araujo.l1c06.d5.5.003	3	Maria	1	nsubj	
+araujo.l1c06.d5.5.003	5	sɨ	6	obl	
+araujo.l1c06.d5.5.003	6	ojoupereme	1	advcl	
+araujo.l1c06.d5.5.005	0				
+araujo.l1c06.d5.5.005	5	sɨramo	6	obl	
+araujo.l1c06.d5.5.005	6	oeko	9	obl	
+araujo.l1c06.d5.5.006	0				
+araujo.l1c06.d5.5.006	1	Omemɨra	10	obj	
+araujo.l1c06.d5.5.006	2	Tupã	1	appos	
+araujo.l1c06.d5.5.006	4	aŋajpaβa	7	obl	
+araujo.l1c06.d5.5.006	6	aseβe	7	obl	
+araujo.l1c06.d5.5.006	7	jemojrõ	1	acl	
+araujo.l1c06.d5.5.006	8	maʔe	7	goeswith	
+araujo.l1c06.d5.5.006	12	Ajaŋa	13	nmod	
+araujo.l1c06.d5.5.006	13	rate	16	obl	
+araujo.l1c06.d5.5.006	14	pe	13	case	ADP
+araujo.l1c06.d5.5.006	15	ase	16	obj	
+araujo.l1c06.d5.5.006	16	monowukar	10	advcl	VERB
+araujo.l1c06.d5.5.006	17	ʔeɨma	16	goeswith	
+araujo.l1c06.d5.5.007	0				
+araujo.l1c06.d5.5.007	3	are	4	obj	PRON
+araujo.l1c06.d5.5.008	0				
+araujo.l1c06.d5.5.008	2	aseɨj	6	advcl	
+araujo.l1c06.d5.5.008	3	erur	2	goeswith	
+araujo.l1c06.d5.5.008	4	ʔereme	2	goeswith	
+araujo.l1c06.d5.5.008	6	rawsuβari	0	root	
+araujo.l1c06.d5.5.008	9	poreawsuβ	6	parataxis	
+araujo.l1c06.d5.5.008	15	moʔaruka	6	parataxis	
+araujo.l1c06.d5.5.008	16	re	15	goeswith	
+araujo.l1c06.d5.5.008	17	ʔɨmi	15	goeswith	
+araujo.l1c06.d5.5.009	0				
+araujo.l1c06.d5.5.010	0				
+araujo.l1c06.d5.5.010	11	are	12	nsubj	PRON
+araujo.l1c06.d5.5.011	0				
+araujo.l1c06.d5.5.011	1	Aʔereme	4	advmod	
+araujo.l1c06.d5.5.011	2	ipo	4	advmod	
+araujo.l1c06.d5.5.011	3	ase	4	obj	
+araujo.l1c06.d5.5.011	4	pitibo	0	root	NOUN
+araujo.l1c06.d5.5.011	5	gatû	4	goeswith	
+araujo.l1c06.d5.5.011	6	ɨβakɨpe	8	obl	
+araujo.l1c06.d5.5.011	9	pota	4	advcl	
+araujo.l1c06.d5.5.012	0				
+araujo.l1c06.d5.5.013	0				
+araujo.l1c06.d5.5.013	12	emonãnamo	17	advmod	
+araujo.l1c06.d5.5.013	15	ʃesɨ	17	obj	
+araujo.l1c06.d5.5.013	16	ase	17	nsubj	
+araujo.l1c06.d5.5.013	17	ʔew	7	parataxis	
+araujo.l1c06.d5.5.013	19	isupe	17	obl	
+araujo.l1c06.d5.5.014	0				
+araujo.l1c06.d5.5.015	0				
+araujo.l1c06.d5.5.015	2	sɨ	5	nmod	
+araujo.l1c06.d5.5.015	3	omembî	5	nmod	NOUN
+araujo.l1c06.d5.5.015	4	pitaŋa	3	appos	
+araujo.l1c06.d5.5.015	5	rawsuβa	8	obl	
+araujo.l1c06.d5.5.015	8	rawsume	0	root	
+araujo.l1c06.d5.5.016	0				
+araujo.l1c06.d5.5.016	4	ase	5	obj	
+araujo.l1c06.d5.5.017	0				
+araujo.l1c06.d5.5.017	1	Imemɨra	5	nmod	
+araujo.l1c06.d5.5.017	5	reongoéra	0	root	NOUN
+araujo.l1c06.d5.5.018	0				
+araujo.l1c06.d5.5.019	0				
+araujo.l1c06.d5.5.019	2	meʔeŋa	3	xcomp	
+araujo.l1c06.d5.5.019	3	pota	8	advcl	
+araujo.l1c06.d5.5.019	4	ipo	8	advmod	
+araujo.l1c06.d5.5.019	5	erimaʔe	8	advmod	
+araujo.l1c06.d5.5.019	6	ʃememɨra	8	nsubj	
+araujo.l1c06.d5.5.019	7	teʔõ	8	obj	
+araujo.l1c06.d5.5.019	8	pora	0	root	
+araujo.l1c06.d5.5.019	9	rão	8	goeswith	
+araujo.l1c06.d5.5.019	11	reʔĩ	8	discourse	
+araujo.l1c06.d5.5.019	13	eje	8	parataxis	
+araujo.l1c06.d5.5.019	15	omemɨramo	17	obl	
+araujo.l1c06.d5.5.020	0				
+araujo.l1c06.d5.5.020	1	Ojeroβjakatupe	0	root	
+araujo.l1c06.d5.5.020	6	ʃesɨ	7	ccomp	
+araujo.l1c06.d5.5.020	7	ojaβo	1	advcl	
+araujo.l1c06.d5.5.021	0				
+araujo.l1c06.d5.5.021	3	naʃereroɨrõ	9	ccomp	
+araujo.l1c06.d5.5.021	4	isso	5	dep	
+araujo.l1c06.d5.5.021	5	eko	3	obl	
+araujo.l1c06.d5.5.021	7	ʃesɨne	3	nsubj	
+araujo.l1c06.d5.5.021	9	ojaβo	1	advcl	
+araujo.l1c06.d5.5.021	11	naʃerawsupoʔiri	15	ccomp	
+araujo.l1c06.d5.5.021	12	so	11	goeswith	
+araujo.l1c06.d5.5.021	13	ene	11	goeswith	
+araujo.l1c06.d5.5.022	0				
+araujo.l1c06.d5.5.023	0				
+araujo.l1c06.d5.5.023	7	imemɨra	9	nmod	
+araujo.l1c06.d5.5.023	8	Jesus	7	appos	
+araujo.l1c06.d5.5.023	9	jeʔeŋa	6	obj	
+araujo.l1c06.d5.5.024	0				
+araujo.l1c06.d5.5.024	4	ase	8	nmod	
+araujo.l1c06.d5.5.024	5	omemɨra	7	nmod	
+araujo.l1c06.d5.5.024	6	Jesus	5	appos	
+araujo.l1c06.d5.5.024	8	piara	1	obj	
+araujo.l1c06.d5.5.025	0				
+araujo.l1c06.d5.5.025	3	emonã	5	advmod	
+araujo.l1c06.d5.5.026	0				
+araujo.l1c06.d5.5.026	1	Marã	2	advmod	
+araujo.l1c06.d5.5.026	2	neʔĩpe	0	root	VERB
+araujo.l1c06.d5.5.026	3	ase	2	nsubj	
+araujo.l1c06.d5.5.026	4	opɨʔape	2	obl	
+araujo.l1c06.d5.5.026	5	Tupã	6	obj	
+araujo.l1c06.d5.5.026	6	mong	12	ccomp	VERB
+araujo.l1c06.d5.5.026	8	eta	6	dep	
+araujo.l1c06.d5.5.026	9	oreiaŋajpaβaʔe	6	obl	
+araujo.l1c06.d5.5.026	10	rese	9	case	
+araujo.l1c06.d5.5.026	12	ojaβo	2	parataxis	
+araujo.l1c06.d5.5.027	0				
+araujo.l1c06.d5.5.027	1	Oreaŋajpaβ	4	ccomp	
+araujo.l1c06.d5.5.027	2	ore	1	goeswith	
+araujo.l1c06.d5.5.027	4	eʔi	0	root	
+araujo.l1c06.d5.5.027	6	oromoabâête	10	ccomp	VERB
+araujo.l1c06.d5.5.027	7	nememɨra	6	obj	
+araujo.l1c06.d5.5.027	8	oreaŋajpaβamo	6	obl	
+araujo.l1c06.d5.5.027	10	eʔi	4	parataxis	
+araujo.l1c06.d5.5.027	13	iaβaete	15	obj	
+araujo.l1c06.d5.5.027	14	okaj	13	goeswith	
+araujo.l1c06.d5.5.027	15	mojɨrõmo	12	advcl	
+araujo.l1c06.d5.5.027	17	eʔi	4	parataxis	
+araujo.l1c06.d5.5.028	0				
+araujo.l1c06.d5.5.028	9	oweru	1	advcl	
+araujo.l1c06.d5.5.028	11	ne	9	discourse	PART
+araujo.l1c06.d5.5.029	0				
+araujo.l1c06.d5.5.030	0				
+araujo.l1c06.d5.5.032	0				
+araujo.l1c06.d5.5.033	0				
+araujo.l1c06.d5.5.033	1	Oʔaŋa	2	nmod	
+araujo.l1c06.d5.5.033	2	sumarã	3	nsubj	
+araujo.l1c06.d5.5.033	3	omoʔeajme	13	advcl	
+araujo.l1c06.d5.5.033	6	ere	5	goeswith	
+araujo.l1c06.d5.5.033	7	ko	5	discourse	
+araujo.l1c06.d5.5.033	9	taʃerarõ	5	parataxis	
+araujo.l1c06.d5.5.034	0				
+araujo.l1c06.d5.5.034	2	apɨsɨkatu	1	goeswith	
+araujo.l1c06.d5.5.034	4	ase	1	nsubj	

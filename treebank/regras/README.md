@@ -25,6 +25,7 @@ Um erro que se repete se corrige melhor na regra: uma linha em `fechadas.tsv` ou
 | `radicais.tsv` | Radicais usados nos textos: classe (`n`, `vt`, `vi`, `vs` nominal predicativo, `x` incerta), relacional (`r`, `s`, `t` ou `0`), lema se diferente do radical, e `rare` para homônimos menos prováveis |
 | `poemas-formas.tsv` | Leituras de formas que só valem para os poemas: compostos longos, licenças do verso. `sents` limita a leitura a algumas sentenças |
 | `poemas-ajustes.tsv` | Núcleos e relações dos poemas corrigidos caso a caso. `form` tem de conferir com a palavra |
+| `catecismo-leitura.tsv` | A segunda passada no catecismo: o que a leitura mudou no núcleo, na relação e na classe. `token` 0 marca a sentença como lida |
 | `tracos_ud.tsv` | Traços e valores registrados para o tupinambá no UD. O que não está aqui não é escrito |
 
 A morfologia está em `scripts/morph.py` e a sintaxe, em `scripts/preannotate.py`.
@@ -39,6 +40,7 @@ A morfologia está em `scripts/morph.py` e a sintaxe, em `scripts/preannotate.py
 | `text_orig` | A transcrição |
 | `treebank_id` | A sentença da `tupinamba.conllu` ligada à unidade |
 | `text_status` | Estado do texto: `fonte`, `automatico` ou `revisado` |
+| `syntax` | `lida` quando a árvore das regras passou pela segunda passada. Continua `automatico` |
 | `annotation` | `automatico` (regras), `treebank` (árvore copiada da `tupinamba.conllu`) ou `revisado` |
 
 Na coluna MISC:
@@ -47,6 +49,18 @@ Na coluna MISC:
 - `Alt=` traz as leituras `{a|b}` que não foram escolhidas.
 - `Orth=1618` marca uma palavra que continua na grafia do impresso.
 - `Join=` traz a palavra inteira quando a conversão a deixou partida. O resto dela é `goeswith`.
+
+## A segunda passada
+
+As regras erram mais a sintaxe do que a classe. Por isso cada árvore automática do catecismo é relida por programa, com a
+gramática e as sentenças revisadas como modelo, e o que muda fica em `catecismo-leitura.tsv`. Num teste com 40 sentenças de
+Araújo sorteadas (349 palavras), sem ver a anotação manual, núcleo e relação certos passaram de 41,8% para 57,6%, e o núcleo
+certo, de 58,5% para 77,1%. A leitura não é revisão: ninguém a conferiu.
+
+`python scripts/reading.py --show l2` mostra as árvores das regras e `--add ARQUIVO l2` grava as correções. Se o texto de
+uma sentença mudar, a leitura dela deixa de valer, e `preannotate.py` avisa.
+
+As palavras que o texto traz partidas são `goeswith` da primeira parte, e os números que contam itens de lista, `dep` do item.
 
 ## Os exemplos da gramática
 
