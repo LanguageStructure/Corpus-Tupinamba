@@ -32,7 +32,7 @@ function rows(texts, trees) {
   // A frase da treebank que já serve de texto da unidade não aparece uma segunda vez.
   for (const t of texts) for (const s of t.sections) for (const u of s.units) if (u.by === 'treebank') shown.add(u.ud[0][0]);
   for (const t of texts) if (t.id === 'araujo') for (const s of t.sections) for (const u of s.units) if (!u.dup)
-    out.push({text: u.b || u.t, alt: u.b && u.b !== u.t ? u.t : '', tr: [u.p, ...(u.ud || []).map(([id]) => BY[id].p)].filter(Boolean).join(' / '), where: `Araújo · ${s.title}`, href: `textos.html#${u.id}`, ref: u.b && [u.id, 'trees-catecismo'], kind: !u.b ? 'ainda na grafia da fonte' : u.st === 'automatico' ? 'conversão automática' : ''});
+    out.push({text: u.b || u.t, alt: u.b && u.b !== u.t ? u.t : '', tr: [u.p, ...(u.ud || []).map(([id]) => BY[id].p)].filter(Boolean).join(' / '), where: `Araújo · ${s.title}`, href: `textos.html#${u.id}`, ref: [u.id, 'trees-catecismo'], kind: !u.b ? 'ainda na grafia da fonte' : u.st === 'automatico' ? 'conversão automática' : ''});
   for (const t of texts) if (t.id === 'poemas') for (const s of t.sections) for (const u of s.units)
     out.push({text: u.b, alt: '', tr: '', where: `Anchieta, Poemas · ${s.title}, v. ${u.v}`, href: `textos.html#${u.id}`, ref: (u.s || u.sv) && [u.s || u.sv, 'trees-poemas'], kind: u.st === 'automatico' ? 'conversão automática' : ''});
   for (const t of texts) if (t.id === 'camaroes') for (const s of t.sections) for (const u of s.units)

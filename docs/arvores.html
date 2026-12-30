@@ -12,10 +12,10 @@
 <body>
 <main>
 <div class="head"><h1>Treebank</h1>
-<p>Análise sintática em Universal Dependencies, a partir da UD_Tupinamba-TuDeT. As setas vão do núcleo ao dependente. Clique numa palavra para ver a glosa e a análise. O <a href="?src=catecismo">catecismo inteiro</a>, os <a href="?src=poemas-inteiros">poemas de Anchieta</a> e as <a href="?src=cartas-inteiras">cartas dos Camarões</a> têm uma primeira análise feita por regras, ainda não revista; as palavras em tom claro são as de menor confiança.</p>
+<p>Análise sintática em Universal Dependencies, a partir da UD_Tupinamba-TuDeT. As setas vão do núcleo ao dependente. Clique numa palavra para ver a glosa e a análise. A lista abre com a treebank, anotada à mão. O <a href="?src=tudo">corpus inteiro</a> tem árvores, quase todas feitas por regras e ainda não revistas; nelas, as palavras em tom claro são as de menor confiança. Veja só as <a href="?src=tudo&amp;estado=revisada">frases revistas</a>.</p>
 </div>
 <div class="band tight">
-<div class="row"><label class="sr" for="q">Buscar</label><input id="q" type="search" placeholder="Forma, lema ou tradução"><label class="sr" for="src">Texto</label><select id="src"><option value="">Todos os textos</option></select><label class="sr" for="pos">Classe</label><select id="pos"><option value="">Todas as classes</option></select><label class="sr" for="rel">Relação</label><select id="rel"><option value="">Todas as relações</option></select></div>
+<div class="row"><label class="sr" for="q">Buscar</label><input id="q" type="search" placeholder="Forma, lema ou tradução"><label class="sr" for="src">Texto</label><select id="src"><option value="">Treebank anotada à mão</option></select><label class="sr" for="es">Revisão</label><select id="es"><option value="">Revistas ou não</option><option value="revisada">Só as revistas</option><option value="parcial">À mão, com valores por conferir</option><option value="automatica">Automáticas, não revistas</option></select><label class="sr" for="pos">Classe</label><select id="pos"><option value="">Todas as classes</option></select><label class="sr" for="rel">Relação</label><select id="rel"><option value="">Todas as relações</option></select></div>
 <p id="status" class="muted" role="status">Carregando…</p>
 <div id="list"></div>
 <button class="btn" id="more" hidden>Mostrar mais</button>
@@ -24,11 +24,14 @@
 <script src="site.js"></script>
 <script src="palavra.js"></script>
 <script>
-let D, MAIN, view = [], shown = 0, lemma = '', only = '';
-const SRC = {araujo: 'Araújo, Catecismo', teatro: 'Anchieta, Teatro', poemas: 'Anchieta, Poemas (treebank)', camaroes: 'Cartas dos Camarões (treebank)', 'anchieta-arte': 'Anchieta, Arte', figueira: 'Figueira, Arte', catecismo: 'Catecismo inteiro (análise automática)', 'poemas-inteiros': 'Poemas inteiros (análise automática)', 'cartas-inteiras': 'Cartas inteiras (análise automática)'};
+let D, MAIN, view = [], shown = 0, lemma = '', only = '', turn = 0;
+const SRC = {tudo: 'Corpus inteiro', araujo: 'Araújo, Catecismo', teatro: 'Anchieta, Teatro', poemas: 'Anchieta, Poemas (treebank)', camaroes: 'Cartas dos Camarões (treebank)', 'anchieta-arte': 'Anchieta, Arte', figueira: 'Figueira, Arte', catecismo: 'Catecismo inteiro (análise automática)', 'poemas-inteiros': 'Poemas inteiros (análise automática)', 'cartas-inteiras': 'Cartas inteiras (análise automática)', gramatica: 'Exemplos da gramática de Gerardi (2023)'};
 // Os textos pré-anotados são grandes: cada um só é carregado quando alguém o pede.
-const WHOLE = {catecismo: {file: 'trees-catecismo', wait: 'Carregando o catecismo…'}, 'poemas-inteiros': {file: 'trees-poemas', wait: 'Carregando os poemas…'}, 'cartas-inteiras': {file: 'trees-cartas', wait: 'Carregando as cartas…'}};
-const ORIGIN = {automatico: ['auto', 'análise automática'], treebank: ['ok', 'da treebank'], revisado: ['ok', 'análise revista']};
+const WHOLE = {catecismo: {file: 'trees-catecismo', wait: 'Carregando o catecismo…'}, 'poemas-inteiros': {file: 'trees-poemas', wait: 'Carregando os poemas…'},
+  'cartas-inteiras': {file: 'trees-cartas', wait: 'Carregando as cartas…'},
+  gramatica: {file: 'trees-gramatica', wait: 'Carregando os exemplos da gramática…'}};
+const TEXTOS = Object.keys(WHOLE).filter(k => k !== 'gramatica');   // o que, com a treebank, forma o corpus inteiro
+const textOf = id => id.startsWith('poemas.') ? 'poemas-inteiros' : id.startsWith('camaroes.') ? 'cartas-inteiras' : id.startsWith('gramatica-') ? 'gramatica' : id.includes('.') ? 'catecismo' : '';
 const pen = document.createElement('canvas').getContext('2d');
 const width = (t, font) => { pen.font = font; return pen.measureText(t).width; };
 function graph(rows) {
@@ -55,9 +58,9 @@ function graph(rows) {
   return `<svg width="${x}" height="${H}" viewBox="0 0 ${x} ${H}" role="img" aria-label="Árvore de dependências"><defs><marker id="ar" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path class="tip" d="M0 0L8 4L0 8z"/></marker></defs>${lines}${w.map(t =>
     `<text${t.pos === 'PUNCT' ? '' : ` data-ficha="${t.id}" tabindex="0" role="button"`} class="form${t.head ? '' : ' root'}${t.low ? ' low' : ''}" lang="tpn" x="${t.x}" y="${base + 17}" text-anchor="middle">${esc(t.form)}</text><text class="sub lem" lang="tpn" x="${t.x}" y="${base + 35}" text-anchor="middle">${esc(t.lemma)}</text><text class="sub" x="${t.x}" y="${base + 51}" text-anchor="middle">${esc(t.pos)}</text>`).join('')}${joins}</svg>`;
 }
-const card = s => `<article class="tree" id="${s.id}"><div class="f" lang="tpn" data-line>${esc(s.text)}</div>${s.orig ? `<p class="small muted">${s.an ? 'na transcrição' : 'na TuDeT'}: <span lang="tpn">${esc(s.orig)}</span></p>` : ''}${translation(s.p, s.pa)}
+const card = s => `<article class="tree" id="${s.id}"><div class="f" lang="tpn" data-line>${esc(s.text)}</div>${s.orig ? `<p class="small muted">${s.an ? 'na transcrição' : 'na TuDeT'}: <span lang="tpn">${esc(s.orig)}</span></p>` : ''}${translation(s.p, s.pa)}${s.e ? `<p class="small"><span lang="en">“${esc(s.e)}”</span></p>` : ''}
   <div class="graph" tabindex="0" role="group" aria-label="Árvore, role para o lado se for larga">${graph(s.rows)}</div>
-  <p class="small muted"><a href="?#${s.id}">${s.id}</a> ${s.an ? ` · <span class="badge ${ORIGIN[s.an][0]}">${ORIGIN[s.an][1]}</span>` : ` · ${esc(SRC[s.src])}`}${s.ref ? ', ' + esc(s.ref) : ''}${s.units.length ? ` · <a href="textos.html#${s.units[0]}">${s.units[0].startsWith('poemas.') ? 'no poema' : s.units[0].startsWith('camaroes.') ? 'na carta' : 'no texto de 1618'}</a>` : ''}</p>
+  <p class="small muted"><a href="?#${s.id}">${s.id}</a>  · ${estadoAnalise(s.es)}${s.an ? '' : ` · ${esc(SRC[s.src])}`}${s.ref ? ', ' + esc(s.ref) : ''}${s.units.length ? ` · <a href="textos.html#${s.units[0]}">${s.units[0].startsWith('poemas.') ? 'no poema' : s.units[0].startsWith('camaroes.') ? 'na carta' : 'no texto de 1618'}</a>` : ''}</p>
   <details class="small"><summary>Tabela CoNLL-U</summary><div class="scroll"><table><tr><th>ID</th><th>FORM</th><th>LEMMA</th><th>UPOS</th><th>XPOS</th><th>FEATS</th><th>HEAD</th><th>DEPREL</th>${s.an === 'automatico' ? '<th>Confiança</th>' : ''}</tr>${s.rows.map(r => `<tr>${(s.an === 'automatico' ? [...r.slice(0, 8), r[8] || (r[3] === 'PUNCT' || r[0].includes('-') ? '' : 'alta')] : r).map((c, i) => `<td${i === 1 || i === 2 ? ' lang="tpn"' : ''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div></details></article>`;
 function more() { $('#list').insertAdjacentHTML('beforeend', view.slice(shown, shown + 10).map(card).join('')); 
   for (const s of view.slice(shown, shown + 10)) Palavra.ligar($('[data-line]', document.getElementById(s.id)), {id: s.id, trees: WHOLE[s.src]?.file || 'trees'});
@@ -71,19 +74,21 @@ const drawn = e => {
 };
 $('#list').addEventListener('click', drawn); $('#list').addEventListener('keydown', drawn);
 async function pick() {
-  const name = !only.includes('.') ? $('#src').value : only.startsWith('poemas.') ? 'poemas-inteiros' : only.startsWith('camaroes.') ? 'cartas-inteiras' : 'catecismo', whole = WHOLE[name];
-  if (whole && !whole.data) {
-    $('#status').textContent = whole.wait;
-    whole.data = (await load(whole.file)).map(s => ({...s, src: name, ref: '', units: s.units || [s.id]}));
-  }
-  D = whole ? whole.data : MAIN;
+  const name = only ? textOf(only) : $('#src').value, all = name === 'tudo', asked = ++turn;
+  await Promise.all((all ? TEXTOS : [name]).filter(k => WHOLE[k] && !WHOLE[k].data).map(async k => {
+    $('#status').textContent = all ? 'Carregando o corpus inteiro…' : WHOLE[k].wait;
+    WHOLE[k].data = (await load(WHOLE[k].file)).map(s => ({...s, src: k, ref: s.ref || '', units: s.units || [s.id]}));
+  }));
+  if (asked !== turn) return;                      // outra escolha chegou durante a carga
+  // No corpus inteiro, a frase da treebank que está num texto inteiro já aparece nele.
+  D = all ? [...TEXTOS.flatMap(k => WHOLE[k].data), ...MAIN.filter(s => !s.units.length)] : WHOLE[name]?.data || MAIN;
   run();
 }
 const go = () => pick().catch(failed($('#status')));
 function run() {
-  const raw = $('#q').value.trim().toLowerCase(), q = skeleton(raw), src = $('#src').value, pos = $('#pos').value, rel = $('#rel').value;
-  view = only ? D.filter(s => s.id === only) : D.filter(s => (!src || s.src === src) &&
-    (!raw || (q && s.rows.some(r => skeleton(r[1]).includes(q) || skeleton(r[2]).includes(q))) || s.p.toLowerCase().includes(raw)) &&
+  const raw = $('#q').value.trim().toLowerCase(), q = skeleton(raw), src = $('#src').value, pos = $('#pos').value, rel = $('#rel').value, es = $('#es').value;
+  view = only ? D.filter(s => s.id === only) : D.filter(s => (!src || src === 'tudo' || s.src === src) && (!es || s.es === es) &&
+    (!raw || (q && s.rows.some(r => skeleton(r[1]).includes(q) || skeleton(r[2]).includes(q))) || s.p.toLowerCase().includes(raw) || s.e?.toLowerCase().includes(raw)) &&
     ((!pos && !rel && !lemma) || s.rows.some(r => (!pos || r[3] === pos) && (!rel || r[7] === rel) && (!lemma || r[2].toLowerCase() === lemma.toLowerCase()))));
   $('#status').innerHTML = `${num(view.length)} frase${view.length === 1 ? '' : 's'}${lemma ? ` com o lema <i lang="tpn">${esc(lemma)}</i>` : ''}${only || lemma ? ' · <a href="arvores.html">ver todas</a>' : ''}`;
   Palavra.troca(); $('#list').innerHTML = ''; shown = 0; more();
@@ -96,10 +101,11 @@ Promise.all([load('trees'), ...['700 18px "Gentium Book Plus"', 'italic 14px "Ge
   const p = new URLSearchParams(location.search);
   lemma = p.get('lemma') || ''; if (p.get('pos')) $('#pos').value = p.get('pos');
   if (p.get('src')) $('#src').value = p.get('src');
+  if (p.get('estado')) $('#es').value = p.get('estado');
   const hash = () => { only = decodeURIComponent(location.hash.slice(1)); go(); };
   addEventListener('hashchange', hash);
   const change = () => { only = ''; go(); };
-  $('#q').oninput = change; for (const id of ['#src', '#pos', '#rel']) $(id).onchange = change;
+  $('#q').oninput = change; for (const id of ['#src', '#es', '#pos', '#rel']) $(id).onchange = change;
   $('#more').onclick = more;
   hash();
 }).catch(failed($('#status')));

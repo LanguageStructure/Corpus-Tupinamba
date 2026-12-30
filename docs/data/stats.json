@@ -149,6 +149,63 @@
   "in_treebank": 67,
   "reviewed": 0
  },
+ "progress": {
+  "words": 28739,
+  "types": 8559,
+  "by_text": [
+   {
+    "id": "araujo",
+    "title": "Araújo, Catecismo",
+    "sentences": 2825,
+    "annotated": 2825,
+    "revisada": 210,
+    "parcial": 15,
+    "automatica": 2600
+   },
+   {
+    "id": "poemas",
+    "title": "Anchieta, Poemas",
+    "sentences": 444,
+    "annotated": 444,
+    "revisada": 17,
+    "parcial": 3,
+    "automatica": 424
+   },
+   {
+    "id": "teatro",
+    "title": "Anchieta, Teatro",
+    "sentences": 255,
+    "annotated": 255,
+    "revisada": 214,
+    "parcial": 41,
+    "automatica": 0
+   },
+   {
+    "id": "camaroes",
+    "title": "Cartas dos Camarões",
+    "sentences": 204,
+    "annotated": 204,
+    "revisada": 35,
+    "parcial": 12,
+    "automatica": 157
+   },
+   {
+    "id": "gramaticas",
+    "title": "Exemplos das gramáticas",
+    "sentences": 27,
+    "annotated": 27,
+    "revisada": 27,
+    "parcial": 0,
+    "automatica": 0
+   }
+  ],
+  "grammar": 756,
+  "sentences": 3755,
+  "annotated": 3755,
+  "revisada": 503,
+  "parcial": 71,
+  "automatica": 3181
+ },
  "catechism_trees": {
   "sentences": 2809,
   "words": 30626,

@@ -28,6 +28,8 @@ const Palavra = (() => {
     'Foc=Yes': 'foco', 'Emph=Yes': 'ênfase', 'Corf=Yes': 'correferente', 'Incorp=Yes': 'incorporação', 'Recip=Yes': 'recíproco', 'Delib=Yes': 'deliberativo', 'Foreign=Yes': 'palavra estrangeira', 'Typo=Yes': 'erro de escrita na fonte'};
   const DE = {'': 'pessoa', subj: 'sujeito', obj: 'objeto', psor: 'possuidor'};
 
+  /* Os arquivos de árvores, na ordem das contagens de data/palavras.json (scripts/build_site.py, `word_cards`). */
+  const FONTES = [['', 'na treebank'], ['catecismo', 'no catecismo inteiro'], ['poemas-inteiros', 'nos poemas inteiros'], ['cartas-inteiras', 'nas cartas inteiras'], ['gramatica', 'nos exemplos da gramática']];
   const cache = {}, grupos = new WeakMap();
   const pega = nome => cache[nome] ??= load(nome).then(d => Array.isArray(d) ? new Map(d.map(s => [s.id, s])) : d).catch(e => { delete cache[nome]; throw e; });
   const chave = (lema, pos) => pos === 'PROPN' ? lema : lema.toLowerCase();
@@ -73,6 +75,21 @@ const Palavra = (() => {
     }
     return out;
   }
+  /* Trecho que o texto e a árvore separam de modo diferente (`S. João`, `S.João`): cada palavra fica com os tokens que
+     caem dentro dela ou com o token em que ela cai. */
+  function reparte(lugares, sup) {
+    const faixas = (xs, forma) => {
+      const n = xs.map(x => [...skeleton(forma(x))].length || 1), total = n.reduce((a, b) => a + b, 0);
+      let at = 0;
+      return n.map(k => [at / total, (at += k) / total]);
+    };
+    const F = faixas(lugares, l => l.ps[0].forma), G = faixas(sup, t => t.forma), meio = ([a, b]) => (a + b) / 2;
+    lugares.forEach((l, i) => {
+      const dentro = sup.filter((_, j) => meio(G[j]) >= F[i][0] && meio(G[j]) < F[i][1]);
+      const ts = dentro.length ? dentro : [sup[G.findIndex(g => meio(F[i]) < g[1])] || sup.at(-1)];
+      for (const p of l.ps) p.tok = {forma: ts.map(t => t.forma).join(' '), rows: ts.flatMap(t => t.rows)};
+    });
+  }
   /* Casa as palavras do texto com as da sentença. As leituras de {a|b} ocupam uma só posição. */
   function alinha(g, s) {
     const lugares = [], sup = superficie(s), igual = x => x.normalize('NFC').toLowerCase();
@@ -88,10 +105,11 @@ const Palavra = (() => {
       const x = nota(i, j);
       if (x && T[i][j] === x + T[i + 1][j + 1]) pares.push([i++, j++]); else if (T[i][j] === T[i + 1][j]) i++; else j++;
     }
-    // Entre dois pares certos, o mesmo número de palavras dos dois lados: correspondem uma a uma.
+    // Entre dois pares certos, o mesmo número de palavras dos dois lados: correspondem uma a uma. Se não, vale a posição das letras.
     let a = 0, b = 0;
     for (const [i, j] of [...pares, [n, m]]) {
       if (i - a === j - b) for (; a < i; a++, b++) for (const p of lugares[a].ps) p.tok = sup[b];
+      else if (j > b) reparte(lugares.slice(a, i), sup.slice(b, j));
       if (i < n) for (const p of lugares[i].ps) p.tok = sup[j];
       a = i + 1; b = j + 1;
     }
@@ -129,13 +147,12 @@ const Palavra = (() => {
       const marca = v => v.map((y, j) => on[j] ? `<b>${esc(y)}</b>` : esc(y)).join('');
       return `<span><span lang="tpn">${marca(m)}</span><span>${marca(g)}</span></span>`;
     });
-    return `<div class="ex"><p lang="tpn">${esc(texto)}</p>${completo ? `<div class="glosada">${col.join('')}</div>` : ''}<p class="small"><span lang="en">“${esc(trad)}”</span> <span class="muted">p. ${pag}, ex. ${esc(id)}${completo && fonte ? ` (${esc(fonte)})` : ''}</span></p></div>`;
+    return `<div class="ex" data-ex="${esc(id)}"><p lang="tpn">${esc(texto)}</p>${completo ? `<div class="glosada">${col.join('')}</div>` : ''}<p class="small"><span lang="en">“${esc(trad)}”</span> <span class="muted">p. ${pag}, ex. ${esc(id)}${completo && fonte ? ` (${esc(fonte)})` : ''} · <a href="arvores.html#gramatica-${encodeURIComponent(id)}">árvore</a></span></p></div>`;
   }
   function verbete(P, D, lema, pos) {
     const e = P[chave(lema, pos)] || {}, q = encodeURIComponent(lema);
     const todos = (e.v || []).map(i => D.verbetes[i]), certos = todos.filter(v => v.u.includes(pos)), vs = certos.length ? certos : todos;
-    const onde = [['', 'na treebank'], ['catecismo', 'no catecismo inteiro'], ['poemas-inteiros', 'nos poemas inteiros'], ['cartas-inteiras', 'nas cartas inteiras']]
-      .map(([src, nome], i) => e.n?.[i] ? `<a href="arvores.html?lemma=${q}${src ? `&amp;src=${src}` : ''}">${num(e.n[i])} ${nome}</a>` : '').filter(Boolean);
+    const onde = FONTES.map(([src, nome], i) => e.n?.[i] ? `<a href="arvores.html?lemma=${q}${src ? `&amp;src=${src}` : ''}">${num(e.n[i])} ${nome}</a>` : '').filter(Boolean);
     const navarro = e.d ? `<p class="small muted">Navarro (2013), p. ${esc(e.d[1].replace('-', '–'))}: <i lang="tpn">${esc(e.d[0])}</i></p>` : '';
     const livro = vs.map(v => `<div class="vb"><p class="small muted"><a href="dicionario.html#${encodeURIComponent(v.id)}" lang="tpn">${esc(v.v)}${v.h ? `<sup>${v.h}</sup>` : ''}</a>, ${v.c}</p>${lista(v.g)}
       ${v.ok ? '' : '<p class="small muted">Sentido proposto, ainda não revisto.</p>'}<p class="small muted">${LIVRO}, ${paginas(v)}${v.e ? `:${ingles(v)}` : ''}</p>${v.n ? `<p class="small">${esc(v.n)}</p>` : ''}
@@ -162,7 +179,7 @@ const Palavra = (() => {
       const c = rows.some(r => r[8] === 'baixa') ? 'baixa' : rows.some(r => r[8] === 'media') ? 'média' : 'alta';
       return `<span class="badge auto">análise automática, confiança ${c}</span>`;
     }
-    return `<span class="badge ok">${s.an === 'revisado' ? 'análise revista' : 'análise da treebank'}</span>`;
+    return estadoAnalise(s.es);
   }
   function corpo(P, D, forma, s, tok) {
     if (!tok) return '<p class="muted">Esta palavra ainda não tem análise.</p>';
@@ -259,5 +276,5 @@ const Palavra = (() => {
     e.preventDefault();
     x.p.span.tabIndex = -1; outra.span.tabIndex = 0; outra.span.focus();
   });
-  return {ligar, token, lema, troca, dicionario, exemplo, lista, paginas, ingles};
+  return {FONTES, ligar, token, lema, troca, dicionario, exemplo, lista, paginas, ingles};
 })();

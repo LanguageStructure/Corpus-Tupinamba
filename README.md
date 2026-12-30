@@ -29,6 +29,14 @@ Site: https://languagestructure.github.io/Corpus-Tupinamba/
 3. **O que pode ser calculado não é gravado.** A conversão por regra acontece quando o site é gerado,
    de modo que uma mudança de regra chega a todos os textos.
 
+## Frases anotadas e frases revistas
+
+O site mostra os dois números na página inicial e, texto por texto, em *Andamento*. Como na camada gold do Corpus Bororo,
+uma frase é **revista** quando a análise foi feita ou conferida à mão e nenhuma palavra tem `Auto=` no MISC. A regra está em
+`state`, em `scripts/common.py`, e a contagem em `scripts/corpus_stats.py`: cada frase conta uma só vez, e os exemplos da
+gramática ficam fora da soma. Para uma frase automática passar a revista, corrija a árvore, troque
+`# annotation = automatico` por `revisado` e rode `scripts/build_site.py`.
+
 ## Uso
 
 Os scripts só precisam do Python 3.10 ou mais recente, sem outras bibliotecas.
