@@ -29,7 +29,7 @@ const Palavra = (() => {
   const DE = {'': 'pessoa', subj: 'sujeito', obj: 'objeto', psor: 'possuidor'};
 
   /* Os arquivos de árvores, na ordem das contagens de data/palavras.json (scripts/build_site.py, `word_cards`). */
-  const FONTES = [['', 'na treebank'], ['catecismo', 'no catecismo inteiro'], ['poemas-inteiros', 'nos poemas inteiros'], ['gramatica', 'nos exemplos da gramática']];
+  const FONTES = [['', 'na treebank'], ['catecismo', 'no catecismo inteiro'], ['poemas-inteiros', 'nos poemas inteiros'], ['cartas-inteiras', 'nas cartas inteiras'], ['gramatica', 'nos exemplos da gramática']];
   const cache = {}, grupos = new WeakMap();
   const pega = nome => cache[nome] ??= load(nome).then(d => Array.isArray(d) ? new Map(d.map(s => [s.id, s])) : d).catch(e => { delete cache[nome]; throw e; });
   const chave = (lema, pos) => pos === 'PROPN' ? lema : lema.toLowerCase();

@@ -1,6 +1,6 @@
 # Regras da pré-anotação
 
-`catecismo.conllu` é um **rascunho feito por regras**, para ser corrigido, e `poemas.conllu` também. As regras vêm de Ferraz
+`catecismo.conllu` é um **rascunho feito por regras**, para ser corrigido, e `poemas.conllu` e `cartas.conllu` também. As regras vêm de Ferraz
 Gerardi, *A Role and Reference Grammar Description of Tupinambá* (2023), e as convenções de anotação
 seguem as da `tupinamba.conllu`. Os números entre parênteses, aqui e no código, são seções do livro.
 
@@ -25,6 +25,7 @@ Um erro que se repete se corrige melhor na regra: uma linha em `fechadas.tsv` ou
 | `radicais.tsv` | Radicais usados nos textos: classe (`n`, `vt`, `vi`, `vs` nominal predicativo, `x` incerta), relacional (`r`, `s`, `t` ou `0`), lema se diferente do radical, e `rare` para homônimos menos prováveis |
 | `poemas-formas.tsv` | Leituras de formas que só valem para os poemas: compostos longos, licenças do verso. `sents` limita a leitura a algumas sentenças |
 | `poemas-ajustes.tsv` | Núcleos e relações dos poemas corrigidos caso a caso. `form` tem de conferir com a palavra |
+| `cartas-formas.tsv`, `cartas-ajustes.tsv` | O mesmo para as cartas dos Camarões |
 | `catecismo-leitura.tsv` | A segunda passada no catecismo: o que a leitura mudou no núcleo, na relação e na classe. `token` 0 marca a sentença como lida |
 | `tracos_ud.tsv` | Traços e valores registrados para o tupinambá no UD. O que não está aqui não é escrito |
 
@@ -106,6 +107,14 @@ de `head`, `deprel`, `upos`, `xpos`, `lemma` e `feats`. Uma célula vazia deixa 
   proposta por programa a partir da gramática e do contexto, e ninguém a conferiu.
 
 Para revisar, siga os mesmos passos, em `treebank/poemas.conllu`.
+
+## As cartas dos Camarões
+
+`cartas.conllu` tem uma sentença por frase de `corpus/cartas-camaroes/sentences.tsv`, com o mesmo identificador. A frase que tem par
+exato na treebank recebe a árvore feita à mão (`annotation = treebank`), e `text_letter` guarda o texto da carta. Quando a treebank
+junta duas frases da carta numa só, ou divide uma em duas, a árvore é automática e `treebank_id` diz quais são as da treebank. As 157
+árvores automáticas foram relidas uma a uma, por programa, com a tradução ao lado; as correções estão em `cartas-formas.tsv` e
+`cartas-ajustes.tsv`. Nenhuma foi revisada pelo autor.
 
 ## Acerto
 

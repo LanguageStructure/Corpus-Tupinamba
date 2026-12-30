@@ -1,7 +1,7 @@
 """Estatísticas do corpus para `docs/estatisticas.html`, calculadas a partir dos arquivos CoNLL-U.
 
 Cada frase conta uma só vez: as frases da treebank que têm par no catecismo, nos poemas ou nas cartas inteiras não
-entram de novo na conta dos textos. As cartas contam pelo texto, porque só parte delas tem árvore. A anotação feita à mão (treebank) e a proposta por programa são contadas à parte.
+entram de novo na conta dos textos. A anotação feita à mão (treebank) e a proposta por programa são contadas à parte.
 """
 import re
 from collections import Counter, defaultdict
@@ -16,7 +16,6 @@ COLLECTIONS = {
     'camaroes': 'Cartas dos Camarões', 'gramaticas': 'Exemplos das gramáticas',
 }
 COLLECTION_OF = {'anchieta-arte': 'gramaticas', 'figueira': 'gramaticas'}
-WORD = re.compile(r'[^\W\d_]+(?:[\u0303\-][^\W\d_]*)*')
 JOIN = re.compile(r'(?:^|\|)Join=([^|]+)')
 
 
@@ -70,10 +69,11 @@ def annotation(sentences):
             'feats': ranking(Counter(f for r in rows for f in r[5].split('|') if f != '_'))}
 
 
-def build(treebank, catechism, poems, in_whole, sections, poem_rows, letters, grammar):
+def build(treebank, catechism, poems, letters, in_whole, sections, poem_rows, letter_rows, grammar):
     """`treebank` já vem na ortografia do livro; `in_whole` são as suas frases que estão nos textos inteiros."""
     section_of = {s['section']: s['title'] for s in sections}
     poem_title = {p['poem']: p['title'] for p in poem_rows}
+    letter_title = {x['letter']: f'{x["letter"]}. {x["title"]}' for x in letter_rows}
     pieces = []  # (coleção, id do texto, título, estado do texto, origem da análise, frase)
     for s in catechism:
         section = s.get('sent_id').removeprefix('araujo.').rsplit('.', 1)[0]
@@ -81,6 +81,9 @@ def build(treebank, catechism, poems, in_whole, sections, poem_rows, letters, gr
     for s in poems:
         poem = s.get('sent_id').split('.')[1]
         pieces.append(('poemas', f'poemas.{poem}', poem_title[poem], s.get('text_status'), s.get('annotation'), s))
+    for s in letters:
+        letter = s.get('sent_id').split('.')[1]
+        pieces.append(('camaroes', f'camaroes.{letter}', letter_title[letter], s.get('text_status'), s.get('annotation'), s))
     for s in treebank:
         if s.get('sent_id') not in in_whole:
             src = s.get('source')
@@ -96,21 +99,13 @@ def build(treebank, catechism, poems, in_whole, sections, poem_rows, letters, gr
         states[collection][status] += 1
         origins[collection][origin] += 1
         analysis[collection][C.state(s)] += 1
-    for section in letters['sections']:
-        for u in section['units']:
-            ts = [w.lower() for w in WORD.findall(u['b'])]
-            by_collection['camaroes'].append(ts)
-            by_text.setdefault(section['id'], (section['title'], 'camaroes', []))[2].append(ts)
-            states['camaroes'][u['st']] += 1
-            origins['camaroes']['treebank'] += 'ud' in u
-            analysis['camaroes'][u.get('tree', 'sem')] += 1
 
     scopes = {'todos': lexical([ts for x in by_collection.values() for ts in x])}
     scopes.update((k, lexical(by_collection[k])) for k in COLLECTIONS if by_collection[k])
     scopes['treebank'] = lexical([tokens(s) for s in treebank])
-    automatic = [s for s in [*catechism, *poems] if s.get('annotation') == 'automatico']
-    reviewed = [s for s in [*catechism, *poems] if s.get('annotation') == 'revisado']
-    counts = [{'id': k, 'title': COLLECTIONS[k], 'sentences': (n := sum(analysis[k].values())), 'annotated': n - analysis[k]['sem'],
+    automatic = [s for s in [*catechism, *poems, *letters] if s.get('annotation') == 'automatico']
+    reviewed = [s for s in [*catechism, *poems, *letters] if s.get('annotation') == 'revisado']
+    counts = [{'id': k, 'title': COLLECTIONS[k], 'sentences': len(by_collection[k]), 'annotated': sum(analysis[k].values()),
                **{x: analysis[k][x] for x in C.STATES}} for k in COLLECTIONS if k in by_collection]
     progress = {'words': scopes['todos']['n'], 'types': scopes['todos']['v'], 'by_text': counts, 'grammar': grammar,
                 **{x: sum(c[x] for c in counts) for x in ('sentences', 'annotated', *C.STATES)}}

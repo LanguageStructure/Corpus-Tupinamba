@@ -56,7 +56,8 @@ function verse(u) {
 }
 /* Uma frase das cartas: o texto, a tradução livre e, sob pedido, a tradução linha a linha. */
 function letter(u) {
-  const bits = [...new Set(u.ud || [])].map(id => `<a href="arvores.html#${id}">árvore</a>`);
+  const bits = [`<a href="arvores.html#${esc(u.id)}">${TREE[u.tree]}</a>`];
+  if (u.tree === 'automatica') for (const id of u.ud || []) bits.push(`<a href="arvores.html#${id}">na treebank</a>`);
   if (u.st !== 'automatico') bits.push(badge(u.st));
   return `<div class="u" id="${esc(u.id)}"><div class="sp"></div><div><div class="pair"><div class="t" lang="tpn">${esc(u.b)}</div><div class="src" lang="tpn">${esc(u.t)}</div></div>${translation(u.p)}
     ${u.note ? `<div class="ed">${esc(u.note.replace(/^conferir:/, 'A conferir:'))}</div>` : ''}${bits.length ? `<div class="meta">${bits.join(' · ')}</div>` : ''}
@@ -66,8 +67,7 @@ function letter(u) {
 function clickable(s) {
   const poem = new Map(), at = id => document.getElementById(id);
   if (s.date) {
-    for (const u of s.units) if (u.w) poem.set(u.w, [...poem.get(u.w) || [], $('.pair .t', at(u.id))]);
-    for (const [id, els] of poem) Palavra.ligar(els, {id, trees: 'trees'});
+    for (const u of s.units) Palavra.ligar($('.pair .t', at(u.id)), {id: u.id, trees: 'trees-cartas'});
     return;
   }
   for (const u of s.units) {
@@ -88,7 +88,7 @@ function show() {
   const state = !pending ? 'Todas na ortografia do livro, por conversão automática.' : all ? badge('fonte') : `${num(s.units.length - pending)} na ortografia do livro, por conversão automática; as outras ainda na grafia da fonte.`;
   const es = s.units.filter(u => !u.dup).flatMap(u => u.tree || (u.t ? [] : TREES.get(u.ud?.[0]?.[0])?.es) || []), rev = es.filter(x => x === 'revisada').length;
   $('#doc').innerHTML = `<p class="muted">${esc(s.book || s.text)}${s.chapter ? `, capítulo ${s.chapter}` : ''}</p><h1>${esc(s.title)}</h1>
-    <p class="small muted">${s.date ? 'Nas frases que têm árvore, clique' : 'Clique'} numa palavra para ver a glosa e a análise. ${s.date ? `${num(s.units.length)} frases, de ${new Date(s.date + 'T12:00').toLocaleDateString('pt-BR', {dateStyle: 'long'})}. A passagem para a ortografia do livro é automática e ainda não foi revista. Em verde, a grafia da edição. Transcrição e traduções: <a href="https://doi.org/10.1590/2178-2547-BGOELDI-2021-0034">Navarro (2022)</a>, p. ${esc(s.pages)}, CC BY 4.0.` : s.pages ? `${num(s.units.length)} versos, p. ${esc(s.pages)} da edição de 1997. A passagem para a ortografia do livro é automática e ainda não foi revista.` : `${num(s.units.length)} unidades. ${SPELL[s.spelling]} ${state}`}</p><p class="small muted"><b>${num(es.length)}</b> ${es.length === 1 ? 'frase anotada' : 'frases anotadas'}, <b>${num(rev)}</b> ${rev === 1 ? 'revista' : 'revistas'}.</p>${s.note ? `<p class="note">${esc(s.note)}</p>` : ''}
+    <p class="small muted">Clique numa palavra para ver a glosa e a análise. ${s.date ? `${num(s.units.length)} frases, de ${new Date(s.date + 'T12:00').toLocaleDateString('pt-BR', {dateStyle: 'long'})}. A passagem para a ortografia do livro é automática e ainda não foi revista. Em verde, a grafia da edição. Transcrição e traduções: <a href="https://doi.org/10.1590/2178-2547-BGOELDI-2021-0034">Navarro (2022)</a>, p. ${esc(s.pages)}, CC BY 4.0.` : s.pages ? `${num(s.units.length)} versos, p. ${esc(s.pages)} da edição de 1997. A passagem para a ortografia do livro é automática e ainda não foi revista.` : `${num(s.units.length)} unidades. ${SPELL[s.spelling]} ${state}`}</p><p class="small muted"><b>${num(es.length)}</b> ${es.length === 1 ? 'frase anotada' : 'frases anotadas'}, <b>${num(rev)}</b> ${rev === 1 ? 'revista' : 'revistas'}.</p>${s.note ? `<p class="note">${esc(s.note)}</p>` : ''}
     ${s.units.some(u => /[{⟨]/.test(u.b || '')) ? `<p class="small muted">Conversão não revisada, com erros. ${tupi('{aʔe|ae}')}: duas leituras possíveis. ${tupi('⟨poai⟩')}: palavra sem forma documentada, na grafia da fonte. O texto da transcrição acompanha cada linha, em verde.</p>` : ''}
     ${!s.date && s.units.some(u => u.t && u.ud) ? '<p class="row"><label><input type="checkbox" id="tb" checked> mostrar treebank e tradução</label></p>' : ''}
     ${s.date ? s.units.map(letter).join('') : s.pages ? `<div class="poem">${s.units.map(verse).join('')}</div>` : s.units.map(unit).join('')}

@@ -25,12 +25,13 @@
 <script src="palavra.js"></script>
 <script>
 let D, MAIN, view = [], shown = 0, lemma = '', only = '', turn = 0;
-const SRC = {tudo: 'Corpus inteiro', araujo: 'Araújo, Catecismo', teatro: 'Anchieta, Teatro', poemas: 'Anchieta, Poemas (treebank)', camaroes: 'Cartas dos Camarões', 'anchieta-arte': 'Anchieta, Arte', figueira: 'Figueira, Arte', catecismo: 'Catecismo inteiro (análise automática)', 'poemas-inteiros': 'Poemas inteiros (análise automática)', gramatica: 'Exemplos da gramática de Gerardi (2023)'};
+const SRC = {tudo: 'Corpus inteiro', araujo: 'Araújo, Catecismo', teatro: 'Anchieta, Teatro', poemas: 'Anchieta, Poemas (treebank)', camaroes: 'Cartas dos Camarões (treebank)', 'anchieta-arte': 'Anchieta, Arte', figueira: 'Figueira, Arte', catecismo: 'Catecismo inteiro (análise automática)', 'poemas-inteiros': 'Poemas inteiros (análise automática)', 'cartas-inteiras': 'Cartas inteiras (análise automática)', gramatica: 'Exemplos da gramática de Gerardi (2023)'};
 // Os textos pré-anotados são grandes: cada um só é carregado quando alguém o pede.
 const WHOLE = {catecismo: {file: 'trees-catecismo', wait: 'Carregando o catecismo…'}, 'poemas-inteiros': {file: 'trees-poemas', wait: 'Carregando os poemas…'},
+  'cartas-inteiras': {file: 'trees-cartas', wait: 'Carregando as cartas…'},
   gramatica: {file: 'trees-gramatica', wait: 'Carregando os exemplos da gramática…'}};
 const TEXTOS = Object.keys(WHOLE).filter(k => k !== 'gramatica');   // o que, com a treebank, forma o corpus inteiro
-const textOf = id => id.startsWith('poemas.') ? 'poemas-inteiros' : id.startsWith('gramatica-') ? 'gramatica' : id.includes('.') ? 'catecismo' : '';
+const textOf = id => id.startsWith('poemas.') ? 'poemas-inteiros' : id.startsWith('camaroes.') ? 'cartas-inteiras' : id.startsWith('gramatica-') ? 'gramatica' : id.includes('.') ? 'catecismo' : '';
 const pen = document.createElement('canvas').getContext('2d');
 const width = (t, font) => { pen.font = font; return pen.measureText(t).width; };
 function graph(rows) {

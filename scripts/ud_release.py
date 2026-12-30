@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Prepara o arquivo do próximo release da UD_Tupinamba-TuDeT em `treebank/ud/`.
 
-Entram a treebank anotada à mão, na ortografia do livro, e as frases do catecismo e dos poemas com
+Entram a treebank anotada à mão, na ortografia do livro, e as frases do catecismo, dos poemas e das cartas com
 `annotation = revisado`. As árvores automáticas que já passaram pela segunda leitura ficam em `not-to-release/`, porque o
 UD não aceita classe e relação só automáticas; cada uma passa ao arquivo do release quando for revisada. Nada é enviado ao UD: o arquivo é copiado para lá
 quando o autor pedir. Um traço que ainda não está em `regras/tracos_ud.tsv`, isto é, registrado no UD, fica fora do
@@ -69,7 +69,7 @@ def release(sentence):
 
 def build():
     treebank = C.read_conllu(C.ROOT / 'docs/downloads/tupinamba.conllu')
-    reviewed = [s for p in (C.CATECHISM_TREES, C.POEM_TREES) for s in C.read_conllu(p) if s.get('annotation') == 'revisado']
+    reviewed = [s for p in (C.CATECHISM_TREES, C.POEM_TREES, C.LETTER_TREES) for s in C.read_conllu(p) if s.get('annotation') == 'revisado']
     # Uma unidade ligada à treebank repete um pedaço de uma frase que já está no release.
     pending = [s for s in C.read_conllu(C.CATECHISM_TREES)
                if s.get('annotation') == 'automatico' and s.get('syntax') == 'lida' and not s.get('treebank_id')]

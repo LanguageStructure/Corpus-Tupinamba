@@ -7,7 +7,6 @@ import json
 import re
 import sys
 from collections import Counter, defaultdict
-from difflib import SequenceMatcher
 
 import book_text
 import common as C
@@ -89,7 +88,7 @@ def poem_texts(trees):
 
 def letter_texts(trees):
     """As cartas dos Camarões, uma frase por unidade, com as linhas da edição e a tradução de cada uma."""
-    tree_text = {t['id']: C.skeleton(t['text']) for t in trees}
+    state = {t['id']: t['es'] for t in trees}
     lines, sections = defaultdict(list), defaultdict(list)
     for r in C.read_tsv(C.LETTER_LINES):
         lines[r['sentence']].append(r)
@@ -97,11 +96,10 @@ def letter_texts(trees):
         rows = lines[s['id']]
         item = {'id': s['id'], 't': ' '.join(r['text_source'] for r in rows), 'b': ' '.join(r['text_book'] for r in rows),
                 'st': 'revisado' if all(r['status'] == 'revisado' for r in rows) else 'automatico', 'p': s['text_por'],
-                'lines': [[r['text_book'], r['text_lit']] for r in rows]}
+                'lines': [[r['text_book'], r['text_lit']] for r in rows], 'tree': state[s['id']]}
         ids = s['treebank_ids'].split()
-        if ids:                                    # `w` é a árvore em que as palavras da frase se abrem
+        if ids:
             item['ud'] = ids
-            item['w'] = max(ids, key=lambda x: SequenceMatcher(None, tree_text[x], C.skeleton(item['b']), autojunk=False).ratio())
         notes = '; '.join(filter(None, [s['note'], *(r['note'] for r in rows)]))
         if notes:
             item['note'] = notes
@@ -164,7 +162,8 @@ def build():
     for t in poem_trees:
         t['units'] = [first_verse[t['id']]]
     in_poem = {x: first_verse[r['sentence']] for r in C.read_tsv(C.POEM_LINKS) for x in r['treebank_ids'].split()}
-    letter_text = letter_texts([{'id': i, 'text': s.get('text')} for i, s in book_sent.items() if s.get('source') == 'camaroes'])
+    letter_trees, letter_stats = preannotated(C.LETTER_TREES)
+    letter_text = letter_texts(letter_trees)
     in_letter = {}
     for section in letter_text['sections']:
         for u in section['units']:
@@ -220,7 +219,7 @@ def build():
                 entry['sents'].append(s.get('sent_id'))
     lexicon = [{'l': k[0], 'u': k[1], 'n': v['n'], 'f': sorted(v['forms'].items(), key=lambda x: (-x[1], x[0])),
                 's': v['sents'], **({'g': glossary[k[0]]['glosa']} if k[0] in glossary else {})} for k, v in sorted(lemmas.items())]
-    cards = word_cards([[t['rows'] for t in f] for f in (trees, auto_trees, poem_trees, grammar_trees)], glossary)
+    cards = word_cards([[t['rows'] for t in f] for f in (trees, auto_trees, poem_trees, letter_trees, grammar_trees)], glossary)
     entries, cited, by_lemma = dictionary.build({k: c['n'] for k, c in cards.items()})
     for lemma, card in cards.items():
         if lemma in by_lemma:
@@ -238,7 +237,8 @@ def build():
     covered = {x for r in links for x in r['unit_ids'].split()}
     tb_words = [r for s in sents for r in s.words]
     statistics = corpus_stats.build(sents, C.read_conllu(C.CATECHISM_TREES), C.read_conllu(C.POEM_TREES),
-                                    linked.keys() | in_whole.keys(), sections, C.read_tsv(C.POEMS / 'poems.tsv'), letter_text, len(grammar_trees))
+                                    C.read_conllu(C.LETTER_TREES), linked.keys() | in_whole.keys(), sections,
+                                    C.read_tsv(C.POEMS / 'poems.tsv'), C.read_tsv(C.LETTERS / 'letters.tsv'), len(grammar_trees))
     stats = {
         'catechism': {
             'units': len(main_units), 'repeated': len(units) - len(main_units), 'sections': len(sections),
@@ -265,7 +265,7 @@ def build():
                     'words': sum(len(words(u['b'])) for u in phrases), 'in_treebank': sum('ud' in u for u in phrases),
                     'reviewed': sum(u['st'] == 'revisado' for u in phrases)},
         'progress': statistics['progress'],
-        'catechism_trees': auto_stats, 'poem_trees': poem_stats,
+        'catechism_trees': auto_stats, 'poem_trees': poem_stats, 'letter_trees': letter_stats,
         'issues': json.loads((C.ROOT / 'validation/summary.json').read_text(encoding='utf-8')),
     }
     unit_rows = [{**u, 'text_book': book[u['id']][0], 'status': book[u['id']][1]} for u in units]
@@ -273,6 +273,7 @@ def build():
         DOCS / 'data/texts.json': dump(texts), DOCS / 'data/trees.json': dump(trees),
         DOCS / 'data/trees-catecismo.json': dump(auto_trees), DOCS / 'data/trees-poemas.json': dump(poem_trees),
         DOCS / 'data/trees-gramatica.json': dump(grammar_trees),
+        DOCS / 'data/trees-cartas.json': dump(letter_trees),
         DOCS / 'data/lexicon.json': dump(lexicon), DOCS / 'data/stats.json': dump(stats, 1),
         DOCS / 'data/statistics.json': dump(statistics),
         DOCS / 'downloads/tupinamba.conllu': '\n'.join(map(str, sents)) + '\n',
@@ -280,6 +281,7 @@ def build():
         DOCS / 'downloads/catecismo-araujo.conllu': C.CATECHISM_TREES.read_text(encoding='utf-8'),
         DOCS / 'downloads/poemas-anchieta.conllu': C.POEM_TREES.read_text(encoding='utf-8'),
         DOCS / 'downloads/gramatica-gerardi.conllu': C.GRAMMAR_TREES.read_text(encoding='utf-8'),
+        DOCS / 'downloads/cartas-camaroes.conllu': C.LETTER_TREES.read_text(encoding='utf-8'),
         DOCS / 'data/palavras.json': dump(cards),
         DOCS / 'data/dicionario.json': dump(entries), DOCS / 'data/dicionario-exemplos.json': dump(cited),
         DOCS / 'downloads/dicionario-gramatica.tsv': C.DICTIONARY.read_text(encoding='utf-8'),

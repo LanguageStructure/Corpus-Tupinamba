@@ -150,8 +150,8 @@
   "reviewed": 0
  },
  "progress": {
-  "words": 28731,
-  "types": 8552,
+  "words": 28739,
+  "types": 8559,
   "by_text": [
    {
     "id": "araujo",
@@ -184,10 +184,10 @@
     "id": "camaroes",
     "title": "Cartas dos Camarões",
     "sentences": 204,
-    "annotated": 0,
-    "revisada": 0,
-    "parcial": 0,
-    "automatica": 0
+    "annotated": 204,
+    "revisada": 35,
+    "parcial": 12,
+    "automatica": 157
    },
    {
     "id": "gramaticas",
@@ -201,10 +201,10 @@
   ],
   "grammar": 756,
   "sentences": 3755,
-  "annotated": 3551,
-  "revisada": 468,
-  "parcial": 59,
-  "automatica": 3024
+  "annotated": 3755,
+  "revisada": 503,
+  "parcial": 71,
+  "automatica": 3181
  },
  "catechism_trees": {
   "sentences": 2809,
@@ -234,6 +234,21 @@
    "alta": 1602,
    "media": 729,
    "baixa": 1
+  }
+ },
+ "letter_trees": {
+  "sentences": 204,
+  "words": 1900,
+  "annotation": {
+   "automatico": 157,
+   "treebank": 47,
+   "revisado": 0
+  },
+  "read": 0,
+  "confidence": {
+   "alta": 805,
+   "media": 352,
+   "baixa": 0
   }
  },
  "issues": {
