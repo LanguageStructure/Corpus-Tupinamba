@@ -116,19 +116,41 @@ const Palavra = (() => {
     }
     return out;
   }
-  function verbete(P, lema, pos) {
+  /* ---------- O dicionário da gramática ---------- */
+  const LIVRO = '<a href="https://doi.org/10.15496/publikation-83610">Gerardi (2023)</a>';
+  const lista = (g, cls = 'glosa') => g.length === 1 ? `<p class="${cls}">${esc(g[0])}</p>` : `<ol class="${cls}">${g.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`;
+  const paginas = e => `p. ${e.p.join(', ')}${e.mp ? ' e outras' : ''}`;
+  const ingles = e => e.e ? ` <span lang="en">“${esc(e.e.slice(0, 6).join('”, “'))}”</span>` : '';
+  /* Um exemplo do livro. `completo` traz também a segmentação e a glosa, com o morfema do verbete em destaque. */
+  function exemplo(e, id, x, completo) {
+    const [pag, texto, seg, glosa, trad, fonte] = x, parte = s => s.split(/([-=])/);
+    const gl = glosa.split(' '), col = seg.split(' ').map((w, i) => {
+      const m = parte(w), g = parte(gl[i]), on = m.map((y, j) => { const a = e.m?.[y.toLowerCase()]; return j % 2 === 0 && a !== undefined && (!a || a.includes(g[j])); });
+      const marca = v => v.map((y, j) => on[j] ? `<b>${esc(y)}</b>` : esc(y)).join('');
+      return `<span><span lang="tpn">${marca(m)}</span><span>${marca(g)}</span></span>`;
+    });
+    return `<div class="ex"><p lang="tpn">${esc(texto)}</p>${completo ? `<div class="glosada">${col.join('')}</div>` : ''}<p class="small"><span lang="en">“${esc(trad)}”</span> <span class="muted">p. ${pag}, ex. ${esc(id)}${completo && fonte ? ` (${esc(fonte)})` : ''}</span></p></div>`;
+  }
+  function verbete(P, D, lema, pos) {
     const e = P[chave(lema, pos)] || {}, q = encodeURIComponent(lema);
-    const glosas = (e.g || '').split('|').filter(Boolean);
-    const refs = [e.b && `<a href="https://doi.org/10.15496/publikation-83610">Gerardi (2023)</a>, p. ${esc(e.b[1])}: <span lang="en">“${esc(e.b[0])}”</span>`,
-      e.d && `Navarro (2013), p. ${esc(e.d[1].replace('-', '–'))}: <i lang="tpn">${esc(e.d[0])}</i>`].filter(Boolean);
+    const todos = (e.v || []).map(i => D.verbetes[i]), certos = todos.filter(v => v.u.includes(pos)), vs = certos.length ? certos : todos;
     const onde = [['', 'na treebank'], ['catecismo', 'no catecismo inteiro'], ['poemas-inteiros', 'nos poemas inteiros']]
       .map(([src, nome], i) => e.n?.[i] ? `<a href="arvores.html?lemma=${q}${src ? `&amp;src=${src}` : ''}">${num(e.n[i])} ${nome}</a>` : '').filter(Boolean);
-    const dic = `<section><h4>Dicionário</h4>${!glosas.length ? `<p class="muted">${pos === 'PROPN' ? 'Nome próprio.' : 'Ainda sem glosa.'}</p>`
-      : glosas.length === 1 ? `<p class="glosa">${esc(glosas[0])}</p>` : `<ol class="glosa">${glosas.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`}
-      ${glosas.length && !e.r ? '<p class="small muted">Glosa proposta, ainda não revista.</p>' : ''}${refs.length ? `<p class="small muted">${refs.join('<br>')}</p>` : ''}</section>`;
+    const navarro = e.d ? `<p class="small muted">Navarro (2013), p. ${esc(e.d[1].replace('-', '–'))}: <i lang="tpn">${esc(e.d[0])}</i></p>` : '';
+    const livro = vs.map(v => `<div class="vb"><p class="small muted"><a href="dicionario.html#${encodeURIComponent(v.id)}" lang="tpn">${esc(v.v)}${v.h ? `<sup>${v.h}</sup>` : ''}</a>, ${v.c}</p>${lista(v.g)}
+      ${v.ok ? '' : '<p class="small muted">Sentido proposto, ainda não revisto.</p>'}<p class="small muted">${LIVRO}, ${paginas(v)}${v.e ? `:${ingles(v)}` : ''}</p>${v.n ? `<p class="small">${esc(v.n)}</p>` : ''}
+      ${(v.x || []).slice(0, vs.length > 1 ? 1 : 2).map(id => exemplo(v, id, D.exemplos[id])).join('')}</div>`).join('');
+    const outros = e.o ? `<p class="small muted">Outros sentidos no corpus, ainda não revistos: ${e.o.map(esc).join('; ')}</p>` : '';
+    const homonimos = vs.length < todos.length ? `<p class="small muted">Homônimos: ${todos.filter(v => !vs.includes(v)).map(v => `<a href="dicionario.html#${encodeURIComponent(v.id)}">${esc(v.g[0])}</a>`).join('; ')}</p>` : '';
+    const glosas = (e.g || '').split('|').filter(Boolean);
+    const solta = !glosas.length ? `<p class="muted">${pos === 'PROPN' ? 'Nome próprio.' : 'Ainda sem glosa.'}</p>`
+      : `${lista(glosas)}${e.r ? '' : '<p class="small muted">Glosa proposta, ainda não revista.</p>'}`;
+    const ref = !vs.length && e.b ? `<p class="small muted">${LIVRO}, p. ${esc(e.b[1])}: <span lang="en">“${esc(e.b[0])}”</span></p>` : '';
+    const dic = `<section><h4>Dicionário</h4>${vs.length ? livro + outros + homonimos : solta + ref}${navarro}</section>`;
     const uso = onde.length ? `<section><h4>Frases com este lema</h4><p>${onde.join('<br>')}</p>${e.f?.length > 1 ? `<p class="small"><span class="muted">Formas:</span> <span lang="tpn">${e.f.map(esc).join(', ')}</span></p>` : ''}</section>` : '';
     return {dic, uso};
   }
+  const dicionario = () => cache.dic ??= Promise.all([load('dicionario'), load('dicionario-exemplos')]).then(([verbetes, exemplos]) => ({verbetes, exemplos})).catch(e => { delete cache.dic; throw e; });
   const cabeca = (lema, pos) => `<p class="lema">${lema && lema !== '_' ? `<b lang="tpn">${esc(lema)}</b> · ` : ''}${CLASSE[pos] || esc(pos)}</p>`;
   function analise(s, r) {
     const nucleo = s.rows.find(x => x[0] === r[6]), t = tracos(r[5]);
@@ -142,11 +164,11 @@ const Palavra = (() => {
     }
     return `<span class="badge ok">${s.an === 'revisado' ? 'análise revista' : 'análise da treebank'}</span>`;
   }
-  function corpo(P, forma, s, tok) {
+  function corpo(P, D, forma, s, tok) {
     if (!tok) return '<p class="muted">Esta palavra ainda não tem análise.</p>';
     const outra = tok.forma.toLowerCase().normalize('NFC') !== forma.toLowerCase().normalize('NFC');
     return `<p>${estado(s, tok.rows)}</p>${outra ? `<p class="small muted">Forma analisada: <span lang="tpn">${esc(tok.forma)}</span></p>` : ''}
-      ${tok.rows.map(r => { const v = r[2] === '_' ? {dic: '', uso: ''} : verbete(P, r[2], r[3]); return `<div class="parte">${tok.rows.length > 1 ? `<p class="small muted" lang="tpn">${esc(r[1])}</p>` : ''}${cabeca(r[2], r[3])}${v.dic}${analise(s, r)}${v.uso}</div>`; }).join('')}
+      ${tok.rows.map(r => { const v = r[2] === '_' ? {dic: '', uso: ''} : verbete(P, D, r[2], r[3]); return `<div class="parte">${tok.rows.length > 1 ? `<p class="small muted" lang="tpn">${esc(r[1])}</p>` : ''}${cabeca(r[2], r[3])}${v.dic}${analise(s, r)}${v.uso}</div>`; }).join('')}
       ${document.getElementById(s.id)?.matches('.tree') ? '' : `<p><a href="arvores.html#${esc(s.id)}">Ver a árvore da frase</a></p>`}`;
   }
   const estreita = matchMedia('(max-width:760px)');
@@ -207,18 +229,18 @@ const Palavra = (() => {
     if (!x) return;
     const {g, p} = x;
     abre(p.span, p.spans, p.forma, async () => {
-      const [P, S] = await Promise.all([pega('palavras'), pega(g.ref.trees)]), s = S.get(g.ref.id);
+      const [P, D, S] = await Promise.all([pega('palavras'), dicionario(), pega(g.ref.trees)]), s = S.get(g.ref.id);
       if (s && !g.pronto) alinha(g, s);
-      return corpo(P, p.forma, s, p.tok);
+      return corpo(P, D, p.forma, s, p.tok);
     });
   }
   /* Uma palavra já identificada pelo número dela na sentença, como no desenho da árvore. */
   function token(alvo, s, id) {
     const r = s.rows.find(x => x[0] === id);
-    abre(alvo, [alvo], r[1], async () => corpo(await pega('palavras'), r[1], s, {forma: r[1], rows: [r]}));
+    abre(alvo, [alvo], r[1], async () => corpo(await pega('palavras'), await dicionario(), r[1], s, {forma: r[1], rows: [r]}));
   }
   function lema(alvo, l, pos) {
-    abre(alvo, [alvo], l, async () => { const v = verbete(await pega('palavras'), l, pos); return `<p class="lema">${CLASSE[pos] || esc(pos)}</p>${v.dic}${v.uso}`; });
+    abre(alvo, [alvo], l, async () => { const v = verbete(await pega('palavras'), await dicionario(), l, pos); return `<p class="lema">${CLASSE[pos] || esc(pos)}</p>${v.dic}${v.uso}`; });
   }
 
   document.addEventListener('click', e => {
@@ -237,5 +259,5 @@ const Palavra = (() => {
     e.preventDefault();
     x.p.span.tabIndex = -1; outra.span.tabIndex = 0; outra.span.focus();
   });
-  return {ligar, token, lema, troca};
+  return {ligar, token, lema, troca, dicionario, exemplo, lista, paginas, ingles};
 })();

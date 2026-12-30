@@ -2,6 +2,9 @@
 
 ## Não publicado
 
+- Dicionário da gramática de Ferraz Gerardi (2023), com 851 verbetes, em `dicionario/verbetes.tsv`: página própria no
+  site, com busca e os exemplos do livro, e os mesmos verbetes na ficha que abre ao clicar uma palavra. Os sentidos em
+  português são propostas e não foram revisados.
 - Os exemplos glosados da gramática de Ferraz Gerardi (2023) em `corpus/gramatica-gerardi/` e em CoNLL-U, em
   `treebank/gramatica.conllu`: 756 sentenças, 2.226 palavras. As árvores vêm da glosa, por programa, e não foram conferidas pelo autor.
 - Página de estatísticas no site: palavras por texto, formas e sequências mais frequentes, diversidade lexical, classes,

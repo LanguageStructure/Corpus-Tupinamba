@@ -82,6 +82,8 @@ acrescenta 6,8 pontos de LAS: frases inteiras de textos ensinam mais que exemplo
 
 ## `glossario.tsv`
 
+Quando o lema tem verbete em [`dicionario/verbetes.tsv`](../dicionario/README.md), o site mostra o verbete, e daqui só os sentidos que faltam nele.
+
 Uma linha por lema, com o lema escrito como na coluna LEMMA depois da conversão para a ortografia do livro.
 
 | Coluna | Conteúdo |
