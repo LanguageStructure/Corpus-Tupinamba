@@ -28,4 +28,5 @@ def tb_to_book(s):
     s = re.sub(r'(?<=[iɨ])ʃ', 's', s)
     s = re.sub(r'(m)b(?![rl])', r'\1', s, flags=re.I)                # nomes ficam: Ambrosio
     s = re.sub(r'(n)d(?![rl])', r'\1', s, flags=re.I)                # nomes ficam: Andre
+    s = s.replace('maʔenua', 'maʔenwa')                              # lembrar-se, por decisão do autor
     return s

@@ -9,12 +9,12 @@ O v2.20 está marcado para 15 de maio de 2027, com os dados congelados em 1º de
 
 ## O que o arquivo traz
 
-622 sentenças e 4.894 palavras, na ortografia do livro:
+623 sentenças e 4.904 palavras, na ortografia do livro:
 
 - as 579 sentenças da treebank anotada à mão;
-- as 43 já revisadas pelo autor no catecismo (36) e nos poemas (7), que são novas no UD.
+- as 44 já revisadas pelo autor no catecismo (36) e nos poemas (8), que são novas no UD.
 
-O validador oficial (`udtools` 0.2.9) aprova o arquivo. Restam 119 avisos, todos de determinantes sem `PronType`.
+O validador oficial (`udtools` 0.2.9) aprova o arquivo. Restam 120 avisos, todos de determinantes sem `PronType`.
 
 ## O catecismo lido
 
@@ -45,7 +45,7 @@ Depois do registro, acrescente a linha em `../regras/tracos_ud.tsv` e rode `pyth
 
 | Traço | Classe | Para quê |
 |---|---|---|
-| `PronType=Dem`, `Ind`, `Tot` | DET | Resolve os 119 avisos (*ko*, *aʔe*, *ajpo*, *iko*…). Hoje só está registrado para PRON. Depois do registro falta ainda escrevê-lo em cada determinante, por regra |
+| `PronType=Dem`, `Ind`, `Tot` | DET | Resolve os 120 avisos (*ko*, *aʔe*, *ajpo*, *iko*…). Hoje só está registrado para PRON. Depois do registro falta ainda escrevê-lo em cada determinante, por regra |
 | `Intens=Yes` | DET | *opakatu* “todo”, 1 sentença |
 | `Priv=Yes` | ADV | *eʔɨmeβe* “antes de” depois de nome, 1 sentença |
 | `Typo=Yes` | todas | As palavras partidas na transcrição do catecismo: 947 nas sentenças que esperam revisão |
@@ -55,7 +55,7 @@ Depois do registro, acrescente a linha em `../regras/tracos_ud.tsv` e rode `pyth
 ## O que falta conferir ou decidir
 
 - As sentenças do catecismo que entram, conforme forem revisadas.
-- 107 valores de lema, classe ou XPOS com `Auto=` em MISC foram propostos por programa e não foram conferidos.
+- 95 valores de lema, classe ou XPOS com `Auto=` em MISC foram propostos por programa e não foram conferidos.
 - O README do repositório do UD: a ortografia nova, as fontes, a referência ao livro (ainda dada como “Forthcoming”), o
   registro de mudanças do v2.20 e o gênero, que está como `nonfiction news` embora haja
   poesia, teatro, cartas e exemplos de gramática (no UD, `poetry`, `drama`, `mail` e `grammar`).

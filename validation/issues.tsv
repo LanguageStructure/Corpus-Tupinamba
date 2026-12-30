@@ -604,7 +604,6 @@ treebank	teatro-0122		sem-traducao-eng
 treebank	teatro-0123		sem-traducao-por	
 treebank	teatro-0123		sem-traducao-eng	
 treebank	teatro-0124		traducao-por-nao-revisada	
-treebank	teatro-0124	4	valor-automatico	seko Auto=xpos
 treebank	teatro-0125		traducao-por-nao-revisada	
 treebank	teatro-0126		traducao-por-nao-revisada	
 treebank	teatro-0127		sem-traducao-por	
@@ -626,9 +625,7 @@ treebank	teatro-0133		sem-traducao-por
 treebank	teatro-0133		sem-traducao-eng	
 treebank	teatro-0133	7	lema-ausente	ojemoŋetaŋetaβo
 treebank	teatro-0133	10	valor-automatico	momurukatuaβo Auto=lemma
-treebank	teatro-0134		sem-traducao-por	
 treebank	teatro-0134		sem-traducao-eng	
-treebank	teatro-0134	2	valor-automatico	ruãpe Auto=xpos
 treebank	teatro-0134	3	prontype-ausente	iko DET
 treebank	teatro-0135		sem-traducao-por	
 treebank	teatro-0135		sem-traducao-eng	
@@ -652,8 +649,6 @@ treebank	teatro-0142		sem-traducao-por
 treebank	teatro-0142		sem-traducao-eng	
 treebank	teatro-0143		sem-traducao-por	
 treebank	teatro-0143		sem-traducao-eng	
-treebank	teatro-0143	6	valor-automatico	ke Auto=xpos
-treebank	teatro-0143	8	valor-automatico	raa Auto=xpos
 treebank	teatro-0144		sem-traducao-por	
 treebank	teatro-0144		sem-traducao-eng	
 treebank	teatro-0145		sem-traducao-por	
@@ -669,8 +664,6 @@ treebank	teatro-0148		sem-traducao-eng
 treebank	teatro-0148	8	prontype-ausente	ko DET
 treebank	teatro-0149		sem-traducao-por	
 treebank	teatro-0149		sem-traducao-eng	
-treebank	teatro-0149	4	valor-automatico	esapɨʔa Auto=xpos
-treebank	teatro-0149	6	valor-automatico	ʃemoaje Auto=xpos
 treebank	teatro-0149	7	prontype-ausente	ko DET
 treebank	teatro-0150		traducao-por-nao-revisada	
 treebank	teatro-0151		sem-traducao-por	
@@ -753,9 +746,6 @@ treebank	teatro-0179		sem-traducao-eng
 treebank	teatro-0179	5	prontype-ausente	ko DET
 treebank	teatro-0180		sem-traducao-por	
 treebank	teatro-0180		sem-traducao-eng	
-treebank	teatro-0180	1	valor-automatico	eʔi Auto=xpos
-treebank	teatro-0180	3	valor-automatico	nereroβja Auto=xpos
-treebank	teatro-0180	8	valor-automatico	nepo Auto=xpos
 treebank	teatro-0181		sem-traducao-por	
 treebank	teatro-0181		sem-traducao-eng	
 treebank	teatro-0181	2	prontype-ausente	ko DET
@@ -917,8 +907,6 @@ treebank	teatro-0247		sem-traducao-por
 treebank	teatro-0247		sem-traducao-eng	
 treebank	teatro-0248		sem-traducao-por	
 treebank	teatro-0248		sem-traducao-eng	
-treebank	teatro-0248	4	valor-automatico	São Auto=xpos
-treebank	teatro-0248	8	valor-automatico	São Auto=xpos
 treebank	teatro-0249		sem-traducao-por	
 treebank	teatro-0249		sem-traducao-eng	
 treebank	teatro-0249	1	valor-automatico	Memẽte Auto=xpos
@@ -930,7 +918,6 @@ treebank	teatro-0252		sem-traducao-por
 treebank	teatro-0252		sem-traducao-eng	
 treebank	teatro-0253		sem-traducao-por	
 treebank	teatro-0253		sem-traducao-eng	
-treebank	teatro-0253	6	valor-automatico	São Auto=xpos
 treebank	teatro-0254		sem-traducao-por	
 treebank	teatro-0254		sem-traducao-eng	
 treebank	teatro-0255		sem-traducao-por	

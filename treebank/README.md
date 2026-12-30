@@ -11,7 +11,7 @@
 | `sugestoes.tsv` | Casos que dependem de análise, com a proposta das regras. Agora vazio |
 | `ud/` | O arquivo do próximo release da UD_Tupinamba-TuDeT e a lista do que falta. Gerado por `scripts/ud_release.py` |
 | `revisao/` | O arquivo com os casos em aberto entregue ao autor. `scripts/review_cases.py` o gera e lê as decisões |
-| `revisao/lote-01.conllu` | O primeiro lote de 50 frases inteiras para revisão, como foi entregue. As árvores são propostas de programa. `scripts/review_batch.py` lê o arquivo devolvido. As frases 1 a 13 já foram aplicadas |
+| `revisao/lote-01.conllu` | O primeiro lote de 50 frases inteiras para revisão, como foi entregue. As árvores são propostas de programa. `scripts/review_batch.py` lê o arquivo devolvido. As 50 já foram revisadas e aplicadas |
 
 ## `tupinamba.conllu`
 

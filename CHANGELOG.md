@@ -7,10 +7,12 @@
   português são propostas e não foram revisados.
 - Os exemplos glosados da gramática de Ferraz Gerardi (2023) em `corpus/gramatica-gerardi/` e em CoNLL-U, em
   `treebank/gramatica.conllu`: 756 sentenças, 2.226 palavras. As árvores vêm da glosa, por programa, e não foram conferidas pelo autor.
+- O lote 1 de revisão está completo: o autor conferiu as 50 frases. Da revisão das últimas vêm *maʔenwar* “lembrar-se” com *w* em
+  todo o corpus, *São* como nome próprio e o lema `eko` para o nome *teko, reko, seko* na treebank inteira.
 - Segunda passada na sintaxe automática dos livros 1 a 6 do catecismo: um programa releu as 2.129 árvores uma a uma e corrigiu
   núcleos, relações e classes. As mudanças estão em `treebank/regras/catecismo-leitura.tsv`, e as árvores lidas trazem
   `syntax = lida`. Continuam automáticas e não foram revisadas.
-- `treebank/ud/`: o arquivo do próximo release da UD_Tupinamba-TuDeT, com a treebank na ortografia do livro e as 43 frases já
+- `treebank/ud/`: o arquivo do próximo release da UD_Tupinamba-TuDeT, com a treebank na ortografia do livro e as 44 frases já
   revisadas do catecismo e dos poemas, e a lista do que falta registrar ou decidir. O catecismo lido espera a revisão em `not-to-release/`.
 - Página de estatísticas no site: palavras por texto, formas e sequências mais frequentes, diversidade lexical, classes,
   relações e traços. A análise feita à mão e a automática são contadas à parte.

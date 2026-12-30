@@ -696,3 +696,56 @@ poemas-0003	12	imomosema	feats	Aspect=Iter|Rel=NCont|VerbForm=Ger|Voice=Cau	Aspe
 poemas-0006	17	nesunesupa	feats	Aspect=Iter|Number=Sing|Person=2|VerbForm=Ger	Aspect=Iter|Number=Sing|Person=2|Red=Di|VerbForm=Ger	reduplicação (6.5.3.1)	
 poemas-0003	14	imomoʃɨaβo	lemma	imomoʃɨ	poʃɨ	lema igual ao que o autor confirmou no lote 1	
 camaroes-0059	5	pɨʔamo	lemma	pɨʔ	pɨʔa	lema igual ao que o autor confirmou no lote 1	
+teatro-0124	1	Sekote	lemma	iko	eko	revisão do autor	
+teatro-0124	4	seko	lemma	iko	eko	revisão do autor	
+teatro-0124	4	seko	feats	_	Rel=NCont	revisão do autor	
+teatro-0124	5	aʔe	lemma	ʔ	aʔe	revisão do autor	
+teatro-0134	2	ruãpe	lemma	ko	ruã	revisão do autor	
+teatro-0134			text_por		será isso um rato ou um gambá?	revisão do autor	
+teatro-0180	3	nereroβja	feats	_	Number=Sing|Person=2	revisão do autor	
+teatro-0180	5	erejpɨsɨrõ	feats	Person[obj]=3|Person[subj]=3	Number[subj]=Sing|Person[obj]=3|Person[subj]=2	revisão do autor	
+teatro-0248	4	São	upos	NOUN	PROPN	revisão do autor	
+teatro-0248	4	São	xpos	n	propn	revisão do autor	
+teatro-0248	8	São	upos	NOUN	PROPN	revisão do autor	
+teatro-0248	8	São	xpos	n	propn	revisão do autor	
+araujo-0069	4	rekow	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+teatro-0023	5	rekow	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+teatro-0027	14	reko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+teatro-0028	6	seko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+teatro-0030	2	teko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+teatro-0035	10	ʃerekoape	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+teatro-0036	7	reko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+teatro-0042	12	reko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+teatro-0044	9	teko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+teatro-0051	4	janereko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+teatro-0052	16	teko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+teatro-0067	4	São	upos	NOUN	PROPN	classe igual à que o autor confirmou no lote 1	
+teatro-0067	4	São	xpos	n	propn	classe igual à que o autor confirmou no lote 1	
+teatro-0070	7	reko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+teatro-0085	11	teko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+teatro-0102	3	rekow	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+teatro-0158	2	seko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+teatro-0174	3	oeko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+teatro-0216	4	seko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+teatro-0243	7	São	upos	NOUN	PROPN	classe igual à que o autor confirmou no lote 1	
+teatro-0243	7	São	xpos	n	propn	classe igual à que o autor confirmou no lote 1	
+teatro-0244	1	São	upos	NOUN	PROPN	classe igual à que o autor confirmou no lote 1	
+teatro-0244	1	São	xpos	n	propn	classe igual à que o autor confirmou no lote 1	
+teatro-0251	6	perekopwera	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+teatro-0253	6	São	upos	NOUN	PROPN	classe igual à que o autor confirmou no lote 1	
+teatro-0253	6	São	xpos	n	propn	classe igual à que o autor confirmou no lote 1	
+poemas-0006	4	teko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+poemas-0014	6	reko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+camaroes-0001	12	pereko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+camaroes-0003	6	pereko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+camaroes-0004	8	pereko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+camaroes-0004	16	pereko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+camaroes-0005	5	teko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+camaroes-0009	6	perekoreme	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+camaroes-0010	3	sekow	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+camaroes-0028	4	sekoreme	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+camaroes-0043	3	nereko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+camaroes-0044	5	nereko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+camaroes-0045	7	nereko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+camaroes-0047	1	Teko	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	
+camaroes-0050	3	sekoreme	lemma	iko	eko	lema igual ao que o autor confirmou no lote 1	

@@ -105,6 +105,14 @@ def into_treebank(new, target, log):
             t[i] = n[i]
         t[9] = misc(t[9], 'Auto')
     target.meta = [(k, ' '.join(r[1] for r in target.surface()) if k == 'text' else v) for k, v in target.meta]
+    por = new.get('text_por')
+    if por and por != target.get('text_por'):                      # tradução do autor: deixa de ser automática
+        log.append(dict(sent_id=target.get('sent_id'), token='', form='', field='text_por', before=target.get('text_por'),
+                        after=por, rule='revisão do autor'))
+        target.meta = [(k, por if k == 'text_por' else v) for k, v in target.meta if k not in ('text_por_status', 'text_por_note')]
+        if 'text_por' not in dict(target.meta):
+            at = [k for k, _ in target.meta].index('text') + 1
+            target.meta.insert(at, ('text_por', por))
     return ''
 
 
