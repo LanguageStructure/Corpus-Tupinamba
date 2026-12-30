@@ -14,9 +14,19 @@ O v2.20 está marcado para 15 de maio de 2027, com os dados congelados em 1º de
 - as 579 sentenças da treebank anotada à mão;
 - as 43 já revisadas pelo autor no catecismo (36) e nos poemas (7), que são novas no UD.
 
-As 2.600 árvores automáticas do catecismo e as 425 dos poemas ficam fora.
-
 O validador oficial (`udtools` 0.2.9) aprova o arquivo. Restam 119 avisos, todos de determinantes sem `PronType`.
+
+## O catecismo lido
+
+O autor quer no release também as árvores automáticas dos livros 1 a 6. O UD não as aceita como estão: classe e relação
+[não podem ser só automáticas](https://universaldependencies.org/contributing/repository_files.html). Conta como manual a árvore
+automática que uma pessoa conferiu.
+
+Por isso elas esperam em `not-to-release/catecismo-automatico.conllu`, já no formato do UD: 2.088 das 2.129. Ficaram fora 41 que
+repetem um pedaço de uma frase da treebank. `not-to-release/` é a pasta que o UD reserva ao que não vai no release. Quando uma
+sentença passa a `revisado` em `treebank/catecismo.conllu`, `python scripts/ud_release.py` a leva para o arquivo do release.
+
+Até 20 mil palavras, o UD pede que tudo fique no arquivo `test`. Acima disso o arquivo terá de ser dividido em treino e teste.
 
 ## O que muda em relação ao que está no UD
 
@@ -38,13 +48,14 @@ Depois do registro, acrescente a linha em `../regras/tracos_ud.tsv` e rode `pyth
 | `PronType=Dem`, `Ind`, `Tot` | DET | Resolve os 119 avisos (*ko*, *aʔe*, *ajpo*, *iko*…). Hoje só está registrado para PRON. Depois do registro falta ainda escrevê-lo em cada determinante, por regra |
 | `Intens=Yes` | DET | *opakatu* “todo”, 1 sentença |
 | `Priv=Yes` | ADV | *eʔɨmeβe* “antes de” depois de nome, 1 sentença |
-| `Typo=Yes` | todas | Só se as árvores automáticas do catecismo entrarem: 1.022 palavras partidas na transcrição |
+| `Typo=Yes` | todas | As palavras partidas na transcrição do catecismo: 947 nas sentenças que esperam revisão |
 
 `Deixis` e `Voice=Antip` também não estão registrados. As regras os conhecem, mas nenhuma sentença deste arquivo os usa.
 
 ## O que falta conferir ou decidir
 
-- As árvores automáticas entram ou não.
+- As sentenças do catecismo que entram, conforme forem revisadas.
 - 107 valores de lema, classe ou XPOS com `Auto=` em MISC foram propostos por programa e não foram conferidos.
 - O README do repositório do UD: a ortografia nova, as fontes, a referência ao livro (ainda dada como “Forthcoming”), o
-  registro de mudanças do v2.20 e o gênero, que está como `nonfiction news` embora haja poesia, teatro e texto religioso.
+  registro de mudanças do v2.20 e o gênero, que está como `nonfiction news` embora haja
+  poesia, teatro, cartas e exemplos de gramática (no UD, `poetry`, `drama`, `mail` e `grammar`).
