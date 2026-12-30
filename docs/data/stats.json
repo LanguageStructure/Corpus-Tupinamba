@@ -144,16 +144,17 @@
  },
  "catechism_trees": {
   "sentences": 2809,
-  "words": 30627,
+  "words": 30626,
   "annotation": {
    "automatico": 2600,
    "treebank": 173,
    "revisado": 36
   },
+  "read": 2129,
   "confidence": {
-   "alta": 17578,
-   "media": 3376,
-   "baixa": 2586
+   "alta": 17792,
+   "media": 3425,
+   "baixa": 2322
   }
  },
  "poem_trees": {
@@ -164,6 +165,7 @@
    "treebank": 12,
    "revisado": 7
   },
+  "read": 0,
   "confidence": {
    "alta": 1605,
    "media": 734,

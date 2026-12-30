@@ -90,7 +90,7 @@ load('statistics').then(d => {
   $('#facts').innerHTML = [[all.sentences, 'frases'], [all.n, 'palavras'], [all.v, 'formas distintas'], [m.sentences, 'frases analisadas ou revistas à mão']].map(([n, l]) => `<li><b>${num(n)}</b> ${l}</li>`).join('');
   $('#collections').innerHTML = d.collections.map(c => { const s = d.scopes[c.id]; return `<tr><td>${esc(c.title)}</td><td class="n">${num(s.sentences)}</td><td class="n">${num(s.n)}</td><td><div class="meter" aria-hidden="true"><i style="width:${100 * s.n / all.n}%"></i></div></td></tr>`; }).join('');
   $('#scope').innerHTML = [['todos', 'Todo o corpus'], ...d.collections.map(c => [c.id, c.title]), ['treebank', 'Só as frases da treebank']].map(([k, t]) => `<option value="${k}">${esc(t)}</option>`).join('');
-  $('#annInfo').textContent = `À mão: ${num(m.words)} palavras, da treebank e de ${num(d.reviewed)} frases do catecismo já revistas. Automática: ${num(a.words)} palavras do catecismo e dos poemas. As porcentagens são de cada conjunto, sem a pontuação. Aqui os clíticos separados na análise contam como palavras.`;
+  $('#annInfo').textContent = `À mão: ${num(m.words)} palavras, da treebank e de ${num(d.reviewed)} frases do catecismo já revistas. Automática: ${num(a.words)} palavras do catecismo e dos poemas; a sintaxe de ${num(d.read)} dessas frases passou por uma segunda leitura, também por programa. As porcentagens são de cada conjunto, sem a pontuação. Aqui os clíticos separados na análise contam como palavras.`;
   compare('upos', 'Classe', m.upos, a.upos, k => `${esc(UPOS[k] || k)} <span class="muted small">${esc(k)}</span>`);
   compare('deprel', 'Relação', m.deprel, a.deprel, k => `<code>${esc(k)}</code>`);
   compare('feats', 'Traço', m.feats, a.feats, k => `<code>${esc(k)}</code>`);

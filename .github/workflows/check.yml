@@ -26,3 +26,5 @@ jobs:
         run: python scripts/grammar_examples.py --check
       - name: Site em dia
         run: python scripts/build_site.py --check
+      - name: Arquivo do UD em dia
+        run: python scripts/ud_release.py --check

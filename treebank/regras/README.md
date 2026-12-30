@@ -57,6 +57,9 @@ gramática e as sentenças revisadas como modelo, e o que muda fica em `catecism
 Araújo sorteadas (349 palavras), sem ver a anotação manual, núcleo e relação certos passaram de 41,8% para 57,6%, e o núcleo
 certo, de 58,5% para 77,1%. A leitura não é revisão: ninguém a conferiu.
 
+Estão lidos os livros 1 a 6 (2.129 sentenças). Faltam os livros 7 e 8, o calendário, a sequência do nome de Jesus e a doutrina
+inicial, que continuam só com as regras.
+
 `python scripts/reading.py --show l2` mostra as árvores das regras e `--add ARQUIVO l2` grava as correções. Se o texto de
 uma sentença mudar, a leitura dela deixa de valer, e `preannotate.py` avisa.
 
