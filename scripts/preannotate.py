@@ -20,6 +20,9 @@ import morph as M
 import potar
 
 OUT = C.CATECHISM_TREES
+READING = M.RULES / 'catecismo-leitura.tsv'                      # a segunda passada: scripts/reading.py
+XPOS = dict(NOUN='n', PROPN='propn', VERB='v', ADP='posp', ADV='adv', PART='prcl', PRON='pron', DET='det', NUM='num',
+            CCONJ='cconj', SCONJ='sconj', INTJ='intj', X='_')
 TOKEN = re.compile(r"\{[^{}]*\}|⟨[^⟨⟩]*⟩|[^\W\d_](?:[^\W_]|[\u0300-\u036f]|['’‘](?=\w))*|\d+|\.{2,}|[^\w\s]")
 FOREIGN = re.compile(r'[bcdfghlqvxyzáéíóúâêôàç]|ss|rr|nh|^(santo|santos|santa|santas|são|missa|missas|padre|cristo|jesu|'
                      r'jesus|maria|judeu|judeus|pai|papa|sakramento|esp[ií]rito|cristão|cristãos|pedro|paulo|roma|'
@@ -32,6 +35,7 @@ POSTPARTS = ('rire', 'rojre', 'roire', 'janone', 'ire')
 FRAGMENTS = {'awera', 'awama', 'aβ', 'aβo', 'ʔeɨma', 'ʔɨma', 'saβa', 'ukar', 'ukari', 'βaʔe'}
 END = '.?!;:'
 NOMINAL = {'n', 'pron', 'propn', 'num', 'det', 'obl'}
+ARGUMENT = {'nsubj', 'obj', 'obl', 'nmod', 'appos', 'vocative'}
 PRED = {'fin', 'nfoc', 'pred'}
 
 
@@ -513,6 +517,7 @@ def parse(toks, rework=None):
     lift(toks)
     projective(toks)
     one_each(toks)
+    labels(toks)
     if rework:
         rework(toks)
         root = next(t for t in toks if t.head == 0)
@@ -566,6 +571,18 @@ def one_each(toks):
             t.rel = 'parataxis'
 
 
+def labels(toks):
+    """Os números que contam os itens de uma lista (`1.`, `2.`) ligam-se por `dep` ao item que vem depois."""
+    for i, t in enumerate(toks[:-2]):
+        if not t.form.isdigit() or toks[i + 1].form != '.' or t.head == 0 or any(x.head is t for x in toks):
+            continue
+        item = next((x for x in toks[i + 2:] if x.kind != 'punct'), None)
+        while item is not None and isinstance(item.head, Tok) and item.head.i > i:
+            item = item.head
+        if item is not None and not below(item, t):
+            attach(t, item, 'dep')
+
+
 def chain(t):
     out = []
     while isinstance(t, Tok) and not any(t is x for x in out):
@@ -608,7 +625,7 @@ def rows(toks):
     for i, t in enumerate(toks):
         a = t.an
         feats = M.allowed(a.feats, a.upos)
-        if i + 1 < len(toks) and toks[i + 1].rel == 'goeswith':
+        if i + 1 < len(toks) and toks[i + 1].rel == 'goeswith' and t.rel != 'goeswith':
             feats['Typo'] = 'Yes'
         misc = dict(t.misc)
         conf = confidence(t)
@@ -637,7 +654,49 @@ def surface(toks):
 
 # --- arquivo ---------------------------------------------------------------------------------------------
 
-def build():
+def reader(sid, table, done):
+    """Aplica a leitura de `catecismo-leitura.tsv`. Se o texto mudou depois dela, ficam só as regras."""
+    def rework(toks):
+        before_it = [(t.head, t.rel, t.an) for t in toks]
+        try:
+            for a in table[sid]:
+                if a['token'] == '0':
+                    continue
+                t = toks[int(a['token']) - 1]
+                if t.form != a['form']:
+                    raise ValueError(f'{a["token"]} é {t.form}, não {a["form"]}')
+                attach(t, toks[int(a['head']) - 1] if a['head'] != '0' else 0, a['deprel'])
+                if a['deprel'] == 'goeswith':                      # o resto de uma palavra partida
+                    t.an = A(0., 'X', '_', '_', {}, 'goes')
+                elif a['upos']:
+                    t.an = t.an._replace(upos=a['upos'], xpos=XPOS[a['upos']])
+            for t in toks:                                         # goeswith não tem dependentes
+                while isinstance(t.head, Tok) and t.head.rel == 'goeswith' and t.kind != 'punct':
+                    t.head = t.head.head
+            if sum(t.head == 0 for t in toks) != 1 or any(chain(t)[-1].head != 0 for t in toks if t.kind != 'punct'):
+                raise ValueError('a árvore ficou sem raiz única ou com um ciclo')
+            for t in toks:                                         # quem depende de um nome é nmod
+                if t.rel == 'obl' and t.head.an.upos in ('NOUN', 'PROPN', 'PRON') and t.head.rel in ARGUMENT:
+                    t.rel = 'nmod'
+            done.add(sid)
+        except (ValueError, IndexError) as e:
+            print(f'catecismo-leitura.tsv: {sid} precisa de nova leitura: {e}', file=sys.stderr)
+            for t, (t.head, t.rel, t.an) in zip(toks, before_it):
+                pass
+    return rework
+
+
+def automatic(adjust=False):
+    """As sentenças automáticas do catecismo, como listas de palavras."""
+    found = []
+    build(found, adjust)
+    return found
+
+
+def build(found=None, adjust=True):
+    table, done = defaultdict(list), set()
+    for a in C.read_tsv(READING) if adjust and READING.exists() else ():
+        table[a['sent_id']].append(a)
     units = [u for u in C.read_tsv(C.UNITS) if not u['dup_of']]
     spelling = {s['section']: s['spelling'] for s in C.read_tsv(C.SECTIONS)}
     links = [r for r in C.read_tsv(C.CATECHISM / 'treebank-links.tsv') if r['status'] != 'rejeitado']
@@ -671,7 +730,9 @@ def build():
             continue
         if not text:                                               # ainda na grafia de 1618
             text, status = C.strip_speaker(u['text_source']), 'fonte'
-        toks = parse(tokenize(text))
+        toks = parse(tokenize(text), reader(u['id'], table, done) if u['id'] in table else None)
+        if found is not None:
+            found.append((u['id'], toks))
         if status == 'fonte':
             for t in toks:
                 if t.kind != 'punct':
@@ -682,6 +743,8 @@ def build():
             t.form = unicodedata.normalize('NFC', t.form)
         extra = [(k, unicodedata.normalize('NFC', v)) for k, v in extra]
         meta += [('text', surface(toks)), *extra, ('text_status', status), ('annotation', 'automatico')]
+        if u['id'] in done:
+            meta.append(('syntax', 'lida'))
         out.append(C.Sentence(meta, potar.split(rows(toks))[0]))
     return out
 

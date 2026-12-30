@@ -44,6 +44,7 @@ def preannotated(path):
                     'p': s.get('text_por'), 'pa': int(s.get('text_por_status') == 'automatico'), 'an': s.get('annotation'), 'rows': rows})
     stats = {'sentences': len(sents), 'words': sum(len(s.words) for s in sents),
              'annotation': {k: sum(s.get('annotation') == k for s in sents) for k in C.ANNOTATIONS},
+             'read': sum(s.get('syntax') == 'lida' for s in sents),
              'confidence': {k: conf[k] for k in ('alta', 'media', 'baixa')}}
     return out, stats
 
