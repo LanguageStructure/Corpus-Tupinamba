@@ -1,6 +1,9 @@
 # Registro de mudanças
 
-## Não publicado
+## 0.2 (30/12/2026)
+
+Versão preliminar. Todas as frases do corpus têm árvore: das 3.755, 503 estão revistas, 71 em parte e 3.181 são automáticas.
+Os exemplos da gramática ficam fora dessa conta.
 
 - Frases anotadas e frases revistas na página inicial, em Estatísticas, em cada texto e, com o detalhe, em Andamento. Em
   Árvores dá para abrir o corpus inteiro e filtrar pelo estado da revisão.
