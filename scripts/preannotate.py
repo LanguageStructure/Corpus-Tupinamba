@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Pré-anota o catecismo e os poemas em CoNLL-U, com as regras da gramática de Ferraz Gerardi (2023).
+"""Pré-anota o catecismo, os poemas e as cartas em CoNLL-U, com as regras da gramática de Ferraz Gerardi (2023).
 
-    python scripts/preannotate.py            regrava treebank/catecismo.conllu e treebank/poemas.conllu
+    python scripts/preannotate.py            regrava catecismo.conllu, poemas.conllu e cartas.conllu, em treebank/
     python scripts/preannotate.py --eval     mede as regras contra a treebank anotada à mão
-    python scripts/preannotate.py --check    falha se algum dos dois arquivos estiver desatualizado
+    python scripts/preannotate.py --check    falha se algum dos três arquivos estiver desatualizado
 
 O texto vem de `corpus/`. Sentenças com `# annotation = revisado` nunca são regravadas. As unidades
 que têm par exato na treebank recebem a árvore feita à mão (`# annotation = treebank`). O resto é
@@ -13,6 +13,7 @@ import re
 import sys
 import unicodedata
 from collections import Counter, defaultdict
+from difflib import SequenceMatcher
 
 import book_text
 import common as C
@@ -29,6 +30,7 @@ FOREIGN = re.compile(r'[bcdfghlqvxyzáéíóúâêôàç]|ss|rr|nh|^(santo|santo
                      r'josé|ana|ave|sam|san|igreja|cruz|rei|reis|páscoa|epístola|sete|quatro|amen|pontio|pilatos|'
                      r'sexta|dominus|pater|noster|et|in|est|non|deus|sanctus|sanctum|nostro|tuum|anjos?)$')
 TITLES = {'santo', 'santa', 'são', 'sancta', 'sancto', 's', 'san', 'sam', 'paʔi', 'pater', 'rei'}
+PHRASE = re.compile(r'[^\W_][\w\u0300-\u036f]*')
 NUMBERS = {'sete', 'quatro', 'cinco', 'seis', 'oito', 'dez'}
 POSTPARTS = ('rire', 'rojre', 'roire', 'janone', 'ire')
 # Terminações que a conversão deixou soltas: memuã awera, rawsukatu aβ.
@@ -749,10 +751,10 @@ def build(found=None, adjust=True):
     return out
 
 
-def known_forms():
-    """`poemas-formas.tsv`: leituras dadas caso a caso, para o verso, que não valem para o catecismo."""
+def known_forms(text):
+    """`poemas-formas.tsv` e `cartas-formas.tsv`: leituras dadas caso a caso, que não valem para os outros textos."""
     table = defaultdict(dict)
-    for r in C.read_tsv(M.RULES / 'poemas-formas.tsv'):
+    for r in C.read_tsv(M.RULES / f'{text}-formas.tsv'):
         reading = M.A(.7, r['upos'], r['xpos'], r['lemma'], M.feats_dict(r['feats']), r['kind'], r['trans'] == 'vt',
                       'Nomzr' in r['feats'], '-', False)
         for sid in r['sents'].split() or ['']:
@@ -789,18 +791,19 @@ def apposition(toks):
         last[id(h)] = t
 
 
-def adjuster(sid, table, used):
-    """Aplica as correções de `poemas-ajustes.tsv`; a forma tem de conferir com a palavra."""
+def adjuster(sid, table, used, name='poemas'):
+    """Aplica as correções de `poemas-ajustes.tsv` ou `cartas-ajustes.tsv`; a forma tem de conferir com a palavra."""
     def rework(toks):
-        apposition(toks)
+        if name == 'poemas':
+            apposition(toks)
         for t in toks:
             for a in table.get((sid, str(t.i + 1)), ()):
                 if a['form'] != t.form:
-                    sys.exit(f'poemas-ajustes.tsv: {sid} {t.i + 1} é {t.form}, não {a["form"]}')
+                    sys.exit(f'{name}-ajustes.tsv: {sid} {t.i + 1} é {t.form}, não {a["form"]}')
                 attach(t, toks[int(a['head']) - 1] if a['head'] != '0' else 0, a['deprel'])
                 used.add((sid, a['token']))
         if sum(t.head == 0 for t in toks) != 1 or any(chain(t)[-1].head != 0 for t in toks if t.kind != 'punct'):
-            sys.exit(f'poemas-ajustes.tsv: a árvore de {sid} ficou sem raiz única ou com um ciclo')
+            sys.exit(f'{name}-ajustes.tsv: a árvore de {sid} ficou sem raiz única ou com um ciclo')
     return rework
 
 
@@ -811,7 +814,7 @@ def build_poems():
     old = C.read_conllu(C.POEM_TREES) if C.POEM_TREES.exists() else []
     kept = {s.get('sent_id'): s for s in old if s.get('annotation') == 'revisado'}
     table, used, periods, out = defaultdict(list), set(), defaultdict(list), []
-    forms = known_forms()
+    forms = known_forms('poemas')
     for a in C.read_tsv(M.RULES / 'poemas-ajustes.tsv'):
         table[a['sent_id'], a['token']].append(a)
     for v in C.read_tsv(C.VERSES):
@@ -840,6 +843,46 @@ def build_poems():
     stale = [k for k in table if k not in used and k[0] not in kept]
     if stale:
         sys.exit(f'poemas-ajustes.tsv: palavras que não existem: {stale[:5]}')
+    return out
+
+
+def build_letters():
+    """Uma sentença por frase das cartas. A que tem par exato na treebank recebe a árvore feita à mão."""
+    gold = {s.get('sent_id'): book_text.sentence(s) for s in C.read_conllu(C.TREEBANK)}
+    kept = {s.get('sent_id'): s for s in C.read_conllu(C.LETTER_TREES) if s.get('annotation') == 'revisado'} if C.LETTER_TREES.exists() else {}
+    table, used, lines, out = defaultdict(list), set(), defaultdict(list), []
+    forms = known_forms('cartas')
+    for a in C.read_tsv(M.RULES / 'cartas-ajustes.tsv'):
+        table[a['sent_id'], a['token']].append(a)
+    for r in C.read_tsv(C.LETTER_LINES):
+        lines[r['sentence']].append(r)
+    sentences = C.read_tsv(C.LETTER_SENTENCES)
+    covers = Counter(x for s in sentences for x in s['treebank_ids'].split())
+    for s in sentences:
+        sid, rs, ids = s['id'], lines[s['id']], s['treebank_ids'].split()
+        if sid in kept:
+            out.append(kept[sid])
+            continue
+        text = ' '.join(r['text_book'] for r in rs)
+        extra = [('text_orig', ' '.join(r['text_source'] for r in rs)), ('text_por', s['text_por']), ('source_ref', f'p. {rs[0]["page"]}')]
+        if ids:
+            extra.append(('treebank_id', ' '.join(ids)))
+        status = 'revisado' if all(r['status'] == 'revisado' for r in rs) else 'automatico'
+        if len(ids) == 1 and covers[ids[0]] == 1:
+            g = gold[ids[0]]
+            same = len(PHRASE.findall(g.get('text'))) == len(PHRASE.findall(text))     # cada palavra da carta tem a sua na árvore
+            if same and SequenceMatcher(None, C.skeleton(g.get('text')), C.skeleton(text), autojunk=False).ratio() >= book_text.MIN_WHOLE:
+                meta = [('sent_id', sid), ('text', g.get('text')), *extra, ('text_letter', text), ('text_status', status), ('annotation', 'treebank')]
+                out.append(C.Sentence(meta, g.rows))
+                continue
+        toks = parse(with_forms(sid, tokenize(text), forms), adjuster(sid, table, used, 'cartas'))
+        for t in toks:
+            t.form = unicodedata.normalize('NFC', t.form)
+        meta = [('sent_id', sid), ('text', surface(toks)), *extra, ('text_status', status), ('annotation', 'automatico')]
+        out.append(C.Sentence(meta, potar.split(rows(toks))[0]))
+    stale = [k for k in table if k not in used and k[0] not in kept]
+    if stale:
+        sys.exit(f'cartas-ajustes.tsv: palavras que não existem ou têm árvore da treebank: {stale[:5]}')
     return out
 
 
@@ -895,7 +938,7 @@ def main():
             res, _, _ = evaluate(source)
             print(source or 'todas', ' '.join(f'{k} {v:.1%}' if isinstance(v, float) else f'{k} {v}' for k, v in res.items()))
         return
-    for path, builder in ((OUT, build), (C.POEM_TREES, build_poems)):
+    for path, builder in ((OUT, build), (C.POEM_TREES, build_poems), (C.LETTER_TREES, build_letters)):
         text, name = '\n'.join(map(str, builder())) + '\n', path.relative_to(C.ROOT)
         if '--check' in sys.argv:
             if not path.exists() or path.read_text(encoding='utf-8') != text:

@@ -5,6 +5,7 @@
 | `tupinamba.conllu` | A treebank anotada à mão |
 | `catecismo.conllu` | O catecismo inteiro, pré-anotado por regras. Veja [`regras/README.md`](regras/README.md) |
 | `poemas.conllu` | Os poemas em tupi de Anchieta inteiros, pré-anotados pelas mesmas regras |
+| `cartas.conllu` | As seis cartas dos Camarões inteiras, pré-anotadas pelas mesmas regras |
 | `gramatica.conllu` | Os exemplos glosados da gramática de Ferraz Gerardi (2023), com árvores tiradas da glosa. Não foram conferidas pelo autor |
 | `glossario.tsv` | A glosa em português de cada lema, mostrada ao clicar numa palavra no site |
 | `mudancas.tsv` | Cada valor mudado na `tupinamba.conllu` depois da importação, com o anterior |

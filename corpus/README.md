@@ -67,9 +67,31 @@ rode `scripts/preannotate.py`.
 A coluna `note` também marca as letras que a edição restitui e a glotal acrescentada a uma palavra conhecida (`teʔõ`). No refrão
 do poema 8, `ʔara` recebeu a glotal sem nota. As elisões ficaram como no verso.
 
+## `cartas-camaroes/`
+
+As seis cartas em tupi trocadas entre os potiguaras em 1645, inteiras e com tradução, a partir de Eduardo de Almeida Navarro,
+“Transcrição e tradução integral anotada das cartas dos índios Camarões, escritas em 1645 em tupi antigo”, *Boletim do Museu
+Paraense Emílio Goeldi. Ciências Humanas* 17(3), e20210034, 2022
+([doi.org/10.1590/2178-2547-BGOELDI-2021-0034](https://doi.org/10.1590/2178-2547-BGOELDI-2021-0034)). O artigo tem licença
+CC BY 4.0, e por isso a transcrição e as traduções dele estão aqui, com o crédito. As notas não foram copiadas.
+
+| Arquivo | Conteúdo |
+|---|---|
+| `letters.tsv` | Autor, destinatário, data e páginas de cada carta |
+| `sentences.tsv` | Uma frase por linha: `text_por` é a tradução livre, e `treebank_ids`, as frases da `tupinamba.conllu` que correspondem a ela |
+| `lines.tsv` | Uma linha da edição por linha: `text_source` na grafia da edição, `text_book` na ortografia do livro e `text_lit`, a tradução justalinear |
+
+A edição já é uma transcrição interpretada: marca a glotal e as semivogais, que os manuscritos não escrevem, e por isso a
+passagem para a ortografia do livro foi por regra (linhas 70 a 73 de `orthography/rules.tsv`). Tudo está `automatico`. Para
+corrigir uma linha, edite `text_book` e mude `status` para `revisado`. A divisão em frases e o par entre cada frase e a
+tradução livre foram feitos por programa e leitura, e as duas assinaturas da carta 1 não têm tradução justalinear no artigo.
+
+As frases da treebank (cartas 1 e 5) vêm de outra leitura e não foram mudadas: trazem, por exemplo, *peẽβe* onde a edição tem *peẽme*.
+As árvores de todas as frases estão em `treebank/cartas.conllu`; as que não vêm da treebank são automáticas.
+
 ## Outros textos
 
-O teatro de Anchieta, as cartas dos Camarões e os exemplos das gramáticas estão, por ora,
+O teatro de Anchieta e os exemplos das gramáticas estão, por ora,
 só na [treebank](../treebank/README.md), e o site os lê de lá.
 
 ## `gramatica-gerardi/`

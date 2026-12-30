@@ -14,6 +14,10 @@ POEMS = ROOT / 'corpus' / 'poemas-anchieta'
 VERSES = POEMS / 'verses.tsv'
 POEM_LINKS = POEMS / 'treebank-links.tsv'
 POEM_TREES = ROOT / 'treebank' / 'poemas.conllu'               # os poemas inteiros, pré-anotados
+LETTERS = ROOT / 'corpus' / 'cartas-camaroes'
+LETTER_LINES = LETTERS / 'lines.tsv'
+LETTER_SENTENCES = LETTERS / 'sentences.tsv'
+LETTER_TREES = ROOT / 'treebank' / 'cartas.conllu'              # as cartas inteiras, pré-anotadas
 GRAMMAR = ROOT / 'corpus' / 'gramatica-gerardi'
 GRAMMAR_TREES = ROOT / 'treebank' / 'gramatica.conllu'          # os exemplos glosados da gramática
 

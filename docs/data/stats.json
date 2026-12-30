@@ -142,6 +142,13 @@
   "verses": 1091,
   "words": 2466
  },
+ "letters": {
+  "letters": 6,
+  "sentences": 204,
+  "words": 1415,
+  "in_treebank": 67,
+  "reviewed": 0
+ },
  "catechism_trees": {
   "sentences": 2809,
   "words": 30626,
@@ -170,6 +177,21 @@
    "alta": 1602,
    "media": 729,
    "baixa": 1
+  }
+ },
+ "letter_trees": {
+  "sentences": 204,
+  "words": 1900,
+  "annotation": {
+   "automatico": 157,
+   "treebank": 47,
+   "revisado": 0
+  },
+  "read": 0,
+  "confidence": {
+   "alta": 805,
+   "media": 352,
+   "baixa": 0
   }
  },
  "issues": {
